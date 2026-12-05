@@ -55,7 +55,7 @@ Diffusion is essential for gas exchange and solute transport:
   - **Excretion**: Water dissolves metabolic waste products (e.g. urea) so they can be removed in urine.
   - **Transport**: Blood plasma (mostly water) transports blood cells, nutrients, hormones and waste products.
 
-- **Water: importance and properties (moved from Topic 4)**:
+- **Water: importance and properties**:
   - **Importance**:
     - Excellent solvent (most biochemical reactions occur in solution)
     - Transport medium (blood, lymph, plant sap)
@@ -77,7 +77,7 @@ Diffusion is essential for gas exchange and solute transport:
 - **Using dialysis tubing (Visking tubing)**: This is a partially permeable membrane. When a sucrose solution is placed inside the tubing and pure water outside, water moves into the tubing by osmosis, causing the volume (and mass or liquid level) to increase.
 - **Effects on plant tissues in different solutions**:
   - **High water potential (pure water or very dilute solution)**: Water enters the cells. They swell and become **turgid** (firm). The pressure of the cell contents against the cell wall is called **turgor pressure**.
-  - **Isotonic solution (same concentration as the cell sap)**: There is no net movement of water; cells are neither turgid nor plasmolysed, and may become **flaccid**.
+  - **Isotonic solution (same concentration as the cell sap)**: There is no net movement of water and the cell is neither turgid nor plasmolysed; turgor pressure is not maintained and the cell becomes **flaccid**. Note: *flaccid* means that **water has been lost and turgor pressure has fallen** – being “at equilibrium” is not its definition.
   - **Low water potential (concentrated solution)**: Water leaves the cells. The cell membrane pulls away from the cell wall – this is **plasmolysis**. The cell becomes flaccid, and the plant wilts.
 
 ### 3.2.4 Osmotic Phenomena in Plant and Animal Cells
@@ -92,16 +92,16 @@ Diffusion is essential for gas exchange and solute transport:
 - **Wilting**: If water is scarce, the external water potential falls. Water leaves the cells, turgor pressure drops, and the plant **wilts**.
 - **Plasmolysis**: If water loss is severe, the cell membrane detaches from the cell wall – a condition known as **plasmolysis**. Plasmolysis is usually reversible if water is supplied in time.
 
-#### 3.2.4.2 Effects on Animal Cells (A Critical Comparison) (Beyond syllabus)
+#### 3.2.4.2 Effects on Animal Cells (A Critical Comparison)
 
 - **Key difference**: Animal cells **do not have a cell wall**; their cell membrane is the only outer covering.
 - **In a solution of high water potential (e.g. pure water)**:
   - Water enters by osmosis, causing the cell to swell.
   - Without a cell wall to resist the pressure, the cell eventually **bursts (lysis)**.
-  - This is why intravenous fluids must be **isotonic** with blood plasma (e.g. 0.9% NaCl).
+  - (Beyond syllabus) This is why intravenous fluids must be **isotonic** with blood plasma (e.g. 0.9% NaCl).
 - **In a solution of low water potential (e.g. concentrated salt solution)**:
   - Water leaves the cell by osmosis.
-  - The cell shrinks and shrivels – this is called **crenation**.
+  - The cell shrinks and shrivels (the term **crenation** is Beyond syllabus).
 - **Homeostasis**: Animal cells (including human cells) must be bathed in an **isotonic** solution to maintain their normal shape and function, with no net gain or loss of water.
 
 ---
@@ -118,7 +118,7 @@ Diffusion is essential for gas exchange and solute transport:
 ### 3.3.2 Importance in Living Organisms
 
 - **Uptake of mineral ions by root hairs**: The concentration of nitrate and other mineral ions in the soil is often lower than inside the root hair cells. Active transport is used to absorb these ions **against the concentration gradient**.
-- **Reabsorption in the kidney**: In the kidney tubules (nephrons), all glucose and much of the water and useful ions are reabsorbed back into the blood by active transport.
+- **Reabsorption in the kidney**: In the kidney tubules (nephrons), all glucose and much of the water and useful ions are reabsorbed back into the blood (see **13.1**, Supplement; the official statement does not require the mechanism of reabsorption).
 - **Absorption of glucose in the small intestine**: Even when the concentration of glucose in the gut is low, the villi can absorb it into the blood by active transport.
 
 ---
@@ -133,7 +133,7 @@ Diffusion is essential for gas exchange and solute transport:
 | **Water potential** | A measure of the tendency of water molecules to move; pure water has the highest water potential. |
 | **Partially permeable membrane** | A membrane that allows some small molecules to pass through but prevents larger molecules from doing so. |
 | **Turgid** | Describes a plant cell that is swollen with water, with the cell membrane pressed against the cell wall. |
-| **Flaccid** | Describes a plant cell that has lost some water and is no longer firm. |
+| **Flaccid** | Describes a plant cell that has **lost some water**, so turgor pressure has fallen and it is no longer firm. |
 | **Plasmolysis** | The separation of the cell membrane from the cell wall when a plant cell loses water in a concentrated solution. |
 | **Active transport** | The movement of particles from a region of lower concentration to a region of higher concentration, against a concentration gradient, using energy and carrier proteins. |
 | **Carrier protein** | A protein in the cell membrane that binds to a specific substance and changes shape to transport it across the membrane. |

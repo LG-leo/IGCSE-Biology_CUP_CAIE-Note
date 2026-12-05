@@ -7,9 +7,14 @@
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
-Metabolism is the word used to describe all the chemical reactions that happen within a cell or organism. Some reactions join smaller molecules together to make bigger ones (anabolism), while others break larger molecules into smaller ones (catabolism) to release energy.
 
 ## 1.1 Characteristics of living organisms
+
+### 1.1.1 Metabolism
+
+Metabolism is the word used to describe all the chemical reactions that happen within a cell or organism. Some reactions join smaller molecules together to make bigger ones (anabolism), while others break larger molecules into smaller ones (catabolism) to release energy.
+
+### 1.1.2 MRS GREN – the seven life processes
 
 | Process | Definition (Mark Scheme) | Key Words | Common Trap |
 |:---|:---|:---|:---|
@@ -23,6 +28,13 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 
 > **Metabolism** = all chemical reactions within a cell/organism. Excretion removes metabolic waste (urea, CO₂) – otherwise they accumulate and interfere with normal metabolism.
 
+### 1.1.3 Dry mass vs. wet mass
+
+- **Dry mass**: the mass of an organism after all its water has been removed.
+- **Why dry mass and not wet mass?** Water content fluctuates with the environment (e.g. a plant takes up water after rain, or loses it in drought), so wet mass gives a false reading. Only a permanent increase in **dry mass** reflects the synthesis of genuinely new cell material, i.e. growth.
+- **How is dry mass measured?** Dry the sample in an oven at a low temperature **until the mass is constant** (heating to constant mass), then weigh it on a balance. The method kills the sample, so it is normally used only for batch samples.
+- **Exam trap**: an option that says only "increase in mass" without "dry" or "permanent" is almost certainly wrong.
+
 ---
 
 ## 1.2 Concept and uses of classification systems
@@ -32,6 +44,7 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 - **Example**: horse + donkey → mule (infertile) → horse and donkey are different species.
 
 ### 1.2.2 Binomial Naming
+- **Definition (official)**: an **internationally agreed** system in which the scientific name of an organism is made up of **two parts** showing the genus and the species.
 - Genus capitalised, species lower case; *italicised* (underlined if handwritten).
 - Example: *Homo sapiens*, *Panthera leo*.
 - **Trap**: *Homo Sapiens* (wrong – species must not be capitalised).
@@ -84,17 +97,39 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 
 ### 1.3.4 Vertebrate Classes (Detailed)
 
+#### 1.3.4.1 General definition
+
+- **Vertebrates** = animals with a **backbone (spinal column)**. They are placed into **5 classes**: fish, amphibians, reptiles, birds and mammals.
+
+#### 1.3.4.2 Detailed features of each class
+
 | Class | Body Covering | Respiration | Reproduction | Temperature | Unique Features |
 |:---|:---|:---|:---|:---|:---|
 | **Fish** | scales (mostly) | gills | external fertilisation, eggs in water | ectothermic | fins, lateral line |
 | **Amphibians** | moist, smooth, permeable skin | gills (larva) → lungs + skin (adult) | eggs in water, jelly‑like | ectothermic | metamorphosis |
-| **Reptiles** | dry, scaly skin | lungs | amniotic eggs (leathery/hard shell) on land | ectothermic | first fully terrestrial vertebrates |
+| **Reptiles** | dry, scaly skin | lungs | amniotic eggs (leathery/hard shell) on land | ectothermic | eggs can develop on land; some species give birth to live young |
 | **Birds** | feathers | lungs + air sacs | hard‑shelled eggs | **endothermic** | hollow bones, beak |
-| **Mammals** | hair / fur | **lungs** (with **diaphragm** – unique to mammals) | most give birth to live young (except monotremes) | **endothermic** | **diaphragm** muscle for breathing; mammary glands produce milk |
+| **Mammals** | hair / fur | **lungs** | most give birth to live young (except monotremes) | **endothermic** | mammary glands produce milk |
 
-> **Diaphragm** is a sheet of muscle separating the thorax and abdomen; it contracts and flattens to draw air into the lungs. **Only mammals have a diaphragm** – this is a defining feature.
+#### 1.3.4.3 Exam-level adaptations (Beyond syllabus)
+
+| Class | Key adaptations used in "explain" answers |
+|:---|:---|
+| **Fish** | Streamlined body reduces water resistance when swimming; gills extract dissolved oxygen from water; lateral line detects vibrations/movement |
+| **Amphibians** | Moist permeable skin allows cutaneous respiration (supplements the lungs); metamorphosis lets the tadpole exploit aquatic resources and the adult exploit terrestrial ones |
+| **Reptiles** | Amniotic egg (leathery/hard shell) allows reproduction on dry land without returning to water; dry scaly skin reduces water loss on land |
+| **Birds** | Feathers give insulation and flight surfaces; hollow bones reduce body mass for flight; endothermy sustains the high metabolic rate needed for sustained flight |
+| **Mammals** | Hair/fur insulates in cold environments; endothermy keeps body temperature stable; mammary glands nourish the young after birth, reducing dependence on external food |
+
+> **Diaphragm** (the breathing muscle between thorax and abdomen): covered in detail in **Topic 11 (Gas exchange)**. The official 1.3 requirements do not include the diaphragm, so do not learn it as a "unique mammalian feature" here.
 
 ### 1.3.5 Arthropod Classes
+
+**Features shared by all arthropods** (the basis for placing an organism in this group):
+- **Exoskeleton** of chitin (must be shed for growth – ecdysis / moulting)
+- **Segmented body** with jointed appendages
+- **Open circulatory system** (haemolymph pumped into the body cavity)
+- **Ventral nerve cord**
 
 | Class | Legs | Antennae | Body parts | Examples |
 |:---|:---|:---|:---|:---|
@@ -118,6 +153,14 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 | All arthropods have 6 legs | Only insects have 6 legs; arachnids 8, crustaceans many |
 | All reptiles lay eggs | Some reptiles give birth to live young |
 | All vertebrates have lungs | Fish have gills; amphibians also use skin |
+| All fish have scales | Some fish (e.g. catfish) have no scales |
+| All birds can fly | Ostriches and penguins cannot fly |
+| Amphibians rely only on their lungs for gas exchange | Amphibian skin is also an important gas-exchange surface (cutaneous respiration) |
+| Reptile skin is moist | Reptile skin is dry and covered in scales |
+| Vertebrates other than mammals also have hair | Hair/fur is found **only** in mammals among the vertebrates |
+| All insects have wings | Some insects (e.g. worker ants, worker termites) are wingless |
+| All arthropods have antennae | Arachnids have **no** antennae |
+| Crustaceans always live in water | Most are aquatic, but some (e.g. woodlice) live in damp terrestrial habitats |
 
 ---
 
@@ -130,7 +173,7 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 - [ ] Distinguish dichotomous key, classification, and phylogenetic tree
 - [ ] List five kingdoms and give two key features for each
 - [ ] Explain why viruses are not classified as living
-- [ ] Describe the five vertebrate classes, including **diaphragm as a unique mammalian feature**
+- [ ] Describe the five vertebrate classes (body covering, respiration, reproduction, temperature regulation)
 - [ ] Describe the four arthropod classes (legs, antennae, body parts)
 - [ ] Distinguish ferns from flowering plants (spores vs seeds)
 - [ ] Distinguish monocots from dicots (cotyledons, venation, roots, vascular bundles, floral parts)
@@ -138,4 +181,4 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 
 ---
 
-> This document covers **all** IGCSE Biology Topic 1 content for the 2026–2028 syllabus, including the **diaphragm** as a unique mammalian adaptation. For cross‑topic links (e.g., Topic 2 cell structure), see other notes.
+> This document covers the IGCSE Biology Topic 1 content for the 2026–2028 syllabus. Breathing mechanics (the diaphragm) are covered in **Topic 11**. For cross‑topic links (e.g., Topic 2 cell structure), see the other notes.

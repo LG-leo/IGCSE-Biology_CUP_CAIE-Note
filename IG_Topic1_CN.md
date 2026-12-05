@@ -52,6 +52,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ### 1.2.2 双名法 (Binomial Naming)
 
+- **官方定义**：an **internationally agreed** system（国际通用的命名系统），每个物种的学名由**两部分**组成——属名 (genus) + 种加词 (species)。
 - **格式**：Genus 首字母大写 + species 全小写。印刷时**斜体**，手写时**加下划线**。
 - **例子**：*Homo sapiens* (人类)，*Panthera leo* (狮子)。
 - **常见错误**：写 *Homo Sapiens*（species 首字母大写）或 *Homo sapiens*（未斜体）。Paper 2 选择题常以 "Which is the correct way to write the binomial name?" 考查规则。
@@ -123,7 +124,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 #### 1.3.3.2 开花植物 (Flowering Plants / Angiosperms)
 
 - **繁殖方式**：通过 **flowers → seeds** (种子)。
-- **软木 vs 硬木**：考纲不要求区分，但知道某些双子叶植物可形成木本茎有助于理解次生生长的概念。
+- **软材 vs 硬材 (softwood vs hardwood)**：考纲不要求区分该术语（此处“软材”指针叶材 softwood，与“木栓 cork”不是一回事），但知道某些双子叶植物可形成木本茎有助于理解次生生长的概念。（超纲拓展）
 - **两大类**：**Monocotyledons (Monocots)** 和 **Dicotyledons (Dicots)**。
 
 #### 1.3.3.3 Monocots and Dicots – Comparison Table
@@ -144,7 +145,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 #### 1.3.4.1 通用定义
 
 - **Vertebrates**：animals with a **backbone (spinal column)**。共有 **5 classes**：fish, amphibians, reptiles, birds, mammals。
-- **Vertebrates 的共有特征**：Endoskeleton (bone or cartilage), dorsal hollow nerve cord, closed circulatory system with multi‑chambered heart, true coelom, paired appendages (fins or limbs), well‑developed brain。
+- **Vertebrates 的共有特征**（超纲拓展）：Endoskeleton (bone or cartilage), dorsal hollow nerve cord, closed circulatory system with multi‑chambered heart, true coelom, paired appendages (fins or limbs), well‑developed brain。官方 1.3 只要求“用特征把动物分组”，这些解剖学术语属 A-Level，不必背。
 
 #### 1.3.4.2 Detailed Features of Each Class
 
@@ -156,7 +157,9 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | **Birds** | **Feathers** (warmth and flight); beak (no teeth) | **Lungs** + **air sacs** (enhanced efficiency) | Internal fertilization; lay **hard‑shelled eggs** (calcareous) | **Endothermic** (warm‑blooded, constant internal temperature) | **Lightweight hollow bones** for flight |
 | **Mammals** | **Hair or fur** (insulation) | **Lungs** | Internal fertilization; most give birth to **live young** (exception: monotremes lay eggs) | **Endothermic** | **Mammary glands** produce milk to feed young |
 
-#### 1.3.4.3 高等考点 (Extended Level – 进化适应性)
+> **呼吸肌（膈肌, diaphragm）**：详细内容见 **Topic 11（气体交换）**。官方 1.3 不要求膈肌，本节不要把它当作“哺乳类独有特征”来背。
+
+#### 1.3.4.3 高等考点：进化适应性（超纲拓展）
 
 | Class | Key Adaptations for Exam‑level Explanations |
 |:---|:---|

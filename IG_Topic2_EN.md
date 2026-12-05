@@ -18,11 +18,11 @@
 
 | Organelle | Function | Present in both? | Key exam point |
 |:---|:---|:---|:---|
-| **Cell membrane** | controls movement of substances in/out; partially permeable | ✅ | ~7–8 nm thick; phospholipid bilayer + proteins |
-| **Nucleus** | contains DNA, controls cell activities | ✅ | nuclear pores allow mRNA to pass |
-| **Cytoplasm** | site of chemical reactions; contains organelles | ✅ | many metabolic reactions occur here (e.g. glycolysis) |
-| **Mitochondria** | site of **aerobic respiration**, produces ATP | ✅ | double membrane; inner membrane folded into cristae |
-| **Ribosomes** | site of **protein synthesis** | ✅ | made of rRNA + protein; free or attached to RER |
+| **Cell membrane** | controls movement of substances in/out; partially permeable | ✅ | (Beyond syllabus) ~7–8 nm thick; phospholipid bilayer + proteins |
+| **Nucleus** | contains DNA, controls cell activities | ✅ | (Beyond syllabus) nuclear pores allow mRNA to pass |
+| **Cytoplasm** | site of chemical reactions; contains organelles | ✅ | (Beyond syllabus) many metabolic reactions occur here (e.g. glycolysis) |
+| **Mitochondria** | site of **aerobic respiration**, produces ATP | ✅ | (Beyond syllabus) double membrane; inner membrane folded into cristae |
+| **Ribosomes** | site of **protein synthesis** | ✅ | (Beyond syllabus) made of rRNA + protein; free or attached to RER |
 | **Cell wall** | provides structural support; made of **cellulose** | ❌ (plant only) | fully permeable; plant cell wall = cellulose; bacterial cell wall different |
 | **Chloroplasts** | site of **photosynthesis**; contain chlorophyll | ❌ (**only green parts**) | **Not all plant cells have them** (e.g. root cells, epidermal cells usually lack chloroplasts) |
 | **Large vacuole** | stores water, salts, sugars; helps maintain turgor pressure | ❌ (plant only) | animal cells may have small vacuoles (e.g. phagocytic vesicles), but not a large central vacuole |
@@ -41,16 +41,16 @@
 
 ---
 
-### 2.1.2 Bacterial cell (Supplement)
+### 2.1.2 Bacterial cell
 
 Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryotes (animals, plants, fungi).
 
 | Structure | Function | Notes |
 |:---|:---|:---|
-| **Cell wall** | shape, protection | made of **peptidoglycan** (not cellulose) |
+| **Cell wall** | shape, protection | made of **peptidoglycan**, not cellulose (Beyond syllabus) |
 | **Cell membrane** | controls movement | similar to eukaryotes, but no membrane‑bound organelles |
 | **Cytoplasm** | contains ribosomes, enzymes | no cytoskeleton |
-| **Ribosomes** | protein synthesis | smaller than eukaryotes (70S vs 80S) |
+| **Ribosomes** | protein synthesis | smaller than eukaryotes (Beyond syllabus: 70S vs 80S) |
 | **Circular DNA** | main genetic information | **free in cytoplasm** – no nuclear membrane |
 | **Plasmid** | carries extra genes (e.g. antibiotic resistance); **used in genetic engineering** | small circular DNA, can replicate and transfer between bacteria |
 | **Flagellum** | movement (some bacteria) | structure different from eukaryotic flagella |
@@ -63,8 +63,8 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 |:---|:---|:---|
 | Nucleus | true (membrane‑bound) | none (circular DNA free) |
 | Membrane‑bound organelles (mitochondria, chloroplasts etc.) | yes | no |
-| Ribosomes | 80S | 70S |
-| Cell wall (if present) | cellulose (plant) or chitin (fungus) | peptidoglycan |
+| Ribosomes | 80S (Beyond syllabus) | 70S (Beyond syllabus) |
+| Cell wall (if present) | cellulose (plant) or chitin (fungus) | peptidoglycan (Beyond syllabus) |
 | DNA structure | linear DNA (on chromosomes) | circular DNA + plasmids |
 | Size | 10–100 µm | 0.5–5 µm |
 
@@ -78,6 +78,7 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 |:---|:---|:---|:---|
 | **Red blood cell** | biconcave disc (↑ SA:vol), no nucleus (more space for haemoglobin), contains haemoglobin | transport oxygen | Topic 9 (circulation) |
 | **Sperm cell** | flagellum (tail) for movement; midpiece with many mitochondria (energy); acrosome (enzymes to penetrate egg) | fertilisation | Topic 16 (reproduction) |
+| **Egg cell (ovum)** | **haploid** (one set of chromosomes); cytoplasm contains a **food store** (yolk) for the early embryo; **non‑motile** – moved by cilia and muscle contraction in the oviduct | fuses with a sperm to form a **zygote** → reproduction | Topic 16 (reproduction) |
 | **Neurone** | long axon (transmits impulses), branched dendrites (receive signals), myelin sheath (insulation, faster conduction) | transmit nerve impulses | Topic 14 (coordination) |
 | **Muscle cell** | many mitochondria (energy for contraction); actin & myosin filaments | movement | Topic 1 (movement) |
 | **Phagocyte** | can change shape to engulf pathogens; contains lysosomes (digestive enzymes) | engulf and digest pathogens | Topic 10 (immunity) |
@@ -98,9 +99,20 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 
 ---
 
-### 2.1.4 Cell differentiation and levels of organisation
+### 2.1.4 New cells from division of existing cells
 
-#### 2.1.4.1 Differentiation
+- **Key statement (official 2.1 Core 5)**: new cells are produced **only by division of existing cells** – cells never appear from nothing.
+- **What happens**: the cell first copies its genetic material, then divides into two daughter cells (details of mitosis are in Topic 17).
+- **Examples in organisms**:
+  - **Growth at root tips**: cells in the root meristem keep dividing, so the root gets longer.
+  - **Wound healing**: cells in the basal layer of the skin divide to replace damaged epidermal cells.
+  - **Red blood cell replacement**: stem cells in bone marrow divide continuously to replace red blood cells (lifespan ~120 days).
+  - **Gamete formation**: division of cells in reproductive organs produces gametes (see Topics 16/17).
+- **Exam point**: for "State how new cells are formed" or "Why does a cut heal?", the key phrase is **division of existing cells**; "cells grow" alone scores nothing.
+
+### 2.1.5 Cell differentiation and levels of organisation
+
+#### 2.1.5.1 Differentiation
 
 - **Definition**: the process by which a cell becomes specialised to perform a specific function.
 - **Stem cell**: an undifferentiated cell that can divide to produce more stem cells or differentiate into specialised cell types.
@@ -108,7 +120,7 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 - **Animal stem cell example**: haematopoietic stem cells in bone marrow → red blood cells, white blood cells.
 - **Plant stem cell example**: meristem tissue (shoot and root tips) – continuously divides and differentiates.
 
-#### 2.1.4.2 Levels of organisation
+#### 2.1.5.2 Levels of organisation
 
 | Level | Definition | IGCSE example |
 |:---|:---|:---|
@@ -151,7 +163,7 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
   - **mm → µm: × 1000**; **µm → mm: ÷ 1000**
   - Example: a cell measures **0.35 mm** → actual length = 0.35 × 1000 = **350 µm**
   - Trap: both numbers in the formula must use the same unit. If the image size is in mm but the answer must be in µm, convert first – otherwise the answer is out by a factor of 1000.
-- **Calibrating an eyepiece graticule (Extended)**:
+- **Calibrating an eyepiece graticule (Beyond syllabus)**:
   1. Place a stage micrometer (known division length) on the stage.
   2. Align the two scales and calculate how many µm each eyepiece division corresponds to.
   3. Remove the stage micrometer, use the eyepiece graticule to measure the specimen, then multiply by the calibration factor.
@@ -172,7 +184,7 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 | Ribosomes have a membrane | Ribosomes are non‑membranous | 2.1 |
 | Red blood cells have a nucleus | Mature mammalian red blood cells have **no nucleus** | 2.1 |
 | Plants store energy as glycogen | Plants store **starch**; animals store **glycogen** | 2.1 |
-| Sieve tube elements have a nucleus | Mature sieve tube elements have no nucleus – they are supported by companion cells | 2.1.4 |
+| Sieve tube elements have a nucleus | Mature sieve tube elements have no nucleus – they are supported by companion cells | 2.1.5 |
 | Electron microscopes can observe living cells | Electron microscopes require fixed, dehydrated specimens – **cannot observe living cells** | 2.2 |
 
 ---
@@ -182,13 +194,14 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 - [ ] Draw and label animal and plant cells (cell membrane, nucleus, cytoplasm, mitochondria, ribosomes; plant add cell wall, chloroplasts, large vacuole) – note chloroplasts only in green parts.
 - [ ] State the functions of organelles (mitochondria, chloroplasts, ribosomes, cell membrane, etc.)
 - [ ] List at least three differences between animal and plant cells.
-- [ ] Describe adaptations of: root hair cell, red blood cell, sperm cell, neurone, palisade mesophyll, sieve tube, xylem vessel, **ciliated epithelial cell**.
+- [ ] Describe adaptations of: root hair cell, red blood cell, sperm cell, **egg cell**, neurone, palisade mesophyll, sieve tube, xylem vessel, **ciliated epithelial cell**.
 - [ ] Describe bacterial cell structure and compare it with eukaryotic cells.
+- [ ] State that **new cells are produced by division of existing cells**, with examples (root tip growth, wound healing, red blood cell replacement).
 - [ ] Define differentiation and give examples.
 - [ ] Arrange levels of organisation (cell → tissue → organ → system → organism).
 - [ ] Give examples for each level.
 - [ ] Calculate magnification and actual size using a ruler and/or scale bar.
-- [ ] (Extended) Describe how to calibrate an eyepiece graticule with a stage micrometer.
+- [ ] (Beyond syllabus) Describe how to calibrate an eyepiece graticule with a stage micrometer.
 - [ ] Distinguish between light and electron microscopes (resolution, magnification, ability to view living cells).
 
 ---

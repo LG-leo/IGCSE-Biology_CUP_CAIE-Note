@@ -16,11 +16,11 @@
 
 | 细胞器 | 功能 | 动植物共有？ | 关键考试点 |
 |:---|:---|:---|:---|
-| **细胞膜 (Cell membrane)** | controls movement of substances in and out of cell; partially permeable | ✅ | 厚度约 7–8 nm；由磷脂双分子层和蛋白质构成 |
-| **细胞核 (Nucleus)** | contains DNA, controls cell activities | ✅ | 核膜上有核孔，允许 mRNA 等分子通过 |
-| **细胞质 (Cytoplasm)** | site of chemical reactions; contains organelles | ✅ | 大部分代谢反应（如糖酵解）发生在此 |
-| **线粒体 (Mitochondria)** | site of **aerobic respiration**, produces ATP | ✅ | 有双层膜，内膜折叠形成嵴 (cristae) |
-| **核糖体 (Ribosomes)** | site of **protein synthesis** | ✅ | 由 rRNA 和蛋白质组成，游离或附着在粗面内质网上 |
+| **细胞膜 (Cell membrane)** | controls movement of substances in and out of cell; partially permeable | ✅ | （超纲拓展）厚度约 7–8 nm；磷脂双分子层 + 蛋白质 |
+| **细胞核 (Nucleus)** | contains DNA, controls cell activities | ✅ | （超纲拓展）核膜上有核孔，允许 mRNA 等分子通过 |
+| **细胞质 (Cytoplasm)** | site of chemical reactions; contains organelles | ✅ | （超纲拓展）糖酵解等具体代谢途径在此进行 |
+| **线粒体 (Mitochondria)** | site of **aerobic respiration**, produces ATP | ✅ | （超纲拓展）双层膜，内膜折叠形成嵴 (cristae) |
+| **核糖体 (Ribosomes)** | site of **protein synthesis** | ✅ | （超纲拓展）由 rRNA 和蛋白质组成，游离或附着在粗面内质网上 |
 | **细胞壁 (Cell wall)** | provides structural support; made of **cellulose** | ❌ (植物特有) | 全透性（不控制进出）；植物细胞特有，细菌细胞壁成分不同 |
 | **叶绿体 (Chloroplasts)** | site of **photosynthesis**; contains chlorophyll | ❌ (仅绿色部位) | **并非所有植物细胞都有**（如根细胞、表皮细胞通常无叶绿体） |
 | **大液泡 (Vacuole)** | stores water, salts, sugars; helps maintain turgor pressure | ❌ (植物特有) | 动物细胞可能有小液泡（吞噬泡等），但无中央大液泡 |
@@ -39,16 +39,16 @@
 
 ---
 
-### 2.1.2 细菌细胞 (Bacterial cell)（Supplement）
+### 2.1.2 细菌细胞 (Bacterial cell)
 
 细菌属于 **Prokaryotae** 界，其结构区别于真核生物（动植物、真菌）。
 
 | 结构 | 功能 | 说明 |
 |:---|:---|:---|
-| **细胞壁 (Cell wall)** | 维持形状、保护 | 成分是 **peptidoglycan**（肽聚糖），不是纤维素 |
+| **细胞壁 (Cell wall)** | 维持形状、保护 | 成分是 **peptidoglycan**（肽聚糖，超纲拓展），不是纤维素 |
 | **细胞膜 (Cell membrane)** | 控制物质进出 | 与真核细胞类似，但无膜结合细胞器 |
 | **细胞质 (Cytoplasm)** | 含核糖体、酶等 | 无细胞骨架 |
-| **核糖体 (Ribosomes)** | 蛋白质合成 | 比真核细胞小（70S vs 80S） |
+| **核糖体 (Ribosomes)** | 蛋白质合成 | 比真核细胞小（超纲拓展：70S vs 80S） |
 | **环状DNA (Circular DNA)** | 携带主要遗传信息 | **游离在细胞质中**，无核膜包被 |
 | **质粒 (Plasmid)** | 携带额外基因（如抗生素抗性）；**常用于基因工程载体** | 小环状DNA，可复制并可在细菌间转移 |
 | **鞭毛 (Flagellum)** | 运动（某些细菌） | 结构不同于真核细胞鞭毛 |
@@ -61,8 +61,8 @@
 |:---|:---|:---|
 | 细胞核 | 真核（有核膜） | 无核膜（环状DNA游离） |
 | 膜结合细胞器（线粒体、叶绿体等） | 有 | 无 |
-| 核糖体 | 80S | 70S |
-| 细胞壁（如果有） | 纤维素（植物）或几丁质（真菌） | 肽聚糖 |
+| 核糖体 | 80S（超纲拓展） | 70S（超纲拓展） |
+| 细胞壁（如果有） | 纤维素（植物）或几丁质（真菌） | 肽聚糖（超纲拓展） |
 | DNA结构 | 线性DNA（在染色体上） | 环状DNA + 质粒 |
 | 大小 | 10–100 µm | 0.5–5 µm |
 
@@ -76,6 +76,7 @@
 |:---|:---|:---|:---|
 | **红细胞 (Red blood cell)** | biconcave disc (增加表面积/体积比), no nucleus (更多空间容纳血红蛋白), contains haemoglobin | transport oxygen | Topic 9 血液循环 |
 | **精子 (Sperm cell)** | flagellum (尾部) 用于运动; midpiece with many mitochondria (提供能量); acrosome (顶体) 含酶以穿透卵细胞 | fertilisation (生殖) | Topic 16 生殖 |
+| **卵细胞 (Egg cell / ovum)** | **haploid**（单倍体，只有一套染色体）; 细胞质中含 **food store**（卵黄），供受精后早期胚胎发育; **不能自主运动 (non‑motile)**，靠纤毛摆动与输卵管收缩被运送 | 与精子融合形成 **zygote**（受精卵）→ reproduction | Topic 16 生殖 |
 | **神经元 (Neurone)** | long axon (传递冲动), branched dendrites (接收信号), myelin sheath (绝缘、加速传导) | transmit nerve impulses | Topic 14 协调 |
 | **肌肉细胞** | contain many mitochondria (提供收缩能量); 纤丝 (actin & myosin) | movement | Topic 1 运动 |
 | **吞噬细胞 (Phagocyte)** | 可改变形状以包围病原体; contain lysosomes (含消化酶) | engulf and digest pathogens | Topic 10 免疫 |
@@ -96,9 +97,20 @@
 
 ---
 
-### 2.1.4 细胞分化与组织层次 (Cell differentiation and levels of organisation)
+### 2.1.4 新细胞由已有细胞分裂产生 (New cells from division of existing cells)
 
-#### 2.1.4.1 分化 (Differentiation)
+- **核心结论（官方 2.1 Core 5）**：**新细胞只能由已有细胞分裂 (division of existing cells) 产生**，不会凭空出现。
+- **过程要点**：细胞先复制自己的遗传物质，然后一分为二，形成两个子细胞（有丝分裂的细节见 Topic 17）。
+- **生物体内的例子**：
+  - **根尖生长 (growth at root tips)**：根尖分生区细胞不断分裂，使根伸长。
+  - **伤口愈合 (wound healing)**：皮肤基底层细胞分裂，补充受损的表皮细胞。
+  - **红细胞更新 (red blood cell replacement)**：骨髓造血干细胞不断分裂，补充寿命约 120 天的红细胞。
+  - **配子形成**：生殖器官中的细胞分裂产生配子（见 Topic 16/17）。
+- **考试点**：题目问 "State how new cells are formed" 或 "Why does a cut heal?"，关键词是 **division of existing cells**；只写 "cells grow" 不给分。
+
+### 2.1.5 细胞分化与组织层次 (Cell differentiation and levels of organisation)
+
+#### 2.1.5.1 分化 (Differentiation)
 
 - **定义**：the process by which a cell becomes specialised to perform a specific function.
 - **干细胞 (Stem cell)**：an undifferentiated cell that can divide to produce more stem cells or differentiate into specialised cell types.
@@ -106,7 +118,7 @@
 - **动物干细胞实例**：骨髓中的造血干细胞可分化为红细胞、白细胞等。
 - **植物干细胞实例**：分生组织 (meristem) 持续分裂分化产生新细胞。
 
-#### 2.1.4.2 组织层次 (Levels of organisation)
+#### 2.1.5.2 组织层次 (Levels of organisation)
 
 | 层次 | 定义 | IGCSE 例子 |
 |:---|:---|:---|
@@ -149,7 +161,7 @@
   - **mm → µm：× 1000**；**µm → mm：÷ 1000**
   - 例：量得某细胞长度 **0.35 mm**，则实际长度 = 0.35 × 1000 = **350 µm**。
   - 陷阱：公式中上下两行单位必须统一。若图像尺寸用 mm、答案要求 µm，**先换算再代入**，否则结果会差 1000 倍。
-- **目镜测微计 (eyepiece graticule) 校准**（Extended）：
+- **目镜测微计 (eyepiece graticule) 校准**（超纲拓展）：
   1. 将载物台测微器（stage micrometer，已知每格长度）放在显微镜下。
   2. 对齐两个刻度，计算目镜测微计每格对应的实际长度（µm/格）。
   3. 移去载物台测微器，用目镜测微计测量标本，乘以每格实际长度即得标本大小。
@@ -170,7 +182,7 @@
 | 核糖体有膜 | 核糖体无膜结构 | 2.1 |
 | 红细胞有细胞核 | 哺乳动物成熟红细胞无细胞核 | 2.1 |
 | 植物细胞的能量储存物质是糖原 | 植物储 **淀粉**，动物储 **糖原** | 2.1 |
-| 筛管细胞有细胞核 | 成熟筛管细胞无细胞核，由伴胞提供代谢支持 | 2.1.4 |
+| 筛管细胞有细胞核 | 成熟筛管细胞无细胞核，由伴胞提供代谢支持 | 2.1.5 |
 | 电子显微镜可观察活细胞 | 电子显微镜样品需固定脱水，不能观察活细胞 | 2.2 |
 
 ---
@@ -180,13 +192,14 @@
 - [ ] 能绘出动植物细胞简图并标注主要细胞器（细胞膜、细胞核、细胞质、线粒体、核糖体；植物加细胞壁、叶绿体、大液泡）——注意叶绿体仅绿色部位
 - [ ] 能说出各细胞器的功能（线粒体、叶绿体、核糖体、细胞膜等）
 - [ ] 能列出动植物细胞的主要差异（至少3点）
-- [ ] 能描述根毛细胞、红细胞、精子、神经元、栅栏叶肉细胞、筛管、导管、**纤毛上皮细胞**等的适应性特征
+- [ ] 能描述根毛细胞、红细胞、精子、**卵细胞**、神经元、栅栏叶肉细胞、筛管、导管、**纤毛上皮细胞**等的适应性特征
 - [ ] 能描述细菌细胞的结构，并与真核细胞对比
+- [ ] 能说明**新细胞由已有细胞分裂产生**，并举出例子（根尖生长、伤口愈合、红细胞更新）
 - [ ] 能定义分化，并给出例子
 - [ ] 能排列组织层次（细胞 → 组织 → 器官 → 系统 → 生物体）
 - [ ] 能给出每个层次的具体例子
 - [ ] 能计算放大倍数和实际尺寸，会使用标尺
-- [ ] （Extended）能描述如何使用目镜测微计和载物台测微器测量细胞大小
+- [ ] （超纲拓展）能描述如何使用目镜测微计和载物台测微器测量细胞大小
 - [ ] 能区分光学显微镜与电子显微镜（分辨率、放大倍数、能否观察活细胞）
 
 ---

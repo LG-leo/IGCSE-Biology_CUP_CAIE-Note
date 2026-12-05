@@ -18,8 +18,9 @@
 | **Fats (lipids)** | C, H, O | Higher H:O ratio than carbohydrates |
 | **Proteins** | C, H, O, N, sometimes S | S found in sulfur‑containing amino acids (e.g. cysteine, methionine) |
 | **Vitamin C** | C, H, O | Ascorbic acid |
-| **Water** | H, O | Inorganic but essential solvent |
 | **DNA** | C, H, O, N, P | Phosphate group contains P; deoxyribose contains C,H,O; bases contain N |
+
+> **Note**: water (H₂O) is not one of the large molecules required by 4.1 – official 4.1 Core 1 lists only carbohydrates, fats and proteins. The properties and roles of water are in **Topic 3 → 3.2.1**.
 
 ### 4.1.2 Food Tests (Common Chemical Tests)
 
@@ -41,9 +42,9 @@
 | **Positive result** | Blue → green (trace) → yellow → orange → **brick‑red precipitate** (large amount) |
 | **Note** | Non‑reducing sugars (e.g. sucrose) must be hydrolysed first |
 
-* Reducing sugars can be digested by enzymes like maltase, sucrase, lactase e.t.c., finally, it will break down into glucose. Those sugars are called reducing sugars.
+* **Reducing sugars**: the **monosaccharides** (glucose, fructose, galactose) and the disaccharides **maltose** and **lactose** have free **aldehyde or ketone groups**, so they reduce Cu²⁺ in Benedict's solution to Cu⁺ and form a precipitate – these are the reducing sugars.
 
-* Reducing sugars have free aldehyde or ketone groups that can reduce Cu²⁺ ions in Benedict's solution to Cu⁺, forming a precipitate. Non-reducing sugars like sucrose do not have free aldehyde/ketone groups until they are hydrolysed into their monosaccharide components (glucose and fructose), which are reducing sugars.
+* **Non-reducing sugars**: **sucrose** has no free aldehyde or ketone group and does not react with Benedict's solution directly; it must first be hydrolysed with dilute acid into **glucose + fructose** (both reducing sugars) and neutralised before it gives a positive result. (Note: sucrase also hydrolyses sucrose to glucose + fructose, and lactase hydrolyses lactose to glucose + galactose – neither is “broken down into glucose” only.)
 
 * Common mistake: forgetting to hydrolyse sucrose before testing, leading to a false negative.
 
@@ -101,7 +102,7 @@
 | | lactose (glucose + galactose) | sugar in mammalian milk | |
 | **Polysaccharides** | starch | glucose polymer (plants) | turns iodine blue‑black; plant energy store |
 | | glycogen | glucose polymer (animals) | animal energy store; highly branched |
-| | cellulose | glucose polymer (β‑1,4 links) | **main component of plant cell walls**; humans cannot digest it (no cellulase) |
+| | cellulose | glucose polymer (Beyond syllabus: β‑1,4 links) | **main component of plant cell walls**; humans cannot digest it (no cellulase) |
 
 > ⭐ **Exam common questions**:  
 > - “Polysaccharide for energy storage in plants” → **starch**; in animals → **glycogen**.  
@@ -119,7 +120,7 @@
 ### 4.1.4 Fats (Lipids)
 
 - **Composition**: 1 glycerol + 3 fatty acids → triglyceride.
-- **Saturated vs unsaturated** (supplementary knowledge):
+- **Saturated vs unsaturated** (Beyond syllabus):
   - Saturated: no C=C double bonds, solid at room temperature (animal fats).
   - Unsaturated: contain C=C double bonds, liquid at room temperature (vegetable oils).
 - **Functions**:
@@ -136,7 +137,7 @@
 ### 4.1.5 Proteins
 
 - **Building blocks**: amino acids joined by peptide bonds → polypeptide chains.
-- **Levels of structure** (brief): primary (amino acid sequence) → secondary (α‑helix, β‑sheet) → tertiary (3D conformation) → quaternary (multiple chains, e.g. haemoglobin).
+- **Levels of structure** (Beyond syllabus): primary (amino acid sequence) → secondary (α‑helix, β‑sheet) → tertiary (3D conformation) → quaternary (multiple chains, e.g. haemoglobin). Official 4.1 Core 2(b) only requires “proteins from amino acids” (amino acids → peptide bonds → polypeptide chain).
 - **Functions (give examples)**:
   - Enzymes (catalysis)
   - Hormones (e.g. insulin)
@@ -144,7 +145,7 @@
   - Structural proteins (collagen, keratin)
   - Transport proteins (haemoglobin)
 - **Test**: Biuret test → violet.
-- **Nitrogen balance**: proteins contain nitrogen; breakdown produces nitrogenous waste (urea) → deamination in liver, excretion by kidneys.
+- **Nitrogen balance**: proteins contain nitrogen; breakdown produces nitrogenous waste (urea) → deamination in liver, excretion by kidneys. (See **13.1**; Supplement.)
 
 ---
 
@@ -164,7 +165,7 @@
 
 - **Full name**: Deoxyribonucleic acid.
 - **Double helix** (Watson & Crick):
-  - Two antiparallel strands held together by hydrogen bonds between bases: **A = T** (two bonds), **G ≡ C** (three bonds).
+  - Two antiparallel strands held together by hydrogen bonds between bases: **A = T**, **G ≡ C** (only the pairing rules are required; the number of hydrogen bonds – two for A=T, three for G≡C – is **Beyond syllabus**).
   - In RNA, T is replaced by U, which pairs with A.
   - Sugar‑phosphate backbone on the outside, bases inside.
 - **Function**: carries genetic information, controls protein synthesis (via transcription and translation).
@@ -203,7 +204,7 @@
 - [ ] Describe the composition of fats (glycerol + fatty acids) and their main functions.
 - [ ] Describe proteins as polymers of amino acids and list their key functions (enzymes, hormones, antibodies, structure, transport).
 - [ ] Describe the DCPIP test for vitamin C and the deficiency disease (scurvy).
-- [ ] State at least five important roles of water in living organisms.
+- [ ] Roles of water in living organisms (solvent, transport, reactant, temperature regulation) – see **Topic 3 → 3.2.1**; not re-examined in this topic.
 - [ ] Describe the double‑helix structure of DNA, including base pairing (A‑T, G‑C).
 - [ ] Explain how DNA carries genetic information.
 
