@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 4: Biological Molecules
+# IGCSE Biology 0610 – Topic 4: 生物分子 (Biological molecules)
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -214,11 +214,7 @@
 > 本文档覆盖 IGCSE Biology Topic 4 全部考纲内容，并补充了真题常考的 **单糖/双糖/多糖** 分类。基于 15+ 份真题和官方评分标准逐项核对。如需其他 Topic 笔记，请参考相应专题。
 
 ## 附录 C 如何使用本资料 (How to use these notes)
-1. **Paper 2 (选择题)**：重点复习 **第一部分 (高频考点)** 和 **第三部分 (常见陷阱)**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
-2. **Paper 4 (理论题)**：重点复习 **第二部分 (答题模板)**。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。
+1. **Paper 2 (选择题)**：重点复习正文各 `N.x` 小节中的**加粗定义与关键词**及**附录 A 常见考试陷阱**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
+2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：Topic 4是食物测试的高频考点区——Benedict’s测试（必须加热）、碘液测试（不需加热）、双缩脲测试（蛋白质→紫色）、乙醇乳化测试（脂肪→乳白色）、DCPIP测试（维生素C→褪色）。熟悉每种测试的试剂、步骤、阳性结果和常见错误。
-
----
-
-*如果需要继续整理 Topic 5（Enzymes）或其他 Topic，请告诉我。* 🍐

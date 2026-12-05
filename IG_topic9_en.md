@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 9: Transport in Animals
+# IGCSE Biology 0610 – Topic 9: Transport in animals
 
 > **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 

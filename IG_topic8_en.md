@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 8: Transport in Plants
+# IGCSE Biology 0610 – Topic 8: Transport in plants
 
 > **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 

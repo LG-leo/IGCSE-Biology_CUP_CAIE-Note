@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 20: Human influences on ecosystems
+# IGCSE Biology 0610 – Topic 20: 人类对生态系统的影响 (Human influences on ecosystems)
 
 > **Paper 2 & Paper 4 – 真题考点与答题要点 (Cambridge CAIE IGCSE Biology 0610)**
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -316,12 +316,8 @@
 
 ## 附录 G 如何使用本资料
 
-1. **Paper 2 (选择题)**：重点复习 **第一部分 (高频考点)** 和 **第三部分 (常见陷阱)**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
-2. **Paper 4 (理论题)**：重点复习 **第二部分 (答题模板)**。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。
+1. **Paper 2 (选择题)**：重点复习正文各 `N.x` 小节中的**加粗定义与关键词**及**附录 C 常见考试陷阱**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
+2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：Topic 20 常结合富营养化过程 (eutrophication) 的排序题出题。熟悉8步过程的顺序和因果关系。
 5. **跨 Topic 联系**：Topic 20 常与 **Topic 19 (Organisms and their environment)**（碳循环、氮循环、食物网）结合出题。
-
----
-
-*如果需要继续整理 Topic 21 (Biotechnology and genetic modification) 或其他 Topic，请告诉我。* 🍐

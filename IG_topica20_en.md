@@ -224,7 +224,3 @@ Human Influences on Ecosystems
     ├── AI & IVF in captive breeding
     └── Risk of low population size: reduced genetic variation → inbreeding, less adaptability
 ```
-
----
-
-Let me know if you'd like any section expanded or clarified further!

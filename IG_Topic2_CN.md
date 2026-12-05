@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 2: Organisation of the Organism
+# IGCSE Biology 0610 – Topic 2: 生物体的组成 (Organisation of the organism)
 
 > **🔬 完整知识点手册（覆盖 Core & Supplement，匹配 2026–2028 考纲）**
 
@@ -197,11 +197,7 @@
 
 ## 附录 C 如何使用本资料
 
-1. **Paper 2 (选择题)**：重点复习 **第一部分 (高频考点)** 和 **第三部分 (常见陷阱)**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
-2. **Paper 4 (理论题)**：重点复习 **第二部分 (答题模板)**。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。
+1. **Paper 2 (选择题)**：重点复习正文各 `N.x` 小节中的**加粗定义与关键词**及**附录 A 常见考试陷阱**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
+2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **跨 Topic 联系**：Topic 2 常与 **Topic 3 (Movement into and out of cells)** 和 **Topic 4 (Biological molecules)** 结合出题（如透析袋实验中的细胞膜渗透作用），需结合跨 Topic 复习资料。
-
----
-
-*如果需要继续整理 Topic 3（Movement into and out of cells）或其他 Topic，请告诉我。* 🍐

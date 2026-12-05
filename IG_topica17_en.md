@@ -240,7 +240,3 @@ Inheritance
     ├── Codominance → ABO blood groups
     └── Sex linkage → Red-green colour blindness
 ```
-
----
-
-Let me know if you'd like any section expanded or clarified further!

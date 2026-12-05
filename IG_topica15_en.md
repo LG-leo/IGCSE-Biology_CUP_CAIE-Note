@@ -113,5 +113,3 @@ The key principle is that every time antibiotics are used, selection pressure is
 ---
 
 **This document fully covers the Topic 15 syllabus requirements for CAIE IGCSE Biology 0610 (2026–2028). It is designed for deep first‑time learning and provides all the theoretical knowledge and practical skills needed to answer exam questions confidently.**
-
-For additional notes on other topics, please feel free to ask.

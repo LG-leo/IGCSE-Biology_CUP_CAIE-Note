@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 1: Characteristics and classification of living organisms
+# IGCSE Biology 0610 – Topic 1: 生物的特征与分类 (Characteristics and classification of living organisms)
 
 > **🔬 完整知识点手册（覆盖 Core & Supplement，匹配 2026–2028 考纲）**
 
@@ -256,7 +256,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ## 附录 D 如何使用本资料
 
-1. **Paper 2 (选择题)**：重点复习 **第一部分 (高频考点)** 和 **第三部分 (常见陷阱)**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。  
-2. **Paper 4 (理论题)**：重点复习 **第二部分 (答题模板)**。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。  
+1. **Paper 2 (选择题)**：重点复习正文各 `N.x` 小节中的**加粗定义与关键词**及**附录 A 常见考试陷阱**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
+2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。  
 4. **跨 Topic 联系**：Topic 1 常与 **Topic 2 (细胞结构)** 结合出题（如解释呼吸为什么是生命特征时必须提到 "occurs in mitochondria"），需结合跨 Topic 复习资料。

@@ -163,7 +163,3 @@ Biotechnology and Genetic Modification
         ├── Advantages: higher yield, less pesticide, better nutrition, stress tolerance
         └── Disadvantages: unknown health effects, allergies, gene flow, reduced biodiversity, ethics
 ```
-
----
-
-Let me know if you'd like any section expanded or clarified further!

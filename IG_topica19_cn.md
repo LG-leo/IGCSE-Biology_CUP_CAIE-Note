@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 19: Organisms and their environment
+# IGCSE Biology 0610 – Topic 19: 生物与环境 (Organisms and their environment)
 
 > **Paper 2 & Paper 4 – 真题考点与答题要点 (Cambridge CAIE IGCSE Biology 0610)**
 
@@ -22,9 +22,7 @@
 | **19.4 Populations (Supplement)** | 解释S形曲线各阶段的成因（参考限制因素） | ✅ |
 
 ---
-好的，我来从教学大纲中提取 Topic 19 (Organisms and their Environment) 的全部内容。
 
----
 ## 19.1 能量流动 (Energy flow)
 
 ### 19.1.1 🔹 核心概念
@@ -308,12 +306,8 @@
 
 ## 附录 E 如何使用本资料
 
-1. **Paper 2 (选择题)**：重点复习 **第一部分 (高频考点)** 和 **第四部分 (常见陷阱)**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
-2. **Paper 4 (理论题)**：重点复习 **第二部分 (答题模板)**。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。
+1. **Paper 2 (选择题)**：重点复习正文各 `N.x` 小节中的**加粗定义与关键词**及**附录 C 常见考试陷阱**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
+2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：Topic 19常结合**种群调查（样方法）**、**食物网分析**、**碳/氮循环图表分析**出题。熟悉实验设计、变量控制、结果解释。
 5. **跨 Topic 联系**：Topic 19 常与 **Topic 20 (Human influences on ecosystems)** 结合出题（如富营养化、温室效应、生物多样性保护）。
-
----
-
-*如果需要继续整理 Topic 20 (Human influences on ecosystems) 或其他 Topic，请告诉我。* 🍐

@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 13: Excretion in Humans
+# IGCSE Biology 0610 – Topic 13: 人类的排泄 (Excretion in humans)
 
 > **🔬 完整学习笔记（覆盖 Core & Supplement，匹配 2026–2028 考纲）**
 
@@ -204,11 +204,7 @@
 ---
 
 ## 附录 C 如何使用本资料 (How to use these notes)
-1. **Paper 2 (选择题)**：重点复习 **第一部分 (高频考点)** 和 **第四部分 (常见陷阱)**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
-2. **Paper 4 (理论题)**：重点复习 **第二部分 (答题模板)**。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。
+1. **Paper 2 (选择题)**：重点复习正文各 `N.x` 小节中的**加粗定义与关键词**及**附录 A 常见考试陷阱**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
+2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **跨 Topic 联系**：Topic 13 常与 **Topic 7 (Human nutrition)**、**Topic 9 (Transport in animals)**、**Topic 12 (Respiration)** 结合出题。
-
----
-
-*如果需要继续整理 Topic 14 (Coordination and response) 或其他 Topic，请告诉我。* 🍐

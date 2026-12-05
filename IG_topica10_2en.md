@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 10: Diseases and Immunity
+# IGCSE Biology 0610 – Topic 10: Diseases and immunity
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -169,5 +169,3 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 ---
 
 **This document fully covers the Topic 10 syllabus requirements for CAIE IGCSE Biology 0610 (2026–2028). It is designed for deep first‑time learning and provides all the theoretical knowledge and practical skills needed to answer exam questions confidently.**
-
-For additional notes on other topics, please feel free to ask.

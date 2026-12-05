@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 13: Excretion in Humans
+# IGCSE Biology 0610 – Topic 13: Excretion in humans
 
 > **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 

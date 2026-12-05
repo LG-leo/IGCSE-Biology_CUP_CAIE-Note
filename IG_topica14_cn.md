@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 14: Coordination and response
+# IGCSE Biology 0610 – Topic 14: 协调与反应 (Coordination and response)
 
 > **重要说明**
 
@@ -395,7 +395,6 @@
 
 **本文档已完整涵盖 CAIE IGCSE 生物学 0610（2026–2028 年）主题 14 的全部教学大纲要求。它专为首次深度学习而设计，并提供了解答考题所需的全部理论知识和实践技能。**
 
-如需其他主题的笔记，请随时提出。
 ---
 
 ## 附录 D 如何使用本资料 (How to use these notes)
@@ -404,7 +403,3 @@
 2. **Paper 4 (理论题)**：重点复习 **附录 C 常见考试错误与纠正**（本 Topic 暂无独立答题模板节）。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **跨 Topic 联系**：Topic 14 常与 **Topic 5 (Enzymes)**、**Topic 9 (Transport in animals)**、**Topic 12 (Respiration)** 结合出题（如运动时心率/呼吸率变化、肾上腺素作用）。
-
----
-
-*如果需要继续整理 Topic 15 (Drugs) 或其他 Topic，请告诉我。* 🍐

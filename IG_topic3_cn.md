@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 3: Movement into and out of cells
+# IGCSE Biology 0610 – Topic 3: 物质进出细胞 (Movement into and out of cells)
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -173,7 +173,6 @@ Topic 3由三个核心部分组成，它们在考纲中对应的知识点如下�
 
 ---
 
-希望这份详细且符合考纲的笔记能够帮助你高效学习 IGCSE Biology Topic 3。对于其他Topic的笔记需求，随时可以提出。祝你备考顺利！
 
 ## 附录 D 如何使用本资料 (How to use these notes)
 
@@ -181,7 +180,3 @@ Topic 3由三个核心部分组成，它们在考纲中对应的知识点如下�
 2. **Paper 4 (理论题)**：重点复习 **附录 C 备考建议 (答题模板)**。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：Topic 3是实验题高频考点——透析袋实验（渗透）、马铃薯条质量变化实验（渗透）、红细胞在不同溶液中的变化。熟悉实验设计、变量控制和结果解释。
-
----
-
-*如果需要继续整理 Topic 4（Biological molecules）或其他 Topic，请告诉我。* 🍐

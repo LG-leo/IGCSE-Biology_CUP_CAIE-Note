@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 6: Plant Nutrition
+# IGCSE Biology 0610 – Topic 6: 植物营养 (Plant nutrition)
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -206,11 +206,7 @@
 
 ## 附录 C 如何使用本资料
 
-1. **Paper 2 (选择题)**：重点复习 **第一部分 (高频考点)** 和 **第三部分 (常见陷阱)**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
-2. **Paper 4 (理论题)**：重点复习 **第二部分 (答题模板)**。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。
+1. **Paper 2 (选择题)**：重点复习正文各 `N.x` 小节中的**加粗定义与关键词**及**附录 A 常见考试陷阱**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
+2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：Topic 6是实验题高频考点——光合作用实验（水生植物气泡计数、碘液淀粉测试、去淀粉处理、氢碳酸盐指示剂颜色变化）。熟悉实验设计、变量控制（光强、CO₂浓度、温度）、结果解释和安全注意事项（乙醇易燃，使用水浴加热）。
-
----
-
-*如果需要继续整理 Topic 7（Human nutrition）或其他 Topic，请告诉我。* 🍐

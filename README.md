@@ -9,7 +9,20 @@
 
 This repository contains a complete set of **extended study guides** for Cambridge IGCSE Biology 0610, covering **Topics 1 to 21** of the official syllabus (2026–2028). The guides are designed to help students master both **Core** and **Supplement** content, with a strong focus on examination techniques, common misconceptions, and key terminology.
 
-Content is provided in **two parallel editions** — Chinese (`*_cn.md`) and English (`*_en.md`) — and every topic file follows the official syllabus section numbering exactly (`N.x` at heading level 2). It is suitable for self‑study, revision, or classroom support.
+Content is provided in **two parallel editions** — Chinese and English — and every topic file follows the official syllabus section numbering exactly (`N.x` at heading level 2). It is suitable for self‑study, revision, or classroom support.
+
+### File naming
+
+File names were assigned topic by topic over two years and are **not fully uniform**. The table below is authoritative:
+
+| Topic | Chinese file | English file |
+|---|---|---|
+| 1–2 | `IG_Topic1_CN.md`, `IG_Topic2_CN.md` | `IG_Topic1_EN.md`, `IG_Topic2_EN.md` |
+| 3–9 | `IG_topic3_cn.md` … `IG_topic9_cn.md` | `IG_topic3_en.md` … `IG_topic9_en.md` |
+| 10 | `IG_topica10.cn.md` | `IG_topica10_2en.md` |
+| 11–21 | `IG_topica11_cn.md` … `IG_topica21_cn.md` | `IG_topica11_en.md` … `IG_topica21_en.md` |
+
+(`topica` is a long-standing typo in the file names; it is kept so that existing links do not break.)
 
 ---
 
@@ -17,14 +30,16 @@ Content is provided in **two parallel editions** — Chinese (`*_cn.md`) and Eng
 
 Each topic is broken down into **detailed, exam‑focused sections** with:
 
-- **# , ## , ### headings** – clear hierarchical structure
+- **# , ## , ### headings** – clear hierarchical structure, `N.x` at heading level 2 exactly as in the syllabus
 - **Core & Supplement labels** – exactly as required by the syllabus
 - **Bold definitions** – key terms for AO1 recall
 - **（超纲拓展）/ (Beyond syllabus)** 标签 – 标明不在 0610 考纲内、但常被混淆的扩展内容
 - **Tables** – for comparisons (e.g. animal vs plant cells, arteries vs veins, insect‑ vs wind‑pollinated flowers)
 - **表格化公式** – 放大倍数、百分比变化等定量关系以表格/行内形式给出
 - **Exam tips** – practical advice from past paper analysis
-- **Common exam questions** – with model answers at the end of each topic block
+- **Appendices** – 常见考试陷阱 / 学习自检清单 / 词汇表 / 备考建议（各 Topic 附录配置不完全相同，见文末说明）
+
+> **Note on coverage:** the appendices are **not uniform across the 21 topics** – some have a glossary, some have single‑point practice questions, some only a checklist. `IG_biology_AO2.md` is a separate cross‑topic keyword/AO2 worksheet, not part of any single topic.
 
 ---
 
@@ -74,20 +89,25 @@ Each topic is broken down into **detailed, exam‑focused sections** with:
 ## Features explained
 
 ### Formula formatting
-All equations are presented inside `$$ $$` blocks, e.g.  
-$$ \text{Magnification} = \frac{\text{Image size}}{\text{Actual size}} $$
+Equations are written **inline**, as plain text or inline code, so that they render identically in every Markdown viewer, e.g.
 
-### Difficult concept marking
-Difficult or often‑misunderstood points are wrapped in `*** ***` so they stand out visually, e.g.  
-***Net movement means the overall direction, not that every individual particle moves that way.***
+- Magnification: `magnification = image size ÷ actual size`
+- Percentage change: `(final − initial) ÷ initial × 100 %`
+- Photosynthesis: `6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂`
+- Aerobic respiration: `C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O`
+
+Inline formatting is used deliberately: display-math blocks (`$$ … $$`) are **not** used anywhere in this repository, because they do not render on GitHub mobile and break the plain-text export to DOCX.
+
+### Exam traps and model answers
+Where a topic has them, exam traps are collected in a `附录 A / Appendix A` table of the form *wrong idea → correct statement*, and Paper 4 model answers are given as keyword chains with the mark-scheme wording highlighted.
 
 ### Exam tips
-These are practical hints such as:  
-- *Always include the words “net movement” in your definition of diffusion.*  
+These are practical hints such as:
+- *Always include the words “net movement” in your definition of diffusion.*
 - *Do not confuse osmosis with diffusion – osmosis is water only.*
 
-### Common exam questions
-Each topic ends with a set of **short‑answer** (1‑2 marks) and **extended‑response** (3‑6 marks) questions, followed by **model answers** that show exactly how to structure a high‑mark response.
+### Practice questions
+Some topics (10, 18, 19, 20) include a single‑point practice question appendix with model answers; the rest rely on the exam‑trap tables and checklists.
 
 ---
 

@@ -240,7 +240,3 @@ Organisms and Their Environment
     ├── Affecting factors: food, competition, predation, disease
     └── Sigmoid curve: Lag phase → Exponential phase → Stationary phase → Death phase
 ```
-
----
-
-Let me know if you'd like any section expanded or clarified further!

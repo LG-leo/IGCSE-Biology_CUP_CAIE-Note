@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 11: Gas Exchange in Humans
+# IGCSE Biology 0610 – Topic 11: Gas exchange in humans
 
 > **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 

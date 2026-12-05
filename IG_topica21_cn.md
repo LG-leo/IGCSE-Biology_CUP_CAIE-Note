@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 – Topic 21: Biotechnology and genetic modification
+# IGCSE Biology 0610 – Topic 21: 生物技术与遗传改造 (Biotechnology and genetic modification)
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -256,7 +256,3 @@ DNA 连接酶连接 → 重组质粒
 10. **Biotechnology and Genetic Modification - Past Paper Question Pack (Tes)**: 综合试题包
 11. **0610_s19_qp_42.pdf (Sparkl)**: 面包制作与生物技术
 12. **0610_w19_ms_43.pdf (Sparkl)**: 生物技术评分方案
-
----
-
-希望这份整合的资料能帮助你高效备考。如果需要针对其他Topic的类似整理，随时可以告诉我。
