@@ -1,17 +1,18 @@
-## 📘 Topic 18: Variation and Selection — Detailed Notes
+# IGCSE Biology 0610 – Topic 18: Variation and selection
+
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-### 18.1 Variation (变异)
+## 18.1 Variation
 
-#### 🔹 Definition
+### 18.1.1 🔹 Definition
 
 - **Variation**: the **differences between individuals of the same species**.
 - Variation exists in all populations — no two individuals (except identical twins) are exactly alike.
 
-#### 🔹 Types of Variation
+### 18.1.2 🔹 Types of Variation
 
 | Feature | Continuous Variation | Discontinuous Variation |
 |---------|---------------------|------------------------|
@@ -28,7 +29,7 @@
 - ABO blood groups: you can only be A, B, AB, or O — there is no "in-between" blood type.
 - Pea seed shape: either round or wrinkled — no intermediate shapes.
 
-#### 🔹 Mutation (突变)
+### 18.1.3 🔹 Mutation (突变)
 
 - **Mutation**: a **genetic change** (a change in the DNA).
 - Mutation is the **way in which new alleles are formed** — it is the **ultimate source of all genetic variation**.
@@ -36,13 +37,13 @@
   - **Ionising radiation** (e.g. X-rays, UV radiation, gamma rays)
   - **Some chemicals** (e.g. certain toxins, carcinogens)
 
-#### 🔹 Supplement: Gene Mutation
+### 18.1.4 🔹 Supplement: Gene Mutation
 
 - **Gene mutation**: a **random change in the base sequence of DNA**.
   - This can involve substitution, insertion, or deletion of bases.
   - A change in base sequence may lead to a different amino acid being coded for, potentially altering the protein produced.
 
-#### 🔹 Sources of Genetic Variation (Supplement)
+### 18.1.5 🔹 Sources of Genetic Variation (Supplement)
 
 There are **four main sources** of genetic variation in populations:
 
@@ -55,22 +56,22 @@ There are **four main sources** of genetic variation in populations:
 
 ---
 
-### 18.2 Adaptive Features (适应性特征)
+## 18.2 Adaptive features
 
-#### 🔹 Definition
+### 18.2.1 🔹 Definition
 
 - **Adaptive feature**: an **inherited feature** that helps an organism to **survive and reproduce** in its environment.
 - These features are the result of evolution by natural selection over many generations.
 
-#### 🔹 Core Requirement
+### 18.2.2 🔹 Core Requirement
 
 - You should be able to **interpret images or other information** about a species to **describe its adaptive features**.
   - Example: A polar bear has thick fur and a layer of blubber — adaptive features for surviving in cold environments.
   - Example: A camel has humps storing fat, long eyelashes, and the ability to go without water for long periods — adaptive features for desert life.
 
-#### 🔹 Supplement: Hydrophytes & Xerophytes
+### 18.2.3 🔹 Supplement: Hydrophytes & Xerophytes
 
-##### 🌊 Hydrophytes (水生植物) — Plants adapted to living in water
+#### 18.2.3.1 🌊 Hydrophytes (水生植物) — Plants adapted to living in water
 
 | Adaptive Feature | Explanation |
 |-----------------|-------------|
@@ -80,7 +81,7 @@ There are **four main sources** of genetic variation in populations:
 | **Reduced roots** | Water and minerals can be absorbed directly through stems and leaves, so roots are often small or absent |
 | **Flexible stems** | Stems are flexible to withstand water currents without breaking |
 
-##### 🏜️ Xerophytes (旱生植物) — Plants adapted to living in dry/arid conditions
+#### 18.2.3.2 🏜️ Xerophytes (旱生植物) — Plants adapted to living in dry/arid conditions
 
 | Adaptive Feature | Explanation |
 |-----------------|-------------|
@@ -94,9 +95,9 @@ There are **four main sources** of genetic variation in populations:
 
 ---
 
-### 18.3 Selection (选择)
+## 18.3 Selection
 
-#### 🔹 Natural Selection (自然选择) — Core
+### 18.3.1 🔹 Natural Selection (自然选择) — Core
 
 Natural selection is the process by which organisms better adapted to their environment tend to survive and reproduce more successfully. The key steps are:
 
@@ -110,12 +111,12 @@ Natural selection is the process by which organisms better adapted to their envi
 
 > Over many generations, the **frequency of advantageous alleles increases** in the population, and the population becomes **better adapted** to its environment.
 
-#### 🔹 Supplement: Adaptation as a Process
+### 18.3.2 🔹 Supplement: Adaptation as a Process
 
 - **Adaptation** (as a process): the process, **resulting from natural selection**, by which populations become **more suited to their environment over many generations**.
 - It is not individuals that adapt — it is **populations** that change over time.
 
-#### 🔹 Supplement: Antibiotic Resistance in Bacteria
+### 18.3.3 🔹 Supplement: Antibiotic Resistance in Bacteria
 
 This is a classic example of natural selection in action:
 
@@ -130,7 +131,7 @@ This is a classic example of natural selection in action:
 
 > ⚠️ This is why **overuse of antibiotics** is dangerous — it accelerates the development of antibiotic-resistant "superbugs" like MRSA.
 
-#### 🔹 Selective Breeding (人工选择 / 选择性育种) — Core
+### 18.3.4 🔹 Selective Breeding (人工选择 / 选择性育种) — Core
 
 - **Selective breeding (artificial selection)**: **humans** select individuals with **desirable features** and breed them together.
 
@@ -150,7 +151,7 @@ This is a classic example of natural selection in action:
 | **Crop plants** | Larger fruits, higher yield, disease resistance, drought tolerance, better taste |
 | **Domesticated animals** | Higher milk production (cows), more meat (chickens, pigs), faster growth, docile temperament (dogs) |
 
-#### 🔹 Differences Between Natural and Artificial Selection (Supplement)
+### 18.3.5 🔹 Differences Between Natural and Artificial Selection (Supplement)
 
 | Feature | Natural Selection | Artificial (Selective) Selection |
 |---------|-------------------|----------------------------------|
@@ -162,7 +163,7 @@ This is a classic example of natural selection in action:
 
 ---
 
-### 📌 Topic 18 — Quick Overview
+## Appendix A Quick overview
 
 ```
 Variation and Selection

@@ -1,4 +1,4 @@
-# IGCSE Biology 0610/0970 – Topic 13: Excretion in Humans
+# IGCSE Biology 0610 – Topic 13: Excretion in Humans
 
 ## 🔬 完整学习笔记（覆盖 Core & Supplement，匹配 2026–2028 考纲）
 

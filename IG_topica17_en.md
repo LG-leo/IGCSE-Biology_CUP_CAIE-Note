@@ -1,18 +1,19 @@
-## 📘 Topic 17: Inheritance — Detailed Notes
+# IGCSE Biology 0610 – Topic 17: Inheritance
+
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-### 17.1 Chromosomes, Genes and Proteins
+## 17.1 Chromosomes, genes and proteins
 
-#### 🔹 Basic Concepts (Core)
+### 17.1.1 🔹 Basic Concepts (Core)
 
 - **Chromosomes** are made of **DNA**, which carries genetic information in the form of **genes**.
 - **Gene**: a **length of DNA** that **codes for a protein**.
 - **Allele**: an **alternative form** of a gene (e.g. the gene for flower colour may have a purple allele and a white allele).
 
-#### 🔹 Sex Determination in Humans
+### 17.1.2 🔹 Sex Determination in Humans
 
 - Humans have **23 pairs** of chromosomes, of which **one pair is the sex chromosomes**:
   - **Female: XX**
@@ -21,13 +22,13 @@
   - X sperm + X egg → Female (XX)
   - Y sperm + X egg → Male (XY)
 
-#### 🔹 Supplement Content
+### 17.1.3 🔹 Supplement Content
 
 - The **sequence of bases** in a gene determines the **sequence of amino acids**, which determines the specific protein produced.
 - **Different amino acid sequences → different shapes of protein molecules → different functions** (e.g. enzymes, membrane carrier proteins, receptors for neurotransmitters).
 - **DNA controls cell function** by controlling the production of proteins, including enzymes, membrane carriers, and receptors for neurotransmitters.
 
-#### 🔹 Protein Synthesis (Simplified)
+### 17.1.4 🔹 Protein Synthesis (Simplified)
 
 1. The **gene** coding for the protein **remains in the nucleus**.
 2. **mRNA (messenger RNA)** is a **copy of the gene**, made in the nucleus.
@@ -37,12 +38,12 @@
 
 > ⚠️ Knowledge of the details of transcription or translation is **not required**.
 
-#### 🔹 Gene Expression & Cell Specialisation
+### 17.1.5 🔹 Gene Expression & Cell Specialisation
 
 - Most body cells contain **the same genes**, but **not all genes are expressed** in every cell.
 - A cell only makes **the specific proteins it needs**, which is why cells become specialised (e.g. nerve cells, muscle cells).
 
-#### 🔹 Chromosome Sets
+### 17.1.6 🔹 Chromosome Sets
 
 | Term | Definition |
 |------|-----------|
@@ -52,15 +53,15 @@
 
 ---
 
-### 17.2 Mitosis
+## 17.2 Mitosis (Supplement only)
 
-#### 🔹 Definition
+### 17.2.1 🔹 Definition
 
 - **Mitosis**: a type of **nuclear division** that gives rise to **genetically identical** daughter cells.
 - **Exact replication of chromosomes** occurs **before mitosis**.
 - During mitosis, the **copies of chromosomes separate**, maintaining the **same chromosome number** in each daughter cell.
 
-#### 🔹 Roles of Mitosis
+### 17.2.2 🔹 Roles of Mitosis
 
 | Role | Explanation |
 |------|-------------|
@@ -69,7 +70,7 @@
 | **Replacement of cells** | e.g. skin cells, blood cells are constantly replaced |
 | **Asexual reproduction** | e.g. vegetative propagation in plants, binary fission in bacteria |
 
-#### 🔹 Stem Cells
+### 17.2.3 🔹 Stem Cells
 
 - **Definition**: **unspecialised cells** that can divide by mitosis.
 - They produce daughter cells that can **become specialised for specific functions** (e.g. nerve cells, muscle cells, blood cells).
@@ -78,16 +79,16 @@
 
 ---
 
-### 17.3 Meiosis
+## 17.3 Meiosis (Supplement only)
 
-#### 🔹 Definition
+### 17.3.1 🔹 Definition
 
 - **Meiosis** is involved in the **production of gametes** (sperm and egg cells).
 - It is a **reduction division**:
   - **Chromosome number is halved**: diploid (2n) → haploid (n)
   - Produces **genetically different** cells (increases genetic variation).
 
-#### 🔹 Key Points Summary
+### 17.3.2 🔹 Key Points Summary
 
 | Feature | Meiosis |
 |---------|---------|
@@ -101,9 +102,9 @@
 
 ---
 
-### 17.4 Monohybrid Inheritance
+## 17.4 Monohybrid inheritance
 
-#### 🔹 Key Terminology (Core)
+### 17.4.1 🔹 Key Terminology (Core)
 
 | Term | Definition |
 |------|-----------|
@@ -115,12 +116,12 @@
 | **Dominant allele** | An allele that is **expressed if present** in the genotype (shown with a capital letter, e.g. A) |
 | **Recessive allele** | An allele that is **only expressed when no dominant allele** is present (shown with a lowercase letter, e.g. a) |
 
-#### 🔹 Pure-breeding
+### 17.4.2 🔹 Pure-breeding
 
 - **Two identical homozygous individuals** that breed together will be **pure-breeding** (all offspring show the same trait).
 - A **heterozygous individual** will **not be pure-breeding** (offspring will show variation).
 
-#### 🔹 Genetic Diagrams & Predictions
+### 17.4.3 🔹 Genetic Diagrams & Predictions
 
 - Use **genetic diagrams** and **Punnett squares** to predict the results of monohybrid crosses.
 - Phenotypic ratios you need to be able to calculate:
@@ -144,15 +145,15 @@ Parental genotypes: Aa × Aa
 
 Phenotypic ratio: Purple : White = **3 : 1**
 
-#### 🔹 Pedigree Diagrams
+### 17.4.4 🔹 Pedigree Diagrams
 
 - You should be able to **interpret pedigree diagrams** to determine the inheritance pattern of a given characteristic (dominant or recessive).
 
 ---
 
-#### 🔹 Supplement Content
+### 17.4.5 🔹 Supplement Content
 
-##### 1️⃣ Test Cross
+#### 17.4.5.1 Test Cross
 
 - **Purpose**: To determine whether an individual showing a dominant trait is **homozygous dominant (AA)** or **heterozygous (Aa)**.
 - **Method**: Cross the individual with a **homozygous recessive (aa)** individual.
@@ -165,7 +166,7 @@ AA × aa → all Aa (all dominant)
 Aa × aa → ½ Aa (dominant) : ½ aa (recessive) = 1:1
 ```
 
-##### 2️⃣ Codominance
+#### 17.4.5.2 Codominance
 
 - **Definition**: A situation in which **both alleles in a heterozygous organism contribute to the phenotype**.
 - Unlike simple dominance (where the heterozygote only shows the dominant trait), in codominance **both traits are expressed simultaneously**.
@@ -183,7 +184,7 @@ Aa × aa → ½ Aa (dominant) : ½ aa (recessive) = 1:1
 > - Iᴬ and Iᴮ are both **dominant** to i
 > - Iᴬ and Iᴮ are **codominant** to each other
 
-##### 3️⃣ Sex Linkage
+#### 17.4.5.3 Sex Linkage
 
 - **Definition**: A characteristic in which the gene responsible is located on a **sex chromosome** (usually the X chromosome).
 - **Key feature**: The characteristic is **more common in one sex than the other** (usually more common in males).
@@ -206,13 +207,13 @@ Aa × aa → ½ Aa (dominant) : ½ aa (recessive) = 1:1
 
 > Colour blindness is **much more common in males** than in females. A female needs two copies of the recessive allele to be colour blind, while a male only needs one.
 
-##### 4️⃣ Extended Genetic Diagrams
+#### 17.4.5.4 Extended Genetic Diagrams
 
 - Use genetic diagrams and Punnett squares to predict the results of crosses involving **codominance** or **sex linkage**, and calculate phenotypic ratios.
 
 ---
 
-### 📌 Topic 17 — Quick Overview
+## Appendix A Quick overview
 
 ```
 Inheritance

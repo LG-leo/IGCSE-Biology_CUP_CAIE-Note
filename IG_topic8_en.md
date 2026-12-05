@@ -1,6 +1,6 @@
-# IGCSE Biology 0610/0970 – Topic 8: Transport in Plants
+# IGCSE Biology 0610 – Topic 8: Transport in Plants
 
-## 🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)
+> **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 
 > This document is based on the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. It covers the structure and function of xylem and phloem, water and mineral uptake, transpiration, factors affecting transpiration, experiments, phloem translocation, source-sink relationships, ringing experiments, and all other key topics.  
 > Each concept is presented with **standard definitions**, **key words**, **structure-function links**, **examples** and **exam traps**, ready for Paper 2 and Paper 4.
@@ -8,11 +8,11 @@
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 
-# Topic 8: Transport in Plants — Complete IGCSE Notes
-
 ---
 
-## 8.1 Xylem vs Phloem
+## 8.1 Xylem and phloem
+
+### 8.1.1 Xylem vs phloem
 
 | Feature | Xylem | Phloem |
 |:---|:---|:---|
@@ -23,7 +23,7 @@
 | **End walls** | Absent — forms a continuous tube | Sieve plates present |
 | **Associated cells** | None | None required at IGCSE |
 
-### Position in Cross-Sections
+### 8.1.2 Position in cross-sections
 
 | Organ | Xylem position | Phloem position |
 |:---|:---|:---|
@@ -33,9 +33,9 @@
 
 ---
 
-## 8.2 Water and Mineral Ion Uptake by Roots
+## 8.2 Water uptake
 
-### Root Hair Cell Adaptations
+### 8.2.1 Root hair cell adaptations
 
 | Adaptation | How it helps |
 |:---|:---|
@@ -45,13 +45,13 @@
 | **Large vacuole** | Maintains osmotic gradient for water entry |
 | **High solute concentration** | Keeps water potential low → water enters by osmosis |
 
-### Water Absorption
+### 8.2.2 Water absorption
 
 - **Mechanism**: Osmosis
 - Water moves from **soil** (high water concentration / more dilute) into **root hair cell** (lower water concentration / more concentrated)
 - Requires **no energy**
 
-### Mineral Ion Absorption
+### 8.2.3 Mineral ion absorption
 
 - **Mechanism**: Active transport
 - Ions move **against** their concentration gradient (from low in soil to high in root)
@@ -63,18 +63,28 @@
 
 ---
 
+### 8.2.4 Dye experiment — tracing water pathway
+
+| Aspect | Detail |
+|:---|:---|
+| **Method** | Place a leafy shoot in water containing **eosin** or food colouring. Leave in light for several hours. |
+| **Result** | Colour appears only in the **veins** of the leaf — specifically in the **xylem** |
+| **Conclusion** | Water travels through **xylem** vessels. The xylem forms a continuous network from roots to leaves. |
+
+---
+
 ## 8.3 Transpiration
 
-### Definition
+### 8.3.1 Definition
 **Transpiration**: Loss of water vapour from leaves, mainly through stomata.
 
-### Complete Pathway of Water (memorise this order)
+### 8.3.2 Complete pathway of water (memorise this order)
 
 ```
 Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xylem (leaf vein) → mesophyll cells → mesophyll cell walls → air spaces → stomata → atmosphere
 ```
 
-### Cohesion-Tension Theory (Extended — Paper 4 essential)
+### 8.3.3 Cohesion-tension theory (Extended — Paper 4 essential) (Supplement)
 
 This explains how water moves upward in xylem:
 
@@ -92,7 +102,7 @@ This explains how water moves upward in xylem:
 
 ---
 
-## 8.4 Factors Affecting Transpiration Rate
+### 8.3.4 Factors affecting transpiration rate
 
 | Factor | Change | Effect on transpiration rate | Explanation |
 |:---|:---|:---|:---|
@@ -103,12 +113,12 @@ This explains how water moves upward in xylem:
 
 ---
 
-## 8.5 Potometer — Measuring Transpiration Rate
+### 8.3.5 Potometer — measuring transpiration rate
 
-### What it measures
+#### 8.3.5.1 What it measures
 A potometer measures **water uptake rate** by the plant. Assuming most water taken up is lost by transpiration, water uptake rate ≈ transpiration rate.
 
-### Procedure
+#### 8.3.5.2 Procedure
 
 | Step | Detail |
 |:---|:---|
@@ -123,7 +133,7 @@ A potometer measures **water uptake rate** by the plant. Assuming most water tak
 
 ---
 
-## 8.6 Wilting
+### 8.3.6 Wilting (Supplement)
 
 | Aspect | Detail |
 |:---|:---|
@@ -135,26 +145,26 @@ A potometer measures **water uptake rate** by the plant. Assuming most water tak
 
 ---
 
-## 8.7 Translocation (Phloem Transport)
+## 8.4 Translocation (Supplement only)
 
-### Definition
+### 8.4.1 Definition
 **Translocation**: The movement of sucrose and amino acids in phloem from sources to sinks.
 
-### Source vs Sink
+### 8.4.2 Source vs sink
 
 | Term | Definition | Examples |
 |:---|:---|:---|
 | **Source** | Part of plant that **releases** sucrose or amino acids | Photosynthesising leaves, germinating seeds (breaking down starch), storage organs (e.g. tubers) |
 | **Sink** | Part of plant that **uses or stores** sucrose or amino acids | Growing roots, shoot tips, developing fruits, storage organs (e.g. seeds, tubers) |
 
-### Source-Sink Change
+### 8.4.3 Source-sink change
 The same organ can change its role:
 - **Potato tuber** in summer = **sink** (receives sucrose from leaves for storage)
 - **Potato tuber** in spring = **source** (breaks down starch to sucrose to supply new shoots)
 - **Leaves** during the day = **source** (photosynthesising)
 - **Leaves** at night = may become **sink** (cannot photosynthesise, receive sugars from elsewhere)
 
-### Key Points for Paper 4
+### 8.4.4 Key points for Paper 4
 
 | What to know | Detail |
 |:---|:---|
@@ -165,31 +175,21 @@ The same organ can change its role:
 
 ---
 
-## 8.8 Dye Experiment — Tracing Water Pathway
-
-| Aspect | Detail |
-|:---|:---|
-| **Method** | Place a leafy shoot in water containing **eosin** or food colouring. Leave in light for several hours. |
-| **Result** | Colour appears only in the **veins** of the leaf — specifically in the **xylem** |
-| **Conclusion** | Water travels through **xylem** vessels. The xylem forms a continuous network from roots to leaves. |
-
----
-
-## 8.9 Common Exam Traps
+## Appendix A Common Exam Traps
 
 | Wrong idea | Correct answer | Topic |
 |:---|:---|:---|
 | Xylem transports sucrose; phloem transports water | Xylem transports **water + minerals**; Phloem transports **sucrose + amino acids** | 8.1 |
-| Phloem transport is only downwards | Phloem transport is **bidirectional** — depends on source-sink | 8.1, 8.7 |
+| Phloem transport is only downwards | Phloem transport is **bidirectional** — depends on source-sink | 8.1, 8.4 |
 | Water enters root hairs by active transport | Water enters root hairs by **osmosis** — no energy required | 8.2 |
-| Potometer directly measures transpiration | Potometer measures **water uptake rate** — used as an estimate | 8.5 |
-| Wilting increases turgor pressure | Wilting **decreases** turgor pressure — cells become flaccid | 8.6 |
+| Potometer directly measures transpiration | Potometer measures **water uptake rate** — used as an estimate | 8.3.5 |
+| Wilting increases turgor pressure | Wilting **decreases** turgor pressure — cells become flaccid | 8.3.6 |
 | Transpiration only happens during the day | Transpiration is highest during the day, but some occurs at night through the cuticle | 8.3 |
 | Plants absorb minerals by osmosis | Minerals are absorbed by **active transport** (requires ATP) | 8.2 |
 
 ---
 
-## ✅ Revision Checklist
+## Appendix B Revision Checklist
 
 - [ ] State functions of xylem (water + minerals + support) and phloem (sucrose + amino acids)
 - [ ] Identify xylem and phloem positions in root, stem, and leaf cross-sections
@@ -207,6 +207,6 @@ The same organ can change its role:
 
 ---
 
-> These notes contain **only** Cambridge IGCSE Biology 0610/0970 syllabus content for Topic 8. All A Level overkill (companion cells, ATP loading mechanism, ringing experiment, apoplast/symplast, xerophytes, water potential terminology) has been removed.
+> These notes contain **only** Cambridge IGCSE Biology 0610 syllabus content for Topic 8. All A Level overkill (companion cells, ATP loading mechanism, ringing experiment, apoplast/symplast, xerophytes, water potential terminology) has been removed.
 
 > This document covers all IGCSE Biology Topic 8 content for the 2026–2028 syllabus, based on 15+ past papers and official mark schemes. Detailed explanations and model answers are included. For other topics, please refer to the corresponding notes.

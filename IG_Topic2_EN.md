@@ -1,4 +1,4 @@
-# IGCSE Biology 0610/0970 – Topic 2: Organisation of the Organism
+# IGCSE Biology 0610 – Topic 2: Organisation of the Organism
 
 > **🔬 Complete Notes (Core & Supplement, 2026–2028 Syllabus)**
 

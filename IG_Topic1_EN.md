@@ -1,6 +1,6 @@
-# IGCSE Biology 0610/0970 – Topic 1: Characteristics and Classification of Living Organisms (English Version)
+# IGCSE Biology 0610 – Topic 1: Characteristics and classification of living organisms
 
-## 🔬 Complete Notes (Core & Supplement, 2026–2028 Syllabus)
+> **🔬 Complete Notes (Core & Supplement, 2026–2028 Syllabus)**
 
 > Compiled using CAIE syllabus, 15+ past papers (2018–2025), and official mark schemes. All definitions are exam‑ready.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -9,7 +9,7 @@
 ---
 Metabolism is the word used to describe all the chemical reactions that happen within a cell or organism. Some reactions join smaller molecules together to make bigger ones (anabolism), while others break larger molecules into smaller ones (catabolism) to release energy.
 
-## 1.1 Characteristics of Living Organisms (MRS GREN)
+## 1.1 Characteristics of living organisms
 
 | Process | Definition (Mark Scheme) | Key Words | Common Trap |
 |:---|:---|:---|:---|
@@ -25,31 +25,31 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 
 ---
 
-## 1.2 Classification Systems
+## 1.2 Concept and uses of classification systems
 
-### Species
+### 1.2.1 Species
 - **Definition**: a group of organisms that can reproduce to produce **fertile offspring**.
 - **Example**: horse + donkey → mule (infertile) → horse and donkey are different species.
 
-### Binomial Naming
+### 1.2.2 Binomial Naming
 - Genus capitalised, species lower case; *italicised* (underlined if handwritten).
 - Example: *Homo sapiens*, *Panthera leo*.
 - **Trap**: *Homo Sapiens* (wrong – species must not be capitalised).
 
-### Dichotomous Key
+### 1.2.3 Dichotomous Key
 - **Definition**: a series of **paired statements** used to identify organisms based on **observable features**.
 - **Trap**: Do not confuse with phylogenetic tree (branching diagram for evolution) or classification (systematic arrangement by shared features).
 
-### DNA & Evolutionary Relationships
+### 1.2.4 DNA & Evolutionary Relationships
 - Classification aims to show **how closely related organisms are through evolution**.
 - DNA base sequences: more similar → more recent common ancestor → closer relationship.
 - Modern classification uses **DNA sequences** and **protein amino acid sequences** in addition to morphology/anatomy.
 
 ---
 
-## 1.3 Features of Organisms
+## 1.3 Features of organisms
 
-### Five Kingdoms
+### 1.3.1 Five Kingdoms
 
 | Kingdom | Key Features | Examples |
 |:---|:---|:---|
@@ -59,12 +59,30 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 | **Prokaryotae** | unicellular, **no true nucleus**, circular DNA | bacteria |
 | **Protoctista** | mostly unicellular, have nucleus, some autotrophic some heterotrophic | Amoeba, algae |
 
-### Viruses
+### 1.3.2 Viruses
 - **Not considered living** – acellular, no metabolism, cannot reproduce outside a host.
 - Have a **protein coat** and **genetic material (DNA or RNA)**.
 - **Belong to no kingdom**.
 
-### Vertebrate Classes (Detailed)
+### 1.3.3 Plant Groups
+
+#### 1.3.3.1 Ferns (Pteridophytes)
+- Reproduce by **spores** (not seeds).
+- True roots, stems, leaves; **no cotyledons**.
+- Example: *Dryopteris* (male fern).
+
+#### 1.3.3.2 Flowering Plants (Angiosperms)
+
+| Feature | Monocotyledons | Dicotyledons |
+|:---|:---|:---|
+| Cotyledons | 1 | 2 |
+| Leaf venation | **parallel** | **reticulate (netted)** |
+| Root system | fibrous | tap root |
+| Vascular bundles | scattered | arranged in a ring |
+| Floral parts | multiples of 3 | multiples of 4 or 5 |
+| Examples | maize, grass, lily | rose, bean, oak |
+
+### 1.3.4 Vertebrate Classes (Detailed)
 
 | Class | Body Covering | Respiration | Reproduction | Temperature | Unique Features |
 |:---|:---|:---|:---|:---|:---|
@@ -76,7 +94,7 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 
 > **Diaphragm** is a sheet of muscle separating the thorax and abdomen; it contracts and flattens to draw air into the lungs. **Only mammals have a diaphragm** – this is a defining feature.
 
-### Arthropod Classes
+### 1.3.5 Arthropod Classes
 
 | Class | Legs | Antennae | Body parts | Examples |
 |:---|:---|:---|:---|:---|
@@ -85,27 +103,9 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 | **Crustaceans** | many pairs (10+) | 2 pairs | often two main parts | crab, shrimp |
 | **Myriapods** | many pairs (30+) | 1 pair | long segmented body | centipede, millipede |
 
-### Plant Groups
-
-#### Ferns (Pteridophytes)
-- Reproduce by **spores** (not seeds).
-- True roots, stems, leaves; **no cotyledons**.
-- Example: *Dryopteris* (male fern).
-
-#### Flowering Plants (Angiosperms)
-
-| Feature | Monocotyledons | Dicotyledons |
-|:---|:---|:---|
-| Cotyledons | 1 | 2 |
-| Leaf venation | **parallel** | **reticulate (netted)** |
-| Root system | fibrous | tap root |
-| Vascular bundles | scattered | arranged in a ring |
-| Floral parts | multiples of 3 | multiples of 4 or 5 |
-| Examples | maize, grass, lily | rose, bean, oak |
-
 ---
 
-## Common Exam Traps (Paper 2)
+## Appendix A Common Exam Traps
 
 | Wrong idea | Correct statement |
 |:---|:---|
@@ -121,7 +121,7 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 
 ---
 
-## Syllabus Checklist (Topic 1)
+## Appendix B Syllabus Checklist
 
 - [ ] Define MRS GREN with key words (including dry mass for growth, metabolic waste for excretion)
 - [ ] Explain why excretion is important (removes metabolic waste that would otherwise interfere with metabolism)

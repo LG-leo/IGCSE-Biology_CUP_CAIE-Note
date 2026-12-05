@@ -1,6 +1,6 @@
-# IGCSE Biology 0610/0970 – Topic 1: Characteristics and Classification of Living Organisms
+# IGCSE Biology 0610 – Topic 1: Characteristics and classification of living organisms
 
-## 🔬 完整知识点手册（覆盖 Core & Supplement，匹配 2026–2028 考纲）
+> **🔬 完整知识点手册（覆盖 Core & Supplement，匹配 2026–2028 考纲）**
 
 > 本文档基于 CAIE 最新考纲、超过 15 份历年真题（2018–2025）及权威备考资源整理，涵盖所有生命特征、分类系统、物种、病毒、五界、脊椎动物、节肢动物、植物分类等全部考点。  
 > 每个概念均给出 **标准定义**、**关键词**、**常见例子** 和 **考试陷阱**，可直接用于 Paper 2 和 Paper 4 备考。
@@ -9,7 +9,7 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-## 1.1 生物的特征 (Characteristics of Living Organisms)
+## 1.1 生物的特征 (Characteristics of living organisms)
 
 ### 1.1.1 代谢 (Metabolism) – 总览
 
@@ -42,7 +42,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ---
 
-## 1.2 分类系统的概念与应用 (Concept and Uses of Classification Systems)
+## 1.2 分类系统的概念与应用 (Concept and uses of classification systems)
 
 ### 1.2.1 物种 (Species)
 
@@ -77,7 +77,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ---
 
-## 1.3 生物的主要类群 (Features of Organisms)
+## 1.3 生物的主要类群 (Features of organisms)
 
 ### 1.3.1 五界系统 (Five Kingdoms)
 
@@ -104,7 +104,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ### 1.3.3 植物类群 (Plant Groups) – 详细版
 
-#### 蕨类 (Ferns / Pteridophytes)
+#### 1.3.3.1 蕨类 (Ferns / Pteridophytes)
 
 - **繁殖方式**：**spores** (孢子)，不是种子。
 - **孢子位置**：在叶片背面，聚集在 **sori** 中，孢子囊 (sporangia) 产生和释放孢子。
@@ -114,18 +114,21 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 - **子叶数量 (cotyledons)**：**0** (ferns do not have cotyledons; they reproduce via spores and have a free-living gametophyte stage)。
 - **叶脉类型 (leaf venation)**：通常为 **pinnate** (羽状) 或 dichotomous (二叉分叉)。
 - **维管束排列**：有真正的 xylem 和 phloem；维管束形成 **loose ring**，但不如双子叶植物清晰。
+
+> ⚠ 待修正：蕨类为不定根，无 tap-root。
+
 - **根系类型**：从根茎 (rhizome) 生长出 **tap-root**。
 - **花结构**：无花；在 sporangia 中产生孢子，sporangia 通常聚集成 sori 在 fronds 背面。
 - **次生生长**：有限；部分蕨类有加厚的茎，但缺乏真正的次生木质部。
 - **例子**：*Dryopteris filix-mas* (欧洲蕨) – 具有 sori 的典型 fronds。
 
-#### 开花植物 (Flowering Plants / Angiosperms)
+#### 1.3.3.2 开花植物 (Flowering Plants / Angiosperms)
 
 - **繁殖方式**：通过 **flowers → seeds** (种子)。
 - **软木 vs 硬木**：考纲不要求区分，但知道某些双子叶植物可形成木本茎有助于理解次生生长的概念。
 - **两大类**：**Monocotyledons (Monocots)** 和 **Dicotyledons (Dicots)**。
 
-#### Monocots and Dicots – Comparison Table
+#### 1.3.3.3 Monocots and Dicots – Comparison Table
 
 | Feature | Ferns (Pteridophytes) | Monocotyledons (Monocots) | Dicotyledons (Dicots) |
 |:---|:---|:---|:---|
@@ -140,12 +143,12 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ### 1.3.4 脊椎动物五大纲 (Vertebrate Classes) – 详细版
 
-#### 通用定义
+#### 1.3.4.1 通用定义
 
 - **Vertebrates**：animals with a **backbone (spinal column)**。共有 **5 classes**：fish, amphibians, reptiles, birds, mammals。
 - **Vertebrates 的共有特征**：Endoskeleton (bone or cartilage), dorsal hollow nerve cord, closed circulatory system with multi‑chambered heart, true coelom, paired appendages (fins or limbs), well‑developed brain。
 
-#### Detailed Features of Each Class
+#### 1.3.4.2 Detailed Features of Each Class
 
 | Class | Body Covering | Respiration | Reproduction | Temperature Regulation | Other Key Features |
 |:---|:---|:---|:---|:---|:---|
@@ -155,7 +158,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | **Birds** | **Feathers** (warmth and flight); beak (no teeth) | **Lungs** + **air sacs** (enhanced efficiency) | Internal fertilization; lay **hard‑shelled eggs** (calcareous) | **Endothermic** (warm‑blooded, constant internal temperature) | **Lightweight hollow bones** for flight |
 | **Mammals** | **Hair or fur** (insulation) | **Lungs** | Internal fertilization; most give birth to **live young** (exception: monotremes lay eggs) | **Endothermic** | **Mammary glands** produce milk to feed young |
 
-#### 高等考点 (Extended Level – 进化适应性)
+#### 1.3.4.3 高等考点 (Extended Level – 进化适应性)
 
 | Class | Key Adaptations for Exam‑level Explanations |
 |:---|:---|
@@ -165,7 +168,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | **Birds** | Feathers for insulation and flight; hollow bones reduce body weight for flight efficiency; endothermy maintains high metabolic rate for sustained flight |
 | **Mammals** | Hair/fur for insulation in cold environments; endothermy ensures stable body temperature independent of environment; mammary glands allow offspring to be nourished after birth, reducing dependence on immediate environmental food sources |
 
-#### ⚠️ 常见考试陷阱（Paper 2 选择题）
+#### 1.3.4.4 ⚠️ 常见考试陷阱（Paper 2 选择题）
 
 | 题干/选项 | 正误 | 解析 |
 |:---|:---|:---|
@@ -177,7 +180,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ### 1.3.5 节肢动物四大纲 (Arthropod Classes) – 详细版
 
-#### 节肢动物的共有特征
+#### 1.3.5.1 节肢动物的共有特征
 
 - **Exoskeleton** of chitin (must be shed for growth: ecdysis/molting)
 - **Segmented body**, jointed appendages
@@ -191,7 +194,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | **Arachnids** (蛛形纲) | Two body regions: **cephalothorax and abdomen** | **4 pairs (8 legs)** | **None** | No wings; simple eyes; many produce silk or venom；chelicerae (mouthparts) for feeding | spider, scorpion, tick |
 | **Crustaceans** (甲壳纲) | Often two main body parts (cephalothorax + abdomen) | Many pairs (usually 10+; first pair may be modified as claws) | **2 pairs** | Primarily **aquatic** (water‑living); have **gills**; often covered by hard **carapace** | crab, lobster, shrimp |
 
-#### ⚠️ 节肢动物高频考点与陷阱（Paper 2 选择题）
+#### 1.3.5.2 ⚠️ 节肢动物高频考点与陷阱（Paper 2 选择题）
 
 | 题干/选项 | 正误 | 解析 |
 |:---|:---|:---|
@@ -204,7 +207,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ---
 
-## 📌 考试常见陷阱汇总（Paper 2 选择题）
+## 附录 A 常见考试陷阱
 
 | 错误观念 | 正确说法 | 对应 Sub‑topic |
 |:---|:---|:---|
@@ -225,7 +228,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ---
 
-## ✅ 考纲自查清单（Topic 1）
+## 附录 B 学习自检清单
 
 - [ ] 能默写 7 个生命过程的完整定义 (MRS GREN)
 - [ ] 能解释 **metabolism** 的定义及其与上述生命过程的联系 (包括 excretion 移除的是 "metabolic waste")
@@ -244,7 +247,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ---
 
-## 📚 主要参考资料
+## 附录 C 主要参考资料
 
 - CAIE Cambridge IGCSE Biology (0610) 历年真题（2021–2025）& Mark Scheme
 - Save My Exams topic‑wise notes & questions
@@ -253,7 +256,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 - ZNotes for core definitions
 - TES classified resources
 
-### 📌 五、如何使用本资料
+## 附录 D 如何使用本资料
 
 1. **Paper 2 (选择题)**：重点复习 **第一部分 (高频考点)** 和 **第三部分 (常见陷阱)**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。  
 2. **Paper 4 (理论题)**：重点复习 **第二部分 (答题模板)**。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。  

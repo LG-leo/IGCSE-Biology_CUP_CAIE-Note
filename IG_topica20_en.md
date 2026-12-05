@@ -1,12 +1,13 @@
-## 📘 Topic 20: Human Influences on Ecosystems — Detailed Notes
+# IGCSE Biology 0610 – Topic 20: Human influences on ecosystems
+
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-### 20.1 Food Supply (食物供应)
+## 20.1 Food supply
 
-#### 🔹 How Humans Have Increased Food Production
+### 20.1.1 🔹 How Humans Have Increased Food Production
 
 | Method | Explanation |
 |--------|-------------|
@@ -16,7 +17,7 @@
 | **(d) Herbicides** | Kill weeds, **reducing competition** with crop plants for light, water, and nutrients |
 | **(e) Selective breeding** | Breeding organisms with desirable traits to **improve production** by crop plants and livestock (e.g. higher yield, disease resistance, faster growth) |
 
-#### 🔹 Monocultures (单一作物种植) — Advantages & Disadvantages
+### 20.1.2 🔹 Monocultures (单一作物种植) — Advantages & Disadvantages
 
 | Advantages | Disadvantages |
 |-----------|---------------|
@@ -25,7 +26,7 @@
 | Easier to use machinery | **Soil exhaustion** — growing the same crop repeatedly depletes specific nutrients from the soil |
 | | **Increased need for fertilisers and pesticides** — monocultures attract more pests and require more chemical inputs |
 
-#### 🔹 Intensive Livestock Production (集约化畜牧业) — Advantages & Disadvantages
+### 20.1.3 🔹 Intensive Livestock Production (集约化畜牧业) — Advantages & Disadvantages
 
 | Advantages | Disadvantages |
 |-----------|---------------|
@@ -36,14 +37,14 @@
 
 ---
 
-### 20.2 Habitat Destruction (栖息地破坏)
+## 20.2 Habitat destruction
 
-#### 🔹 Biodiversity (生物多样性)
+### 20.2.1 🔹 Biodiversity (生物多样性)
 
 - **Biodiversity**: the **number of different species** that live in an area.
 - High biodiversity = a healthy, stable ecosystem.
 
-#### 🔹 Reasons for Habitat Destruction
+### 20.2.2 🔹 Reasons for Habitat Destruction
 
 | Reason | Explanation |
 |--------|-------------|
@@ -53,12 +54,12 @@
 | **(d) Extraction of natural resources** | Mining, quarrying, logging, and oil drilling destroy natural habitats |
 | **(e) Freshwater and marine pollution** | Pollution from industry, agriculture, and sewage damages aquatic habitats |
 
-#### 🔹 Human Impact Through Food Webs
+### 20.2.3 🔹 Human Impact Through Food Webs
 
 - By **altering food webs and food chains**, humans can have a **negative impact on habitats**.
 - Examples: overfishing removes a key species, causing ripple effects through the food web; introducing a new predator can wipe out native species.
 
-#### 🔹 Deforestation (森林砍伐) — Undesirable Effects
+### 20.2.4 🔹 Deforestation (森林砍伐) — Undesirable Effects
 
 | Effect | Explanation |
 |--------|-------------|
@@ -70,16 +71,16 @@
 
 ---
 
-### 20.3 Pollution (污染)
+## 20.3 Pollution
 
-#### 🔹 Water Pollution — Untreated Sewage & Excess Fertiliser
+### 20.3.1 🔹 Water Pollution — Untreated Sewage & Excess Fertiliser
 
 | Pollutant | Effects on Aquatic Ecosystems |
 |-----------|-------------------------------|
 | **Untreated sewage** | Contains organic matter and pathogens → decomposers break it down using oxygen → **oxygen levels drop** → fish and other aquatic organisms die |
 | **Excess fertiliser** | Runs off from farmland into rivers and lakes → causes **eutrophication** (see below) |
 
-#### 🔹 Eutrophication (富营养化) — Supplement
+### 20.3.2 🔹 Eutrophication (富营养化) — Supplement
 
 Eutrophication is the process by which excess nutrients (nitrates, phosphates) cause severe damage to aquatic ecosystems. The steps are:
 
@@ -94,13 +95,13 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 
 > **Summary**: Excess nutrients → algal bloom → algae die → decomposers multiply → oxygen depleted → fish die
 
-#### 🔹 Non-biodegradable Plastics
+### 20.3.3 🔹 Non-biodegradable Plastics
 
 - **Non-biodegradable plastics** do not break down naturally in the environment.
 - **Effects in aquatic ecosystems**: Animals ingest plastic (mistaking it for food) → blocks digestive system → starvation and death; microplastics enter the food chain.
 - **Effects in terrestrial ecosystems**: Plastics accumulate in soil, preventing water absorption; animals can become entangled in plastic waste.
 
-#### 🔹 Air Pollution — Methane & Carbon Dioxide
+### 20.3.4 🔹 Air Pollution — Methane & Carbon Dioxide
 
 | Gas | Source | Effect |
 |-----|--------|--------|
@@ -114,21 +115,21 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 
 ---
 
-### 20.4 Conservation (保护)
+## 20.4 Conservation
 
-#### 🔹 Sustainable Resource (可持续资源)
+### 20.4.1 🔹 Sustainable Resource (可持续资源)
 
 - **Sustainable resource**: a resource that is **produced as rapidly as it is removed from the environment** so that it does not run out.
 - Examples: sustainable forestry (replanting trees as fast as they are cut), sustainable fishing (catching fish at a rate that allows populations to recover).
 
-#### 🔹 Resources That Can Be Conserved Sustainably
+### 20.4.2 🔹 Resources That Can Be Conserved Sustainably
 
 | Resource | Conservation Methods |
 |----------|---------------------|
 | **Forests** | Education, protected areas, quotas, replanting |
 | **Fish stocks** | Education, closed seasons, protected areas, controlled net types and mesh size, quotas, monitoring |
 
-#### 🔹 Why Organisms Become Endangered or Extinct
+### 20.4.3 🔹 Why Organisms Become Endangered or Extinct
 
 | Cause | Explanation |
 |-------|-------------|
@@ -139,7 +140,7 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | **Pollution** | Toxic chemicals, plastics, and waste damage habitats and harm organisms |
 | **Introduced species** | Non-native species outcompete, prey on, or bring diseases to native species |
 
-#### 🔹 How Endangered Species Can Be Conserved
+### 20.4.4 🔹 How Endangered Species Can Be Conserved
 
 | Method | Explanation |
 |--------|-------------|
@@ -148,7 +149,7 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | **(c) Captive breeding programmes** | Breeding endangered species in zoos or specialised facilities, then reintroducing them into the wild |
 | **(d) Seed banks** | Storing seeds of endangered plant species to preserve genetic diversity and allow future replanting |
 
-#### 🔹 Forest Conservation Methods (Supplement)
+### 20.4.5 🔹 Forest Conservation Methods (Supplement)
 
 | Method | Explanation |
 |--------|-------------|
@@ -157,7 +158,7 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | **Quotas** | Limiting the amount of timber that can be harvested |
 | **Replanting** | Planting new trees to replace those that have been cut down |
 
-#### 🔹 Fish Stock Conservation Methods (Supplement)
+### 20.4.6 🔹 Fish Stock Conservation Methods (Supplement)
 
 | Method | Explanation |
 |--------|-------------|
@@ -168,7 +169,7 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | **Quotas** | Limiting the number of fish that can be caught |
 | **Monitoring** | Tracking fish populations to ensure they are not being overfished |
 
-#### 🔹 Reasons for Conservation Programmes
+### 20.4.7 🔹 Reasons for Conservation Programmes
 
 | Reason | Explanation |
 |--------|-------------|
@@ -179,14 +180,14 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | | • **Nutrient cycling** — decomposers recycle nutrients, keeping soil fertile |
 | | • **Resource provision** — ecosystems provide food, drugs (medicines), fuel (wood), and genes (genetic material for breeding) |
 
-#### 🔹 Use of AI and IVF in Captive Breeding (Supplement)
+### 20.4.8 🔹 Use of AI and IVF in Captive Breeding (Supplement)
 
 | Technique | Explanation |
 |-----------|-------------|
 | **Artificial insemination (AI)** | Sperm is collected from a male and artificially inserted into a female, allowing breeding without the animals needing to meet (useful for endangered species in different locations) |
 | **In vitro fertilisation (IVF)** | Eggs are fertilised by sperm outside the body (in a lab), then the embryos are implanted into a surrogate female — increases the number of offspring produced |
 
-#### 🔹 Risks of Reduced Population Size (Supplement)
+### 20.4.9 🔹 Risks of Reduced Population Size (Supplement)
 
 - When a species' **population size decreases**, its **genetic variation** also decreases.
 - **Risks include**:
@@ -198,7 +199,7 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 
 ---
 
-### 📌 Topic 20 — Quick Overview
+## Appendix A Quick overview
 
 ```
 Human Influences on Ecosystems

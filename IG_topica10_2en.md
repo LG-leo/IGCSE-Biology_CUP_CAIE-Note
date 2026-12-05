@@ -3,23 +3,21 @@
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 
-## Important Notes
+> **Important Notes**
 
 This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 10, pages 26–27) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with the official syllabus and more than 15 past papers (2017–2025) and authoritative sources, including Save My Exams, Chem‑Bio syllabus checklists, Sparkl, and other teacher‑verified materials. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 
 This version has been refined to improve clarity, precision, and alignment with syllabus terminology, making it even easier to learn and revise.
 
-## Part 1: Syllabus Mapping
+## Appendix A Syllabus Mapping
 
 | Syllabus Ref. | Core | Supplement |
 | :--- | :--- | :--- |
 | **10.1 Diseases & Immunity** | Define pathogen, transmissible disease; state modes of transmission; describe body defences (skin, hairs in nose, mucus, stomach acid, white blood cells); explain importance of clean water, hygienic food preparation, personal hygiene, waste disposal, sewage treatment in controlling disease spread. | Describe active immunity; state each pathogen has specific antigens; describe antibodies as proteins that bind to antigens; state antibodies have complementary shapes to antigens; explain active immunity gained after infection or vaccination; outline vaccination process; explain role of vaccination in disease control; explain passive immunity as short‑term defence via antibodies from another individual (across placenta, breast milk); explain importance of breastfeeding for passive immunity; state memory cells are not produced in passive immunity; describe cholera as a bacterial disease transmitted in contaminated water; explain cholera toxin mechanism (chloride ion secretion → osmotic water movement → diarrhoea, dehydration, ion loss). |
 
-## Part 2: Detailed Knowledge
+## 10.1 Diseases and immunity
 
-### 10.1 Diseases and Immunity
-
-#### 10.1.1 Pathogens and Transmissible Diseases
+### 10.1.1 Pathogens and Transmissible Diseases
 
 - A **pathogen** is a disease‑causing organism. The four types of pathogens you need to know are **viruses**, **bacteria**, **fungi**, and **protoctists**. Viruses are not considered living organisms because they cannot carry out all seven life processes independently — they must invade a host cell to reproduce.
 - A **transmissible disease** is a disease in which the pathogen can be passed from one host to another.
@@ -28,7 +26,7 @@ This version has been refined to improve clarity, precision, and alignment with 
 - **Direct contact**: including through blood and other body fluids (e.g. HIV, hepatitis B)
 - **Indirect transmission**: including from contaminated surfaces, food, animals, and air (e.g. cholera in contaminated water, influenza and tuberculosis via airborne droplets, malaria via mosquito vectors)
 
-#### 10.1.2 Controlling the Spread of Disease
+### 10.1.2 Controlling the Spread of Disease
 
 | Method | How it controls disease spread |
 | :--- | :--- |
@@ -40,7 +38,7 @@ This version has been refined to improve clarity, precision, and alignment with 
 
 All these methods are essential components of public health strategies to reduce the spread of communicable diseases.
 
-#### 10.1.3 Body Defences
+### 10.1.3 Body Defences
 
 **Non‑specific defences (first line):**
 
@@ -52,7 +50,7 @@ All these methods are essential components of public health strategies to reduce
 | **Stomach acid** | Hydrochloric acid (HCl) in the stomach kills most ingested pathogens due to the very low pH (≈2). |
 | **White blood cells** | Provide the **second line** of defence. There are two main types: **phagocytes** (carry out phagocytosis — engulfing and digesting pathogens non‑specifically) and **lymphocytes** (produce specific antibodies that bind to antigens on pathogens). |
 
-#### 10.1.4 Antigens, Antibodies, and Specificity (Supplement)
+### 10.1.4 Antigens, Antibodies, and Specificity (Supplement)
 
 - An **antigen** is a molecule (usually a protein or polysaccharide) on the surface of a pathogen. Each pathogen has its own specific antigens with unique shapes.
 - An **antibody** is a protein produced by lymphocytes. Antibodies bind to specific antigens.
@@ -61,7 +59,7 @@ All these methods are essential components of public health strategies to reduce
   2. **Mark** the pathogen for destruction by phagocytes
   3. **Clump (agglutinate)** pathogens together, making them easier for phagocytes to engulf
 
-#### 10.1.5 Active Immunity (Supplement)
+### 10.1.5 Active Immunity (Supplement)
 
 **Active immunity** is defence against a pathogen by **antibody production in the body**.
 
@@ -70,7 +68,7 @@ All these methods are essential components of public health strategies to reduce
 - On re‑encounter with the same pathogen, memory cells respond **rapidly and strongly**, producing large quantities of antibodies quickly.
 - Active immunity is **long‑lasting**.
 
-#### 10.1.6 Vaccination (Supplement)
+### 10.1.6 Vaccination (Supplement)
 
 Vaccination is a method of inducing active immunity without the person suffering from the actual disease.
 
@@ -83,7 +81,7 @@ Vaccination is a method of inducing active immunity without the person suffering
 
 **Role of vaccination in controlling disease spread**: If a large proportion of the population is vaccinated (**herd immunity**), the pathogen cannot easily spread, because there are fewer susceptible hosts. This protects even those who are not vaccinated.
 
-#### 10.1.7 Passive Immunity (Supplement)
+### 10.1.7 Passive Immunity (Supplement)
 
 **Passive immunity** is a **short‑term** defence against a pathogen by **antibodies acquired from another individual** — the person’s own lymphocytes do not produce the antibodies. The three essential features you must remember are: **short‑term protection, antibodies come from an outside source, and no memory cells are produced.**
 
@@ -98,7 +96,7 @@ Vaccination is a method of inducing active immunity without the person suffering
 
 **Importance of breastfeeding**: Breastfeeding provides essential **passive immunity** to the infant at a time when the infant’s own immune system is not yet fully developed. The antibodies in breast milk protect against gastrointestinal and respiratory infections during the vulnerable early months of life.
 
-#### 10.1.8 Active vs. Passive Immunity Comparison
+### 10.1.8 Active vs. Passive Immunity Comparison
 
 | Feature | Active Immunity | Passive Immunity |
 | :--- | :--- | :--- |
@@ -109,7 +107,7 @@ Vaccination is a method of inducing active immunity without the person suffering
 | **Memory cells produced?** | Yes | No |
 | **Examples** | Recovery from measles; MMR vaccine | Maternal antibodies via placenta/breast milk; antivenom injection |
 
-#### 10.1.9 Cholera (Supplement)
+### 10.1.9 Cholera (Supplement)
 
 Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is transmitted in **contaminated water** (a classic example of water‑borne disease).
 
@@ -127,7 +125,7 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 
 ---
 
-## Part 3: Glossary (Key Terms Required by the Syllabus)
+## Appendix B Glossary (Key Terms Required by the Syllabus)
 
 | Term | Definition |
 | :--- | :--- |
@@ -146,7 +144,7 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 
 ---
 
-## Part 4: Exam Tips by Paper
+## Appendix C Exam Tips by Paper
 
 ### Paper 2 (Multiple Choice)
 - **Pathogen types**: Be able to identify which type of pathogen (virus, bacterium, fungus, protoctist) causes named diseases. Common examples: *Plasmodium* causes malaria (protoctist), *Vibrio cholerae* causes cholera (bacterium), HIV is a virus.

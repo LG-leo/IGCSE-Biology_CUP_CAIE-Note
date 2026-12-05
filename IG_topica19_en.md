@@ -1,12 +1,13 @@
-## 📘 Topic 19: Organisms and Their Environment — Detailed Notes
+# IGCSE Biology 0610 – Topic 19: Organisms and their environment
+
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-### 19.1 Energy Flow
+## 19.1 Energy flow
 
-#### 🔹 Core Concepts
+### 19.1.1 🔹 Core Concepts
 
 - The **Sun** is the principal source of energy input to biological systems.
 - Energy flows through living organisms:
@@ -15,16 +16,16 @@
   - Chemical energy is transferred between organisms through **food chains**
   - Energy is eventually **transferred to the environment** as **heat energy** (lost through respiration)
 
-#### 🔹 Characteristics of Energy Flow
+### 19.1.2 🔹 Characteristics of Energy Flow
 
 - Energy flow is **one-way** (it cannot be recycled)
 - Energy **decreases at each trophic level** as you move up a food chain
 
 ---
 
-### 19.2 Food Chains and Food Webs
+## 19.2 Food chains and food webs
 
-#### 🔹 Basic Definitions
+### 19.2.1 🔹 Basic Definitions
 
 | Term | Definition |
 |------|-----------|
@@ -32,7 +33,7 @@
 | **Food web** | A **network of interconnected food chains** |
 | **Trophic level** | The **position of an organism** in a food chain, food web, or ecological pyramid |
 
-#### 🔹 Classification of Organisms
+### 19.2.2 🔹 Classification of Organisms
 
 | Term | Definition |
 |------|-----------|
@@ -46,35 +47,35 @@
 | **Carnivore** | An animal that gets its energy by **eating other animals** |
 | **Decomposer** | An organism that gets its energy from **dead or waste organic material** (e.g. bacteria, fungi) |
 
-#### 🔹 Human Impact on Food Chains/Webs
+### 19.2.3 🔹 Human Impact on Food Chains/Webs
 
 | Human Activity | Impact |
 |---------------|--------|
 | **Overharvesting** | Overharvesting a food species disrupts the balance of food chains/webs, potentially causing population explosions or extinction of other species |
 | **Introducing foreign species** | Foreign species may become new predators or competitors, disrupting the original food web structure, causing native species to decline or go extinct |
 
-#### 🔹 Ecological Pyramids
+### 19.2.4 🔹 Ecological Pyramids
 
-##### 1️⃣ Pyramid of Numbers
+#### 19.2.4.1 Pyramid of Numbers
 
 - Shows the **number of organisms** at each trophic level.
 - **Disadvantage**: Can sometimes be **inverted** (e.g. one large tree supporting many insects — few producers, many consumers), so it does not accurately represent energy relationships.
 
-##### 2️⃣ Pyramid of Biomass
+#### 19.2.4.2 Pyramid of Biomass
 
 - Shows the **total dry mass of organisms** at each trophic level.
 - **Advantage**: **More accurate** than a pyramid of numbers because biomass reflects the actual amount of organic material present; it is usually not inverted.
 
-##### 3️⃣ Pyramid of Energy — Supplement
+#### 19.2.4.3 Pyramid of Energy — Supplement
 
 - Shows the **energy stored** per unit area per unit time at each trophic level.
 - **Advantage**: The **most accurate** representation because:
   - Energy pyramids are **never inverted**
   - They directly show energy flow, unaffected by organism size or number
 
-#### 🔹 Energy Transfer Efficiency (Supplement)
+### 19.2.5 🔹 Energy Transfer Efficiency (Supplement)
 
-##### Why is the transfer of energy from one trophic level to another often not efficient?
+#### 19.2.5.1 Why is the transfer of energy from one trophic level to another often not efficient?
 
 Reasons for energy loss between trophic levels:
 
@@ -85,12 +86,12 @@ Reasons for energy loss between trophic levels:
 | **Movement and growth** | Energy is used for life processes such as movement and maintaining body temperature |
 | **Not eaten** | Some organisms die before being eaten by the next trophic level |
 
-##### Why do food chains usually have fewer than five trophic levels?
+#### 19.2.5.2 Why do food chains usually have fewer than five trophic levels?
 
 - Because there is **significant energy loss** between each trophic level (typically only about **10%** of energy is transferred to the next level).
 - After 4-5 transfers, the remaining energy is **too little** to support a population at a higher trophic level.
 
-##### Why is it more energy efficient for humans to eat crop plants than to eat livestock?
+#### 19.2.5.3 Why is it more energy efficient for humans to eat crop plants than to eat livestock?
 
 - If humans **eat crop plants directly** (producers), energy passes through only **1 trophic level**.
 - If humans **eat livestock** (primary consumers), energy passes through **2 trophic levels**, with significant energy lost in between.
@@ -100,9 +101,9 @@ Reasons for energy loss between trophic levels:
 
 ---
 
-### 19.3 Nutrient Cycles
+## 19.3 Nutrient cycles
 
-#### 🔹 Carbon Cycle — Core
+### 19.3.1 🔹 Carbon Cycle — Core
 
 The carbon cycle describes the flow of carbon between living organisms and the non-living environment. Key processes include:
 
@@ -129,7 +130,7 @@ The carbon cycle describes the flow of carbon between living organisms and the n
     Fossil fuels → Combustion
 ```
 
-#### 🔹 Nitrogen Cycle — Supplement
+### 19.3.2 🔹 Nitrogen Cycle — Supplement
 
 The nitrogen cycle describes the transformation of nitrogen in the environment. Key processes include:
 
@@ -158,9 +159,9 @@ The nitrogen cycle describes the transformation of nitrogen in the environment. 
 
 ---
 
-### 19.4 Populations
+## 19.4 Populations
 
-#### 🔹 Basic Definitions
+### 19.4.1 🔹 Basic Definitions
 
 | Term | Definition |
 |------|-----------|
@@ -168,7 +169,7 @@ The nitrogen cycle describes the transformation of nitrogen in the environment. 
 | **Community** | **All of the populations of different species** in an ecosystem |
 | **Ecosystem** | A unit containing the **community of organisms** and their **environment**, interacting together |
 
-#### 🔹 Factors Affecting Population Growth Rate
+### 19.4.2 🔹 Factors Affecting Population Growth Rate
 
 | Factor | Explanation |
 |--------|-------------|
@@ -177,7 +178,7 @@ The nitrogen cycle describes the transformation of nitrogen in the environment. 
 | **Predation** | Increase in predator numbers → decrease in prey numbers; decrease in prey → predator numbers also decrease |
 | **Disease** | Disease outbreaks can cause a sharp decline in population size |
 
-#### 🔹 Sigmoid Growth Curve
+### 19.4.3 🔹 Sigmoid Growth Curve
 
 When a population grows in an **environment with limited resources**, its growth curve follows an **S-shaped (sigmoid) curve**. It has four phases:
 
@@ -203,7 +204,7 @@ Population Size
   └────────────────────────→ Time
 ```
 
-#### 🔹 Limiting Factors — Supplement
+### 19.4.4 🔹 Limiting Factors — Supplement
 
 - **Limiting factors**: Environmental factors that prevent a population from continuing to grow.
 - At the end of the exponential phase, limiting factors begin to take effect, causing growth to slow and eventually reach the stationary phase.
@@ -217,7 +218,7 @@ Population Size
 
 ---
 
-### 📌 Topic 19 — Quick Overview
+## Appendix A Quick overview
 
 ```
 Organisms and Their Environment

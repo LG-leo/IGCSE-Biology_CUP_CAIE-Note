@@ -1,6 +1,6 @@
-# IGCSE Biology 0610/0970 – Topic 9: Transport in Animals
+# IGCSE Biology 0610 – Topic 9: Transport in Animals
 
-## 🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)
+> **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 
 > This document is based on the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. It covers the circulatory system, heart structure and function, blood vessels, blood components, immunity and clotting, coronary heart disease, advantages of double circulation, plasma and serum, renal vessels, reptile heart, valves and pressure relationships, and all other essential topics.  
 > Each concept includes **standard definitions**, **keywords**, **structure‑function links**, **examples** and **exam traps** – ready for Paper 2 and Paper 4.
@@ -9,7 +9,7 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-## 9.1 Circulatory System Overview
+## 9.1 Circulatory systems
 
 ### 9.1.1 Definition and Functions
 
@@ -43,27 +43,27 @@
 
 
 
-### 9.1.2 Single vs Double Circulation
+### 9.1.3 Single vs Double Circulation
 
-#### Single circulation in fish
+#### 9.1.3.1 Single circulation in fish
 - Heart has **two chambers**: 1 atrium + 1 ventricle
 - Blood passes through the heart **only once** per complete circuit
 - Path: ventricle → gills → body → atrium → ventricle
 - Blood pressure drops after passing through gill capillaries, leading to slower flow
 
-#### Reptilian heart (three‑chambered – Supplement) paper 4 only.
+#### 9.1.3.2 Reptilian heart (three‑chambered – Supplement) paper 4 only.
 - Heart has **three chambers**: 2 atria + 1 ventricle
 - The ventricle is partially divided, but some mixing of oxygenated and deoxygenated blood still occurs
 - Transitional type between fish (two chambers) and mammals (four chambers)
 
-#### Double circulation in mammals
+#### 9.1.3.3 Double circulation in mammals
 - Heart has **four chambers**: 2 atria + 2 ventricles
 - Blood passes through the heart **twice** per complete circuit
 - **Pulmonary circulation**: right ventricle → pulmonary artery → lung capillaries → pulmonary veins → left atrium
 - **Systemic circulation**: left ventricle → aorta → body capillaries → vena cava → right atrium
 - Oxygenated and deoxygenated blood are completely separated
 
-#### Advantages of double circulation (high‑frequency exam topic)
+#### 9.1.3.4 Advantages of double circulation (high‑frequency exam topic)
 
 | Advantage | Explanation |
 | :--- | :--- |
@@ -76,7 +76,7 @@
 
 ---
 
-## 9.2 Heart Structure and Function
+## 9.2 Heart
 
 ### 9.2.1 Main Structures of the Heart
 
@@ -105,7 +105,7 @@ Two heart sounds are produced during each cardiac cycle:
 
 **Mechanism**: When valves close, the sudden deceleration or change in blood flow direction causes vibrations of the valves and adjacent vessel walls. These vibrations are transmitted to the chest wall and heard with a stethoscope. **Heart murmurs** (abnormal sounds) often indicate valve incompetence (leakage) or stenosis (narrowing).
 
-#### how the heart beats: cardiac cycle
+#### 9.2.2.1 how the heart beats: cardiac cycle
 The cardiac cycle is the sequence of events in one complete heartbeat. It has two main phases:
 
 | Phase | What happens | Valve movements | Sound |
@@ -143,7 +143,67 @@ Systemic capillaries (deoxygenated) → venules → superior/inferior vena cava 
 
 ---
 
-## 9.3 Blood Vessels – Structure and Blood Pressure
+### 9.2.5 Coronary Heart Disease (CHD)
+
+#### 9.2.5.1 What is CHD?
+
+**Coronary arteries** supply oxygen and nutrients to the heart muscle itself.
+
+CHD occurs when these arteries become **narrowed or blocked** due to **fatty plaque buildup** (atherosclerosis).
+
+Normal coronary artery: ⭕ wide open → plenty of blood flow
+Narrowed coronary artery: 🟤 narrow → reduced blood flow
+Blocked coronary artery: ❌ blocked → no blood flow → heart attack
+
+
+**Progression**:
+
+Fatty plaque buildup → lumen narrows → less blood reaches heart muscle
+↓
+Angina (chest pain during exercise)
+↓
+Complete blockage → heart attack (myocardial infarction)
+↓
+Part of heart muscle dies (irreversible)
+
+
+#### 9.2.5.2 Risk Factors
+
+| Risk factor | Why it causes CHD |
+|:---|:---|
+| **Diet high in saturated fat** | Raises blood cholesterol → accelerates plaque formation |
+| **Smoking** | Damages artery lining; carbon monoxide reduces oxygen carried by blood |
+| **Lack of exercise** | Leads to obesity, high blood pressure, high cholesterol |
+| **Genetic predisposition** | Some people inherit higher risk (family history) |
+| **Stress** | Raises blood pressure, increases heart workload |
+| **Age** | Risk increases as you get older |
+
+#### 9.2.5.3 Prevention
+
+| Prevention | How it helps |
+|:---|:---|
+| **Healthy diet** | Low saturated fat, more fruits and vegetables → lowers cholesterol |
+| **Regular exercise** | Strengthens heart, lowers blood pressure, maintains healthy weight |
+| **No smoking** | Prevents artery damage, improves oxygen supply |
+| **Reduce stress** | Lowers blood pressure and heart workload |
+| **Regular checkups** | Early detection of high cholesterol or high blood pressure |
+
+#### 9.2.5.4 Key points for Paper 4
+
+| What you must know | Detail |
+|:---|:---|
+| **Cause** | Fatty plaques (atherosclerosis) narrow coronary arteries |
+| **Effect on heart muscle** | Less oxygen reaches cardiac muscle → cannot respire enough |
+| **Angina** | Chest pain — heart muscle not getting enough oxygen during exercise |
+| **Heart attack** | Complete blockage → part of heart muscle dies |
+| **Prevention** | Diet, exercise, no smoking |
+
+
+---
+
+## 9.3 Blood vessels
+
+### 9.3.1 Blood Vessels – Structure and Blood Pressure
 
 | Feature | **Arteries** | **Capillaries** | **Veins** |
 | :--- | :--- | :--- | :--- |
@@ -167,7 +227,26 @@ Systemic capillaries (deoxygenated) → venules → superior/inferior vena cava 
 
 ---
 
-## 9.4 Blood Components
+### 9.3.2 Major Blood Vessels (syllabus requirement)
+
+| Vessel | Type | Blood type | Function |
+| :--- | :--- | :--- | :--- |
+| **Superior vena cava** | vein | deoxygenated | returns blood from upper body to right atrium |
+| **Inferior vena cava** | vein | deoxygenated | returns blood from lower body to right atrium |
+| **Pulmonary artery** | artery | **deoxygenated** | carries blood from right ventricle to lungs |
+| **Pulmonary vein** | vein | **oxygenated** | returns blood from lungs to left atrium |
+| **Aorta** | artery | oxygenated | distributes blood from left ventricle to body |
+| **Renal artery** | artery | oxygenated | carries blood from aorta to kidneys |
+| **Renal vein** | vein | deoxygenated | returns filtered blood from kidneys to inferior vena cava |
+| **Hepatic artery** | artery | oxygenated | supplies oxygenated blood to liver |
+| **Hepatic portal vein** | vein | nutrient‑rich, deoxygenated | transports absorbed nutrients from small intestine to liver |
+| **Hepatic vein** | vein | deoxygenated | returns blood from liver to inferior vena cava |
+
+> ⚠️ **Common trap**: Arteries and veins are classified by **direction of blood flow relative to the heart** (arteries carry blood away, veins carry blood back), NOT by oxygen content. The pulmonary artery carries deoxygenated blood, and the pulmonary vein carries oxygenated blood – a frequent Paper 2 trap.
+
+---
+
+## 9.4 Blood
 
 Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocytes and lymphocytes)** and **platelets**.
 
@@ -217,84 +296,7 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 
 ---
 
-## 9.5 Major Blood Vessels (syllabus requirement)
-
-| Vessel | Type | Blood type | Function |
-| :--- | :--- | :--- | :--- |
-| **Superior vena cava** | vein | deoxygenated | returns blood from upper body to right atrium |
-| **Inferior vena cava** | vein | deoxygenated | returns blood from lower body to right atrium |
-| **Pulmonary artery** | artery | **deoxygenated** | carries blood from right ventricle to lungs |
-| **Pulmonary vein** | vein | **oxygenated** | returns blood from lungs to left atrium |
-| **Aorta** | artery | oxygenated | distributes blood from left ventricle to body |
-| **Renal artery** | artery | oxygenated | carries blood from aorta to kidneys |
-| **Renal vein** | vein | deoxygenated | returns filtered blood from kidneys to inferior vena cava |
-| **Hepatic artery** | artery | oxygenated | supplies oxygenated blood to liver |
-| **Hepatic portal vein** | vein | nutrient‑rich, deoxygenated | transports absorbed nutrients from small intestine to liver |
-| **Hepatic vein** | vein | deoxygenated | returns blood from liver to inferior vena cava |
-
-> ⚠️ **Common trap**: Arteries and veins are classified by **direction of blood flow relative to the heart** (arteries carry blood away, veins carry blood back), NOT by oxygen content. The pulmonary artery carries deoxygenated blood, and the pulmonary vein carries oxygenated blood – a frequent Paper 2 trap.
-
----
-
-### 9.6 Coronary Heart Disease (CHD)
-
-#### 9.6.1 What is CHD?
-
-**Coronary arteries** supply oxygen and nutrients to the heart muscle itself.
-
-CHD occurs when these arteries become **narrowed or blocked** due to **fatty plaque buildup** (atherosclerosis).
-
-Normal coronary artery: ⭕ wide open → plenty of blood flow
-Narrowed coronary artery: 🟤 narrow → reduced blood flow
-Blocked coronary artery: ❌ blocked → no blood flow → heart attack
-
-
-**Progression**:
-
-Fatty plaque buildup → lumen narrows → less blood reaches heart muscle
-↓
-Angina (chest pain during exercise)
-↓
-Complete blockage → heart attack (myocardial infarction)
-↓
-Part of heart muscle dies (irreversible)
-
-
-#### 9.6.2 Risk Factors
-
-| Risk factor | Why it causes CHD |
-|:---|:---|
-| **Diet high in saturated fat** | Raises blood cholesterol → accelerates plaque formation |
-| **Smoking** | Damages artery lining; carbon monoxide reduces oxygen carried by blood |
-| **Lack of exercise** | Leads to obesity, high blood pressure, high cholesterol |
-| **Genetic predisposition** | Some people inherit higher risk (family history) |
-| **Stress** | Raises blood pressure, increases heart workload |
-| **Age** | Risk increases as you get older |
-
-#### 9.6.3 Prevention
-
-| Prevention | How it helps |
-|:---|:---|
-| **Healthy diet** | Low saturated fat, more fruits and vegetables → lowers cholesterol |
-| **Regular exercise** | Strengthens heart, lowers blood pressure, maintains healthy weight |
-| **No smoking** | Prevents artery damage, improves oxygen supply |
-| **Reduce stress** | Lowers blood pressure and heart workload |
-| **Regular checkups** | Early detection of high cholesterol or high blood pressure |
-
-##### Key points for Paper 4
-
-| What you must know | Detail |
-|:---|:---|
-| **Cause** | Fatty plaques (atherosclerosis) narrow coronary arteries |
-| **Effect on heart muscle** | Less oxygen reaches cardiac muscle → cannot respire enough |
-| **Angina** | Chest pain — heart muscle not getting enough oxygen during exercise |
-| **Heart attack** | Complete blockage → part of heart muscle dies |
-| **Prevention** | Diet, exercise, no smoking |
-
-
----
-
-## 📌 Common Exam Traps (Paper 2)
+## Appendix A Common Exam Traps
 
 | Wrong idea | Correct statement |
 | :--- | :--- |
@@ -310,7 +312,7 @@ Part of heart muscle dies (irreversible)
 
 ---
 
-## ✅ Topic 9 Revision Checklist
+## Appendix B Revision Checklist
 
 - [ ] Define the circulatory system and the heart as a pump
 - [ ] Compare single circulation in fish, three‑chambered heart in reptiles, and double circulation in mammals

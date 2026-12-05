@@ -1,12 +1,13 @@
-## 📘 Topic 21: Biotechnology and Genetic Modification — Detailed Notes
+# IGCSE Biology 0610 – Topic 21: Biotechnology and genetic modification
+
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-### 21.1 Biotechnology and Genetic Modification
+## 21.1 Biotechnology and genetic modification
 
-#### 🔹 Use of Bacteria in Biotechnology and Genetic Modification
+### 21.1.1 🔹 Use of Bacteria in Biotechnology and Genetic Modification
 
 **Core:**
 
@@ -22,29 +23,29 @@
 
 ---
 
-### 21.2 Biotechnology
+## 21.2 Biotechnology
 
-#### 🔹 Anaerobic Respiration in Yeast — Ethanol Production (Biofuels)
+### 21.2.1 🔹 Anaerobic Respiration in Yeast — Ethanol Production (Biofuels)
 
 - **Yeast** carries out **anaerobic respiration** under **anaerobic conditions**, converting sugar into **ethanol** and **carbon dioxide (CO₂)**.
 - Ethanol can be used as a **biofuel** (e.g. bioethanol, which can be added to petrol as a vehicle fuel).
 
 > Equation: glucose → ethanol + carbon dioxide + energy (small amount)
 
-#### 🔹 Anaerobic Respiration in Yeast — Bread-making
+### 21.2.2 🔹 Anaerobic Respiration in Yeast — Bread-making
 
 - In bread-making, yeast produces **carbon dioxide (CO₂)** through anaerobic respiration.
 - CO₂ gas forms **bubbles** in the dough, causing the dough to **rise**.
 - During baking, the ethanol evaporates and the bread sets.
 
-#### 🔹 Use of Pectinase in Fruit Juice Production
+### 21.2.3 🔹 Use of Pectinase in Fruit Juice Production
 
 - **Pectinase** is an enzyme used to break down **pectin** (a substance in plant cell walls that makes fruit juice cloudy).
 - Using pectinase can:
   - **Increase juice yield** — more juice is released from the fruit
   - **Make the juice clearer** — breaking down pectin clarifies the juice
 
-#### 🔹 Biological Washing Powders
+### 21.2.4 🔹 Biological Washing Powders
 
 - Biological washing powders contain **enzymes**, such as:
   - **Proteases** — break down protein stains (e.g. blood, egg, grass)
@@ -53,13 +54,13 @@
   - Work effectively at **lower temperatures** → saves energy and money
   - Effectively remove **organic stains**
 
-#### 🔹 Use of Lactase to Produce Lactose-free Milk (Supplement)
+### 21.2.5 🔹 Use of Lactase to Produce Lactose-free Milk (Supplement)
 
 - **Lactase** breaks down lactose (the sugar in milk) into **glucose** and **galactose**.
 - Used to produce **lactose-free milk** for people who are **lactose intolerant**.
 - Method: lactase is immobilised on alginate beads; as milk flows over the beads, the lactose is broken down.
 
-#### 🔹 Fermenters — Large-scale Production (Supplement)
+### 21.2.6 🔹 Fermenters — Large-scale Production (Supplement)
 
 - **Fermenters** are containers used for **growing microorganisms on a large scale** (bacteria, fungi) to produce useful products.
 
@@ -83,14 +84,14 @@
 
 ---
 
-### 21.3 Genetic Modification
+## 21.3 Genetic modification
 
-#### 🔹 Definition (Core)
+### 21.3.1 🔹 Definition (Core)
 
 - **Genetic modification**: changing the genetic material of an organism by **removing, changing, or inserting individual genes**.
 - Also known as **genetic engineering**.
 
-#### 🔹 Examples of Genetic Modification (Core)
+### 21.3.2 🔹 Examples of Genetic Modification (Core)
 
 | Example | Explanation |
 |---------|-------------|
@@ -99,7 +100,7 @@
 | **(c) Insertion of genes into crop plants to confer resistance to insect pests** | Crops produce a protein toxic to insect pests, reducing the need for chemical insecticides |
 | **(d) Insertion of genes into crop plants to improve nutritional qualities** | e.g. **Golden Rice** — genes inserted to produce beta-carotene (a precursor of vitamin A) |
 
-#### 🔹 Process of Genetic Modification (Supplement)
+### 21.3.3 🔹 Process of Genetic Modification (Supplement)
 
 Using **bacterial production of a human protein** as an example:
 
@@ -123,7 +124,7 @@ Joined by DNA ligase → recombinant plasmid
 Inserted into bacteria → bacteria multiply → human protein produced
 ```
 
-#### 🔹 Advantages and Disadvantages of Genetically Modified Crops (Supplement)
+### 21.3.4 🔹 Advantages and Disadvantages of Genetically Modified Crops (Supplement)
 
 Using **soya, maize, and rice** as examples:
 
@@ -138,7 +139,7 @@ Using **soya, maize, and rice** as examples:
 
 ---
 
-### 📌 Topic 21 — Quick Overview
+## Appendix A Quick overview
 
 ```
 Biotechnology and Genetic Modification

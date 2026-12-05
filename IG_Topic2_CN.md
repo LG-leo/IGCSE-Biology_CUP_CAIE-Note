@@ -1,4 +1,4 @@
-# IGCSE Biology 0610/0970 – Topic 2: Organisation of the Organism
+# IGCSE Biology 0610 – Topic 2: Organisation of the Organism
 
 > **🔬 完整知识点手册（覆盖 Core & Supplement，匹配 2026–2028 考纲）**
 

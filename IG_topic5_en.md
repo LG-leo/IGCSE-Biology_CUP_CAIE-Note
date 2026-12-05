@@ -2,11 +2,11 @@
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
-## Important Notes
+> **Important Notes**
 
 This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 5.1, pages 37–38) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with more than 15 past papers (2017–2025) and authoritative sources, including Save My Exams and other teacher‑verified materials. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 
-## Part 1: Syllabus Mapping
+## Appendix A Syllabus Mapping
 
 | Syllabus Ref. | Core | Supplement |
 | :--- | :--- | :--- |
@@ -21,17 +21,17 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 - For **temperature effects**: you must mention **kinetic energy** of particles, **frequency of effective collisions**, **shape and fit** at the active site, and the irreversible change known as **denaturation**.
 - For **pH effects**: you must mention how changes in pH alter the **bonds** that hold the enzyme's 3D shape, therefore changing the **shape and fit** of the active site, leading to **denaturation** at extremes.
 
-## Part 2: Detailed Knowledge
+## 5.1 Enzymes
 
-### 5.1 What Are Enzymes?
+### 5.1.1 What Are Enzymes?
 
-#### 5.1.1 Definitions and Core Concepts
+#### 5.1.1.1 Definitions and Core Concepts
 - **Catalyst**: A catalyst is any substance that increases the rate of a chemical reaction, while the catalyst itself remains **chemically unchanged** at the end of the reaction. It is not used up – it can be reused repeatedly.  (Syllabus Core 1)
 - **Enzyme**: An enzyme is a **protein** that acts as a **biological catalyst**, meaning it speeds up reactions inside living organisms. All enzymes are proteins, and their function depends entirely on their three‑dimensional shape.  (Syllabus Core 2) //**ONLY IN IGCSE**
 - **EXCEPT IGCSE**: *In higher level biology, the course book will tell you that some RNA & DNA molecules can also have catalytic acativity (called ribozymes), but this isn't required for IGCSE. In Fact, all of the enzymes is made by amino-acids.*
 - **Why are enzymes essential for life?** Without enzymes, the vast majority of metabolic reactions in cells would happen far too slowly to sustain life. The body temperature of organisms (e.g. 37°C for humans) is too low to provide enough activation energy for uncatalyzed reactions. Enzymes lower the activation energy required for a reaction to occur, allowing metabolic processes – such as digestion, respiration, synthesis of new molecules, and breakdown of toxins – to proceed at rates compatible with life.  (Syllabus Core 3)
 
-#### 5.1.2 The Lock‑and‑Key Model
+#### 5.1.1.2 The Lock‑and‑Key Model
 - **What is it?** The lock‑and‑key model is a simple way to explain how enzymes work. Imagine the enzyme as a "lock" and the substrate as a "key".
 - **The Active Site**: Every enzyme has a special region called the **active site**. This is a pocket or groove on the enzyme's surface with a very specific three‑dimensional shape. The shape of the active site is **complementary** to the shape of its specific substrate molecule.
 - **How it works**:
@@ -50,11 +50,12 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
     - *Enzyme‑substrate complex* – the temporary structure formed when substrate and enzyme are bound.
     - *Product* – the molecule(s) released after the reaction.
 
-#### 5.1.3 Why Are Enzymes Made of Protein? //supplement content, not in IGCSE TEST, but it is a funny things that we can learn.
+#### 5.1.1.3 Why Are Enzymes Made of Protein? (Beyond syllabus)
+supplement content, not in IGCSE TEST, but it is a funny things that we can learn.
 - Enzymes are proteins. A protein is a long chain of amino acids that has been folded into a precise three‑dimensional shape. This shape is held together by many weak bonds (such as hydrogen bonds, ionic bonds and disulfide bridges).
 - The active site's exact shape is utterly dependent on the overall 3D shape of the protein. If this shape is altered, the active site loses its precise complementary shape, and the substrate can no longer fit. This is the fundamental reason why enzymes are so sensitive to their environment.
 
-### 5.2 Common Enzymes and Their Actions
+### 5.1.2 Common Enzymes and Their Actions
 
 Although the syllabus does not require an exhaustive list of enzyme names solely within the "Enzymes" topic, the following enzymes appear repeatedly throughout the syllabus and in past papers. You are expected to know their substrates, products, and sites of action for Paper 2 and Paper 4.
 
@@ -68,9 +69,9 @@ Although the syllabus does not require an exhaustive list of enzyme names solely
 | **Lipase** | Fats and oils (lipids) | Fatty acids and glycerol | Pancreas, small intestine |
 | **Catalase** | Hydrogen peroxide (H₂O₂) | Water (H₂O) and oxygen (O₂) | Many cells (e.g. potato, liver) – used commonly in practical investigations |
 
-### 5.3 Factors Affecting Enzyme Activity
+### 5.1.3 Factors Affecting Enzyme Activity
 
-#### 5.3.1 Effect of Temperature
+#### 5.1.3.1 Effect of Temperature
 _Temperature is the most frequently examined factor in Paper 2 and Paper 4._
 
 - **As temperature increases (from low to optimum)**:
@@ -89,7 +90,7 @@ _Temperature is the most frequently examined factor in Paper 2 and Paper 4._
     - **Key point**: Denaturation is **irreversible**. Once an enzyme has been denatured by high temperature, cooling it back down will NOT restore its activity. (This is a very common exam trap.)
 - **Typical graph shape**: Rate of reaction rises steadily → reaches a sharp peak at the optimum temperature → then falls steeply as denaturation occurs.
 
-#### 5.3.2 Effect of pH
+#### 5.1.3.2 Effect of pH
 _pH is also a very common examination topic, often compared with temperature._
 
 - Every enzyme has an **optimum pH** at which it works best. Different enzymes have different optimum pH values depending on where in the body they function.
@@ -104,7 +105,7 @@ _pH is also a very common examination topic, often compared with temperature._
     - The active site loses its complementary shape (denatures), and the substrate can no longer fit.
 - **Graph shape**: The "rate vs. pH" graph is bell‑shaped. The curve rises to a peak at the optimum pH and then falls off on both sides as the enzyme denatures at extremes of acidity or alkalinity. Unlike temperature, where denaturation is only at high temperatures, pH denaturation can occur at both extremes of the scale.
 
-### 5.4 Investigating Enzyme Activity (Practical Considerations)
+### 5.1.4 Investigating Enzyme Activity (Practical Considerations)
 
 The syllabus requires you to **"investigate and describe the effect of changes in temperature and pH on enzyme activity"** . (Syllabus Core 5) This means you need to be able to suggest a suitable investigation and explain the variables.
 
@@ -127,7 +128,7 @@ The syllabus requires you to **"investigate and describe the effect of changes i
 
 - **Important**: Boiled (cooked) potato is sometimes used as a control to show that denatured catalase will not produce any oxygen. This is a common P2/P4 question: "Explain why no foam was produced when cooked potato was used." The answer is that the high temperature during cooking caused the catalase enzyme to denature (the active site shape was permanently destroyed).
 
-### 5.5 Exam Traps and Key Distinctions
+### 5.1.5 Exam Traps and Key Distinctions
 
 - **Trap 1: “Killed” vs. “Denatured”**
     - Enzymes are **denatured**, NOT "killed". They were never alive. (Enzymes are proteins, not organisms).
@@ -150,7 +151,7 @@ The syllabus requires you to **"investigate and describe the effect of changes i
 
 ---
 
-## Part 3: Glossary (Key Terms Required by the Syllabus)
+## Appendix B Glossary (Key Terms Required by the Syllabus)
 
 | Term | Definition |
 | :--- | :--- |
@@ -168,7 +169,7 @@ The syllabus requires you to **"investigate and describe the effect of changes i
 
 ---
 
-## Part 4: Exam Tips by Paper
+## Appendix C Exam Tips by Paper
 
 ### Paper 2 (Multiple Choice)
 - **Lock‑and‑key diagrams**: Be prepared to identify the active site, substrate, and enzyme‑substrate complex on a diagram. These questions test your understanding that the shapes are complementary.

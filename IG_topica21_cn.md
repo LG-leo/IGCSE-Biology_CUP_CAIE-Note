@@ -1,11 +1,11 @@
-# TOPIC 21
+# IGCSE Biology 0610 – Topic 21: Biotechnology and genetic modification
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-### 📌 Topic 21 核心知识点一览表
+## 附录 A 核心知识点一览表
 
 | 知识点分类 | 核心要点 | 典型考题链接与说明 |
 | :--- | :--- | :--- |
@@ -16,17 +16,9 @@
 | **转基因生物 (GMO) 的应用与争议** | **应用**：抗虫/抗除草剂作物、增加营养（如黄金大米）。<br>**争议**：生态影响、伦理问题等。 | Save My Exams 笔记有关于GM作物应用的详细列表；IITian Academy (Paper 3) 有关于GMO优势的题目。 |
 
 ---
+## 21.1 生物技术与基因改造 (Biotechnology and genetic modification)
 
-
----
-
-## 📘 Topic 21: Biotechnology and Genetic Modification — 笔记总结
-
----
-
-### 21.1 Biotechnology and Genetic Modification (生物技术与基因改造)
-
-#### 🔹 细菌在生物技术和基因改造中的用途
+### 21.1.1 🔹 细菌在生物技术和基因改造中的用途
 
 **核心 (Core)：**
 
@@ -42,29 +34,29 @@
 
 ---
 
-### 21.2 Biotechnology (生物技术)
+## 21.2 生物技术 (Biotechnology)
 
-#### 🔹 酵母菌的无氧呼吸 — 乙醇生产（生物燃料）
+### 21.2.1 🔹 酵母菌的无氧呼吸 — 乙醇生产（生物燃料）
 
 - **酵母菌 (Yeast)** 在 **无氧条件 (anaerobic conditions)** 下进行 **无氧呼吸 (anaerobic respiration)**，将糖转化为 **乙醇 (ethanol)** 和 **二氧化碳 (CO₂)**。
 - 乙醇可用作 **生物燃料 (biofuel)**（如生物乙醇，可添加到汽油中作为汽车燃料）。
 
 > 反应式：葡萄糖 → 乙醇 + 二氧化碳 + 能量（少量）
 
-#### 🔹 酵母菌的无氧呼吸 — 面包制作
+### 21.2.2 🔹 酵母菌的无氧呼吸 — 面包制作
 
 - 在面包制作中，酵母菌通过无氧呼吸产生 **二氧化碳 (CO₂)**。
 - CO₂ 气体在面团中形成 **气泡**，使面团 **膨胀/发酵 (rise)**。
 - 烘烤过程中，乙醇蒸发，面包定型。
 
-#### 🔹 果胶酶 (Pectinase) 在果汁生产中的应用
+### 21.2.3 🔹 果胶酶 (Pectinase) 在果汁生产中的应用
 
 - **果胶酶** 是一种酶，用于分解 **果胶 (pectin)**（果胶是水果细胞壁中的一种物质，使果汁浑浊）。
 - 使用果胶酶可以：
   - **提高果汁产量** — 释放更多果汁
   - **使果汁更清澈** — 分解果胶使果汁澄清
 
-#### 🔹 含酶生物洗衣粉 (Biological Washing Powders)
+### 21.2.4 🔹 含酶生物洗衣粉 (Biological Washing Powders)
 
 - 生物洗衣粉含有 **酶 (enzymes)**，例如：
   - **蛋白酶 (Proteases)** — 分解蛋白质污渍（如血渍、蛋渍、草渍）
@@ -73,13 +65,13 @@
   - 在 **较低温度** 下有效工作 → 节省能源和金钱
   - 有效去除 **有机污渍**
 
-#### 🔹 乳糖酶 (Lactase) 生产无乳糖牛奶（补充）
+### 21.2.5 🔹 乳糖酶 (Lactase) 生产无乳糖牛奶（补充）
 
 - **乳糖酶** 将乳糖（牛奶中的糖）分解为 **葡萄糖 (glucose)** 和 **半乳糖 (galactose)**。
 - 用于生产 **无乳糖牛奶 (lactose-free milk)**，供 **乳糖不耐受 (lactose intolerant)** 的人饮用。
 - 方法：将乳糖酶固定在藻酸盐珠上，牛奶流过时乳糖被分解。
 
-#### 🔹 发酵罐 (Fermenters) — 大规模生产（补充）
+### 21.2.6 🔹 发酵罐 (Fermenters) — 大规模生产（补充）
 
 - **发酵罐** 是用于 **大规模培养微生物**（细菌、真菌）以生产有用产品的容器。
 
@@ -103,14 +95,14 @@
 
 ---
 
-### 21.3 Genetic Modification (基因改造)
+## 21.3 基因改造 (Genetic modification)
 
-#### 🔹 定义（核心）
+### 21.3.1 🔹 定义（核心）
 
 - **基因改造 (Genetic modification)**：通过 **移除、改变或插入单个基因** 来改变生物体的遗传物质。
 - 也称为 **基因工程 (genetic engineering)**。
 
-#### 🔹 基因改造的示例（核心）
+### 21.3.2 🔹 基因改造的示例（核心）
 
 | 示例 | 说明 |
 |------|------|
@@ -119,7 +111,7 @@
 | **(c) 将基因插入作物以赋予抗虫性** | 作物产生对害虫有毒的蛋白质，减少对杀虫剂的需求 |
 | **(d) 将基因插入作物以改善营养品质** | 如 **黄金大米 (Golden Rice)** — 插入基因使大米产生 β-胡萝卜素（维生素 A 的前体） |
 
-#### 🔹 基因改造的过程（补充）
+### 21.3.3 🔹 基因改造的过程（补充）
 
 以 **细菌生产人类蛋白质** 为例：
 
@@ -143,7 +135,7 @@ DNA 连接酶连接 → 重组质粒
 插入细菌 → 细菌繁殖 → 生产人类蛋白质
 ```
 
-#### 🔹 基因改造作物的优点与缺点（补充）
+### 21.3.4 🔹 基因改造作物的优点与缺点（补充）
 
 以 **大豆 (soya)、玉米 (maize)、水稻 (rice)** 为例：
 
@@ -158,7 +150,7 @@ DNA 连接酶连接 → 重组质粒
 
 ---
 
-### 📌 Topic 21 — 知识框架速览
+## 附录 B 知识框架速览
 
 ```
 生物技术与基因改造 (Biotechnology and Genetic Modification)
@@ -184,10 +176,10 @@ DNA 连接酶连接 → 重组质粒
 ```
 
 ---
-### ✍️ 考点答案要点与关键词
+## 附录 C 考点答案要点与关键词
 > 以下内容已整合官方大纲与Past Papers（2022-2024年）的最新考查趋势。
 
-#### 1. Biotechnology 生物技术
+### Biotechnology 生物技术
 *   **定义**：利用活的有机体来生产对人类有用的产品。
 *   **细菌在生物技术中的优势**：
     *   **关键词**：rapid reproduction rate, produce complex molecules, contain plasmids (extended), same genetic code, few ethical concerns。
@@ -208,7 +200,7 @@ DNA 连接酶连接 → 重组质粒
     *   **关键词**：Lactase, break down lactose, glucose and galactose。
     *   **答案要点**：乳糖酶可将牛奶中的乳糖分解为葡萄糖和半乳糖，用于生产无乳糖牛奶。
 
-#### 2. Genetic Modification 基因改造
+### Genetic Modification 基因改造
 *   **定义**：通过移除、改变或插入特定基因来改变生物体的遗传物质。
 *   **步骤**：
     1.  **Isolation**：用**限制性内切酶**从供体DNA上切下目标基因，并切开细菌**质粒**，产生**粘性末端**。
@@ -223,7 +215,7 @@ DNA 连接酶连接 → 重组质粒
     *   **关键词**：Contain plasmids, rapid reproduction, same genetic code。
     *   **答案要点**：含质粒（理想载体）、繁殖快、遗传密码通用（能表达外源基因）、伦理争议少。
 
-#### 3. Industrial Fermenter 工业发酵罐
+### Industrial Fermenter 工业发酵罐
 *   **控制的**条件**及原因**：
     *   **关键词**：Temperature, pH, oxygen, nutrient supply, aseptic conditions。
     *   **答案要点**：
@@ -235,7 +227,7 @@ DNA 连接酶连接 → 重组质粒
 
 ---
 
-### 🔍 关键词词汇表 (Keyword Glossary)
+## 附录 D 关键词词汇表
 > **核心定义**：biotechnology 生物技术 - The use of living organisms to produce products that are useful to humans。
 *   **Genetic modification (GM)**: 基因改造 - Changing the genetic material of an organism by removing, changing or inserting individual genes。
 *   **Transgenic organism**: 转基因生物 - An organism that contains DNA from another organism。
@@ -250,7 +242,7 @@ DNA 连接酶连接 → 重组质粒
 
 ---
 
-### 📚 参考过往试卷列表 (Past Paper Reference)
+## 附录 E 参考过往试卷列表
 以下列表包含了经过核实的、与Topic 21相关的考试试卷，确保涵盖不同年份和题型：
 1.  **Cambridge IGCSE Biology - 0610 - Supplement Paper 4 2019 Summer Zone 2**: 面包制作
 2.  **Cambridge IGCSE Biology - 0610 - Supplement Paper 4 2019 Winter Zone 3**: 生物技术应用

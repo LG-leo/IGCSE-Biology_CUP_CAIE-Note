@@ -1,4 +1,4 @@
-# IGCSE Biology 0610/0970 – Topic 6: Plant Nutrition
+# IGCSE Biology 0610 – Topic 6: Plant Nutrition
 
 > **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 
