@@ -1,4 +1,4 @@
-# IGCSE Biology 0610 CUP (2023-2027) – Extended Study Guide
+# IGCSE Biology 0610 (2026–2028) – Extended Study Guide
 
 <a href="https://github.com/LG-leo/IGCSE-Biology_CUP_CAIE-Note">IGCSE biology Note</a> © 2026 by <a href="https://github.com/LG-leo">Leo Yang</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -7,9 +7,9 @@
 
 ## Overview
 
-This repository contains a complete set of **extended study guides** for Cambridge IGCSE Biology 0610, covering **Topics 1 to 21** of the official syllabus (2023‑2025). The guides are designed to help students master both **Core** and **Supplement** content, with a strong focus on examination techniques, common misconceptions, and key terminology.
+This repository contains a complete set of **extended study guides** for Cambridge IGCSE Biology 0610, covering **Topics 1 to 21** of the official syllabus (2026–2028). The guides are designed to help students master both **Core** and **Supplement** content, with a strong focus on examination techniques, common misconceptions, and key terminology.
 
-All content is written in **English** and follows the exact structure of the syllabus. It is suitable for self‑study, revision, or classroom support.
+Content is provided in **two parallel editions** — Chinese (`*_cn.md`) and English (`*_en.md`) — and every topic file follows the official syllabus section numbering exactly (`N.x` at heading level 2). It is suitable for self‑study, revision, or classroom support.
 
 ---
 
@@ -20,9 +20,9 @@ Each topic is broken down into **detailed, exam‑focused sections** with:
 - **# , ## , ### headings** – clear hierarchical structure
 - **Core & Supplement labels** – exactly as required by the syllabus
 - **Bold definitions** – key terms for AO1 recall
-- ***Italics inside triple asterisks*** – highlights **difficult concepts** (common mistakes, tricky details, extension ideas)
+- **（超纲拓展）/ (Beyond syllabus)** 标签 – 标明不在 0610 考纲内、但常被混淆的扩展内容
 - **Tables** – for comparisons (e.g. animal vs plant cells, arteries vs veins, insect‑ vs wind‑pollinated flowers)
-- **$$ formulas $$** – for quantitative relationships (e.g. magnification, percentage change)
+- **表格化公式** – 放大倍数、百分比变化等定量关系以表格/行内形式给出
 - **Exam tips** – practical advice from past paper analysis
 - **Common exam questions** – with model answers at the end of each topic block
 
@@ -93,7 +93,8 @@ Each topic ends with a set of **short‑answer** (1‑2 marks) and **extended‑
 
 ## Version history
 
-- **Version 1.0** – Complete set for 2023‑2025 syllabus, including all 21 topics.
+- **Version 1.0** – Complete set for the 2023–2025 syllabus, including all 21 topics.
+- **Version 2.0** – Re-aligned to the **2026–2028** syllabus: all 21 topics × 2 languages restructured so that heading level 2 matches the official 61 sections exactly (`tools/check_structure.py` enforces this).
 
 ---
 

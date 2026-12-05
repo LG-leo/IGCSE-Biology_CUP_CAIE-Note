@@ -1,1 +1,1 @@
-python3 md2docx.py file_name.md
+python3 md2docs.py file_name.md
