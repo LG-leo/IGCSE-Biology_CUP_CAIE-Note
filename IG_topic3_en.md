@@ -92,7 +92,7 @@ Diffusion is essential for gas exchange and solute transport:
 - **Wilting**: If water is scarce, the external water potential falls. Water leaves the cells, turgor pressure drops, and the plant **wilts**.
 - **Plasmolysis**: If water loss is severe, the cell membrane detaches from the cell wall – a condition known as **plasmolysis**. Plasmolysis is usually reversible if water is supplied in time.
 
-#### 3.2.4.2 Effects on animal cells (a critical comparison) (Beyond syllabus)
+#### 3.2.4.2 Effects on Animal Cells (A Critical Comparison) (Beyond syllabus)
 
 - **Key difference**: Animal cells **do not have a cell wall**; their cell membrane is the only outer covering.
 - **In a solution of high water potential (e.g. pure water)**:

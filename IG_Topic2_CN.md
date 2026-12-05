@@ -144,6 +144,11 @@
   - `Magnification = observed (image) size ÷ actual size`（单位必须一致）
   - `actual size = observed size ÷ magnification`
 - **使用标尺换算**：如果图像自带标尺（如“10 µm”），直接测量标尺长度后按比例换算标本大小，无需知道放大倍数。
+- **单位换算 mm ↔ µm（官方 Supplement 明确要求）**：
+  - **1 mm = 1000 µm**
+  - **mm → µm：× 1000**；**µm → mm：÷ 1000**
+  - 例：量得某细胞长度 **0.35 mm**，则实际长度 = 0.35 × 1000 = **350 µm**。
+  - 陷阱：公式中上下两行单位必须统一。若图像尺寸用 mm、答案要求 µm，**先换算再代入**，否则结果会差 1000 倍。
 - **目镜测微计 (eyepiece graticule) 校准**（Extended）：
   1. 将载物台测微器（stage micrometer，已知每格长度）放在显微镜下。
   2. 对齐两个刻度，计算目镜测微计每格对应的实际长度（µm/格）。

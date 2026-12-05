@@ -115,9 +115,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 - **叶脉类型 (leaf venation)**：通常为 **pinnate** (羽状) 或 dichotomous (二叉分叉)。
 - **维管束排列**：有真正的 xylem 和 phloem；维管束形成 **loose ring**，但不如双子叶植物清晰。
 
-> ⚠ 待修正：蕨类为不定根，无 tap-root。
-
-- **根系类型**：从根茎 (rhizome) 生长出 **tap-root**。
+- **根系类型**：从根状茎 (rhizome) 长出 **不定根（adventitious roots）**，形成**须根系**；蕨类**没有主根 (tap-root)**。
 - **花结构**：无花；在 sporangia 中产生孢子，sporangia 通常聚集成 sori 在 fronds 背面。
 - **次生生长**：有限；部分蕨类有加厚的茎，但缺乏真正的次生木质部。
 - **例子**：*Dryopteris filix-mas* (欧洲蕨) – 具有 sori 的典型 fronds。
@@ -135,7 +133,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | **Seeds / Spores** | Spores only | Seeds present | Seeds present |
 | **Cotyledons** | 0 (free-living gametophyte, no cotyledon) | 1 (single seed leaf within the embryo) | 2 (two seed leaves) |
 | **Leaf venation** | Pinnate or dichotomous | **Parallel** (veins run parallel along leaf length) | **Reticulate / Netted** (veins form branching network) |
-| **Root system** | Tap-root arising from rhizome | **Fibrous** (many similarly sized roots from base) | **Tap-root** (one main root, smaller lateral roots) |
+| **Root system** | Fibrous/adventitious roots from rhizome (no tap-root) | **Fibrous** (many similarly sized roots from base) | **Tap-root** (one main root, smaller lateral roots) |
 | **Vascular bundles** | Loose ring (less distinct) | **Scattered** (no distinct arrangement) | **Arranged in a ring** (distinct) |
 | **Floral parts** | None (spores) | **Multiples of 3** | **Multiples of 4 or 5** |
 | **Secondary growth** | Limited / absent | Generally absent (mostly herbaceous) | Usually present (most woody plants) |

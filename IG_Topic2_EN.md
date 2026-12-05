@@ -146,6 +146,11 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
   - `Magnification = observed (image) size ÷ actual size` (units must be the same)
   - `actual size = observed size ÷ magnification`
 - **Using a scale bar**: If the image has a scale bar (e.g. “10 µm”), measure the bar length with a ruler and use proportions to calculate actual size – no need to know magnification.
+- **Converting mm ↔ µm (explicitly required by the Supplement)**:
+  - **1 mm = 1000 µm**
+  - **mm → µm: × 1000**; **µm → mm: ÷ 1000**
+  - Example: a cell measures **0.35 mm** → actual length = 0.35 × 1000 = **350 µm**
+  - Trap: both numbers in the formula must use the same unit. If the image size is in mm but the answer must be in µm, convert first – otherwise the answer is out by a factor of 1000.
 - **Calibrating an eyepiece graticule (Extended)**:
   1. Place a stage micrometer (known division length) on the stage.
   2. Align the two scales and calculate how many µm each eyepiece division corresponds to.

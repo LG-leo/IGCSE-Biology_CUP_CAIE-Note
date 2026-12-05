@@ -64,7 +64,25 @@ The ATP produced by respiration is used in the following seven essential energy�
 
 ### 12.1.3 Effect of temperature on respiration in yeast
 
-> ⚠ 待补：本小节暂无内容 (To be added – no content yet)
+Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temperature affects the rate of respiration through its effect on enzyme activity** – this is the investigation required by Core 2.
+
+**Experimental design**
+- **Materials**: yeast suspension + glucose solution (substrate).
+- **Independent variable**: water-bath temperature (e.g. 20 °C, 30 °C, 40 °C, 50 °C, 60 °C).
+- **Dependent variable**: gas produced per unit time – **bubbles per minute**, or volume collected by displacement of water.
+- **Controlled variables**: concentration and volume of yeast suspension, concentration and volume of glucose, reaction time, pH.
+- **Control**: yeast that has been boiled and cooled (enzymes denatured) – expect almost no bubbles.
+
+**Expected results and explanation**
+- Rising temperature → faster molecular movement → more frequent enzyme–substrate collisions → rate **increases**.
+- The rate peaks at the **optimum temperature** (about 35–40 °C for yeast).
+- Above the optimum the rate **falls sharply**: high temperature **denatures** the enzyme, the active site changes shape and the substrate no longer fits – this is **irreversible**.
+- The curve is therefore **bell-shaped (rise then fall)**, not a continuous rise.
+
+**Mark-scheme points**
+1. State the mechanism – temperature affects **enzyme activity**. "Hotter means faster" alone scores nothing.
+2. After the optimum, use the word **denaturation**; do not say the enzyme is "killed".
+3. "Why use the same volume of yeast suspension each time?" → to keep the **amount of enzyme** the same.
 
 ---
 

@@ -83,6 +83,8 @@ Although the syllabus does not require an exhaustive list of enzyme names solely
 - **Glycogen** (animal storage) — **same enzyme as starch**: **amylase** breaks it down (same α-1,4 glycosidic bonds). You don't need a separate enzyme name at IGCSE.
 - **Cellulose** — humans have **no enzyme** to digest it (we lack cellulase). It's fibre.
 
+**A-Level extension: these enzyme names are NOT required at IGCSE – for understanding only**
+
 | Enzyme | Substrate | Product | Notes |
 |---|---|---|---|
 | Glucoamylase (γ-amylase) | Starch, maltose | D-Glucose | Hydrolyzes α-1,4 and α-1,6 bonds |
