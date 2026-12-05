@@ -31,7 +31,7 @@
 | :--- | :--- | :--- |
 | **Lungs** | carbon dioxide (CO₂) | respiratory system |
 | **Kidneys** | urea, excess water, excess ions | urinary system |
-| **Skin** | water, salts, small amount of urea | integumentary system (via sweat) |
+| **Skin** (Beyond syllabus) | water, salts, small amount of urea | integumentary system (via sweat) |
 
 ---
 
@@ -59,6 +59,8 @@ The urinary system filters blood and produces and excretes urine.
 | **肾动脉** | Renal artery | carries oxygenated blood from the aorta to the kidney. |
 | **肾静脉** | Renal vein | carries filtered blood from the kidney back to the inferior vena cava. |
 
+> **Scope note**: Core 3 requires labelling only the **kidneys, ureters, bladder and urethra**. The **renal artery, renal vein** and **skin** (see 13.1.3) are (Beyond syllabus) – fair game if they appear in a question, but not a required labelling item.
+
 > **Trap**: Distinguish between the **ureter** (connects kidney to bladder) and **urethra** (carries urine out of the body).
 
 #### 13.1.5.2 Internal Structure of the Kidney (Supplement)
@@ -75,7 +77,7 @@ The urinary system filters blood and produces and excretes urine.
 1.  Regulate water content of the blood (essential for maintaining blood pressure).
 2.  Remove toxic metabolic products (e.g., urea) and excess substances (e.g., salts).
 
-#### 13.1.6.2 Nephron
+#### 13.1.6.2 Nephron (Supplement)
 
 The nephron is the functional unit of the kidney; each kidney contains about one million nephrons. It begins in the cortex (Bowman’s capsule and glomerulus), goes down into the medulla, returns to the cortex, and finally joins a collecting duct.
 
@@ -85,7 +87,7 @@ Afferent arteriole → glomerulus (capillary knot) → Bowman’s capsule (surro
 
 ---
 
-### 13.1.7 Urine Formation
+### 13.1.7 Urine Formation (Supplement)
 
 Urine formation consists of three core steps: **ultrafiltration**, **selective reabsorption**, and **urine formation**.
 
@@ -109,9 +111,9 @@ In selective reabsorption, **all glucose**, **most water** and **some ions** are
   - **Adaptations**: PCT epithelial cells have **microvilli** (increase surface area) and **many mitochondria** (provide ATP for active transport).
   - **Outcome**: Glucose is **completely reabsorbed** in a healthy person.
 - **Water**:
-  - **Sites of reabsorption**: loop of Henle and collecting duct.
+  - **Sites of reabsorption**: **proximal convoluted tubule (most of it)**, loop of Henle and collecting duct.
   - **Mechanism**: **osmosis**.
-  - **Regulation**: Water reabsorption in the collecting duct is controlled by **antidiuretic hormone (ADH)** to maintain water balance (supplementary knowledge).
+  - **Regulation**: Water reabsorption in the collecting duct is controlled by **antidiuretic hormone (ADH)** to maintain water balance (Beyond syllabus).
 - **Salts (ions)**:
   - **Sites of reabsorption**: various parts of the nephron (including loop of Henle and collecting duct).
   - **Mechanism**: diffusion or active transport.
@@ -136,7 +138,7 @@ In selective reabsorption, **all glucose**, **most water** and **some ions** are
 
 The liver converts excess amino acids into urea and also synthesises proteins. This process is essential for removing nitrogenous waste.
 
-#### 13.1.8.1 Deamination
+#### 13.1.8.1 Deamination (Supplement)
 
 - **Definition**: the process of removing the nitrogen‑containing part (amino group) from an amino acid to form urea.
 - **Location**: **liver**.
@@ -150,7 +152,7 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 - **Importance**:
   - Urea is less toxic than ammonia, but it is still harmful if allowed to accumulate. It must be excreted by the kidneys to maintain homeostasis.
 
-#### 13.1.8.2 Assimilation
+#### 13.1.8.2 Assimilation (Supplement)
 
 - **Definition**: the process by which absorbed nutrients are converted into complex molecules needed by body cells.
 - **Role of the liver in assimilation**:
@@ -159,7 +161,7 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 
 ---
 
-### 13.1.9 Importance of Excretion (high‑frequency exam topic)
+### 13.1.9 Importance of Excretion (high‑frequency exam topic) (Supplement)
 
 - **Removal of toxic metabolic waste**: accumulation of urea, CO₂ etc. disrupts normal cell function.
 - **Maintaining homeostasis**: regulates body water, salt and pH balance.
@@ -178,7 +180,7 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 | Confusing ureter and urethra | Ureter connects kidney to bladder; urethra connects bladder to the outside | 13.1.5 |
 | Filtrate contains proteins and blood cells | Filtrate (in Bowman’s capsule) contains no blood cells or large proteins | 13.1.7 |
 | Glucose is reabsorbed in the collecting duct | Glucose is reabsorbed only in the **proximal convoluted tubule** by active transport | 13.1.7 |
-| All water is reabsorbed in the proximal tubule | Most water is reabsorbed in PCT and loop of Henle; final regulation occurs in collecting duct (ADH) | 13.1.7 |
+| All water is reabsorbed in the proximal tubule | Most water is reabsorbed in PCT and loop of Henle; final regulation occurs in collecting duct (ADH is Beyond syllabus) | 13.1.7 |
 | Kidney only excretes urea | Kidney also excretes excess water, excess ions and regulates blood pH | 13.1/13.1.7 |
 
 ---
@@ -188,7 +190,8 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 - [ ] Define excretion and distinguish it from egestion.
 - [ ] Identify the major excretory organs and their products (lungs: CO₂; kidneys: urea/water/ions; skin: water/salt/small amount of urea).
 - [ ] Explain the importance of excreting CO₂ via the lungs (maintains blood pH).
-- [ ] Label the kidney, ureter, bladder, urethra, renal artery and renal vein on a diagram (and know the English terms).
+- [ ] Label the kidney, ureter, bladder and urethra on a diagram (the required Core 3 range, and know the English terms).
+- [ ] Additionally recognise the renal artery, renal vein and the skin excretion route (**Beyond syllabus**, not examinable).
 - [ ] Describe the internal structure of the kidney (cortex and medulla).
 - [ ] Describe the structure of a nephron (glomerulus, Bowman’s capsule, proximal convoluted tubule, loop of Henle, distal convoluted tubule, collecting duct).
 - [ ] Explain the three steps of urine formation: ultrafiltration, selective reabsorption and urine formation.

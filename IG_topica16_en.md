@@ -2,7 +2,7 @@
 
 > **Important Notes**
 
-This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 16, pages 33–36) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with the official syllabus, the IGCSE Biology 2026–2028 Syllabus Checklist for Topic 16, over 15 past papers (2017–2025), and authoritative revision sources including IITian Academy, Save My Exams, Tutopiya, TES and chem‑bio.info. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
+> This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 16, pages 33–36) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with the official syllabus, the IGCSE Biology 2026–2028 Syllabus Checklist for Topic 16, over 15 past papers (2017–2025), and authoritative revision sources including IITian Academy, Save My Exams, Tutopiya, TES and chem‑bio.info. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -208,6 +208,27 @@ The three environmental conditions required for seed germination are **water, ox
 
 **Note**: Light is generally **not required** for germination (seeds germinate underground where there is no light). However, some seeds do need light to break dormancy. The syllabus does not require knowledge of light effects.
 
+#### 16.3.6.1 Investigating seed germination
+
+> Covers the **investigate** half of official 16.3 item 8, "Investigate and describe the environmental conditions that affect germination of seeds" – the controlled experiments that test the three conditions above.
+
+**Basic design**: use **4 identical Petri dishes**, each with the **same number of viable, dormant‑broken seeds of the same species and size** (e.g. 10 each), kept in the same room in the same position, with **only one variable changed at a time**.
+
+| Dish | Treatment | Variable changed | Expected result |
+| :--- | :--- | :--- | :--- |
+| **A (control)** | moist cotton wool + plenty of air + room temperature (about 20–25°C) | none (water, oxygen and temperature all suitable) | seeds **germinate** |
+| **B** | **dry** cotton wool (no water) + plenty of air + room temperature | no water | no germination |
+| **C** | moist cotton wool, but water **boiled and then cooled** (removes dissolved oxygen) and **covered with a layer of oil** (excludes air) + room temperature | no oxygen | no germination |
+| **D** | moist cotton wool + plenty of air + **low temperature** (e.g. 4°C fridge) | unsuitable temperature | no germination |
+
+- **Independent variable**: water, oxygen, temperature (only one per comparison).
+- **Dependent variable**: whether the seeds germinate; a quantitative record is the **number of days to first germination** or the **percentage germination**.
+- **Controlled variables**: number, species, size and age of the seeds; size of the dish; amount of cotton wool; light (all kept in the same dark place or under the same light); length of observation (e.g. 7 days).
+- **Why a control is needed**: a single non‑germinating dish does not show which condition caused the failure – only by comparing with **dish A, where water, oxygen and temperature are all suitable**, can you conclude that the missing condition prevented germination.
+- **Conclusion**: germination requires **water, oxygen and a suitable temperature** together; if any one is missing, germination cannot occur.
+
+> **Exam points**: (1) The "boiled water plus oil layer" set‑up in dish C is a favourite diagram question – its purpose is "to remove dissolved oxygen and exclude air, creating oxygen‑free conditions". (2) At least two controlled variables must be stated to earn full marks for variable control. (3) The expected result must be "germinates / does not germinate", not "grows faster / slower".
+
 ---
 
 ## 16.4 Sexual reproduction in humans
@@ -221,7 +242,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | **Testes** (singular: testis) | Produce **sperm cells** (male gametes) continuously from puberty onwards. Also produce the hormone **testosterone**. Located outside the body in the scrotum . |
 | **Scrotum** | A sac of skin that holds the testes **outside the body**. This keeps the testes at a temperature **slightly lower than body temperature** (around 34–35°C), which is essential for normal sperm production. Sperm production is impaired at core body temperature (37°C) . |
 | **Sperm ducts** (vas deferens) | Muscular tubes that carry sperm from each testis, up into the abdomen and towards the urethra. During ejaculation, waves of peristaltic contraction push sperm along . |
-| **Prostate gland** | Produces a nutrient‑rich fluid that mixes with sperm cells to form **semen**. This fluid contains enzymes and sugars that nourish sperm and help them swim and survive. The prostate fluid also helps neutralise the acidity of any urine remaining in the urethra and the acidity of the female vagina . |
+| **Prostate gland** | Produces a nutrient‑rich fluid that mixes with sperm cells to form **semen**. This fluid contains enzymes and sugars that nourish sperm and help them swim and survive. The prostate fluid also helps neutralise the acidity of any urine remaining in the urethra, while the **alkaline fluid of semen (mainly from the seminal vesicles)** neutralises the acidity of the female vagina . |
 | **Urethra** | A tube running down the centre of the penis. It carries **either** semen (during ejaculation) **or** urine (during urination) out of the body. A ring of muscle at the base of the urethra prevents semen and urine from mixing – they are never released simultaneously . |
 | **Penis** | The external male organ that **transfers sperm into the vagina** during sexual intercourse. It contains erectile tissue which fills with blood to become erect, enabling penetration . |
 
@@ -267,14 +288,14 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | Adaptation | Function |
 | :--- | :--- |
 | **Cytoplasm containing energy stores** (food reserves) | Provides nutrients and energy for the developing zygote after fertilisation, supplying it as it repeatedly divides while travelling along the oviduct |
-| **Jelly‑like coating** | A glycoprotein layer (the zona pellucida) outside the cell membrane that **changes after fertilisation** to become impermeable to other sperm, preventing polyspermy (multiple sperm fertilising the same egg) |
+| **Jelly coat** | A glycoprotein layer (formerly also called the zona pellucida) outside the cell membrane that **changes after fertilisation** to become impermeable to other sperm, preventing polyspermy (multiple sperm fertilising the same egg) |
 
 ### 16.4.5 Comparison of male and female gametes
 
 | Feature | Sperm | Egg (Ovum) |
 | :--- | :--- | :--- |
 | **Size** | Very small (~45 µm long) – among the smallest cells in the human body | Large (~0.15 mm diameter) – just visible to the naked eye. The largest cell in the human body |
-| **Structure** | Highly specialised: head region (nucleus + acrosome), mid‑piece (mitochondria), flagellum | Round, relatively unspecialised, surrounded by a jelly‑like coating |
+| **Structure** | Highly specialised: head region (nucleus + acrosome), mid‑piece (mitochondria), flagellum | Round, relatively unspecialised, surrounded by a jelly coat |
 | **Motility** | Capable of locomotion – actively swims using its flagellum | Not capable of locomotion – moved passively by cilia in the oviduct and by contractions of the oviduct wall |
 | **Numbers produced** | Produced in **huge numbers** every day after puberty (~100‑300 million released per ejaculation) | Thousands of immature eggs in each ovary, but usually only **one** matures and is released per menstrual cycle (ovulation). Only around 400–500 are ovulated over a woman's reproductive lifetime |
 
@@ -351,7 +372,7 @@ The menstrual cycle is described in terms of **changes in the ovaries** and **ch
 
 | Day Range | Changes in the Ovaries | Changes in the Uterus Lining (Endometrium) |
 | :--- | :--- | :--- |
-| **Day 1–5** (Menstruation) | The ovary is at rest; low hormone levels | The uterine lining **breaks down and is shed** as menstrual blood through the vagina (commonly called a "period")  |
+| **Day 1–5** (Menstruation) | Hormone levels are low; **a new batch of follicles begins to develop under the influence of FSH** | The uterine lining **breaks down and is shed** as menstrual blood through the vagina (commonly called a "period")  |
 | **Day 6–13** (Follicular phase) | A **follicle** (a sac containing an immature egg) develops in the ovary. The follicle produces oestrogen  | The lining of the uterus **begins to thicken** again in response to oestrogen – becomes spongy and rich in blood vessels to prepare for possible implantation  |
 | **Day 14** (Ovulation) | **Ovulation**: a mature egg is released from the ovary. The egg is swept into the oviduct by the funnel‑shaped end of the oviduct  | The lining is now **thick and rich in blood vessels**, ready to receive a fertilised egg (zygote)  |
 | **Day 15–28** (Luteal phase) | The empty follicle (after the egg has been released) becomes the **corpus luteum** (Latin for "yellow body"). The corpus luteum secretes progesterone . | The lining **remains thick** and well‑supplied with blood under the influence of progesterone, ready for implantation . If no fertilisation occurs, the corpus luteum breaks down (usually around day 26–28), progesterone levels drop, and the lining is no longer maintained → this triggers the start of a new cycle (Day 1: menstruation). |

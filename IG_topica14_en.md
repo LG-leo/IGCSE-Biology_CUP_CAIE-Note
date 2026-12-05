@@ -2,7 +2,7 @@
 
 > **Important Notes**
 
-This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 14, pages 30–33) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with the official syllabus, syllabus checklists from chem‑bio.info, over 15 past papers (2017–2025), and authoritative revision sources including Save My Exams, IITian Academy, Tutopiya, and Sparkl. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
+> This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 14, pages 30–33) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with the official syllabus, syllabus checklists from chem‑bio.info, over 15 past papers (2017–2025), and authoritative revision sources including Save My Exams, IITian Academy, Tutopiya, and Sparkl. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -154,7 +154,7 @@ The retina contains two types of photoreceptor cells: **rods** and **cones**.
 | :--- | :--- | :--- |
 | **Function** | Detect **light intensity** (black and white vision); greater sensitivity for **night vision** | Detect **colour**; three types absorb light of different colours (red, green, blue) for **colour vision** |
 | **Sensitivity** | **High sensitivity** to dim light | **Lower sensitivity**; require bright light to function |
-| **Distribution** | Found **throughout the retina**, absent from the fovea | **Concentrated at the fovea** (the central region of the retina where light is focused for sharpest vision) |
+| **Distribution** | Found **throughout the retina**, but **the fovea has no rods** | **Concentrated at the fovea** (the central region of the retina where light is focused for sharpest vision) |
 
 **The Fovea (Supplement)**:
 - The fovea is a small depression at the centre of the retina.
@@ -266,7 +266,7 @@ Blood glucose concentration must be kept constant to ensure a steady supply of g
 
 ### 14.4.4 Temperature Regulation (Thermoregulation) (Supplement)
 
-Mammals maintain a core body temperature of approximately **37°C**, which is the optimum temperature for the body's enzymes. Temperature regulation involves the **brain** (specifically the **hypothalamus**, which acts as the body's thermostat and contains receptors sensitive to blood temperature) and the **skin**.
+Mammals maintain a core body temperature of approximately **37°C**, which is the optimum temperature for the body's enzymes. Temperature regulation involves the **brain** (specifically the **hypothalamus** (Beyond syllabus), which acts as the body's thermostat and contains receptors sensitive to blood temperature) and the **skin**.
 
 **Structures of the skin** (to be identified in diagrams): hairs, hair erector muscles, sweat glands, temperature receptors, sensory neurones, blood vessels (arterioles supplying surface capillaries), and fatty tissue.
 
@@ -287,7 +287,7 @@ Mammals maintain a core body temperature of approximately **37°C**, which is th
 | **Hairs stand up (piloerection)** | Hair erector muscles **contract**, pulling hairs upright. This traps a thicker layer of insulating **air** against the skin, reducing heat loss. (In humans this has limited effectiveness but is a vestigial reflex.) |
 | **Insulation** | The layer of **fatty tissue** in the hypodermis provides thermal insulation, reducing heat loss from the body core. |
 
-Additional warming mechanisms include increased metabolic rate (stimulated by adrenaline and thyroxine), and in extreme cold, voluntary behaviours such as putting on extra clothing and seeking shelter.
+Additional warming mechanisms include increased metabolic rate (stimulated by adrenaline and thyroxine (Beyond syllabus)), and in extreme cold, voluntary behaviours such as putting on extra clothing and seeking shelter.
 
 ---
 
@@ -336,7 +336,33 @@ A **tropism** is a directional growth response of a plant, in which the directio
 - The higher auxin concentration on the lower side stimulates faster cell elongation there.
 - This causes the shoot to bend **upwards**, away from gravity.
 
-**Note on roots**: In roots, the response to auxin is different — high auxin concentrations **inhibit** cell elongation in root cells. This is why roots bend **towards** gravity (the lower side has high auxin → inhibited growth → the upper side grows faster → root bends downward). The syllabus focuses on shoot responses; root details provide helpful context.
+**Note on roots (Beyond syllabus)**: In roots, the response to auxin is different — high auxin concentrations **inhibit** cell elongation in root cells. This is why roots bend **towards** gravity (the lower side has high auxin → inhibited growth → the upper side grows faster → root bends downward). The syllabus focuses on shoot responses; root details provide helpful context.
+
+### 14.5.5 Investigating tropisms
+
+> Covers the **investigate** half of official 14.5 item 3, "Investigate and describe gravitropism and phototropism in shoots and roots" – the controlled experiments that test the tropisms described in 14.5.2 and 14.5.3.
+
+**Experiment 1: one‑sided light (phototropism)**
+
+- **Set‑up**: place several germinating seeds (or a potted seedling) inside a **light‑proof box** that has a single small hole on one side, so light enters from **one direction only**; keep the box warm and away from other light sources.
+- **Independent variable**: direction of light (one‑sided illumination).
+- **Dependent variable**: direction of shoot bending; a quantitative measure is the angle the shoot axis makes with the incoming light, or the angle of bending per day.
+- **Controlled variables**: temperature, water supply, species and age of the seeds/seedlings, size of the box, number of days (e.g. 3–5), no other light leaks apart from the hole.
+- **Control**: an identical box with **no hole** (complete darkness), or with an even light source directly above the shoot → the seedling grows **straight up** without bending.
+- **Expected result**: the shoot in the experimental box **bends towards the hole (the light)**; the control shoot stays straight.
+- **Conclusion**: shoots grow **towards light** – the shoot shows **positive phototropism** (mechanism in 14.5.4: more auxin on the shaded side, so those cells elongate more).
+
+**Experiment 2: horizontal position (gravitropism)**
+
+- **Set‑up**: fix germinating seeds on **moist cotton wool/filter paper** with the radicle and plumule pointing the same way, place the whole set‑up **horizontally** (e.g. flat in a Petri dish) and keep it **in the dark** for 3–5 days so that light cannot interfere.
+- **Independent variable**: the direction of gravity relative to the plant axis (horizontal placement → gravity acts at right angles to the shoot axis).
+- **Dependent variable**: direction of bending of the root and of the shoot.
+- **Controlled variables**: temperature, moisture (keep it damp), duration, species and germinating state of the seeds, **complete darkness** (rules out phototropism).
+- **Control**: the same set‑up placed **vertically** (root down, shoot up) → root and shoot both grow **straight**.
+- **Expected result**: in the horizontal seedlings the **root bends downwards (towards gravity)** and the **shoot bends upwards (away from gravity)**; the vertical control does not bend.
+- **Conclusion**: the root shows **positive gravitropism** and the shoot shows **negative gravitropism**.
+
+> **Exam points**: (1) you must state the independent → dependent variable link, the controlled variables and the control group; "I shone light from one side" alone rarely earns full marks. (2) Keeping the gravitropism set‑up **in the dark** removes phototropism as a confounding factor – a favourite exam point. (3) The conclusion must name which tropism the root and the shoot each show; "it bent" is not enough.
 
 ---
 
@@ -387,7 +413,7 @@ A **tropism** is a directional growth response of a plant, in which the directio
 | Saying "hormones travel to a specific organ" | Hormones travel **everywhere in the blood** but only affect target organs that have **complementary receptors** |
 | Confusing rods and cones | **Rods** = dim light, black/white, throughout retina. **Cones** = bright light, colour, concentrated at fovea |
 | Writing "the ciliary muscles contract to focus on distant objects" | The opposite is true: ciliary muscles **relax** for distant objects and **contract** for near objects |
-| Confusing auxin effects in shoots and roots | In **shoots**, auxin **stimulates** growth (cells elongate more). In **roots**, auxin **inhibits** growth |
+| Confusing auxin effects in shoots and roots | In **shoots**, auxin **stimulates** growth (cells elongate more). In **roots**, auxin **inhibits** growth (this root response lies outside the official 14.5 auxin item; background only) |
 | Saying "insulin raises blood sugar" | **Insulin lowers** blood glucose; **glucagon raises** it |
 | Calling a reflex a "voluntary action" | Reflexes are **involuntary** and **automatic** |
 
