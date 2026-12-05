@@ -23,29 +23,29 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 
 #### 16.1.1 What is Asexual Reproduction? (Core)
 
-Asexual reproduction is a process resulting in the production of **genetically identical offspring** (clones) from **one parent**. It does not involve gametes (sex cells) or fertilisation. Cell division occurs by **mitosis**, which produces exact copies of the parent cell's genetic material. The offspring have exactly the same genes as the parent – they are **clones** [reference:0].
+Asexual reproduction is a process resulting in the production of **genetically identical offspring** (clones) from **one parent**. It does not involve gametes (sex cells) or fertilisation. Cell division occurs by **mitosis**, which produces exact copies of the parent cell's genetic material. The offspring have exactly the same genes as the parent – they are **clones** .
 
 Key features of asexual reproduction:
-- Only **one parent** is involved [reference:1]
+- Only **one parent** is involved 
 - No fusion of gametes
 - No mixing of genetic information
-- Offspring are **genetically identical** to the parent and to each other [reference:2]
-- Cell division occurs by **mitosis** [reference:3]
+- Offspring are **genetically identical** to the parent and to each other 
+- Cell division occurs by **mitosis** 
 
 #### 16.1.2 Examples of Asexual Reproduction (Core)
 
 | Organism | Method of Asexual Reproduction | Description |
 | :--- | :--- | :--- |
-| **Bacteria** | Binary fission | The bacterial cell's single circular DNA replicates; the cell then divides into two genetically identical daughter cells. Extremely rapid – bacteria can double every 20 minutes in ideal conditions [reference:4]. |
-| **Yeast (fungus)** | Budding | A small bud grows off the side of the parent cell. As the bud enlarges, the nucleus of the parent divides and one daughter nucleus moves into the bud. The bud eventually pinches off to form a new, genetically identical yeast cell [reference:5]. |
+| **Bacteria** | Binary fission | The bacterial cell's single circular DNA replicates; the cell then divides into two genetically identical daughter cells. Extremely rapid – bacteria can double every 20 minutes in ideal conditions . |
+| **Yeast (fungus)** | Budding | A small bud grows off the side of the parent cell. As the bud enlarges, the nucleus of the parent divides and one daughter nucleus moves into the bud. The bud eventually pinches off to form a new, genetically identical yeast cell . |
 | **Hydra** | Budding | A miniature hydra grows as a bud from the body wall of the parent. When sufficiently developed, it detaches and lives independently. |
-| **Strawberry plants** | Runners (stolons) | Horizontal stems grow above ground from the parent plant. At nodes along the runner, new roots and shoots develop, forming a new plant that is genetically identical to the parent. Eventually the runner degrades, leaving the offspring independent [reference:6]. |
-| **Potato plants** | Tubers | Underground stems swell to form tubers. Each tuber contains stored starch and buds ("eyes"). Each eye can sprout and grow into a new, genetically identical potato plant [reference:7]. |
-| **Onions / Garlic** | Bulbs | A bulb is a short underground stem surrounded by swollen leaf bases full of stored food. New bulbs develop from the parent bulb's base, each capable of producing a genetically identical plant [reference:8]. |
+| **Strawberry plants** | Runners (stolons) | Horizontal stems grow above ground from the parent plant. At nodes along the runner, new roots and shoots develop, forming a new plant that is genetically identical to the parent. Eventually the runner degrades, leaving the offspring independent . |
+| **Potato plants** | Tubers | Underground stems swell to form tubers. Each tuber contains stored starch and buds ("eyes"). Each eye can sprout and grow into a new, genetically identical potato plant . |
+| **Onions / Garlic** | Bulbs | A bulb is a short underground stem surrounded by swollen leaf bases full of stored food. New bulbs develop from the parent bulb's base, each capable of producing a genetically identical plant . |
 
 #### 16.1.3 Advantages and Disadvantages of Asexual Reproduction (Supplement)
 
-**(a) To a population of a species in the wild** [reference:9]:
+**(a) To a population of a species in the wild** :
 
 | Advantages | Disadvantages |
 | :--- | :--- |
@@ -54,7 +54,7 @@ Key features of asexual reproduction:
 | Rapid colonisation of suitable habitats – a single individual can start a whole population | Cannot adapt to new or changing conditions – if the environment changes unfavourably, the entire population could be wiped out |
 | Successful traits are passed on unchanged | A single harmful mutation affects all offspring equally |
 
-**(b) To crop production (agriculture)** [reference:10]:
+**(b) To crop production (agriculture)** :
 
 | Advantages | Disadvantages |
 | :--- | :--- |
@@ -69,9 +69,9 @@ Key features of asexual reproduction:
 
 #### 16.2.1 What is Sexual Reproduction? (Core)
 
-Sexual reproduction is a process involving the **fusion of the nuclei of two gametes** (sex cells) to form a **zygote** (fertilised egg cell) and the production of offspring that are **genetically different** from each other [reference:11].
+Sexual reproduction is a process involving the **fusion of the nuclei of two gametes** (sex cells) to form a **zygote** (fertilised egg cell) and the production of offspring that are **genetically different** from each other .
 
-- **Fertilisation** is defined as the fusion of the nuclei of gametes [reference:12].
+- **Fertilisation** is defined as the fusion of the nuclei of gametes .
 - Sexual reproduction requires **two parents**.
 - Gametes are produced by **meiosis** – a type of cell division that halves the chromosome number.
 - Because meiosis creates gametes with different combinations of alleles, offspring are genetically different from each other and from either parent.
@@ -79,7 +79,7 @@ Sexual reproduction is a process involving the **fusion of the nuclei of two gam
 
 #### 16.2.2 Haploid and Diploid Nuclei (Supplement)
 
-- A **haploid nucleus** is a nucleus containing a **single set** of chromosomes. In humans, haploid cells contain 23 chromosomes. **Gametes** (sperm and egg cells) are haploid [reference:13].
+- A **haploid nucleus** is a nucleus containing a **single set** of chromosomes. In humans, haploid cells contain 23 chromosomes. **Gametes** (sperm and egg cells) are haploid .
 - A **diploid nucleus** is a nucleus containing **two sets** of chromosomes. In humans, diploid cells contain 46 chromosomes (23 pairs). The **zygote** formed by fertilisation is diploid – it receives one set of chromosomes from each parent, restoring the full chromosome number.
 
 #### 16.2.3 Advantages and Disadvantages of Sexual Reproduction (Supplement)
@@ -107,37 +107,37 @@ Sexual reproduction is a process involving the **fusion of the nuclei of two gam
 
 #### 16.3.1 Structure of an Insect‑Pollinated Flower (Core)
 
-You must be able to **identify in diagrams and images, and draw** the following structures [reference:14].
+You must be able to **identify in diagrams and images, and draw** the following structures .
 
 **Male reproductive parts (Stamen):**
 
 | Structure | Function |
 | :--- | :--- |
-| **Filament** | A stalk that supports and holds up the anther, positioning it where visiting insects will brush against it [reference:15] |
-| **Anther** | Produces and contains **pollen grains** (male gametes). The anther opens (dehisces) when pollen is mature to release the grains [reference:16] |
+| **Filament** | A stalk that supports and holds up the anther, positioning it where visiting insects will brush against it  |
+| **Anther** | Produces and contains **pollen grains** (male gametes). The anther opens (dehisces) when pollen is mature to release the grains  |
 
 **Female reproductive parts (Carpel / Pistil):**
 
 | Structure | Function |
 | :--- | :--- |
-| **Stigma** | A sticky surface at the top of the carpel that **captures and holds pollen grains** during pollination. The stickiness is often due to a sugary secretion [reference:17] |
-| **Style** | A stalk connecting the stigma to the ovary. It supports the stigma and the **pollen tube grows down through it** from a germinated pollen grain on the stigma [reference:18] |
-| **Ovary** | The hollow chamber at the base of the carpel containing **ovules**. After fertilisation, the ovary develops into the **fruit** [reference:19] |
-| **Ovules** | Located inside the ovary. Each ovule contains a female gamete (egg cell nucleus). After fertilisation, each ovule develops into a **seed** [reference:20] |
+| **Stigma** | A sticky surface at the top of the carpel that **captures and holds pollen grains** during pollination. The stickiness is often due to a sugary secretion  |
+| **Style** | A stalk connecting the stigma to the ovary. It supports the stigma and the **pollen tube grows down through it** from a germinated pollen grain on the stigma  |
+| **Ovary** | The hollow chamber at the base of the carpel containing **ovules**. After fertilisation, the ovary develops into the **fruit**  |
+| **Ovules** | Located inside the ovary. Each ovule contains a female gamete (egg cell nucleus). After fertilisation, each ovule develops into a **seed**  |
 
 **Other structures:**
 
 | Structure | Function |
 | :--- | :--- |
-| **Sepals** | Green, leaf‑like structures that enclose and **protect the developing flower bud** before it opens [reference:21] |
-| **Petals** | Often **brightly coloured** and sometimes **scented** to attract insect pollinators. They may also have **nectar guides** (patterns visible to insects) to direct pollinators to the nectar and the reproductive structures [reference:22] |
+| **Sepals** | Green, leaf‑like structures that enclose and **protect the developing flower bud** before it opens  |
+| **Petals** | Often **brightly coloured** and sometimes **scented** to attract insect pollinators. They may also have **nectar guides** (patterns visible to insects) to direct pollinators to the nectar and the reproductive structures  |
 | **Nectary** | A gland at the base of the ovary or petals that produces **nectar** – a sugary fluid that rewards visiting insects for pollination |
 
 **Diagram reference**: The male part is the **stamen** (= filament + anther). The female part is the **carpel/pistil** (= stigma + style + ovary + ovules).
 
 #### 16.3.2 Wind‑Pollinated Flowers (Core)
 
-Wind‑pollinated flowers look very different from insect‑pollinated flowers. You must be able to identify and describe **anthers and stigmas** of a wind‑pollinated flower [reference:23][reference:24].
+Wind‑pollinated flowers look very different from insect‑pollinated flowers. You must be able to identify and describe **anthers and stigmas** of a wind‑pollinated flower .
 
 **Features of wind‑pollinated flowers:**
 
@@ -164,11 +164,11 @@ Wind‑pollinated flowers look very different from insect‑pollinated flowers. 
 
 #### 16.3.4 Pollination (Core)
 
-**Pollination** is the transfer of pollen grains from the **anther** (male part) to the **stigma** (female part) of a flower [reference:25].
+**Pollination** is the transfer of pollen grains from the **anther** (male part) to the **stigma** (female part) of a flower .
 
-**Self‑pollination (Supplement)**: the transfer of pollen grains from the anther of a flower **to the stigma of the same flower** or to the stigma of **a different flower on the same plant** [reference:26].
+**Self‑pollination (Supplement)**: the transfer of pollen grains from the anther of a flower **to the stigma of the same flower** or to the stigma of **a different flower on the same plant** .
 
-**Cross‑pollination (Supplement)**: the transfer of pollen grains from the anther of a flower **to the stigma of a flower on a different plant of the same species** [reference:27].
+**Cross‑pollination (Supplement)**: the transfer of pollen grains from the anther of a flower **to the stigma of a flower on a different plant of the same species** .
 
 **Comparing self‑pollination and cross‑pollination (Supplement)**:
 
@@ -182,9 +182,9 @@ Wind‑pollinated flowers look very different from insect‑pollinated flowers. 
 
 #### 16.3.5 Fertilisation in Plants (Core & Supplement)
 
-**Core**: Fertilisation occurs when a **pollen nucleus** (male gamete) fuses with a **nucleus in an ovule** (female gamete) [reference:28].
+**Core**: Fertilisation occurs when a **pollen nucleus** (male gamete) fuses with a **nucleus in an ovule** (female gamete) .
 
-**Process of fertilisation in plants (Supplement)** [reference:29]:
+**Process of fertilisation in plants (Supplement)** :
 
 1. **Pollination** – a pollen grain lands on the stigma.
 2. **Germination** – the pollen grain absorbs sugar solution from the stigma and germinates, producing a **pollen tube**.
@@ -197,7 +197,7 @@ Wind‑pollinated flowers look very different from insect‑pollinated flowers. 
 
 Germination is the process by which a seed begins to grow and develop into a new plant. The embryo inside the seed breaks dormancy and resumes growth when conditions are favourable.
 
-The three environmental conditions required for seed germination are **water, oxygen, and a suitable temperature** [reference:30].
+The three environmental conditions required for seed germination are **water, oxygen, and a suitable temperature** .
 
 | Condition | Why it is needed |
 | :--- | :--- |
@@ -213,46 +213,46 @@ The three environmental conditions required for seed germination are **water, ox
 
 #### 16.4.1 The Male Reproductive System (Core)
 
-You must be able to **identify on diagrams** and **state the functions** of these structures [reference:31].
+You must be able to **identify on diagrams** and **state the functions** of these structures .
 
 | Structure | Function |
 | :--- | :--- |
-| **Testes** (singular: testis) | Produce **sperm cells** (male gametes) continuously from puberty onwards. Also produce the hormone **testosterone**. Located outside the body in the scrotum [reference:32]. |
-| **Scrotum** | A sac of skin that holds the testes **outside the body**. This keeps the testes at a temperature **slightly lower than body temperature** (around 34–35°C), which is essential for normal sperm production. Sperm production is impaired at core body temperature (37°C) [reference:33]. |
-| **Sperm ducts** (vas deferens) | Muscular tubes that carry sperm from each testis, up into the abdomen and towards the urethra. During ejaculation, waves of peristaltic contraction push sperm along [reference:34]. |
-| **Prostate gland** | Produces a nutrient‑rich fluid that mixes with sperm cells to form **semen**. This fluid contains enzymes and sugars that nourish sperm and help them swim and survive. The prostate fluid also helps neutralise the acidity of any urine remaining in the urethra and the acidity of the female vagina [reference:35]. |
-| **Urethra** | A tube running down the centre of the penis. It carries **either** semen (during ejaculation) **or** urine (during urination) out of the body. A ring of muscle at the base of the urethra prevents semen and urine from mixing – they are never released simultaneously [reference:36]. |
-| **Penis** | The external male organ that **transfers sperm into the vagina** during sexual intercourse. It contains erectile tissue which fills with blood to become erect, enabling penetration [reference:37]. |
+| **Testes** (singular: testis) | Produce **sperm cells** (male gametes) continuously from puberty onwards. Also produce the hormone **testosterone**. Located outside the body in the scrotum . |
+| **Scrotum** | A sac of skin that holds the testes **outside the body**. This keeps the testes at a temperature **slightly lower than body temperature** (around 34–35°C), which is essential for normal sperm production. Sperm production is impaired at core body temperature (37°C) . |
+| **Sperm ducts** (vas deferens) | Muscular tubes that carry sperm from each testis, up into the abdomen and towards the urethra. During ejaculation, waves of peristaltic contraction push sperm along . |
+| **Prostate gland** | Produces a nutrient‑rich fluid that mixes with sperm cells to form **semen**. This fluid contains enzymes and sugars that nourish sperm and help them swim and survive. The prostate fluid also helps neutralise the acidity of any urine remaining in the urethra and the acidity of the female vagina . |
+| **Urethra** | A tube running down the centre of the penis. It carries **either** semen (during ejaculation) **or** urine (during urination) out of the body. A ring of muscle at the base of the urethra prevents semen and urine from mixing – they are never released simultaneously . |
+| **Penis** | The external male organ that **transfers sperm into the vagina** during sexual intercourse. It contains erectile tissue which fills with blood to become erect, enabling penetration . |
 
-**Note**: Testes = sperm + testosterone. The prostate adds fluid to sperm → forms semen. Urethra = tube for either sperm or urine (never both at the same time) [reference:38].
+**Note**: Testes = sperm + testosterone. The prostate adds fluid to sperm → forms semen. Urethra = tube for either sperm or urine (never both at the same time) .
 
 #### 16.4.2 The Female Reproductive System (Core)
 
-You must be able to **identify on diagrams** and **state the functions** of these structures [reference:39].
+You must be able to **identify on diagrams** and **state the functions** of these structures .
 
 | Structure | Function |
 | :--- | :--- |
-| **Ovaries** (singular: ovary) | Produce **egg cells (ova)** – the female gametes. Females are born with all their immature eggs already present in the ovaries. At puberty, eggs begin to mature (usually one per menstrual cycle). The ovaries also secrete the female sex hormones **oestrogen** and **progesterone** [reference:40]. |
-| **Oviducts** (Fallopian tubes) | Tubes connecting each ovary to the uterus. The open, funnel‑shaped end near the ovary captures the released egg. Lined with **ciliated cells** that beat to create a current wafting the egg along the oviduct towards the uterus. **Fertilisation normally occurs in the oviduct** [reference:41][reference:42]. |
-| **Uterus** (womb) | A hollow, muscular organ with a soft, spongy lining (endometrium). It is where a fertilised egg (zygote) **implants** and develops into an embryo and then a foetus during pregnancy. If fertilisation does not occur, the uterine lining breaks down and is shed during menstruation [reference:43][reference:44]. |
-| **Cervix** | A ring of muscle at the lower end of the uterus, forming the entrance to the uterus from the vagina. It keeps the developing foetus in place during pregnancy and secretes a plug of mucus during pregnancy to protect against infection. During childbirth, the cervix **dilates** (widens) to allow the baby to pass through [reference:45]. |
-| **Vagina** | A muscular tube leading from the cervix to the outside of the body. It **receives the penis and sperm** during sexual intercourse. It also acts as the **birth canal** during delivery of the baby and serves as the passageway for menstrual flow [reference:46]. |
+| **Ovaries** (singular: ovary) | Produce **egg cells (ova)** – the female gametes. Females are born with all their immature eggs already present in the ovaries. At puberty, eggs begin to mature (usually one per menstrual cycle). The ovaries also secrete the female sex hormones **oestrogen** and **progesterone** . |
+| **Oviducts** (Fallopian tubes) | Tubes connecting each ovary to the uterus. The open, funnel‑shaped end near the ovary captures the released egg. Lined with **ciliated cells** that beat to create a current wafting the egg along the oviduct towards the uterus. **Fertilisation normally occurs in the oviduct** . |
+| **Uterus** (womb) | A hollow, muscular organ with a soft, spongy lining (endometrium). It is where a fertilised egg (zygote) **implants** and develops into an embryo and then a foetus during pregnancy. If fertilisation does not occur, the uterine lining breaks down and is shed during menstruation . |
+| **Cervix** | A ring of muscle at the lower end of the uterus, forming the entrance to the uterus from the vagina. It keeps the developing foetus in place during pregnancy and secretes a plug of mucus during pregnancy to protect against infection. During childbirth, the cervix **dilates** (widens) to allow the baby to pass through . |
+| **Vagina** | A muscular tube leading from the cervix to the outside of the body. It **receives the penis and sperm** during sexual intercourse. It also acts as the **birth canal** during delivery of the baby and serves as the passageway for menstrual flow . |
 
-**Note**: Ovaries = eggs + hormones (oestrogen and progesterone). Fertilisation → oviduct. Uterus = foetus development. Vagina = receives sperm + birth canal [reference:47].
+**Note**: Ovaries = eggs + hormones (oestrogen and progesterone). Fertilisation → oviduct. Uterus = foetus development. Vagina = receives sperm + birth canal .
 
 #### 16.4.3 Fertilisation in Humans (Core)
 
-**Fertilisation** is the fusion of the **nuclei** from a male gamete (sperm cell) and a female gamete (egg cell) [reference:48].
+**Fertilisation** is the fusion of the **nuclei** from a male gamete (sperm cell) and a female gamete (egg cell) .
 
-- Fertilisation usually occurs in the **oviduct** (often in the upper third, closest to the ovary) [reference:49][reference:50].
+- Fertilisation usually occurs in the **oviduct** (often in the upper third, closest to the ovary) .
 - During sexual intercourse, millions of sperm are deposited in the vagina. They swim through the cervix, into the uterus, and up into the oviducts.
-- Only one sperm cell successfully penetrates the egg cell membrane. Once it enters, the egg's surface changes (the jelly coat hardens) so no more sperm can enter [reference:51].
+- Only one sperm cell successfully penetrates the egg cell membrane. Once it enters, the egg's surface changes (the jelly coat hardens) so no more sperm can enter .
 - The sperm nucleus fuses with the egg nucleus, forming a **zygote**.
 - The zygote is **diploid** – it contains a full set of chromosomes (46 in humans), half from the mother and half from the father.
 
 #### 16.4.4 Adaptive Features of Gametes (Core)
 
-**Sperm cell adaptations** [reference:52][reference:53]:
+**Sperm cell adaptations** :
 
 | Adaptation | Function |
 | :--- | :--- |
@@ -261,7 +261,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | **Enzymes in the acrosome** (head region) | The acrosome is a cap‑like structure at the tip of the sperm head containing **digestive enzymes**. When the sperm reaches the egg, these enzymes are released to **digest a pathway through the jelly coat** surrounding the egg, enabling the sperm to penetrate and fertilise it |
 | **Streamlined head** | Reduces resistance as the sperm swims |
 
-**Egg cell (ovum) adaptations** [reference:54][reference:55]:
+**Egg cell (ovum) adaptations** :
 
 | Adaptation | Function |
 | :--- | :--- |
@@ -282,22 +282,22 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 After fertilisation in the oviduct:
 
 1. The **zygote** undergoes repeated cell divisions by **mitosis** as it travels down the oviduct towards the uterus (this journey takes approximately 3 days).
-2. It becomes a solid ball of cells called an **embryo** [reference:56].
+2. It becomes a solid ball of cells called an **embryo** .
 3. The embryo reaches the uterus and **implants into the thick, spongy lining** (endometrium) of the uterus wall.
 4. After implantation, the embryo continues to grow and develop. A structure called the **placenta** forms at the site of implantation, connecting the developing embryo to the mother's blood supply.
 
 #### 16.4.7 Development of the Foetus: Key Structures (Core)
 
-The syllabus requires you to identify and state the functions of the following structures in the development of the foetus [reference:57].
+The syllabus requires you to identify and state the functions of the following structures in the development of the foetus .
 
 | Structure | Function |
 | :--- | :--- |
-| **Placenta** | A temporary organ that develops from the embryo's outer cells and the mother's uterine lining. It is the site of **exchange of materials** between the mother's blood and the foetus's blood. The mother and foetus's blood supplies are extremely close but **never mix**. The placenta delivers oxygen and dissolved nutrients (glucose, amino acids, vitamins, minerals, antibodies) from the mother to the foetus. It removes waste products (carbon dioxide, urea) from the foetus's blood into the mother's blood. The mother's body then excretes these wastes. The placenta also produces the hormone **progesterone** to maintain the pregnancy [reference:58][reference:59][reference:60]. |
-| **Umbilical cord** | The cord that **physically connects the foetus to the placenta**. It contains the umbilical artery and umbilical vein – blood vessels that carry the foetus's blood to and from the placenta. There are no nerves in the umbilical cord, so cutting it after birth is not painful [reference:61]. |
+| **Placenta** | A temporary organ that develops from the embryo's outer cells and the mother's uterine lining. It is the site of **exchange of materials** between the mother's blood and the foetus's blood. The mother and foetus's blood supplies are extremely close but **never mix**. The placenta delivers oxygen and dissolved nutrients (glucose, amino acids, vitamins, minerals, antibodies) from the mother to the foetus. It removes waste products (carbon dioxide, urea) from the foetus's blood into the mother's blood. The mother's body then excretes these wastes. The placenta also produces the hormone **progesterone** to maintain the pregnancy . |
+| **Umbilical cord** | The cord that **physically connects the foetus to the placenta**. It contains the umbilical artery and umbilical vein – blood vessels that carry the foetus's blood to and from the placenta. There are no nerves in the umbilical cord, so cutting it after birth is not painful . |
 | **Amniotic sac** (amnion) | A tough membrane that surrounds and encloses the developing embryo/foetus, forming a sealed, fluid‑filled bag |
-| **Amniotic fluid** | The fluid contained within the amniotic sac, made mainly from the mother's blood plasma. It **cushions the developing foetus from physical bumps and jolts** to the mother's abdomen, **allows the foetus to move freely** (promoting muscle and bone development), **maintains a constant temperature** around the foetus, and acts as a **barrier to infection** [reference:62] |
+| **Amniotic fluid** | The fluid contained within the amniotic sac, made mainly from the mother's blood plasma. It **cushions the developing foetus from physical bumps and jolts** to the mother's abdomen, **allows the foetus to move freely** (promoting muscle and bone development), **maintains a constant temperature** around the foetus, and acts as a **barrier to infection**  |
 
-**Key point to remember**: The placenta allows EXCHANGE of substances – oxygen, glucose, amino acids cross from mother to foetus; carbon dioxide and urea cross from foetus to mother. The two blood supplies are very close but **do not mix** [reference:63][reference:64].
+**Key point to remember**: The placenta allows EXCHANGE of substances – oxygen, glucose, amino acids cross from mother to foetus; carbon dioxide and urea cross from foetus to mother. The two blood supplies are very close but **do not mix** .
 
 #### 16.4.8 The Placenta as an Exchange Organ and Its Limitations (Supplement)
 
@@ -312,11 +312,11 @@ Materials that cross from **foetus → mother**: carbon dioxide, urea (waste pro
 
 Transport mechanisms: most substances cross by **diffusion** (down their concentration gradients); some (e.g. amino acids) are actively transported for more efficient transfer.
 
-**Barrier function**: The placenta normally acts as a selective barrier. However, **some pathogens and toxins can cross** the placenta and affect the foetus [reference:65]:
+**Barrier function**: The placenta normally acts as a selective barrier. However, **some pathogens and toxins can cross** the placenta and affect the foetus :
 
 - **Pathogens that can cross**: rubella (German measles) virus, HIV, Zika virus, *Toxoplasma*
 - **Toxins that can cross**: nicotine (from cigarette smoke), alcohol, certain drugs (e.g. heroin, cocaine, thalidomide)
-- This is why pregnant women are advised not to smoke (nicotine reduces oxygen supply to the foetus and can cause low birth weight), not to drink alcohol (alcohol can cause foetal alcohol syndrome, leading to brain damage and facial abnormalities), and to avoid certain medications during pregnancy [reference:66][reference:67].
+- This is why pregnant women are advised not to smoke (nicotine reduces oxygen supply to the foetus and can cause low birth weight), not to drink alcohol (alcohol can cause foetal alcohol syndrome, leading to brain damage and facial abnormalities), and to avoid certain medications during pregnancy .
 
 ---
 
@@ -324,58 +324,58 @@ Transport mechanisms: most substances cross by **diffusion** (down their concent
 
 #### 16.5.1 Hormones and Puberty (Core)
 
-**Puberty** is the stage in human development when **secondary sexual characteristics** begin to appear. This occurs under the control of **sex hormones** [reference:68].
+**Puberty** is the stage in human development when **secondary sexual characteristics** begin to appear. This occurs under the control of **sex hormones** .
 
 **Primary sexual characteristics** are the reproductive organs present at birth (e.g. penis and testes in males; ovaries and uterus in females).
 
-**Secondary sexual characteristics** are the physical changes that occur during puberty as children become adolescents. They are controlled by the release of hormones: **oestrogen** in girls and **testosterone** in boys [reference:69].
+**Secondary sexual characteristics** are the physical changes that occur during puberty as children become adolescents. They are controlled by the release of hormones: **oestrogen** in girls and **testosterone** in boys .
 
 **Testosterone** (male sex hormone):
 - **Produced by**: The **testes**
 - **Main role**: Controls the development of male secondary sexual characteristics during puberty
-- **Effects**: stimulates sperm production; causes deepening of the voice; growth of facial, pubic and body hair; increase in muscle mass and body size; growth of the penis and testes [reference:70]
+- **Effects**: stimulates sperm production; causes deepening of the voice; growth of facial, pubic and body hair; increase in muscle mass and body size; growth of the penis and testes 
 
 **Oestrogen** (female sex hormone):
 - **Produced by**: The **ovaries**
 - **Main role**: Controls the development of female secondary sexual characteristics and regulates the menstrual cycle
-- **Effects**: stimulates development of breasts; starts the menstrual cycle; growth of pubic and underarm hair; widening of the hips; development of fat distribution in hips and thighs [reference:71]
+- **Effects**: stimulates development of breasts; starts the menstrual cycle; growth of pubic and underarm hair; widening of the hips; development of fat distribution in hips and thighs 
 
-Some changes occur to both sexes during puberty: growth of sexual organs, growth of body hair, and emotional changes (increased interest in sex, mood swings) [reference:72].
+Some changes occur to both sexes during puberty: growth of sexual organs, growth of body hair, and emotional changes (increased interest in sex, mood swings) .
 
 #### 16.5.2 The Menstrual Cycle (Core)
 
-The **menstrual cycle** is a roughly **28‑day** (average) monthly process involving hormonal changes, ovulation, and preparation of the uterus for possible pregnancy. It begins at puberty (around age 12) and continues until menopause (around age 45–55) [reference:73][reference:74].
+The **menstrual cycle** is a roughly **28‑day** (average) monthly process involving hormonal changes, ovulation, and preparation of the uterus for possible pregnancy. It begins at puberty (around age 12) and continues until menopause (around age 45–55) .
 
-The menstrual cycle is described in terms of **changes in the ovaries** and **changes in the lining of the uterus** [reference:75].
+The menstrual cycle is described in terms of **changes in the ovaries** and **changes in the lining of the uterus** .
 
 | Day Range | Changes in the Ovaries | Changes in the Uterus Lining (Endometrium) |
 | :--- | :--- | :--- |
-| **Day 1–5** (Menstruation) | The ovary is at rest; low hormone levels | The uterine lining **breaks down and is shed** as menstrual blood through the vagina (commonly called a "period") [reference:76] |
-| **Day 6–13** (Follicular phase) | A **follicle** (a sac containing an immature egg) develops in the ovary. The follicle produces oestrogen [reference:77] | The lining of the uterus **begins to thicken** again in response to oestrogen – becomes spongy and rich in blood vessels to prepare for possible implantation [reference:78] |
-| **Day 14** (Ovulation) | **Ovulation**: a mature egg is released from the ovary. The egg is swept into the oviduct by the funnel‑shaped end of the oviduct [reference:79] | The lining is now **thick and rich in blood vessels**, ready to receive a fertilised egg (zygote) [reference:80] |
-| **Day 15–28** (Luteal phase) | The empty follicle (after the egg has been released) becomes the **corpus luteum** (Latin for "yellow body"). The corpus luteum secretes progesterone [reference:81]. | The lining **remains thick** and well‑supplied with blood under the influence of progesterone, ready for implantation [reference:82]. If no fertilisation occurs, the corpus luteum breaks down (usually around day 26–28), progesterone levels drop, and the lining is no longer maintained → this triggers the start of a new cycle (Day 1: menstruation). |
+| **Day 1–5** (Menstruation) | The ovary is at rest; low hormone levels | The uterine lining **breaks down and is shed** as menstrual blood through the vagina (commonly called a "period")  |
+| **Day 6–13** (Follicular phase) | A **follicle** (a sac containing an immature egg) develops in the ovary. The follicle produces oestrogen  | The lining of the uterus **begins to thicken** again in response to oestrogen – becomes spongy and rich in blood vessels to prepare for possible implantation  |
+| **Day 14** (Ovulation) | **Ovulation**: a mature egg is released from the ovary. The egg is swept into the oviduct by the funnel‑shaped end of the oviduct  | The lining is now **thick and rich in blood vessels**, ready to receive a fertilised egg (zygote)  |
+| **Day 15–28** (Luteal phase) | The empty follicle (after the egg has been released) becomes the **corpus luteum** (Latin for "yellow body"). The corpus luteum secretes progesterone . | The lining **remains thick** and well‑supplied with blood under the influence of progesterone, ready for implantation . If no fertilisation occurs, the corpus luteum breaks down (usually around day 26–28), progesterone levels drop, and the lining is no longer maintained → this triggers the start of a new cycle (Day 1: menstruation). |
 
 **If fertilisation occurs**: The zygote implants into the thick uterine lining. The developing embryo produces a hormone (hCG – human chorionic gonadotropin) that keeps the corpus luteum alive, so progesterone levels stay high and the lining is maintained. No menstruation occurs – this is the earliest sign of pregnancy.
 
-**If fertilisation does NOT occur**: The corpus luteum breaks down. Hormone levels fall. The uterine lining is shed → menstruation begins, and the cycle restarts [reference:83].
+**If fertilisation does NOT occur**: The corpus luteum breaks down. Hormone levels fall. The uterine lining is shed → menstruation begins, and the cycle restarts .
 
 #### 16.5.3 Hormonal Control of the Menstrual Cycle (Supplement)
 
-The menstrual cycle is controlled by four hormones. You must know their **sites of production** and their **roles** [reference:84].
+The menstrual cycle is controlled by four hormones. You must know their **sites of production** and their **roles** .
 
 | Hormone | Where produced | Main roles |
 | :--- | :--- | :--- |
-| **FSH** (Follicle‑Stimulating Hormone) | **Pituitary gland** (in the brain) | (1) Stimulates the **development of a follicle** in the ovary. (2) Stimulates the developing follicle to produce **oestrogen** [reference:85][reference:86] |
-| **LH** (Luteinising Hormone) | **Pituitary gland** (in the brain) | (1) Triggers **ovulation** (release of the mature egg) around Day 14. (2) Stimulates the empty follicle to develop into the **corpus luteum**, which produces progesterone. LH is released as a large surge triggered by a peak in oestrogen [reference:87][reference:88] |
+| **FSH** (Follicle‑Stimulating Hormone) | **Pituitary gland** (in the brain) | (1) Stimulates the **development of a follicle** in the ovary. (2) Stimulates the developing follicle to produce **oestrogen**  |
+| **LH** (Luteinising Hormone) | **Pituitary gland** (in the brain) | (1) Triggers **ovulation** (release of the mature egg) around Day 14. (2) Stimulates the empty follicle to develop into the **corpus luteum**, which produces progesterone. LH is released as a large surge triggered by a peak in oestrogen  |
 | **Oestrogen** | **Developing follicle** in the ovary (during the menstrual cycle); **placenta** (during pregnancy) | (1) Stimulates **thickening** and repair of the uterine lining after menstruation. (2) **Inhibits further FSH secretion** (negative feedback – prevents more follicles from developing in the same cycle). (3) At a high level just before ovulation, oestrogen **stimulates LH release** (positive feedback), triggering ovulation |
-| **Progesterone** | **Corpus luteum** in the ovary (during the menstrual cycle); **placenta** (during pregnancy) | (1) **Maintains the thick uterine lining** throughout the second half of the cycle (days 14–28) so that a fertilised egg can implant. (2) **Inhibits FSH and LH** (negative feedback – prevents ovulation during pregnancy) [reference:89] |
+| **Progesterone** | **Corpus luteum** in the ovary (during the menstrual cycle); **placenta** (during pregnancy) | (1) **Maintains the thick uterine lining** throughout the second half of the cycle (days 14–28) so that a fertilised egg can implant. (2) **Inhibits FSH and LH** (negative feedback – prevents ovulation during pregnancy)  |
 
 The four hormones interact in a tightly regulated sequence:
 
 1. **FSH** is released from the pituitary → stimulates **follicle development**.
 2. The developing **follicle secretes oestrogen** → uterine lining thickens.
 3. Oestrogen rises to a peak → triggers a **surge in LH** → **ovulation** (day 14).
-4. The ruptured follicle becomes the **corpus luteum** and secretes **progesterone** → maintains the uterine lining [reference:90].
+4. The ruptured follicle becomes the **corpus luteum** and secretes **progesterone** → maintains the uterine lining .
 5. If pregnancy occurs, the corpus luteum continues to produce progesterone until the placenta takes over.
 6. If no pregnancy, corpus luteum degenerates → progesterone falls → **menstruation**.
 
@@ -385,16 +385,16 @@ The four hormones interact in a tightly regulated sequence:
 
 #### 16.6.1 What is a Sexually Transmitted Infection? (Core)
 
-A **sexually transmitted infection (STI)** is an infection that is transmitted through **sexual contact** (vaginal, anal or oral intercourse). The pathogen passes from an infected person to an uninfected person during sexual activity [reference:91].
+A **sexually transmitted infection (STI)** is an infection that is transmitted through **sexual contact** (vaginal, anal or oral intercourse). The pathogen passes from an infected person to an uninfected person during sexual activity .
 
 #### 16.6.2 HIV and AIDS (Core)
 
-- **HIV** (Human Immunodeficiency Virus) is a **pathogen** (a virus) that causes an STI [reference:92].
-- HIV infection may lead to **AIDS** (Acquired Immune Deficiency Syndrome) if left untreated [reference:93]. AIDS is the final, most severe stage of HIV infection, when the immune system is so badly damaged that the person becomes vulnerable to opportunistic infections and certain cancers that a healthy immune system would normally control.
+- **HIV** (Human Immunodeficiency Virus) is a **pathogen** (a virus) that causes an STI .
+- HIV infection may lead to **AIDS** (Acquired Immune Deficiency Syndrome) if left untreated . AIDS is the final, most severe stage of HIV infection, when the immune system is so badly damaged that the person becomes vulnerable to opportunistic infections and certain cancers that a healthy immune system would normally control.
 
 **How HIV works**: HIV infects and destroys **helper T‑lymphocytes** (a type of white blood cell essential for coordinating the immune response). As the number of these cells declines, the immune system progressively weakens, leaving the body unable to fight off infections that would normally be harmless.
 
-**Methods of HIV transmission** [reference:94]:
+**Methods of HIV transmission** :
 - **Unprotected sexual intercourse** with an infected person (the most common mode)
 - **Sharing needles or syringes** contaminated with infected blood (e.g. intravenous drug use)
 - **From mother to child** – across the placenta during pregnancy, during childbirth (contact with infected blood and fluids), or through breast milk during breastfeeding
@@ -405,7 +405,7 @@ A **sexually transmitted infection (STI)** is an infection that is transmitted t
 
 #### 16.6.3 Controlling the Spread of STIs (Core)
 
-The spread of STIs can be controlled through [reference:95]:
+The spread of STIs can be controlled through :
 
 1. **Using condoms** (barrier methods) during sexual intercourse – condoms prevent direct contact with infected body fluids (semen, vaginal fluid, blood) and are highly effective when used correctly and consistently.
 2. **Limiting the number of sexual partners** – reducing the number of partners reduces the chance of encountering an infected individual.
@@ -458,9 +458,9 @@ The spread of STIs can be controlled through [reference:95]:
 
 | Common Error | Correct Answer |
 | :--- | :--- |
-| Saying fertilisation occurs in the uterus | Fertilisation occurs in the **oviduct** (Fallopian tube) [reference:96] |
-| Confusing placenta and umbilical cord | **Placenta** = the exchange organ (nutrients, gases, waste). **Umbilical cord** = the connecting cable. The placenta allows exchange; the umbilical cord carries the foetus's blood to and from it [reference:97] |
-| Saying the mother's and foetus's blood mix | The blood supplies **do not mix** – they are separated by a thin membrane. Exchange occurs by diffusion across this barrier [reference:98] |
+| Saying fertilisation occurs in the uterus | Fertilisation occurs in the **oviduct** (Fallopian tube)  |
+| Confusing placenta and umbilical cord | **Placenta** = the exchange organ (nutrients, gases, waste). **Umbilical cord** = the connecting cable. The placenta allows exchange; the umbilical cord carries the foetus's blood to and from it  |
+| Saying the mother's and foetus's blood mix | The blood supplies **do not mix** – they are separated by a thin membrane. Exchange occurs by diffusion across this barrier  |
 | Confusing pollination and fertilisation in plants | **Pollination** = transfer of pollen from anther to stigma. **Fertilisation** = fusion of pollen nucleus with egg nucleus inside ovule. Pollination must happen first |
 | Writing "the flower becomes the fruit" | The **ovary** develops into the fruit. The **ovule** develops into the seed. Other flower parts wither and fall off |
 | Confusing FSH and LH roles | **FSH** = stimulates follicle development + oestrogen production. **LH** = triggers ovulation + stimulates progesterone production |

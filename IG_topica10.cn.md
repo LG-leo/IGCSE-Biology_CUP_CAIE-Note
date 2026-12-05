@@ -173,19 +173,19 @@
 
 | 单点考题 | 答案 |
 | :--- | :--- |
-| Name the four types of pathogen. | Virus, bacterium, fungus, protoctist[reference:44] |
-| State one way in which a pathogen can be transmitted. | Direct contact / through contaminated water / through air (droplets) / by a vector[reference:45] |
-| Name the disease caused by the bacterium *Vibrio cholerae*. | Cholera[reference:46] |
-| Which component of blood produces antibodies? | White blood cells / lymphocytes[reference:47] |
-| State the type of immunity gained by being vaccinated against a disease. | Active immunity[reference:48] |
-| Name one chemical barrier in the body. | Stomach acid / mucus[reference:49] |
-| What is the role of memory cells in immunity? | Enable rapid antibody production upon re‑infection (long‑term immunity)[reference:50] |
-| State the name of the bacterium that causes cholera. | *Vibrio cholerae*[reference:51] |
+| Name the four types of pathogen. | Virus, bacterium, fungus, protoctist |
+| State one way in which a pathogen can be transmitted. | Direct contact / through contaminated water / through air (droplets) / by a vector |
+| Name the disease caused by the bacterium *Vibrio cholerae*. | Cholera |
+| Which component of blood produces antibodies? | White blood cells / lymphocytes |
+| State the type of immunity gained by being vaccinated against a disease. | Active immunity |
+| Name one chemical barrier in the body. | Stomach acid / mucus |
+| What is the role of memory cells in immunity? | Enable rapid antibody production upon re‑infection (long‑term immunity) |
+| State the name of the bacterium that causes cholera. | *Vibrio cholerae* |
 | How is HIV transmitted? | Sexual contact / contact with infected blood / mother to child |
-| Which cells produce mucus? | Goblet cells[reference:52] |
-| What is the function of the skin in defence? | Physical barrier preventing pathogen entry[reference:53] |
-| State one way sewage treatment helps control disease spread. | Removes pathogens from waste water before it enters water sources[reference:54] |
-| What is a transmissible disease? | A disease in which the pathogen can be passed from one host to another[reference:55] |
+| Which cells produce mucus? | Goblet cells |
+| What is the function of the skin in defence? | Physical barrier preventing pathogen entry |
+| State one way sewage treatment helps control disease spread. | Removes pathogens from waste water before it enters water sources |
+| What is a transmissible disease? | A disease in which the pathogen can be passed from one host to another |
 
 ---
 

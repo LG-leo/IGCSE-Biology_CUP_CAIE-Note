@@ -7,7 +7,7 @@
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
-Metabolism is the word used to describe all the chemical reactions that happen within a cell or organism[reference:0]. Some reactions join smaller molecules together to make bigger ones (anabolism), while others break larger molecules into smaller ones (catabolism) to release energy.
+Metabolism is the word used to describe all the chemical reactions that happen within a cell or organism. Some reactions join smaller molecules together to make bigger ones (anabolism), while others break larger molecules into smaller ones (catabolism) to release energy.
 
 ## 1.1 Characteristics of Living Organisms (MRS GREN)
 
