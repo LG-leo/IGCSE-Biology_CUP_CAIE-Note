@@ -148,44 +148,6 @@ During exercise, muscle cells respire more → **more CO₂ produced** → CO₂
 
 ---
 
-### 11.1.10 Effects of Smoking (Beyond syllabus)
-
-| Disease / effect | Causing agent | Mechanism |
-| :--- | :--- | :--- |
-| **Chronic bronchitis** | tar, smoke | chronic inflammation → goblet cell hyperplasia → excess mucus → persistent cough |
-| **Emphysema** | particulates in smoke | inflammation → release of elastase by macrophages → breakdown of alveolar walls → reduced surface area → breathlessness |
-| **Lung cancer** | carcinogens in tar (e.g. benzopyrene) | DNA mutation in lung cells → uncontrolled cell division → tumour |
-| **Cardiovascular effects** | nicotine, carbon monoxide | CO binds to haemoglobin (irreversibly) reducing oxygen‑carrying capacity; nicotine causes vasoconstriction and raises blood pressure |
-
-> *Note: The detailed effects of smoking are not required in the gas exchange syllabus for 2026–2028, but they are often tested in other topics (e.g. Topic 15 Drugs).*
-
----
-
-### 11.1.11 Cholera (Supplement)
-
-> ⚠ Placement note: this section officially belongs to 10.1 Diseases and immunity (Supplement) and is to be moved there.
-
-#### 11.1.11.1 Causative Agent and Transmission
-- **Pathogen**: *Vibrio cholerae* (a bacterium).
-- **Transmission**: through **contaminated water** (drinking water or food contaminated with sewage).
-
-#### 11.1.11.2 Mechanism of Cholera Toxin (Paper 4 high frequency)
-1. The cholera bacterium produces a **toxin** that acts on the epithelial cells of the small intestine.
-2. The toxin stimulates the **secretion of chloride ions (Cl⁻)** into the lumen of the small intestine.
-3. Increased Cl⁻ concentration in the lumen lowers water potential (makes it more negative).
-4. Water moves from the blood/tissues into the intestinal lumen by **osmosis**.
-5. Result: **profuse watery diarrhoea** (rice‑water stool), leading to **dehydration** and **loss of ions**.
-
-#### 11.1.11.3 Effects on the Body
-- Massive water loss → decreased blood volume → low blood pressure, shock, possible death if not treated.
-- Loss of ions (Na⁺, K⁺, Cl⁻) → electrolyte imbalance, affects nerve and muscle function.
-
-#### 11.1.11.4 Treatment and Prevention
-- **Treatment**: oral rehydration solution (ORS) to replace water and electrolytes; intravenous fluids in severe cases.
-- **Prevention**: clean drinking water, sanitation, sewage treatment, vaccination.
-
----
-
 ## Appendix A Common Exam Traps
 
 | Wrong idea | Correct statement |
@@ -219,3 +181,21 @@ During exercise, muscle cells respire more → **more CO₂ produced** → CO₂
 ---
 
 > This document covers all IGCSE Biology Topic 11 content for the 2026–2028 syllabus, including the required supplement on **cholera**. Based on 15+ past papers and official mark schemes. For other topics, please refer to the corresponding notes.
+
+---
+
+## Appendix C Beyond syllabus
+
+### Effects of smoking
+
+> The 0610 (2026–2028) Topic 11 syllabus has no smoking statement; the following is commonly-taught extension material.
+
+
+| Disease / effect | Causing agent | Mechanism |
+| :--- | :--- | :--- |
+| **Chronic bronchitis** | tar, smoke | chronic inflammation → goblet cell hyperplasia → excess mucus → persistent cough |
+| **Emphysema** | particulates in smoke | inflammation → release of elastase by macrophages → breakdown of alveolar walls → reduced surface area → breathlessness |
+| **Lung cancer** | carcinogens in tar (e.g. benzopyrene) | DNA mutation in lung cells → uncontrolled cell division → tumour |
+| **Cardiovascular effects** | nicotine, carbon monoxide | CO binds to haemoglobin (irreversibly) reducing oxygen‑carrying capacity; nicotine causes vasoconstriction and raises blood pressure |
+
+> *Note: The detailed effects of smoking are not required in the gas exchange syllabus for 2026–2028, but they are often tested in other topics (e.g. Topic 15 Drugs).*

@@ -123,6 +123,10 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 
 **Treatment**: Oral rehydration therapy (ORT) — a solution of clean water with a small amount of salt (to replace lost ions) and sugar (glucose helps absorption of sodium ions and water in the small intestine). In severe cases, intravenous fluids may be required.
 
+**Effects on the body**: massive water loss → **fall in blood volume** → low blood pressure and shock; loss of Na⁺, K⁺ and Cl⁻ → **electrolyte imbalance** affecting nerve and muscle function. Death can follow if fluids are not replaced.
+
+**Prevention**: **clean water supply** and sanitation, proper sewage treatment, and vaccination where available.
+
 ---
 
 ## Appendix B Glossary (Key Terms Required by the Syllabus)
