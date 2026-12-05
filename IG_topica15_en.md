@@ -1,22 +1,20 @@
 # IGCSE Biology 0610 – Topic 15: Drugs
 
-## Important Notes
+> **Important Notes**
 
 This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 15, page 33) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with the official syllabus, syllabus checklists from chem‑bio.info, over 15 past papers (2017–2025), and authoritative revision sources including Save My Exams and Tutopiya. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
-## Part 1: Syllabus Mapping
+## Appendix A Syllabus Mapping
 
 | Syllabus Ref. | Core | Supplement |
 | :--- | :--- | :--- |
 | **15.1 Drugs** | Define a drug; describe the use of antibiotics for treating bacterial infections; state that some bacteria are resistant to antibiotics, reducing their effectiveness; state that antibiotics kill bacteria but do not affect viruses. | Explain how using antibiotics only when essential can limit the development of resistant bacteria such as MRSA. |
 
-## Part 2: Detailed Knowledge
+## 15.1 Drugs
 
-### 15.1 Drugs
-
-#### 15.1.1 What is a Drug?
+### 15.1.1 What is a Drug?
 
 A **drug** is any substance taken into the body that **modifies or affects chemical reactions** in the body.
 
@@ -27,7 +25,7 @@ Drugs can be:
 
 Drugs work by interfering with normal biochemical pathways in cells. Most medicinal drugs are designed to target specific processes in pathogens or diseased cells without harming healthy body cells.
 
-#### 15.1.2 Antibiotics – What They Are and How They Work
+### 15.1.2 Antibiotics – What They Are and How They Work
 
 **Antibiotics** are drugs that kill bacteria or prevent their growth. They are used to treat **bacterial infections**.
 
@@ -40,7 +38,7 @@ Drugs work by interfering with normal biochemical pathways in cells. Most medici
 - Viruses do not have their own metabolic machinery – they use the host cell’s machinery to replicate. Antibiotics cannot target viruses because viruses do not possess the structures (such as cell walls or bacterial‑specific ribosomes) that antibiotics act upon.
 - Treating a viral infection (such as influenza, the common cold or COVID‑19) with antibiotics is ineffective. This is a critical public health fact, and overuse of antibiotics for viral illnesses is a key driver of antibiotic resistance.
 
-#### 15.1.3 Antibiotic Resistance
+### 15.1.3 Antibiotic Resistance
 
 **What is antibiotic resistance?**
 - Some bacteria have **resistance** to certain antibiotics, meaning that the antibiotic no longer kills them or stops their growth.
@@ -58,7 +56,7 @@ Drugs work by interfering with normal biochemical pathways in cells. Most medici
 - This makes bacterial infections **harder to treat**, leading to longer illnesses, higher healthcare costs, and a greater risk of death from previously curable infections.
 - Resistant strains of bacteria, such as **MRSA** (methicillin‑resistant *Staphylococcus aureus*), are now a serious problem worldwide.
 
-#### 15.1.4 Limiting the Development of Resistant Bacteria (Supplement)
+### 15.1.4 Limiting the Development of Resistant Bacteria (Supplement)
 
 The development and spread of antibiotic resistance can be slowed by **using antibiotics only when essential**.
 
@@ -86,7 +84,7 @@ The key principle is that every time antibiotics are used, selection pressure is
 
 ---
 
-## Part 3: Glossary (Key Terms Required by the Syllabus)
+## Appendix B Glossary
 
 | Term | Definition |
 | :--- | :--- |
@@ -100,7 +98,7 @@ The key principle is that every time antibiotics are used, selection pressure is
 
 ---
 
-## Part 4: Common Exam Errors and Corrections
+## Appendix C Common Exam Errors and Corrections
 
 | Common Error | Correct Answer |
 | :--- | :--- |
