@@ -55,6 +55,15 @@ Diffusion is essential for gas exchange and solute transport:
   - **Excretion**: Water dissolves metabolic waste products (e.g. urea) so they can be removed in urine.
   - **Transport**: Blood plasma (mostly water) transports blood cells, nutrients, hormones and waste products.
 
+- **Water: importance and properties (moved from Topic 4)**:
+  - **Importance**:
+    - Excellent solvent (most biochemical reactions occur in solution)
+    - Transport medium (blood, lymph, plant sap)
+    - Participates in chemical reactions (hydrolysis, photosynthesis)
+    - Temperature regulation (high specific heat capacity → buffers temperature; evaporative cooling)
+    - Lubricant (synovial fluid, mucus)
+  - **Exam point**: Why is water essential as a solvent? → Polar molecule; dissolves ions and polar substances; non‑polar molecules (e.g. fats) do not dissolve.
+
 ### 3.2.2 Definition and Conditions for Osmosis
 
 - **Definition**: Osmosis is the **net movement of water molecules** from a region of **higher water potential** (a dilute solution) to a region of **lower water potential** (a concentrated solution), through a **partially permeable membrane**.

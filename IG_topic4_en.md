@@ -4,7 +4,7 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 > **🔬 Complete Notes (Core & Supplement, 2026–2028 Syllabus + Exam‑Style Additions)**
 
-> Compiled using the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. Includes element composition, food tests, carbohydrates, fats, proteins, vitamin C, water, DNA. **Monosaccharides / disaccharides / polysaccharides are high‑frequency exam topics – fully covered even though not explicitly listed in the syllabus.**  
+> Compiled using the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. Includes element composition, food tests, carbohydrates, fats, proteins, vitamin C and DNA. (Enzymes moved to Topic 5; water moved to Topic 3.) **Monosaccharides / disaccharides / polysaccharides are high‑frequency exam topics – fully covered even though not explicitly listed in the syllabus.**  
 > Each concept gives **standard definitions**, **keywords**, **examples** and **exam traps** – ready for Paper 2 and Paper 4.
 
 ---
@@ -21,66 +21,9 @@
 | **Water** | H, O | Inorganic but essential solvent |
 | **DNA** | C, H, O, N, P | Phosphate group contains P; deoxyribose contains C,H,O; bases contain N |
 
-### 4.1.2 Enzymes with biological molecules
-> ⚠ Attribution note: this content officially belongs to 5.1 Enzymes (see docs/ALIGN_TODO.md B2)
-#### 4.1.2.1 Carbohydrates
+### 4.1.2 Food Tests (Common Chemical Tests)
 
-| Enzyme | Substrate | Product(s) | Where | Notes for Paper 4 |
-|--------|-----------|------------|-------|-------------------|
-| **Amylase** | Starch (also glycogen) | Maltose | Mouth (salivary glands), Pancreas, Small intestine | Optimum pH ~7; amylase from pancreas works in small intestine |
-| **Maltase** | Maltose | Glucose + Glucose | Small intestine (brush border) | Maltose = glucose + glucose |
-| **Sucrase** | Sucrose | Glucose + Fructose | Small intestine (brush border) | Sucrose = glucose + fructose |
-| **Lactase** | Lactose | Glucose + Galactose | Small intestine (brush border) | Lactose = glucose + galactose; deficiency → lactose intolerance |
-
-**What about glucose and glycogen?**
-- **Glucose** is a **monosaccharide** — no enzyme digests it further. It's absorbed directly into blood.
-- **Glycogen** (animal storage) — **same enzyme as starch**: **amylase** breaks it down (same α-1,4 glycosidic bonds). You don't need a separate enzyme name at IGCSE.
-- **Cellulose** — humans have **no enzyme** to digest it (we lack cellulase). It's fibre.
-
-| Enzyme | Substrate | Product | Notes |
-|---|---|---|---|
-| Glucoamylase (γ-amylase) | Starch, maltose | D-Glucose | Hydrolyzes α-1,4 and α-1,6 bonds |
-| Maltase (α-glucosidase) | Maltose | 2 × D-Glucose | Hydrolyzes α-1,4 bond in maltose |
-| Lactase (β-galactosidase) | Lactose | D-Glucose + D-Galactose | Hydrolyzes β-1,4 bond; deficiency → lactose intolerance |
-
-#### 4.1.2.2 Lipids
-
-| Enzyme | Substrate | Product(s) | Where | Notes |
-|--------|-----------|------------|-------|-------|
-| **Lipase** | Lipids (fats/oils) | Fatty acids + Glycerol | Pancreas, Small intestine | Optimum pH ~8; works with bile (bile emulsifies, not an enzyme) |
-
-**Lipase is water-soluble. Lipids are insoluble in water. So lipase can only act at the surface of lipid droplets (the oil-water interface).** This is why **bile** is important: it emulsifies large fat globules into tiny droplets, increasing the surface area for lipase to work on → faster digestion.
-
-#### 4.1.2.3 Proteins
-
-| Enzyme | Substrate | Product(s) | Where | Notes |
-|--------|-----------|------------|-------|-------|
-| **Pepsin** | Proteins | Peptides | Stomach | Optimum pH ~2 (acidic); secreted as pepsinogen |
-| **Trypsin** | Proteins / Peptides | Shorter peptides | Pancreas, Small intestine | Optimum pH ~8; activates other enzymes |
-| **Peptidases** (e.g. carboxypeptidase, aminopeptidase) | Peptides | Amino acids | Small intestine (brush border) | Exopeptidases — nibble off end amino acids |
-
----
-
-### 4.1.3 🔬 Catalase — The Practical Enzyme (Paper 4 favourite)
-
-| Enzyme | Substrate | Product(s) | Notes |
-|--------|-----------|------------|-------|
-| **Catalase** | Hydrogen peroxide (H₂O₂) | Water (H₂O) + Oxygen (O₂) | Found in liver, potato, yeast; used to investigate effect of temperature/pH on enzymes |
-
-This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
-- Effervescence (O₂ bubbles)
-- The glowing splint test (relights → oxygen)
-- Rate measured by: time for disc to rise / volume of gas collected
-- Effect of pH: rate highest at optimum pH, lower at acidic or alkaline pH (denaturation)
-- Effect of temperature: rate increases up to optimum, then drops sharply (denaturation)
-- Control variables: enzyme concentration, substrate concentration, temperature (if not the variable being tested), pH (if not the variable being tested), etc.
-- Common mistakes: forgetting to include a control, not measuring rate properly, not keeping variables constant, etc.
-
----
-
-### 4.1.4 Food Tests (Common Chemical Tests)
-
-#### 4.1.4.1 Starch test
+#### 4.1.2.1 Starch test
 
 | Item | Details |
 |:---|:---|
@@ -89,7 +32,7 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 | **Negative result** | Remains yellow/brown |
 | **Note** | After starch digestion by amylase, iodine stays yellow/brown |
 
-#### 4.1.4.2 Reducing sugar test (Benedict’s test)
+#### 4.1.2.2 Reducing sugar test (Benedict’s test)
 
 | Item | Details |
 |:---|:---|
@@ -114,7 +57,7 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 *   **⭐ Common exam trap**: Some students mistakenly think that all sugars will give a positive Benedict's test. Remember, only reducing sugars do, and non-reducing sugars require hydrolysis first.
 
 
-#### 4.1.4.3 Protein test (Biuret test)
+#### 4.1.2.3 Protein test (Biuret test)
 
 | Item | Details |
 |:---|:---|
@@ -123,7 +66,7 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 | **Negative result** | Remains blue |
 | **Note** | Alkaline conditions needed: add NaOH first, then a few drops of dilute CuSO₄ |
 
-#### 4.1.4.4 Fat test (ethanol emulsion test)
+#### 4.1.2.4 Fat test (ethanol emulsion test)
 
 | Item | Details |
 |:---|:---|
@@ -133,7 +76,7 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 | **Negative result** | Clear solution |
 | **Note** | For solid samples, grind first before adding ethanol. |
 
-#### 4.1.4.5 Vitamin C test (DCPIP test)
+#### 4.1.2.5 Vitamin C test (DCPIP test)
 
 | Item | Details |
 |:---|:---|
@@ -146,9 +89,9 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 
 ---
 
-### 4.1.5 Carbohydrates
+### 4.1.3 Carbohydrates
 
-#### 4.1.5.1 Classification (high‑frequency exam topic)
+#### 4.1.3.1 Classification (high‑frequency exam topic)
 
 | Type | Examples | Features | Exam points |
 |:---|:---|:---|:---|
@@ -165,7 +108,7 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 > - “Polysaccharide that makes up plant cell walls” → **cellulose**.  
 > - “Give an example of a disaccharide” → sucrose, maltose or lactose.
 
-#### 4.1.5.2 Related equations and roles
+#### 4.1.3.2 Related equations and roles
 
 - Glucose test: reducing sugar + Benedict’s → brick‑red precipitate.
 - Starch digestion: starch –(amylase)→ maltose –(maltase)→ glucose.
@@ -173,7 +116,7 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 
 ---
 
-### 4.1.6 Fats (Lipids)
+### 4.1.4 Fats (Lipids)
 
 - **Composition**: 1 glycerol + 3 fatty acids → triglyceride.
 - **Saturated vs unsaturated** (supplementary knowledge):
@@ -190,7 +133,7 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 
 ---
 
-### 4.1.7 Proteins
+### 4.1.5 Proteins
 
 - **Building blocks**: amino acids joined by peptide bonds → polypeptide chains.
 - **Levels of structure** (brief): primary (amino acid sequence) → secondary (α‑helix, β‑sheet) → tertiary (3D conformation) → quaternary (multiple chains, e.g. haemoglobin).
@@ -205,7 +148,7 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 
 ---
 
-### 4.1.8 Vitamin C
+### 4.1.6 Vitamin C
 
 - **Chemical name**: ascorbic acid.
 - **Sources**: fresh fruits (citrus, kiwi), vegetables (peppers, broccoli).
@@ -215,21 +158,9 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 
 ---
 
-### 4.1.9 Water
+### 4.1.7 DNA
 
-- **Importance**:
-  - Excellent solvent (most biochemical reactions occur in solution)
-  - Transport medium (blood, lymph, plant sap)
-  - Participates in chemical reactions (hydrolysis, photosynthesis)
-  - Temperature regulation (high specific heat capacity → buffers temperature; evaporative cooling)
-  - Lubricant (synovial fluid, mucus)
-- **Exam point**: Why is water essential as a solvent? → Polar molecule; dissolves ions and polar substances; non‑polar molecules (e.g. fats) do not dissolve.
-
----
-
-### 4.1.10 DNA
-
-#### 4.1.10.1 Structure and composition
+#### 4.1.7.1 Structure and composition
 
 - **Full name**: Deoxyribonucleic acid.
 - **Double helix** (Watson & Crick):
@@ -238,7 +169,7 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
   - Sugar‑phosphate backbone on the outside, bases inside.
 - **Function**: carries genetic information, controls protein synthesis (via transcription and translation).
 
-#### 4.1.10.2 Link to protein synthesis (brief)
+#### 4.1.7.2 Link to protein synthesis (brief)
 
 - DNA transcribed into mRNA; mRNA translated into polypeptide chain.
 - Every three bases (codon) codes for one amino acid.
@@ -250,15 +181,15 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 
 | Wrong idea | Correct statement | Sub‑topic |
 |:---|:---|:---|
-| All carbohydrates turn iodine blue‑black | Only starch gives blue‑black; glucose, sucrose etc. do not | 4.1.5 |
-| All sugars give a positive Benedict’s test | Non‑reducing sugars (e.g. sucrose) must be hydrolysed first | 4.1.4 |
-| Biuret test detects fats | Biuret is for proteins; fat test is the ethanol emulsion test | 4.1.4 |
-| Vitamin C decolourises iodine | Vitamin C decolourises **DCPIP**, not iodine | 4.1.4 |
-| Cellulose is a type of starch | Cellulose is also a glucose polymer, but different structure; humans cannot digest it | 4.1.5 |
-| Glycogen is the plant storage carbohydrate | Plants store starch; animals store glycogen | 4.1.5 |
-| Fats are only for energy storage | Fats also provide insulation, protection, cell membrane component, etc. | 4.1.6 |
+| All carbohydrates turn iodine blue‑black | Only starch gives blue‑black; glucose, sucrose etc. do not | 4.1.3 |
+| All sugars give a positive Benedict’s test | Non‑reducing sugars (e.g. sucrose) must be hydrolysed first | 4.1.2 |
+| Biuret test detects fats | Biuret is for proteins; fat test is the ethanol emulsion test | 4.1.2 |
+| Vitamin C decolourises iodine | Vitamin C decolourises **DCPIP**, not iodine | 4.1.2 |
+| Cellulose is a type of starch | Cellulose is also a glucose polymer, but different structure; humans cannot digest it | 4.1.3 |
+| Glycogen is the plant storage carbohydrate | Plants store starch; animals store glycogen | 4.1.3 |
+| Fats are only for energy storage | Fats also provide insulation, protection, cell membrane component, etc. | 4.1.4 |
 | Proteins contain only C, H, O | Proteins always contain N, and sometimes S | 4.1 |
-| DNA contains ribose | DNA contains **deoxyribose**; RNA contains ribose | 4.1.10 |
+| DNA contains ribose | DNA contains **deoxyribose**; RNA contains ribose | 4.1.7 |
 
 ---
 
