@@ -1,12 +1,13 @@
 # IGCSE Biology 0610 – Topic 16: Reproduction
 
-## Important Notes
+> **Important Notes**
 
 This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 16, pages 33–36) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with the official syllabus, the IGCSE Biology 2026–2028 Syllabus Checklist for Topic 16, over 15 past papers (2017–2025), and authoritative revision sources including IITian Academy, Save My Exams, Tutopiya, TES and chem‑bio.info. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
-## Part 1: Syllabus Mapping
+
+## Appendix A Syllabus mapping
 
 | Syllabus Ref. | Core | Supplement |
 | :--- | :--- | :--- |
@@ -17,11 +18,11 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 | **16.5 Sex Hormones in Humans** | Describe roles of testosterone and oestrogen in development and regulation of secondary sexual characteristics during puberty; describe the menstrual cycle in terms of changes in the ovaries and in the lining of the uterus. | Describe sites of production of oestrogen and progesterone in the menstrual cycle and in pregnancy; explain the role of hormones in controlling the menstrual cycle and pregnancy, limited to FSH, LH, progesterone and oestrogen. |
 | **16.6 Sexually Transmitted Infections (STIs)** | Describe an STI as an infection transmitted through sexual contact; state that HIV is a pathogen that causes an STI; state that HIV infection may lead to AIDS; describe methods of HIV transmission; explain how the spread of STIs is controlled. | – |
 
-## Part 2: Detailed Knowledge
+---
 
-### 16.1 Asexual Reproduction
+## 16.1 Asexual reproduction
 
-#### 16.1.1 What is Asexual Reproduction? (Core)
+### 16.1.1 What is asexual reproduction?
 
 Asexual reproduction is a process resulting in the production of **genetically identical offspring** (clones) from **one parent**. It does not involve gametes (sex cells) or fertilisation. Cell division occurs by **mitosis**, which produces exact copies of the parent cell's genetic material. The offspring have exactly the same genes as the parent – they are **clones** .
 
@@ -32,7 +33,7 @@ Key features of asexual reproduction:
 - Offspring are **genetically identical** to the parent and to each other 
 - Cell division occurs by **mitosis** 
 
-#### 16.1.2 Examples of Asexual Reproduction (Core)
+### 16.1.2 Examples of asexual reproduction
 
 | Organism | Method of Asexual Reproduction | Description |
 | :--- | :--- | :--- |
@@ -43,7 +44,7 @@ Key features of asexual reproduction:
 | **Potato plants** | Tubers | Underground stems swell to form tubers. Each tuber contains stored starch and buds ("eyes"). Each eye can sprout and grow into a new, genetically identical potato plant . |
 | **Onions / Garlic** | Bulbs | A bulb is a short underground stem surrounded by swollen leaf bases full of stored food. New bulbs develop from the parent bulb's base, each capable of producing a genetically identical plant . |
 
-#### 16.1.3 Advantages and Disadvantages of Asexual Reproduction (Supplement)
+### 16.1.3 Advantages and disadvantages of asexual reproduction (Supplement)
 
 **(a) To a population of a species in the wild** :
 
@@ -65,9 +66,9 @@ Key features of asexual reproduction:
 
 ---
 
-### 16.2 Sexual Reproduction
+## 16.2 Sexual reproduction
 
-#### 16.2.1 What is Sexual Reproduction? (Core)
+### 16.2.1 What is sexual reproduction?
 
 Sexual reproduction is a process involving the **fusion of the nuclei of two gametes** (sex cells) to form a **zygote** (fertilised egg cell) and the production of offspring that are **genetically different** from each other .
 
@@ -77,12 +78,12 @@ Sexual reproduction is a process involving the **fusion of the nuclei of two gam
 - Because meiosis creates gametes with different combinations of alleles, offspring are genetically different from each other and from either parent.
 - Genetic variation arises through: (1) random assortment of chromosomes during meiosis, (2) crossing over between homologous chromosomes during meiosis, (3) random mating, and (4) random fertilisation (which sperm fertilises which egg).
 
-#### 16.2.2 Haploid and Diploid Nuclei (Supplement)
+### 16.2.2 Haploid and diploid nuclei (Supplement)
 
 - A **haploid nucleus** is a nucleus containing a **single set** of chromosomes. In humans, haploid cells contain 23 chromosomes. **Gametes** (sperm and egg cells) are haploid .
 - A **diploid nucleus** is a nucleus containing **two sets** of chromosomes. In humans, diploid cells contain 46 chromosomes (23 pairs). The **zygote** formed by fertilisation is diploid – it receives one set of chromosomes from each parent, restoring the full chromosome number.
 
-#### 16.2.3 Advantages and Disadvantages of Sexual Reproduction (Supplement)
+### 16.2.3 Advantages and disadvantages of sexual reproduction (Supplement)
 
 **(a) To a population of a species in the wild**:
 
@@ -103,9 +104,9 @@ Sexual reproduction is a process involving the **fusion of the nuclei of two gam
 
 ---
 
-### 16.3 Sexual Reproduction in Plants
+## 16.3 Sexual reproduction in plants
 
-#### 16.3.1 Structure of an Insect‑Pollinated Flower (Core)
+### 16.3.1 Structure of an insect-pollinated flower
 
 You must be able to **identify in diagrams and images, and draw** the following structures .
 
@@ -135,7 +136,7 @@ You must be able to **identify in diagrams and images, and draw** the following 
 
 **Diagram reference**: The male part is the **stamen** (= filament + anther). The female part is the **carpel/pistil** (= stigma + style + ovary + ovules).
 
-#### 16.3.2 Wind‑Pollinated Flowers (Core)
+### 16.3.2 Wind-pollinated flowers
 
 Wind‑pollinated flowers look very different from insect‑pollinated flowers. You must be able to identify and describe **anthers and stigmas** of a wind‑pollinated flower .
 
@@ -149,7 +150,7 @@ Wind‑pollinated flowers look very different from insect‑pollinated flowers. 
 | **Stigma** | Large, **feathery or brush‑like**, and hangs **outside** the flower to provide a large surface area to catch wind‑blown pollen from the air |
 | **Pollen** | Produced in **huge quantities** because much of it is wasted (it is transported by random wind, not directed by an insect). Pollen grains are **small, light, smooth and dry** so they can be carried easily by the wind |
 
-#### 16.3.3 Comparing Insect‑Pollinated vs Wind‑Pollinated Flowers (Core)
+### 16.3.3 Comparing insect-pollinated and wind-pollinated flowers
 
 | Feature | Insect‑Pollinated | Wind‑Pollinated |
 | :--- | :--- | :--- |
@@ -162,7 +163,7 @@ Wind‑pollinated flowers look very different from insect‑pollinated flowers. 
 | **Pollen grains** | Larger, sticky, spiky or sculpted to attach to insects' bodies | Small, light, smooth, dry – easily carried by wind |
 | **Examples** | Rose, sweet pea, foxglove, buttercup, sunflower | Grasses, maize, wheat, oak, birch |
 
-#### 16.3.4 Pollination (Core)
+### 16.3.4 Pollination
 
 **Pollination** is the transfer of pollen grains from the **anther** (male part) to the **stigma** (female part) of a flower .
 
@@ -180,7 +181,7 @@ Wind‑pollinated flowers look very different from insect‑pollinated flowers. 
 | **Colonisation** | Good for isolated populations where pollinators are scarce | Requires proximity to other plants of the same species |
 | **Risk of harmful recessive traits** | Higher – detrimental alleles may accumulate | Lower – harmful alleles can be masked by dominant alleles from the other parent |
 
-#### 16.3.5 Fertilisation in Plants (Core & Supplement)
+### 16.3.5 Fertilisation in plants
 
 **Core**: Fertilisation occurs when a **pollen nucleus** (male gamete) fuses with a **nucleus in an ovule** (female gamete) .
 
@@ -193,7 +194,7 @@ Wind‑pollinated flowers look very different from insect‑pollinated flowers. 
 5. **Fertilisation** – the tip of the pollen tube breaks, releasing the **male nucleus**. This nucleus travels down the pollen tube and **fuses with the female nucleus** inside the ovule, forming a **zygote**.
 6. **Post‑fertilisation changes** – The zygote develops into an **embryo plant** within the seed. The ovule develops into a **seed**. The ovary develops into a **fruit** (which encloses the seeds and aids their dispersal). Other flower parts (sepals, petals, stamens, stigma, style) wither and fall off.
 
-#### 16.3.6 Seed Germination (Core)
+### 16.3.6 Seed germination
 
 Germination is the process by which a seed begins to grow and develop into a new plant. The embryo inside the seed breaks dormancy and resumes growth when conditions are favourable.
 
@@ -209,9 +210,9 @@ The three environmental conditions required for seed germination are **water, ox
 
 ---
 
-### 16.4 Sexual Reproduction in Humans
+## 16.4 Sexual reproduction in humans
 
-#### 16.4.1 The Male Reproductive System (Core)
+### 16.4.1 The male reproductive system
 
 You must be able to **identify on diagrams** and **state the functions** of these structures .
 
@@ -226,7 +227,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 
 **Note**: Testes = sperm + testosterone. The prostate adds fluid to sperm → forms semen. Urethra = tube for either sperm or urine (never both at the same time) .
 
-#### 16.4.2 The Female Reproductive System (Core)
+### 16.4.2 The female reproductive system
 
 You must be able to **identify on diagrams** and **state the functions** of these structures .
 
@@ -240,7 +241,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 
 **Note**: Ovaries = eggs + hormones (oestrogen and progesterone). Fertilisation → oviduct. Uterus = foetus development. Vagina = receives sperm + birth canal .
 
-#### 16.4.3 Fertilisation in Humans (Core)
+### 16.4.3 Fertilisation in humans
 
 **Fertilisation** is the fusion of the **nuclei** from a male gamete (sperm cell) and a female gamete (egg cell) .
 
@@ -250,7 +251,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 - The sperm nucleus fuses with the egg nucleus, forming a **zygote**.
 - The zygote is **diploid** – it contains a full set of chromosomes (46 in humans), half from the mother and half from the father.
 
-#### 16.4.4 Adaptive Features of Gametes (Core)
+### 16.4.4 Adaptive features of gametes
 
 **Sperm cell adaptations** :
 
@@ -268,7 +269,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | **Cytoplasm containing energy stores** (food reserves) | Provides nutrients and energy for the developing zygote after fertilisation, supplying it as it repeatedly divides while travelling along the oviduct |
 | **Jelly‑like coating** | A glycoprotein layer (the zona pellucida) outside the cell membrane that **changes after fertilisation** to become impermeable to other sperm, preventing polyspermy (multiple sperm fertilising the same egg) |
 
-#### 16.4.5 Comparison of Male and Female Gametes (Core)
+### 16.4.5 Comparison of male and female gametes
 
 | Feature | Sperm | Egg (Ovum) |
 | :--- | :--- | :--- |
@@ -277,7 +278,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | **Motility** | Capable of locomotion – actively swims using its flagellum | Not capable of locomotion – moved passively by cilia in the oviduct and by contractions of the oviduct wall |
 | **Numbers produced** | Produced in **huge numbers** every day after puberty (~100‑300 million released per ejaculation) | Thousands of immature eggs in each ovary, but usually only **one** matures and is released per menstrual cycle (ovulation). Only around 400–500 are ovulated over a woman's reproductive lifetime |
 
-#### 16.4.6 Early Development: Zygote to Implantation (Core)
+### 16.4.6 Early development: zygote to implantation
 
 After fertilisation in the oviduct:
 
@@ -286,7 +287,7 @@ After fertilisation in the oviduct:
 3. The embryo reaches the uterus and **implants into the thick, spongy lining** (endometrium) of the uterus wall.
 4. After implantation, the embryo continues to grow and develop. A structure called the **placenta** forms at the site of implantation, connecting the developing embryo to the mother's blood supply.
 
-#### 16.4.7 Development of the Foetus: Key Structures (Core)
+### 16.4.7 Development of the foetus: key structures
 
 The syllabus requires you to identify and state the functions of the following structures in the development of the foetus .
 
@@ -299,7 +300,7 @@ The syllabus requires you to identify and state the functions of the following s
 
 **Key point to remember**: The placenta allows EXCHANGE of substances – oxygen, glucose, amino acids cross from mother to foetus; carbon dioxide and urea cross from foetus to mother. The two blood supplies are very close but **do not mix** .
 
-#### 16.4.8 The Placenta as an Exchange Organ and Its Limitations (Supplement)
+### 16.4.8 The placenta as an exchange organ and its limitations (Supplement)
 
 The placenta is adapted for efficient exchange of materials:
 
@@ -320,9 +321,9 @@ Transport mechanisms: most substances cross by **diffusion** (down their concent
 
 ---
 
-### 16.5 Sex Hormones in Humans
+## 16.5 Sex hormones in humans
 
-#### 16.5.1 Hormones and Puberty (Core)
+### 16.5.1 Hormones and puberty
 
 **Puberty** is the stage in human development when **secondary sexual characteristics** begin to appear. This occurs under the control of **sex hormones** .
 
@@ -342,7 +343,7 @@ Transport mechanisms: most substances cross by **diffusion** (down their concent
 
 Some changes occur to both sexes during puberty: growth of sexual organs, growth of body hair, and emotional changes (increased interest in sex, mood swings) .
 
-#### 16.5.2 The Menstrual Cycle (Core)
+### 16.5.2 The menstrual cycle
 
 The **menstrual cycle** is a roughly **28‑day** (average) monthly process involving hormonal changes, ovulation, and preparation of the uterus for possible pregnancy. It begins at puberty (around age 12) and continues until menopause (around age 45–55) .
 
@@ -359,7 +360,7 @@ The menstrual cycle is described in terms of **changes in the ovaries** and **ch
 
 **If fertilisation does NOT occur**: The corpus luteum breaks down. Hormone levels fall. The uterine lining is shed → menstruation begins, and the cycle restarts .
 
-#### 16.5.3 Hormonal Control of the Menstrual Cycle (Supplement)
+### 16.5.3 Hormonal control of the menstrual cycle (Supplement)
 
 The menstrual cycle is controlled by four hormones. You must know their **sites of production** and their **roles** .
 
@@ -381,13 +382,13 @@ The four hormones interact in a tightly regulated sequence:
 
 ---
 
-### 16.6 Sexually Transmitted Infections (STIs)
+## 16.6 Sexually transmitted infections
 
-#### 16.6.1 What is a Sexually Transmitted Infection? (Core)
+### 16.6.1 What is a sexually transmitted infection?
 
 A **sexually transmitted infection (STI)** is an infection that is transmitted through **sexual contact** (vaginal, anal or oral intercourse). The pathogen passes from an infected person to an uninfected person during sexual activity .
 
-#### 16.6.2 HIV and AIDS (Core)
+### 16.6.2 HIV and AIDS
 
 - **HIV** (Human Immunodeficiency Virus) is a **pathogen** (a virus) that causes an STI .
 - HIV infection may lead to **AIDS** (Acquired Immune Deficiency Syndrome) if left untreated . AIDS is the final, most severe stage of HIV infection, when the immune system is so badly damaged that the person becomes vulnerable to opportunistic infections and certain cancers that a healthy immune system would normally control.
@@ -403,7 +404,7 @@ A **sexually transmitted infection (STI)** is an infection that is transmitted t
 
 **Note**: HIV is **NOT** transmitted by casual contact such as hugging, shaking hands, sharing food or drink, using the same toilet seat, mosquito bites, or kissing (unless both people have open mouth sores or bleeding gums).
 
-#### 16.6.3 Controlling the Spread of STIs (Core)
+### 16.6.3 Controlling the spread of STIs
 
 The spread of STIs can be controlled through :
 
@@ -418,7 +419,7 @@ The spread of STIs can be controlled through :
 
 ---
 
-## Part 3: Glossary (Key Terms Required by the Syllabus)
+## Appendix B Glossary
 
 | Term | Definition |
 | :--- | :--- |
@@ -454,7 +455,7 @@ The spread of STIs can be controlled through :
 
 ---
 
-## Part 4: Common Exam Errors and Corrections
+## Appendix C Common exam errors and corrections
 
 | Common Error | Correct Answer |
 | :--- | :--- |

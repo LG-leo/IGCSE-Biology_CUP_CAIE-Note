@@ -2,13 +2,13 @@
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
-## Important Notes
+> **Important Notes**
 
 This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 7, pages 19–21) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with the official syllabus and more than 15 past papers (2017–2025) and authoritative sources, including Save My Exams and other teacher‑verified materials. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 
 **This revised version corrects specific omissions identified in the initial draft and now fully aligns with the assessment requirements.**
 
-## Part 1: Syllabus Mapping
+## Appendix A Syllabus Mapping
 
 | Syllabus Ref. | Core | Supplement |
 | :--- | :--- | :--- |
@@ -18,15 +18,15 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 | **7.4 Chemical Digestion** | Describe chemical digestion; state role in producing small soluble molecules; describe functions of amylase, protease and lipase; state where they are secreted and act; describe functions of hydrochloric acid in gastric juice. | **Describe the digestion of starch: amylase breaks down starch to maltose, then maltase breaks down maltose to glucose on the membranes of the epithelium lining the small intestine. Describe the digestion of protein by pepsin in the acidic stomach and by trypsin in the alkaline small intestine.** Explain that bile is alkaline and neutralises acidic mixture to provide suitable pH. |
 | **7.5 Absorption** | State the small intestine is the region where nutrients are absorbed; state most water is absorbed from the small intestine, some from the colon. | Explain significance of villi and microvilli in increasing internal surface area; describe structure of a villus; describe roles of capillaries and lacteals in villi. |
 
-## Part 2: Detailed Knowledge
+---
 
-### 7.1 Diet
+## 7.1 Diet
 
-#### 7.1.1 What is a Balanced Diet?
+### 7.1.1 What is a balanced diet?
 - A **balanced diet** is a diet that contains all the essential nutrients — carbohydrates, fats and oils, proteins, vitamins, mineral ions, fibre and water — in the correct **proportions** and amounts to maintain good health.
 - The exact proportions vary depending on **age, sex, activity level and physiological state** (e.g. pregnancy, breastfeeding, growth during childhood and adolescence).
 
-#### 7.1.2 The Seven Essential Nutrients
+### 7.1.2 The seven essential nutrients
 
 | Nutrient | Principal Dietary Sources | Importance / Functions |
 | :--- | :--- | :--- |
@@ -40,7 +40,7 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 | **Fibre (roughage)** | Wholemeal bread, bran, fruit, vegetables | **Does not provide energy.** It adds bulk to food, helping the muscles of the gut to push it along by peristalsis. Prevents **constipation**. |
 | **Water** | Drinks, most foods | Acts as a **solvent** for chemical reactions; transports dissolved substances (nutrients, hormones, urea) in the blood and lymph; regulates body temperature (through sweating); lubricates joints. |
 
-#### 7.1.3 Deficiency Diseases (Syllabus Core 3)
+### 7.1.3 Deficiency diseases
 
 | Condition | Missing Nutrient(s) | Key Symptoms |
 | :--- | :--- | :--- |
@@ -48,9 +48,9 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 | **Rickets** (佝偻病) (children) | **Vitamin D** (calcium deficiency also contributes, but primary cause is lack of vitamin D) | Soft, weak bones that bend or deform; bowed legs in children |
 | **Anaemia** (贫血) | Iron | Fatigue, pale skin, shortness of breath due to low haemoglobin |
 
-### 7.2 The Digestive System
+## 7.2 Digestive system
 
-#### 7.2.1 The Alimentary Canal and Associated Organs
+### 7.2.1 The alimentary canal and associated organs
 
 The digestive system consists of the **alimentary canal** (the tube that food passes through) and **associated organs** (organs that aid digestion but are not part of the tube).
 
@@ -74,7 +74,7 @@ The digestive system consists of the **alimentary canal** (the tube that food pa
 | **Gall bladder** | Stores bile and releases it into the duodenum via the bile duct. |
 | **Pancreas** | Produces **digestive enzymes** (amylase, protease/trypsin, lipase) and releases them into the duodenum; also secretes alkaline fluid to help neutralise stomach acid. |
 
-#### 7.2.2 The Five Processes of the Digestive System
+### 7.2.2 The five processes of the digestive system
 
 | Process | Definition |
 | :--- | :--- |
@@ -88,13 +88,13 @@ The digestive system consists of the **alimentary canal** (the tube that food pa
 ![Image](https://github.com/user-attachments/assets/74929f5a-2af0-48e6-a11f-1175bc57b47c)
 
 
-### 7.3 Physical Digestion
+## 7.3 Physical digestion
 
-#### 7.3.1 What is Physical Digestion?
+### 7.3.1 What is physical digestion?
 - **Physical digestion** (also called mechanical digestion) is the breakdown of food into **smaller pieces**, **without chemical change** to the food molecules. The molecules themselves remain unchanged.
 - **Purpose**: Physical digestion **increases the surface area** of the food, providing a larger area for enzymes to act on during chemical digestion. This significantly **increases the rate of chemical digestion**.
 
-#### 7.3.2 The Human Teeth
+### 7.3.2 The human teeth
 
 Teeth are specialised structures that physically break food down through cutting, tearing, crushing and grinding.
 
@@ -105,7 +105,7 @@ Teeth are specialised structures that physically break food down through cutting
 | **Premolars** | Broad surface with two cusps (ridges) | **Crushing and grinding** food |
 | **Molars** | Broad surface with four or more cusps, larger than premolars | **Crushing and grinding** food into smaller, manageable pieces |
 
-#### 7.3.3 Structure of a Tooth
+### 7.3.3 Structure of a tooth
 
 A tooth consists of the crown (visible part above the gum) and the root (embedded in the jaw bone).
 
@@ -118,13 +118,13 @@ A tooth consists of the crown (visible part above the gum) and the root (embedde
 | **Gums** | Soft tissue surrounding the base of the teeth. Seals and protects deeper tissues from bacteria. |
 | **Jaw bone** | The bone in which the roots of the teeth are embedded and supported. |
 
-#### 7.3.4 The Role of the Stomach in Physical Digestion
+### 7.3.4 The role of the stomach in physical digestion
 
 - The stomach has thick, muscular walls that contract and relax rhythmically.
 - This **churning** motion physically breaks down the food and mixes it with gastric juice (which contains hydrochloric acid and pepsin).
 - The churning also ensures that food is thoroughly exposed to the enzymes and acid, aiding chemical digestion.
 
-#### 7.3.5 Emulsification of Fats by Bile (Supplement)
+### 7.3.5 Emulsification of fats by bile (Supplement)
 
 - **Bile** is produced by the **liver**, stored in the **gall bladder**, and released into the duodenum.
 - Bile contains **bile salts** which break large fat droplets into tiny droplets — a process called **emulsification**.
@@ -133,9 +133,9 @@ A tooth consists of the crown (visible part above the gum) and the root (embedde
   - It greatly **increases the surface area** of fats, allowing the enzyme **lipase** to digest them more efficiently.
   - Note: bile itself **does not digest** fats — it only emulsifies them. Lipase carries out the chemical digestion of fats.
 
-### 7.4 Chemical Digestion
+## 7.4 Chemical digestion
 
-#### 7.4.1 Core Enzymes and Their Actions
+### 7.4.1 Core enzymes and their actions
 
 | Enzyme | Where secreted | Where it acts | Substrate | Product(s) |
 | :--- | --- | --- | :--- | :--- |
@@ -143,7 +143,7 @@ A tooth consists of the crown (visible part above the gum) and the root (embedde
 | **Protease** (general term) | Stomach (pepsin); pancreas (trypsin) | Stomach; small intestine | Protein | Amino acids |
 | **Lipase** | Pancreas | Small intestine (duodenum) | Fats and oils (lipids) | Fatty acids and glycerol |
 
-#### 7.4.2 Detailed Digestion Processes (Supplement)
+### 7.4.2 Detailed digestion processes (Supplement)
 
 **Starch digestion:**
 1. **Amylase** (secreted by salivary glands and pancreas) hydrolyses starch into **maltose**.
@@ -156,25 +156,25 @@ Proteins are broken down by different proteases in different parts of the gut, e
 
 **Why different proteases?** The stomach is extremely acidic, and an enzyme like trypsin would denature there. Conversely, pepsin would not function in the alkaline small intestine. This illustrates enzyme specificity and adaptation to different environments.
 
-#### 7.4.3 The Role of Hydrochloric Acid (HCl)
+### 7.4.3 The role of hydrochloric acid (HCl)
 Hydrochloric acid is secreted by cells in the stomach wall. Its functions are:
 1. **Kills harmful microorganisms** (pathogens) that may have been ingested with food.
 2. **Provides an acidic pH (≈2)** which is the optimum pH for the protease enzyme **pepsin** to work effectively.
 
-#### 7.4.4 The Role of Bile in pH Regulation (Supplement)
+### 7.4.4 The role of bile in pH regulation (Supplement)
 - As food leaves the stomach, it is mixed with acidic gastric juice.
 - **Bile** (produced by the liver, stored in the gall bladder) is an **alkaline** mixture.
 - When bile enters the duodenum, it **neutralises** the acidic mixture of food and gastric juice.
 - This raises the pH to around 7–8, which is the **optimum pH** for the enzymes that work in the small intestine (e.g. **trypsin**, **lipase**, **amylase** from the pancreas).
 - Without this neutralisation, the small intestine enzymes would denature and digestion would stop.
 
-### 7.5 Absorption
+## 7.5 Absorption
 
-#### 7.5.1 Where Does Absorption Occur?
+### 7.5.1 Where does absorption occur?
 - The **small intestine** (specifically the **ileum**) is the main site where digested nutrients are absorbed into the blood.
 - **Most water** is absorbed from the **small intestine**, but some is also absorbed from the **colon** (large intestine). The absorption of water from the colon is important in forming semi‑solid faeces.
 
-#### 7.5.2 Adaptations of the Small Intestine for Absorption (Supplement)
+### 7.5.2 Adaptations of the small intestine for absorption (Supplement)
 
 The small intestine, especially the ileum, is highly adapted for efficient absorption:
 
@@ -186,7 +186,7 @@ The small intestine, especially the ileum, is highly adapted for efficient absor
 | **Dense network of blood capillaries inside each villus** | Absorbed nutrients (e.g. glucose, amino acids, water‑soluble vitamins, minerals) are rapidly carried away by the blood, **maintaining a steep concentration gradient**. |
 | **Lacteal (lymphatic vessel) inside each villus** | Absorbs fatty acids and glycerol (recombined into fats) and transports them via the lymphatic system, eventually entering the blood. |
 
-#### 7.5.3 Structure of a Villus (Supplement)
+### 7.5.3 Structure of a villus (Supplement)
 
 A single villus contains:
 - A **thin outer layer of epithelial cells** (one cell thick) — short diffusion distance for absorbed molecules.
@@ -197,7 +197,7 @@ A single villus contains:
 
 ---
 
-## Part 3: Glossary (Key Terms Required by the Syllabus)
+## Appendix B Glossary
 
 | Term | Definition |
 | :--- | :--- |
@@ -219,7 +219,7 @@ A single villus contains:
 
 ---
 
-## Part 4: Exam Tips by Paper
+## Appendix C Exam Tips by Paper
 
 ### Paper 2 (Multiple Choice)
 - **Nutrient deficiencies**: Be clear that scurvy = vitamin C, rickets = vitamin D. Iron deficiency causes anaemia (low haemoglobin). These are classic questions.
