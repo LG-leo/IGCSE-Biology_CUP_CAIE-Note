@@ -1,12 +1,12 @@
-# IGCSE Biology 0610 – Topic 14: Coordination and Response
+# IGCSE Biology 0610 – Topic 14: Coordination and response
 
-## Important Notes
+> **Important Notes**
 
 This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 14, pages 30–33) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with the official syllabus, syllabus checklists from chem‑bio.info, over 15 past papers (2017–2025), and authoritative revision sources including Save My Exams, IITian Academy, Tutopiya, and Sparkl. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
-## Part 1: Syllabus Mapping
+## Appendix A Syllabus mapping
 
 | Syllabus Ref. | Core | Supplement |
 | :--- | :--- | :--- |
@@ -16,11 +16,9 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 | **14.4 Homeostasis** | Describe homeostasis; state that insulin decreases blood glucose concentration. | Explain negative feedback with reference to a set point; describe the control of blood glucose by the liver and roles of insulin and glucagon; outline treatment of Type 1 diabetes; identify structures of the skin; describe maintenance of constant body temperature (insulation, sweating, shivering, role of the brain, vasodilation and vasoconstriction). |
 | **14.5 Tropic Responses** | Describe gravitropism and phototropism; investigate and describe gravitropism and phototropism in shoots and roots. | Explain phototropism and gravitropism of a shoot as examples of chemical control of plant growth; explain the role of auxin in controlling shoot growth (made in shoot tip, diffuses through the plant, unequally distributed in response to light and gravity, stimulates cell elongation). |
 
-## Part 2: Detailed Knowledge
+## 14.1 Coordination and response
 
-### 14.1 Coordination and Response
-
-#### 14.1.1 The Mammalian Nervous System
+### 14.1.1 The Mammalian Nervous System
 
 The nervous system is the body's fast communication system. It detects stimuli (changes in the internal or external environment), processes information, and coordinates responses through electrical impulses.
 
@@ -38,7 +36,7 @@ The nervous system is the body's fast communication system. It detects stimuli (
 
 The role of the nervous system is the **coordination and regulation of body functions**. It ensures that different organs and systems work together in a controlled and balanced way.
 
-#### 14.1.2 Neurones and Electrical Impulses
+### 14.1.2 Neurones and Electrical Impulses
 
 - **Electrical impulses** travel along **neurones** (nerve cells) to transmit information rapidly around the body.
 - Neurones are specialised cells adapted to carry nerve impulses quickly and precisely.
@@ -52,7 +50,7 @@ The role of the nervous system is the **coordination and regulation of body func
 | **Relay neurone** | Found **inside the CNS**; connects sensory neurone to motor neurone | Short axon, many dendrites |
 | **Motor neurone** | Carries impulses **from the CNS to an effector** (muscle or gland) | Long axon, cell body inside the CNS |
 
-#### 14.1.3 The Reflex Arc
+### 14.1.3 The Reflex Arc
 
 A **reflex action** is a means of **automatically and rapidly** integrating and coordinating stimuli with the responses of effectors (muscles and glands). Reflexes are involuntary, fast, and protective.
 
@@ -66,7 +64,7 @@ A **simple reflex arc** consists of five components in this exact sequence:
 
 **Why are reflex arcs important?** Reflexes are fast because the pathway passes through the spinal cord rather than going all the way to the brain — this saves vital time in dangerous situations. The brain is informed afterwards.
 
-#### 14.1.4 The Synapse (Supplement)
+### 14.1.4 The Synapse (Supplement)
 
 A **synapse** is a junction between two neurones. It is the point where one neurone communicates with the next.
 
@@ -90,9 +88,9 @@ A **synapse** is a junction between two neurones. It is the point where one neur
 
 ---
 
-### 14.2 Sense Organs
+## 14.2 Sense organs
 
-#### 14.2.1 Sense Organs and Receptor Cells
+### 14.2.1 Sense Organs and Receptor Cells
 
 **Sense organs** are groups of **receptor cells** that respond to **specific stimuli**.
 
@@ -106,7 +104,7 @@ A **synapse** is a junction between two neurones. It is the point where one neur
 
 Each receptor cell is specialised to detect one specific type of stimulus. When a receptor detects its stimulus, it generates an electrical impulse that travels along sensory neurones to the CNS.
 
-#### 14.2.2 The Human Eye — Structure and Function
+### 14.2.2 The Human Eye — Structure and Function
 
 | Structure | Location | Function |
 | :--- | :--- | :--- |
@@ -118,7 +116,7 @@ Each receptor cell is specialised to detect one specific type of stimulus. When 
 | **Optic nerve** | Extends from the back of the eye to the brain | **Carries electrical impulses** from the retina to the brain |
 | **Blind spot** | Where the optic nerve leaves the retina | No photoreceptor cells here; no image is detected in this small area |
 
-#### 14.2.3 The Pupil Reflex
+### 14.2.3 The Pupil Reflex
 
 The **pupil reflex** is an automatic response that controls the amount of light entering the eye by changing the diameter of the pupil. It protects the retina from damage by bright light and helps the eye see optimally in different lighting conditions.
 
@@ -132,7 +130,7 @@ The **pupil reflex** is an automatic response that controls the amount of light 
 - The circular and radial muscles in the iris are **antagonistic** — they work in opposite directions to control pupil size.
 - When circular muscles contract, they reduce the pupil diameter; when radial muscles contract, they pull the pupil open.
 
-#### 14.2.4 Accommodation (Supplement)
+### 14.2.4 Accommodation (Supplement)
 
 **Accommodation** is the process by which the eye adjusts to focus on objects at different distances. It involves changes in the shape of the **lens**, controlled by the **ciliary muscles** and **suspensory ligaments**.
 
@@ -148,7 +146,7 @@ The **pupil reflex** is an automatic response that controls the amount of light 
 - The lens, being elastic, becomes **thicker and more convex (rounded)**.
 - Light is refracted more strongly, and the image of the near object is focused on the retina.
 
-#### 14.2.5 Rods and Cones (Supplement)
+### 14.2.5 Rods and Cones (Supplement)
 
 The retina contains two types of photoreceptor cells: **rods** and **cones**.
 
@@ -165,9 +163,9 @@ The retina contains two types of photoreceptor cells: **rods** and **cones**.
 
 ---
 
-### 14.3 Hormones
+## 14.3 Hormones
 
-#### 14.3.1 What is a Hormone?
+### 14.3.1 What is a Hormone?
 
 A **hormone** is a **chemical substance**, produced by an **endocrine gland**, carried by the **blood**, which alters the activity of **one or more specific target organs**.
 
@@ -177,7 +175,7 @@ Key characteristics of hormones:
 - They produce responses that are generally **slower but longer‑lasting** than nervous impulses.
 - They help control processes like growth, metabolism, mood, reproduction and homeostasis.
 
-#### 14.3.2 Endocrine Glands and Their Hormones
+### 14.3.2 Endocrine Glands and Their Hormones
 
 | Gland | Location | Hormone Secreted | Main Function |
 | :--- | :--- | :--- | :--- |
@@ -186,7 +184,7 @@ Key characteristics of hormones:
 | **Testes** | In the scrotum (male) | **Testosterone** | Controls development of male secondary sexual characteristics (voice deepening, muscle growth, body hair) |
 | **Ovaries** | One on each side of the uterus (female) | **Oestrogen** | Controls development of female secondary sexual characteristics and regulates the menstrual cycle |
 
-#### 14.3.3 Adrenaline — The 'Fight or Flight' Hormone
+### 14.3.3 Adrenaline — The 'Fight or Flight' Hormone
 
 **Core effects of adrenaline**:
 - Adrenaline is secreted by the adrenal glands in situations where the body may be in danger or under stress.
@@ -199,7 +197,7 @@ Key characteristics of hormones:
 - **Increases blood glucose concentration** — adrenaline stimulates the liver to break down glycogen into glucose and release it into the blood, providing extra fuel for muscle contraction.
 - This prepares the body for intense physical activity.
 
-#### 14.3.4 Comparing Nervous and Hormonal Control
+### 14.3.4 Comparing Nervous and Hormonal Control
 
 | Feature | Nervous System | Hormonal (Endocrine) System |
 | :--- | :--- | :--- |
@@ -211,9 +209,9 @@ Key characteristics of hormones:
 
 ---
 
-### 14.4 Homeostasis
+## 14.4 Homeostasis
 
-#### 14.4.1 What is Homeostasis?
+### 14.4.1 What is Homeostasis?
 
 **Homeostasis** is the **maintenance of a constant internal environment** within the body, even when external conditions change.
 
@@ -230,7 +228,7 @@ Key characteristics of hormones:
 | **Blood glucose level** | Supplies energy for respiration; must be kept steady | Controlled by insulin and glucagon |
 | **Water content** | Cells need correct water balance for osmosis | Controlled by kidneys (osmoregulation) |
 
-#### 14.4.2 Negative Feedback (Supplement)
+### 14.4.2 Negative Feedback (Supplement)
 
 Homeostasis is controlled using a **negative feedback** system:
 1. A change from the normal level (the **set point**) is detected by **receptors**.
@@ -240,7 +238,7 @@ Homeostasis is controlled using a **negative feedback** system:
 
 **Key principle**: When a change happens, the body responds in a way that **counteracts** the change and restores normal conditions. Negative feedback is the fundamental mechanism underlying all homeostatic control.
 
-#### 14.4.3 Control of Blood Glucose Concentration (Supplement)
+### 14.4.3 Control of Blood Glucose Concentration (Supplement)
 
 Blood glucose concentration must be kept constant to ensure a steady supply of glucose for respiration by cells.
 
@@ -266,7 +264,7 @@ Blood glucose concentration must be kept constant to ensure a steady supply of g
 - Treatment involves regular **injections of insulin** (often self‑administered) to lower blood glucose to normal levels.
 - Patients must also manage their diet carefully, controlling carbohydrate intake.
 
-#### 14.4.4 Temperature Regulation (Thermoregulation) (Supplement)
+### 14.4.4 Temperature Regulation (Thermoregulation) (Supplement)
 
 Mammals maintain a core body temperature of approximately **37°C**, which is the optimum temperature for the body's enzymes. Temperature regulation involves the **brain** (specifically the **hypothalamus**, which acts as the body's thermostat and contains receptors sensitive to blood temperature) and the **skin**.
 
@@ -293,13 +291,13 @@ Additional warming mechanisms include increased metabolic rate (stimulated by ad
 
 ---
 
-### 14.5 Tropic Responses
+## 14.5 Tropic responses
 
-#### 14.5.1 What are Tropic Responses?
+### 14.5.1 What are Tropic Responses?
 
 A **tropism** is a directional growth response of a plant, in which the direction of the stimulus determines the direction of growth. Tropisms are controlled by plant hormones (chemical signals), primarily **auxins**.
 
-#### 14.5.2 Phototropism
+### 14.5.2 Phototropism
 
 **Phototropism** is a growth response in which parts of a plant grow towards or away from the direction of light.
 
@@ -310,7 +308,7 @@ A **tropism** is a directional growth response of a plant, in which the directio
 
 **Why is phototropism important?** Shoots bend toward light to maximise the light absorbed for **photosynthesis**, enabling the plant to produce more glucose and grow more efficiently.
 
-#### 14.5.3 Gravitropism
+### 14.5.3 Gravitropism
 
 **Gravitropism** (also called geotropism) is a growth response in which parts of a plant grow towards or away from gravity.
 
@@ -319,7 +317,7 @@ A **tropism** is a directional growth response of a plant, in which the directio
 | **Roots** | Grow **towards gravity** | **Positive gravitropism** | To anchor the plant and absorb water and minerals from the soil |
 | **Shoots** | Grow **away from gravity** | **Negative gravitropism** | To reach light for photosynthesis |
 
-#### 14.5.4 The Role of Auxin in Controlling Shoot Growth (Supplement)
+### 14.5.4 The Role of Auxin in Controlling Shoot Growth (Supplement)
 
 **Auxin** is a plant hormone that controls growth by stimulating **cell elongation**. The following points must be remembered:
 
@@ -342,7 +340,7 @@ A **tropism** is a directional growth response of a plant, in which the directio
 
 ---
 
-## Part 3: Glossary (Key Terms Required by the Syllabus)
+## Appendix B Glossary
 
 | Term | Definition |
 | :--- | :--- |
@@ -378,7 +376,7 @@ A **tropism** is a directional growth response of a plant, in which the directio
 
 ---
 
-## Part 4: Common Exam Errors and Corrections
+## Appendix C Common exam errors and corrections
 
 | Common Error | Correct Answer |
 | :--- | :--- |

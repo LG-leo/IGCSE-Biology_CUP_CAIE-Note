@@ -3,11 +3,11 @@
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 
-## Important Notes
+> **Important Notes**
 
 This document is written strictly according to the **CAIE 2026–2028 syllabus** and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross-checked with more than 15 past papers (2017–2025) and authoritative sources to ensure accuracy.
 
-## Part 1: Topic Structure and Syllabus Mapping
+## Appendix A Syllabus mapping
 
 Topic 3 consists of three core sections, mapped to the syllabus as follows:
 
@@ -17,17 +17,15 @@ Topic 3 consists of three core sections, mapped to the syllabus as follows:
 | **3.2 Osmosis** | 3.2 | Water as a solvent, definition of osmosis, experiments with plant tissues, plant support | Water potential, plasmolysis, importance of water potential |
 | **3.3 Active Transport** | 3.3 | Definition of active transport | Importance (root hair cells), carrier proteins |
 
-## Part 2: Detailed Content
+## 3.1 Diffusion
 
-### 3.1 Diffusion
-
-#### 3.1.1 Definition and Core Concepts
+### 3.1.1 Definition and Core Concepts
 
 - **Definition**: Diffusion is the **net movement** of particles (molecules or ions) from a region of **higher concentration** to a region of **lower concentration**, i.e. **down a concentration gradient**, as a result of the **random movement** of the particles.
 - **Energy Source**: The energy for diffusion comes from the **kinetic energy** of the particles themselves. It is a **passive process** – no additional energy from the cell is required.
 - **Movement across cell membranes**: Some substances (e.g. O₂, CO₂, H₂O) can diffuse directly through the phospholipid bilayer of the cell membrane.
 
-#### 3.1.2 Factors Affecting the Rate of Diffusion
+### 3.1.2 Factors Affecting the Rate of Diffusion
 
 Four main factors influence the rate of diffusion, all of which can be investigated experimentally:
 
@@ -36,7 +34,7 @@ Four main factors influence the rate of diffusion, all of which can be investiga
 3.  **Surface area**: The **larger the surface area**, the **faster the rate of diffusion**, as more particles can cross at the same time.
 4.  **Diffusion distance**: The **shorter the distance**, the **faster the rate of diffusion** – particles have less distance to travel.
 
-#### 3.1.3 Importance in Living Organisms
+### 3.1.3 Importance in Living Organisms
 
 Diffusion is essential for gas exchange and solute transport:
 
@@ -48,16 +46,16 @@ Diffusion is essential for gas exchange and solute transport:
 
 ---
 
-### 3.2 Osmosis
+## 3.2 Osmosis
 
-#### 3.2.1 Water as a Solvent
+### 3.2.1 Water as a Solvent
 
 - **Role of water**: Water is the most important **solvent** in living organisms. It is vital for:
   - **Digestion**: Water dissolves food, making it easier for enzymes to break it down.
   - **Excretion**: Water dissolves metabolic waste products (e.g. urea) so they can be removed in urine.
   - **Transport**: Blood plasma (mostly water) transports blood cells, nutrients, hormones and waste products.
 
-#### 3.2.2 Definition and Conditions for Osmosis
+### 3.2.2 Definition and Conditions for Osmosis
 
 - **Definition**: Osmosis is the **net movement of water molecules** from a region of **higher water potential** (a dilute solution) to a region of **lower water potential** (a concentrated solution), through a **partially permeable membrane**.
 - **Conditions required**:
@@ -65,7 +63,7 @@ Diffusion is essential for gas exchange and solute transport:
   2.  A difference in **water potential** between the two solutions.
 - **Water potential**: Water potential is a measure of the tendency of water molecules to move. **Pure water has the highest water potential**. When a solute is added, the water molecules become attracted to the solute particles, reducing their freedom of movement. Therefore, **the more concentrated the solution, the lower its water potential**. Water always moves from a region of higher water potential to a region of lower water potential.
 
-#### 3.2.3 Investigating Osmosis
+### 3.2.3 Investigating Osmosis
 
 - **Using dialysis tubing (Visking tubing)**: This is a partially permeable membrane. When a sucrose solution is placed inside the tubing and pure water outside, water moves into the tubing by osmosis, causing the volume (and mass or liquid level) to increase.
 - **Effects on plant tissues in different solutions**:
@@ -73,9 +71,9 @@ Diffusion is essential for gas exchange and solute transport:
   - **Isotonic solution (same concentration as the cell sap)**: There is no net movement of water; cells are neither turgid nor plasmolysed, and may become **flaccid**.
   - **Low water potential (concentrated solution)**: Water leaves the cells. The cell membrane pulls away from the cell wall – this is **plasmolysis**. The cell becomes flaccid, and the plant wilts.
 
-#### 3.2.4 Osmotic Phenomena in Plant and Animal Cells
+### 3.2.4 Osmotic Phenomena in Plant and Animal Cells
 
-##### 1. Support in Plants
+#### 3.2.4.1 Support in Plants
 
 - **How osmosis supports plants**:
   - Plant cell sap contains solutes and therefore has a lower water potential than pure water.
@@ -85,7 +83,7 @@ Diffusion is essential for gas exchange and solute transport:
 - **Wilting**: If water is scarce, the external water potential falls. Water leaves the cells, turgor pressure drops, and the plant **wilts**.
 - **Plasmolysis**: If water loss is severe, the cell membrane detaches from the cell wall – a condition known as **plasmolysis**. Plasmolysis is usually reversible if water is supplied in time.
 
-##### 2. Effects on Animal Cells (A Critical Comparison)
+#### 3.2.4.2 Effects on animal cells (a critical comparison) (Beyond syllabus)
 
 - **Key difference**: Animal cells **do not have a cell wall**; their cell membrane is the only outer covering.
 - **In a solution of high water potential (e.g. pure water)**:
@@ -99,16 +97,16 @@ Diffusion is essential for gas exchange and solute transport:
 
 ---
 
-### 3.3 Active Transport
+## 3.3 Active transport
 
-#### 3.3.1 Definition and Characteristics
+### 3.3.1 Definition and Characteristics
 
 - **Definition**: Active transport is the movement of particles through a cell membrane from a region of **lower concentration** to a region of **higher concentration**, i.e. **against a concentration gradient**.
 - **Key features**:
   - **Requires energy**: The energy is supplied by **ATP** produced during **respiration**.
   - **Requires carrier proteins**: Specific **carrier proteins** in the cell membrane bind to the molecule or ion to be transported. Using energy from ATP, the carrier protein changes shape and moves the substance across the membrane.
 
-#### 3.3.2 Importance in Living Organisms
+### 3.3.2 Importance in Living Organisms
 
 - **Uptake of mineral ions by root hairs**: The concentration of nitrate and other mineral ions in the soil is often lower than inside the root hair cells. Active transport is used to absorb these ions **against the concentration gradient**.
 - **Reabsorption in the kidney**: In the kidney tubules (nephrons), all glucose and much of the water and useful ions are reabsorbed back into the blood by active transport.
@@ -116,7 +114,7 @@ Diffusion is essential for gas exchange and solute transport:
 
 ---
 
-## Part 3: Glossary
+## Appendix B Glossary
 
 | Term | Definition |
 | :--- | :--- |
@@ -131,7 +129,7 @@ Diffusion is essential for gas exchange and solute transport:
 | **Active transport** | The movement of particles from a region of lower concentration to a region of higher concentration, against a concentration gradient, using energy and carrier proteins. |
 | **Carrier protein** | A protein in the cell membrane that binds to a specific substance and changes shape to transport it across the membrane. |
 
-## Part 4: Exam Tips
+## Appendix C Exam tips
 
 ### Paper 2 (Multiple Choice)
 - **Concept discrimination**: Clearly distinguish the three processes by their **energy requirement** (passive vs. active), **direction of movement** (down vs. against gradient), and **substances transported** (water vs. other particles).
