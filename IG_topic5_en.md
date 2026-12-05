@@ -2,9 +2,7 @@
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
-> **Important Notes**
-
-This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 5.1, pages 37–38) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with more than 15 past papers (2017–2025) and authoritative sources, including Save My Exams and other teacher‑verified materials. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
+This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 5.1, page 17) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with more than 15 past papers (2017–2025) and authoritative sources, including Save My Exams and other teacher‑verified materials. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 
 ## Appendix A Syllabus Mapping
 
@@ -27,9 +25,9 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 
 #### 5.1.1.1 Definitions and Core Concepts
 - **Catalyst**: A catalyst is any substance that increases the rate of a chemical reaction, while the catalyst itself remains **chemically unchanged** at the end of the reaction. It is not used up – it can be reused repeatedly.  (Syllabus Core 1)
-- **Enzyme**: An enzyme is a **protein** that acts as a **biological catalyst**, meaning it speeds up reactions inside living organisms. All enzymes are proteins, and their function depends entirely on their three‑dimensional shape.  (Syllabus Core 2) //**ONLY IN IGCSE**
-- **EXCEPT IGCSE**: *In higher level biology, the course book will tell you that some RNA & DNA molecules can also have catalytic acativity (called ribozymes), but this isn't required for IGCSE. In Fact, all of the enzymes is made by amino-acids.*
-- **Why are enzymes essential for life?** Without enzymes, the vast majority of metabolic reactions in cells would happen far too slowly to sustain life. The body temperature of organisms (e.g. 37°C for humans) is too low to provide enough activation energy for uncatalyzed reactions. Enzymes lower the activation energy required for a reaction to occur, allowing metabolic processes – such as digestion, respiration, synthesis of new molecules, and breakdown of toxins – to proceed at rates compatible with life.  (Syllabus Core 3)
+- **Enzyme**: An enzyme is a **protein** that acts as a **biological catalyst**, meaning it speeds up reactions inside living organisms. Every enzyme you need for IGCSE is a protein, and its function depends entirely on its three‑dimensional shape.  (Syllabus Core 2)
+- **(Beyond syllabus)** *At a higher level you may meet **ribozymes** – RNA molecules that can also catalyse reactions. This does not change the IGCSE statement: every enzyme in 0610 is a protein made of amino acids.*
+- **Why are enzymes essential for life?** Without enzymes, the vast majority of metabolic reactions in cells would happen far too slowly to sustain life. The body temperature of organisms (e.g. 37°C for humans) is too low to provide enough activation energy for uncatalyzed reactions. Enzymes **lower the activation energy** required for a reaction to occur *(Beyond syllabus – the syllabus itself only asks for “enzymes speed up reactions”)*, allowing metabolic processes – such as digestion, respiration, synthesis of new molecules, and breakdown of toxins – to proceed at rates compatible with life.  (Syllabus Core 3)
 
 #### 5.1.1.2 The Lock‑and‑Key Model
 - **What is it?** The lock‑and‑key model is a simple way to explain how enzymes work. Imagine the enzyme as a "lock" and the substrate as a "key".
@@ -51,61 +49,30 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
     - *Product* – the molecule(s) released after the reaction.
 
 #### 5.1.1.3 Why Are Enzymes Made of Protein? (Beyond syllabus)
-supplement content, not in IGCSE TEST, but it is a funny things that we can learn.
+This section is beyond the IGCSE syllabus, but it explains *why* enzymes are so sensitive to their environment.
 - Enzymes are proteins. A protein is a long chain of amino acids that has been folded into a precise three‑dimensional shape. This shape is held together by many weak bonds (such as hydrogen bonds, ionic bonds and disulfide bridges).
 - The active site's exact shape is utterly dependent on the overall 3D shape of the protein. If this shape is altered, the active site loses its precise complementary shape, and the substrate can no longer fit. This is the fundamental reason why enzymes are so sensitive to their environment.
 
-### 5.1.2 Common Enzymes and Their Actions
+### 5.1.2 Common Enzymes and Their Actions (moved from Topic 4)
 
-Although the syllabus does not require an exhaustive list of enzyme names solely within the "Enzymes" topic, the following enzymes appear repeatedly throughout the syllabus and in past papers. You are expected to know their substrates, products, and sites of action for Paper 2 and Paper 4.
+> ⚠ **Alignment note**: the official syllabus names the digestive enzymes under **7.4 Chemical digestion**, not under 5.1. The authoritative table (enzyme → substrate → product → site of action → optimum pH) is therefore kept **only in Topic 7 (7.4.1 and 7.4.2)** and is not duplicated here. Section 5.1 itself names no digestive enzyme; **catalase** appears only in practical work (see 5.1.4.1).
 
-| Enzyme | Substrate | Product(s) | Where it is found / Site of action |
-| :--- | :--- | :--- | :--- |
-| **Amylase** | Starch | Maltose (and simple reducing sugars) | Saliva (salivary glands), pancreas, small intestine |
-| **Maltase** | Maltose | Glucose | Epithelium of the small intestine (Supplement) |
-| **Protease** (general term) | Protein | Amino acids | Stomach (pepsin), pancreas, small intestine (trypsin) |
-| **Pepsin** | Protein | Polypeptides / amino acids | Stomach (works best at pH 2) |
-| **Trypsin** | Protein | Polypeptides / amino acids | Small intestine (works best at pH 8) |
-| **Lipase** | Fats and oils (lipids) | Fatty acids and glycerol | Pancreas, small intestine |
-| **Catalase** | Hydrogen peroxide (H₂O₂) | Water (H₂O) and oxygen (O₂) | Many cells (e.g. potato, liver) – used commonly in practical investigations |
+- **Official 7.4 names only these**: **amylase**, **maltase**, **protease** (including **pepsin** and **trypsin**) and **lipase** – substrate, product, site of action and optimum pH: **see Topic 7 → 7.4.1 / 7.4.2**.
+- **Catalase** (practical work: hydrogen peroxide → water + oxygen): **see 5.1.4.1** below.
+- **Glucose and glycogen**: glucose is a monosaccharide – no enzyme digests it further, it is absorbed directly. Glycogen (animal storage) is hydrolysed by the same enzyme as starch, **amylase** – you do not need a separate enzyme name at IGCSE *(Beyond syllabus: the α‑1,4 glycosidic bonds are the same)*.
+- **Cellulose**: humans have **no** enzyme to digest it (they lack cellulase) – it is dietary fibre.
+- **Lipase and bile**: lipase is water‑soluble and can only act at the **oil–water interface** of a lipid droplet, so bile (which emulsifies fat) speeds digestion up – see Topic 7 → 7.3.5.
 
-#### 5.1.2.1 Carbohydrates
+#### 5.1.2.1 (Beyond syllabus) Enzyme names that are NOT in the syllabus
 
-| Enzyme | Substrate | Product(s) | Where | Notes for Paper 4 |
-|--------|-----------|------------|-------|-------------------|
-| **Amylase** | Starch (also glycogen) | Maltose | Mouth (salivary glands), Pancreas, Small intestine | Optimum pH ~7; amylase from pancreas works in small intestine |
-| **Maltase** | Maltose | Glucose + Glucose | Small intestine (brush border) | Maltose = glucose + glucose |
-| **Sucrase** | Sucrose | Glucose + Fructose | Small intestine (brush border) | Sucrose = glucose + fructose |
-| **Lactase** | Lactose | Glucose + Galactose | Small intestine (brush border) | Lactose = glucose + galactose; deficiency → lactose intolerance |
-
-**What about glucose and glycogen?**
-- **Glucose** is a **monosaccharide** — no enzyme digests it further. It's absorbed directly into blood.
-- **Glycogen** (animal storage) — **same enzyme as starch**: **amylase** breaks it down (same α-1,4 glycosidic bonds). You don't need a separate enzyme name at IGCSE.
-- **Cellulose** — humans have **no enzyme** to digest it (we lack cellulase). It's fibre.
-
-**A-Level extension: these enzyme names are NOT required at IGCSE – for understanding only**
+**Sucrase** and **lactase** are **not** named anywhere in the 0610 syllabus (the digestion of sucrose is not examined; lactase appears only in **21.2** biotechnology). They are listed below *for understanding only* – never quote them as IGCSE answers.
 
 | Enzyme | Substrate | Product | Notes |
 |---|---|---|---|
-| Glucoamylase (γ-amylase) | Starch, maltose | D-Glucose | Hydrolyzes α-1,4 and α-1,6 bonds |
-| Maltase (α-glucosidase) | Maltose | 2 × D-Glucose | Hydrolyzes α-1,4 bond in maltose |
-| Lactase (β-galactosidase) | Lactose | D-Glucose + D-Galactose | Hydrolyzes β-1,4 bond; deficiency → lactose intolerance |
-
-#### 5.1.2.2 Lipids
-
-| Enzyme | Substrate | Product(s) | Where | Notes |
-|--------|-----------|------------|-------|-------|
-| **Lipase** | Lipids (fats/oils) | Fatty acids + Glycerol | Pancreas, Small intestine | Optimum pH ~8; works with bile (bile emulsifies, not an enzyme) |
-
-**Lipase is water-soluble. Lipids are insoluble in water. So lipase can only act at the surface of lipid droplets (the oil-water interface).** This is why **bile** is important: it emulsifies large fat globules into tiny droplets, increasing the surface area for lipase to work on → faster digestion.
-
-#### 5.1.2.3 Proteins
-
-| Enzyme | Substrate | Product(s) | Where | Notes |
-|--------|-----------|------------|-------|-------|
-| **Pepsin** | Proteins | Peptides | Stomach | Optimum pH ~2 (acidic); secreted as pepsinogen |
-| **Trypsin** | Proteins / Peptides | Shorter peptides | Pancreas, Small intestine | Optimum pH ~8; activates other enzymes |
-| **Peptidases** (e.g. carboxypeptidase, aminopeptidase) | Peptides | Amino acids | Small intestine (brush border) | Exopeptidases — nibble off end amino acids |
+| **Sucrase** | Sucrose | Glucose + fructose | (Beyond syllabus) sucrose = glucose + fructose |
+| **Lactase** (β‑galactosidase) | Lactose | Glucose + galactose | (Beyond syllabus) hydrolyses the β‑1,4 bond; deficiency → lactose intolerance |
+| **Glucoamylase** (γ‑amylase) | Starch, maltose | D‑glucose | (Beyond syllabus) hydrolyses α‑1,4 and α‑1,6 bonds |
+| **Maltase** (α‑glucosidase) | Maltose | 2 × D‑glucose | (Beyond syllabus) the same reaction that maltase catalyses at IGCSE, but named as an A Level enzyme |
 
 ### 5.1.3 Factors Affecting Enzyme Activity
 

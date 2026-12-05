@@ -2,7 +2,7 @@
 
 > **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 
-> This document is based on the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. It covers the structure and function of xylem and phloem, water and mineral uptake, transpiration, factors affecting transpiration, experiments, phloem translocation, source-sink relationships, ringing experiments, and all other key topics.  
+> This document is based on the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. It covers the structure and function of xylem and phloem, water and mineral uptake, transpiration, factors affecting transpiration, experiments, phloem translocation, source-sink relationships, and all other key topics.  
 > Each concept is presented with **standard definitions**, **key words**, **structure-function links**, **examples** and **exam traps**, ready for Paper 2 and Paper 4.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -22,6 +22,11 @@
 | **Cell wall** | Thickened with lignin | Cellulose, no lignin |
 | **End walls** | Absent — forms a continuous tube | Sieve plates present |
 | **Associated cells** | None | None required at IGCSE |
+
+**Relating structure to function (Syllabus 8.1 Supplement 3)** – state what each feature *does*, not just that it exists:
+- **Thick walls containing lignin** → lignin is strong and waterproof, so the wall resists the **tension (suction)** of the transpiration pull without collapsing sideways, and it stops water leaking out of the vessel.
+- **No cell contents** → the lumen is empty (no cytoplasm, no nucleus), so water flows through with **no resistance**.
+- **Cells joined end to end with no cross walls** → the cells form one **long, continuous, hollow tube**, so water can travel from root to leaf without meeting a barrier.
 
 ### 8.1.2 Position in cross-sections
 
@@ -81,16 +86,16 @@
 ### 8.3.2 Complete pathway of water (memorise this order)
 
 ```
-Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xylem (leaf vein) → mesophyll cells → mesophyll cell walls → air spaces → stomata → atmosphere
+Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xylem (leaf vein) → mesophyll cells → air spaces → stomata → atmosphere
 ```
 
-### 8.3.3 Cohesion-tension theory (Extended — Paper 4 essential) (Supplement)
+### 8.3.3 Cohesion-tension theory (Supplement)
 
 This explains how water moves upward in xylem:
 
 | Step | What happens |
 |:---|:---|
-| 1 | Water evaporates from mesophyll cell walls (transpiration) |
+| 1 | Water evaporates from the **surfaces of the mesophyll cells** into the air spaces (transpiration) |
 | 2 | Mesophyll cells lose water → their water concentration drops → they absorb water from xylem vessels |
 | 3 | Water column inside xylem is pulled upward — this creates **tension** (suction) |
 | 4 | **Cohesion** (water molecules stick to each other) keeps the water column continuous — it does not break |
@@ -107,9 +112,13 @@ This explains how water moves upward in xylem:
 | Factor | Change | Effect on transpiration rate | Explanation |
 |:---|:---|:---|:---|
 | **Light intensity** | Increases | **Increases** | Stomata open to allow CO₂ in for photosynthesis → water vapour escapes |
-| **Temperature** | Increases | **Increases** | Water molecules gain kinetic energy → faster evaporation from mesophyll cells |
+| **Temperature** | Increases | **Increases** | Water molecules gain kinetic energy → faster evaporation from the surfaces of the mesophyll cells |
 | **Humidity** | Increases | **Decreases** | Smaller concentration gradient of water vapour between leaf and air → slower diffusion |
 | **Wind speed** | Increases | **Increases** | Moving air removes water vapour near leaf surface → maintains steep concentration gradient |
+
+> **Note on the syllabus list**: statement 3 of 8.3 (Core) names only **temperature** and **wind speed**; statement 6 (Supplement) names **temperature, wind speed and humidity**. The **light** row is extremely common in past papers but is *(Beyond syllabus)* – quote it only as extra detail.
+
+> Leaf **structure** also sets the baseline rate of loss (internal surface area, stomatal size and number) – see **8.3.7**.
 
 ---
 
@@ -139,9 +148,21 @@ A potometer measures **water uptake rate** by the plant. Assuming most water tak
 |:---|:---|
 | **Definition** | Drooping of leaves and stems due to excessive water loss |
 | **Cause** | Water loss (transpiration) > water uptake by roots |
-| **Cellular change** | Cells lose water → **plasmolysis** (protoplast shrinks away from cell wall) |
+| **Cellular change** | Cells lose water → **loss of turgor pressure** → cells become **flaccid** → the leaf droops. Only with more severe water loss do the cells become **plasmolysed** (the protoplast pulls away from the cell wall). |
 | **Effect** | Loss of **turgor pressure** → leaf droops |
 | **Consequence** | Stomata may close → reduces further water loss but also reduces photosynthesis |
+
+### 8.3.7 Why leaf structure sets the rate of water loss (Supplement)
+
+Water vapour leaves a leaf at a rate fixed by two structural features: the internal surface area available for evaporation, and the number and size of the stomata.
+
+| Structural feature | How it changes the rate of water loss |
+|:---|:---|
+| **Interconnecting air spaces between the mesophyll cells** | The air spaces are joined together and are in contact with a very large total **surface area** of moist mesophyll cells. Water evaporates from these surfaces into the air spaces, so a **large internal surface area** = a large evaporation surface = **faster** loss of water vapour (it also speeds up CO₂ uptake). |
+| **Number of stomata** | Every stoma is an exit route for water vapour. The **more stomata** per unit leaf area, the **faster** water vapour diffuses out; a leaf with few stomata loses water more slowly. |
+| **Size (aperture) of stomata** | Wider stomatal pores offer **less resistance** to diffusion, so water vapour leaves **faster**; when the guard cells close the stoma the aperture is zero and water loss almost stops. |
+
+> **Exam wording (8.3.4, Supplement)**: water vapour loss is related to **the large internal surface area provided by the interconnecting air spaces between mesophyll cells** and to **the size and number of stomata**.
 
 ---
 
@@ -199,14 +220,15 @@ The same organ can change its role:
 - [ ] Define transpiration
 - [ ] Explain the cohesion-tension theory (cohesion, transpiration pull, continuous water column)
 - [ ] Describe effects of light intensity, temperature, humidity, and wind speed on transpiration rate
+- [ ] Explain how the internal surface area of the air spaces and the size and number of stomata affect water loss (8.3.7)
 - [ ] Describe how a potometer works and the procedure
-- [ ] Explain wilting (water loss > uptake, plasmolysis, loss of turgor)
+- [ ] Explain wilting (water loss > uptake → loss of turgor → cells become flaccid → leaf droops)
 - [ ] Define source and sink, give examples, explain source-sink change
 - [ ] Describe the dye experiment and its conclusion (xylem pathway)
 - [ ] State that phloem transports sucrose and amino acids — this is called translocation
 
 ---
 
-> These notes contain **only** Cambridge IGCSE Biology 0610 syllabus content for Topic 8. All A Level overkill (companion cells, ATP loading mechanism, ringing experiment, apoplast/symplast, xerophytes, water potential terminology) has been removed.
+> These notes contain **only** Cambridge IGCSE Biology 0610 syllabus content for Topic 8. A Level material that is not in the syllabus (companion cells, ATP loading mechanism, apoplast/symplast pathways, xerophytes) is **not used**. The **ringing experiment** is likewise **not included** – it is not part of 8.4 Translocation.
 
-> This document covers all IGCSE Biology Topic 8 content for the 2026–2028 syllabus, based on 15+ past papers and official mark schemes. Detailed explanations and model answers are included. For other topics, please refer to the corresponding notes.
+> This document covers all IGCSE Biology Topic 8 content for the 2026–2028 syllabus, based on 15+ past papers and official mark schemes. Detailed explanations and model answers are included.

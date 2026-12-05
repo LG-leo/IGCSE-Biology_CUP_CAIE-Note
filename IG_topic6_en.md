@@ -15,8 +15,10 @@
 - **Mode of nutrition**: autotrophic – plants make their own organic food.
 - **Word equation**:  
   `carbon dioxide + water --(light, chlorophyll)--> glucose + oxygen`  
-- **Balanced chemical equation (Extended)**:  
+- **Balanced chemical equation (Supplement)**:  
   `6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂`
+- **Chlorophyll** (Syllabus Core 3): chlorophyll is a **green pigment** that is found in **chloroplasts**.
+- **What chlorophyll does** (Syllabus Core 4): chlorophyll **transfers energy from light into energy in chemicals**, for the synthesis of carbohydrates. (In the word equation, “light” and “chlorophyll” therefore stand for the *energy supply* and *the pigment that absorbs it* — they are not raw materials, and they do not appear in the balanced equation.)
 
 ### 6.1.2 Fate of glucose (5 main uses)
 | Product | Use | Explanation |
@@ -59,11 +61,13 @@
 
 | Factor | Mechanism | Graph shape | Exam points |
 |--------|-----------|-------------|--------------|
-| **Light intensity** | light provides energy for the light‑dependent reactions | rising then plateau (limited by CO₂ or temperature) | shade vs sun plants; light saturation point |
-| **Carbon dioxide concentration** | CO₂ is a substrate for the Calvin cycle (light‑independent reactions) | rising then plateau (limited by other factors) | greenhouses add CO₂ to increase yield |
-| **Temperature** | affects enzyme activity (e.g., RuBisCO) | rises to optimum then falls (enzyme denaturation) | optimum ~25‑35°C; above ~45°C enzymes denature |
+| **Light intensity** | light supplies the **energy** for photosynthesis (an energy source, not a raw material) | rising then plateau (limited by CO₂ or temperature) | shade vs sun plants; light saturation point |
+| **Carbon dioxide concentration** | CO₂ is a **raw material** – it is built into glucose, so more CO₂ allows more carbohydrate to be made per unit time | rising then plateau (limited by other factors) | greenhouses add CO₂ to increase yield |
+| **Temperature** | photosynthesis is controlled by **enzymes**; the rate rises towards an **optimum** and falls above it as the enzymes **denature** | rises to optimum then falls (enzyme denaturation) | optimum ~25‑35°C; above ~45°C enzymes denature |
 
 > Water can become limiting in severe drought (stomata close), but it is not one of the “big three” in IGCSE.
+
+> **Beyond syllabus (A Level only)**: the detailed mechanism is described as the light‑dependent reactions (making ATP and NADPH) followed by the light‑independent reactions (the Calvin cycle, catalysed by RuBisCO). At IGCSE you only need “light supplies the energy / CO₂ is a raw material / temperature affects enzyme activity”.
 
 #### 6.1.4.3 Graph analysis template (Paper 4)
 - “Between X and Y, the rate increases as temperature increases because higher temperature gives molecules more kinetic energy, increasing collisions between enzymes and substrates.”
@@ -83,9 +87,17 @@
 3. **Rinse in hot water** → softens leaf, makes it easier to handle.
 4. **Add iodine solution** → blue‑black colour indicates starch.
 
-**Controls**:
-- **Destarching**: place plant in darkness for 48 hours before the experiment to use up any existing starch. Then any positive result must come from new photosynthesis.
-- **Partially covered leaf**: cover part of a leaf with aluminium foil – the covered part remains yellow‑brown (no light, no starch), uncovered part turns blue‑black (light, starch formed). This shows light is needed.
+**Controls – proving the need for light, chlorophyll and carbon dioxide (Syllabus Core 7)**
+
+Before any of these experiments the plant must be **destarched**: keep it in darkness for 48 hours so that the starch already present is used up. A blue‑black result then proves that **new** starch was made during the experiment.
+
+| Condition tested | Experimental set‑up (independent variable) | Control | Expected result | Conclusion |
+|---|---|---|---|---|
+| **Light** | Cover part of a leaf with **aluminium foil**; leave the plant in the light | The uncovered part of the **same leaf** | Covered part **yellow‑brown** (no starch); uncovered part **blue‑black** (starch) | Light is needed for photosynthesis |
+| **Chlorophyll** | Use a **variegated leaf** (green and white patches); destarch it, then expose it to light | The **green patches** of the same leaf | Green patches **blue‑black** (starch); white patches **yellow‑brown** (no starch) | Chlorophyll is needed – white patches contain no chlorophyll/chloroplasts, so no photosynthesis occurs there |
+| **Carbon dioxide** | Put the plant in a **sealed transparent container with soda lime** (which absorbs CO₂) and leave it in the light | A second plant in an identical container **without soda lime** (CO₂ present) | Leaf from the container **with soda lime** is **yellow‑brown** (no starch); control leaf is **blue‑black** | Carbon dioxide is needed for photosynthesis |
+
+The final steps are the same for all three: **decolourise in ethanol (water bath) → add iodine solution**. Blue‑black = starch present = photosynthesis occurred; yellow‑brown = no starch.
 
 #### 6.1.5.2 Aquatic plant bubble count (measuring photosynthesis rate)
 
@@ -94,7 +106,7 @@
 **Method**: place pondweed under water, count oxygen bubbles released per minute under different conditions.
 
 **Variables**:
-- Independent: light intensity, light wavelength, CO₂ concentration (add sodium hydrogencarbonate)
+- Independent: light intensity, CO₂ concentration (add sodium hydrogencarbonate); light **wavelength** may also be varied – *Beyond syllabus*
 - Controlled: temperature, plant size, same light source distance
 
 **Limitations**: bubble number can be affected by temperature, plant condition; repeat and average.
@@ -131,7 +143,6 @@ The leaf is the main organ of photosynthesis. Its structure is highly specialise
 ### 6.2.1 Leaf cross-section (from outside to inside)
 
 ![Image](https://github.com/user-attachments/assets/5e34b029-c766-44c7-95db-069fe8e92397)
-
 
 | Structure | Location | Cell features | Main function | Relation to oxygen/gas |
 |-----------|----------|---------------|---------------|------------------------|
@@ -180,6 +191,7 @@ The leaf is the main organ of photosynthesis. Its structure is highly specialise
 | Only one limiting factor at a time | On a graph plateau, the factor tested is no longer limiting – another factor limits the rate |
 | Magnesium deficiency first appears on young leaves | Magnesium is mobile; **older leaves** show symptoms first (yellowing) |
 | Starch test can be done directly with iodine | Must decolourise with ethanol first, otherwise chlorophyll masks the colour |
+| White patches of a variegated leaf also contain starch | White patches contain **no chlorophyll**, so no photosynthesis (and no starch) occurs there |
 | Plants produce no CO₂ in the dark | Respiration continues in darkness, releasing CO₂ |
 | Stomata are mostly on the upper surface | In most dicot plants, stomata are more numerous on the **lower** surface to reduce water loss |
 
@@ -195,10 +207,11 @@ The leaf is the main organ of photosynthesis. Its structure is highly specialise
 - [ ] Explain why most stomata are on the lower surface
 - [ ] Describe nitrate and magnesium deficiency symptoms and give causal explanations
 - [ ] Explain how light intensity, CO₂ concentration, and temperature limit photosynthesis
-- [ ] Describe the complete starch test procedure and the purpose of destarching
+- [ ] State that chlorophyll is a green pigment found in chloroplasts, and that it transfers light energy into chemical energy for the synthesis of carbohydrates
+- [ ] Describe the starch test procedure, the purpose of destarching, and the three controls proving the need for light, chlorophyll and carbon dioxide
 - [ ] Explain the colour changes of hydrogencarbonate indicator in light vs dark conditions
 - [ ] Compare leaf gas exchange during the day and at night
 
 ---
 
-> This document provides a **detailed explanation** of Topic 6, covering all syllabus points and structure‑function relationships. It is suitable for systematic learning and exam preparation. For an ultra‑concise revision card, please ask separately.
+> This document provides a **detailed explanation** of Topic 6, covering all syllabus points and structure‑function relationships. It is suitable for systematic learning and exam preparation.

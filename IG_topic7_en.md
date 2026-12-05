@@ -2,11 +2,7 @@
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
-> **Important Notes**
-
 This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 7, pages 19–21) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with the official syllabus and more than 15 past papers (2017–2025) and authoritative sources, including Save My Exams and other teacher‑verified materials. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
-
-**This revised version corrects specific omissions identified in the initial draft and now fully aligns with the assessment requirements.**
 
 ## Appendix A Syllabus Mapping
 
@@ -31,10 +27,10 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 | Nutrient | Principal Dietary Sources | Importance / Functions |
 | :--- | :--- | :--- |
 | **Carbohydrates** | Bread, rice, potatoes, pasta, cereals | Provide **energy** for respiration. Starch is the main storage carbohydrate in plants; glycogen is the storage form in animals. |
-| **Fats and oils (lipids)** | Butter, cooking oils, cheese, fatty meat, nuts | Provide **energy** (twice as much per gram as carbohydrates); form part of **cell membranes**; provide **thermal insulation**; protect delicate organs (e.g. kidneys); store fat‑soluble vitamins (A, D, E, K). |
+| **Fats and oils (lipids)** | Butter, cooking oils, cheese, fatty meat, nuts | Provide **energy** (twice as much per gram as carbohydrates); form part of **cell membranes**; provide **thermal insulation**; protect delicate organs (e.g. kidneys); store fat‑soluble vitamins – at IGCSE you only need **vitamin D** here *(vitamins A, E and K are Beyond syllabus; 7.1.2(d) limits vitamins to **C and D**)*. |
 | **Proteins** | Meat, fish, eggs, dairy products, beans, lentils, nuts | Needed for **growth and repair** of tissues; used to make enzymes, hormones (e.g. insulin) and haemoglobin. Proteins are broken down into amino acids and reassembled into human proteins. |
 | **Vitamins – Vitamin C** | Fresh fruits and vegetables, especially citrus fruits, peppers, tomatoes | Needed for synthesis of **collagen**, which keeps skin and gums healthy. **Deficiency causes scurvy**: bleeding gums, poor wound healing, weakness. |
-| **Vitamins – Vitamin D** | Oily fish, egg yolk, liver; also made by skin in sunlight | Needed for **absorption of calcium** from the small intestine into the blood. **Deficiency causes rickets** (in children): soft, deformed bones; and osteomalacia (in adults). |
+| **Vitamins – Vitamin D** | Oily fish, egg yolk, liver; also made by skin in sunlight | Needed for **absorption of calcium** from the small intestine into the blood. **Deficiency causes rickets** (in children): soft, deformed bones; *and osteomalacia in adults (Beyond syllabus – 7.1.2(d) limits vitamins to C and D; rickets is the required example)*. |
 | **Mineral ions – Calcium** | Milk, cheese, dairy products, green leafy vegetables | Needed for formation of **bones and teeth**; involved in blood clotting and muscle contraction. |
 | **Mineral ions – Iron** | Red meat, liver, green leafy vegetables (e.g. spinach), egg yolk | Needed to make **haemoglobin** in red blood cells. Haemoglobin carries oxygen from the lungs to respiring tissues. **Deficiency causes anaemia**: tiredness, pale skin, shortness of breath. |
 | **Fibre (roughage)** | Wholemeal bread, bran, fruit, vegetables | **Does not provide energy.** It adds bulk to food, helping the muscles of the gut to push it along by peristalsis. Prevents **constipation**. |
@@ -84,9 +80,7 @@ The digestive system consists of the **alimentary canal** (the tube that food pa
 | **Assimilation** | The **uptake and use** of absorbed nutrients by the cells of the body. For example, absorbed amino acids are taken up by muscle cells and used to synthesise human proteins; absorbed glucose is taken up by respiring cells and used to provide energy (via respiration). |
 | **Egestion** | The removal of undigested food from the body as faeces through the anus. (Do not confuse with excretion — excretion is removal of metabolic wastes, e.g. urea, CO₂.) |
 
-
 ![Image](https://github.com/user-attachments/assets/74929f5a-2af0-48e6-a11f-1175bc57b47c)
-
 
 ## 7.3 Physical digestion
 
@@ -193,7 +187,7 @@ A single villus contains:
 - **Microvilli** on the surface of each epithelial cell — further increase surface area.
 - A dense network of **blood capillaries** close to the surface — carry away absorbed glucose, amino acids, minerals and water‑soluble vitamins.
 - A **lacteal** (a branch of the lymphatic system) at the centre — absorbs fatty acids and glycerol (after they are recombined into fats) and transports them away.
-- **Goblet cells** — secrete mucus to lubricate and protect the intestinal lining.
+- **Goblet cells** — secrete mucus to lubricate and protect the intestinal lining. *(The syllabus teaches goblet cells in **11.1 Gas exchange in humans**, not in 7.5 – mentioned here as context only.)*
 
 ---
 

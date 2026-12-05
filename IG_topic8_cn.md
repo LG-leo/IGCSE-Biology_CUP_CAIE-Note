@@ -2,13 +2,11 @@
 
 > **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 
-> This document is based on the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. It covers the structure and function of xylem and phloem, water and mineral uptake, transpiration, factors affecting transpiration, experiments, phloem translocation, source-sink relationships, ringing experiments, and all other key topics.  
+> This document is based on the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. It covers the structure and function of xylem and phloem, water and mineral uptake, transpiration, factors affecting transpiration, experiments, phloem translocation, source-sink relationships, and all other key topics.  
 > Each concept is presented with **standard definitions**, **key words**, **structure-function links**, **examples** and **exam traps**, ready for Paper 2 and Paper 4.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
-
-Here's the **IGCSE-only** version of Topic 8 — stripped of A Level overkill — in **English & Chinese**.
 
 ---
 
@@ -23,6 +21,12 @@ Here's the **IGCSE-only** version of Topic 8 — stripped of A Level overkill �
 | **Cell type / 细胞类型** | Dead cells, no cytoplasm / 死细胞，无细胞质 | Living cells / 活细胞 |
 | **Cell wall / 细胞壁** | Thickened with lignin / 木质素加厚 | Cellulose, no lignin / 纤维素，无木质素 |
 | **End walls / 端壁** | Absent (continuous tube) / 无端壁（连续管状） | Sieve plates present / 有筛板 |
+| **伴胞 / Companion cells** | 无 / None（导管分子为死细胞） | IGCSE 不要求 / Not required at IGCSE |
+
+**木质部结构 → 功能（考纲 8.1 Supplement 3）**：不只写出特征，还要说清它“有什么用”：
+- **细胞壁加厚并含木质素 (lignin)** → 木质素坚固且防水：既能让管壁**抵抗蒸腾拉力产生的张力**而不塌陷，又能防止水分从侧壁渗漏。
+- **没有细胞内容物（无细胞质、无细胞核）** → 管腔中空，水流动时**没有阻力**。
+- **细胞端壁消失、首尾相接** → 许多细胞连成**一根长而连续的空心管**，水从根到叶一路无阻。
 
 ### 8.1.2 横切面位置 (Position in cross-sections)
 
@@ -75,11 +79,11 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 土壤 → 根毛细胞 → 根皮层 → 木质部（根）→ 木质部（茎）→ 木质部（叶脉）→ 叶肉细胞 → 细胞间隙 → 气孔 → 大气
 ```
 
-### 8.3.3 内聚力-张力理论 (Cohesion-tension theory)（Extended）（Supplement）
+### 8.3.3 内聚力-张力理论 (Cohesion-tension theory)（Supplement）
 
 | Step / 步骤 | Explanation / 解释 |
 |:---|:---|
-| 1 | Water evaporates from mesophyll cell walls / 水从叶肉细胞壁蒸发 |
+| 1 | Water evaporates from the **surfaces of the mesophyll cells** into the air spaces / 水从**叶肉细胞的表面**蒸发进入气室 |
 | 2 | Mesophyll cells lose water → absorb water from xylem / 叶肉细胞失水→从木质部吸水 |
 | 3 | Water column in xylem under tension / 木质部中的水柱受张力 |
 | 4 | **Cohesion** (water molecules stick together) keeps column continuous / **内聚力**保持水柱连续 |
@@ -98,18 +102,25 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 | **Humidity / 湿度** | ↑ Rate decreases / 速率下降 | Smaller concentration gradient of water vapour / 水蒸气浓度梯度减小 |
 | **Wind / 风** | ↑ Rate increases / 速率上升 | Removes water vapour near leaf → steep gradient maintained / 带走叶片附近水蒸气→梯度维持 |
 
+> **考纲口径提示**：官方 8.3 第 3 条（Core）只点 **temperature** 与 **wind speed**；第 6 条（Supplement）点 **temperature、wind speed、humidity**。表中 **light** 一行是真题常见背景，但严格说属**（超纲拓展）**，答题时只作补充说明。
+
+> 叶的**结构**本身也决定了失水的基线速率（内部表面积、气孔大小与数目）——见 **8.3.7**。
+
 ---
 
 ### 8.3.5 蒸腾计 (Potometer)
 
-#### 8.3.5.1 实验步骤 (Procedure)
+#### 8.3.5.1 测的是什么 (What it measures)
+蒸腾计测量的是植物的**吸水速率 (water uptake rate)**。假设吸收的水绝大部分通过蒸腾散失，则吸水速率 ≈ 蒸腾速率。
+
+#### 8.3.5.2 实验步骤 (Procedure)
 1. **Cut shoot underwater** — prevents air bubbles blocking xylem / 在水下剪枝——防止气泡堵塞木质部
 2. **Insert into potometer, seal joints** with petroleum jelly / 插入蒸腾计，用凡士林密封接口
 3. **Allow to acclimatise**, then measure air bubble movement / 让植物适应，然后测量气泡移动
 4. **Change one factor** (light, temp, humidity, wind) / 改变一个因素
 5. **Repeat** for reliable results / 重复以确保结果可靠
 
-> Potometer measures **water uptake rate** ≈ transpiration rate / 蒸腾计测量**吸水速率**≈蒸腾速率
+> **容易失分的一点**：蒸腾计**并不直接测蒸腾速率**，它测的是吸水速率，只能作为估算值。
 
 ---
 
@@ -117,7 +128,22 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 
 - **Cause**: water loss > water uptake / **原因**：失水>吸水
 - **Effect**: cells lose turgor pressure → leaf droops / **效果**：细胞失去膨压→叶片下垂
-- **Cellular change**: plasmolysis (protoplast shrinks away from cell wall) / **细胞变化**：质壁分离
+- **Cellular change**: 细胞失水 → **膨压丧失 (loss of turgor pressure)** → 细胞变松弛 (flaccid) → 叶片下垂。失水更严重时才会发生**质壁分离 (plasmolysis)**（原生质体脱离细胞壁） / cells lose turgor → become **flaccid**; **plasmolysis** only after more severe water loss
+- **Consequence**: 气孔可能关闭 → 进一步减少失水，但也降低光合速率 / stomata may close → less water loss but less photosynthesis
+
+---
+
+### 8.3.7 叶结构如何决定失水速率 (Why leaf structure sets the rate of water loss)（Supplement）
+
+水蒸气离开叶片的速率由两个结构特征决定：可供蒸发的**内部表面积**，以及**气孔的数目与孔径**。
+
+| 结构特征 / Structural feature | 如何改变失水速率 / How it changes the rate of water loss |
+|:---|:---|
+| **叶肉细胞之间互相连通的气室 / interconnecting air spaces between the mesophyll cells** | 气室彼此连通，并与大量湿润叶肉细胞的**表面**接触。水从这些表面蒸发进入气室，因此**巨大的内部表面积 = 巨大的蒸发面 = 失水更快**（同时也加快 CO₂ 的吸收）。 |
+| **气孔的数目 / number of stomata** | 每个气孔都是水蒸气逸出的通道。单位叶面积上**气孔越多，水蒸气扩散出去越快**；气孔少的叶片失水较慢。 |
+| **气孔的大小（开度）/ size (aperture) of stomata** | 气孔开度越大，对扩散的**阻力越小，失水越快**；保卫细胞关闭气孔时开度为零，失水几乎停止。 |
+
+> **答题用语（对应官方 8.3 第 4 条 Supplement）**：失水速率与“**叶肉细胞之间互相连通的气室所提供的巨大内部表面积**”以及“**气孔的大小和数目**”有关。
 
 ---
 
@@ -135,7 +161,14 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 
 > An organ can change: e.g. potato tuber is a **sink** in summer, becomes a **source** in spring when it sprouts. / 一个器官可以改变：例如马铃薯块茎夏季是**库**，春季发芽时变成**源**。
 
-### 8.4.3 Paper 4 要点 (Key points for Paper 4)
+### 8.4.3 源库角色转换 (Source-sink change)
+
+同一个器官在不同时期可以改变角色：
+- **马铃薯块茎**：夏季是**库**（接收叶片运来的蔗糖并储存）；春季发芽时变成**源**（淀粉分解为蔗糖，供给新芽）。
+- **叶片**：白天进行光合作用时是**源**；夜间不能光合作用时可能变成**库**（从别处获得糖分）。
+- **萌发的种子**：萌发时淀粉分解 → 释放蔗糖/氨基酸 → 是**源**；发育中的种子 → 是**库**。
+
+### 8.4.4 Paper 4 要点 (Key points for Paper 4)
 - Phloem transports **sucrose** (not glucose/starch) and **amino acids** / 韧皮部运输**蔗糖**（不是葡萄糖/淀粉）和**氨基酸**
 - This requires **energy (ATP)** — phloem cells are **living** / 这需要**能量(ATP)**——韧皮部细胞是**活的**
 - Movement is **bidirectional** — depends on source-sink positions / 移动是**双向的**——取决于源库位置
@@ -158,17 +191,22 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 
 ## 附录 B 学习自检清单 (Quick Summary)
 
-| What you must know / 必须掌握 | Level / 级别 |
-|:---|---:|
-| Xylem = water + minerals ↑ only; Phloem = sucrose + amino acids ↔ | **Core** |
-| Identify xylem/phloem in root, stem, leaf diagrams | **Core** |
-| Root hair adaptations (root hair, mitochondria, thin wall, vacuole) | **Extended** |
-| Water → osmosis; Mineral ions → active transport (ATP) | **Extended** |
-| Transpiration definition + water pathway (soil → xylem → leaf → air) | **Extended** |
-| Cohesion-tension theory (cohesion, transpiration pull) | **Extended** |
-| 4 factors: light ↑, temperature ↑, humidity ↓, wind ↑ | **Extended** |
-| Potometer procedure (cut underwater, seal, measure bubble) | **Extended** |
-| Wilting (water loss > uptake → loss of turgor) | **Extended** |
-| Source vs sink definitions + examples | **Extended** |
-| Translocation = sucrose + amino acids in phloem | **Extended** |
-| Dye experiment shows xylem pathway | **Extended** |
+| 必须掌握的内容 / What you must know | Level / 级别 |
+|:---|:---|
+| 木质部 = 水 + 矿物质，仅向上；韧皮部 = 蔗糖 + 氨基酸，双向 / Xylem = water + minerals ↑ only; phloem = sucrose + amino acids ↔ | **Core**（8.1 C1） |
+| 在根/茎/叶横切面图中识别木质部与韧皮部 / Identify xylem and phloem in root, stem, leaf diagrams | **Core**（8.1 C2） |
+| 木质部结构 → 功能：木质素加厚（抗张力、防水）、无细胞内容物（无阻碍）、端壁消失（连成连续管） / Relate xylem structure to function (lignin, no cell contents, no cross walls) | **Supplement**（8.1 S3） |
+| 根毛细胞的适应特征（长根毛、薄壁、大量线粒体、大液泡） / Root hair adaptations | **Core**（8.2 C1–C2） |
+| 水 → 渗透；矿物质离子 → 主动运输（需 ATP） / Water → osmosis; mineral ions → active transport (ATP) | **Core**（8.2 C1–C2，另见 3.2/3.3） |
+| 染色实验证明水分经木质部运输 / Dye experiment shows the xylem pathway | **Core**（8.2 C4） |
+| 蒸腾作用的定义 + 水分路径（土壤 → 木质部 → 叶 → 空气） / Transpiration definition + water pathway | **Core**（8.3 C1；路径见 8.2 C3） |
+| 温度、风速对蒸腾速率的影响 / Effect of temperature and wind speed | **Core**（8.3 C3） |
+| 湿度对蒸腾速率的影响（须解释机理） / Effect of humidity (with explanation) | **Supplement**（8.3 S6） |
+| 光照对蒸腾速率的影响（官方 8.3 未列 light，属常见真题背景） / Effect of light intensity | **（超纲拓展）** |
+| 内聚力-张力理论（内聚力、蒸腾拉力、连续水柱） / Cohesion-tension theory | **Supplement**（8.3 S5） |
+| 叶结构如何决定失水速率（气室提供巨大内表面积；气孔数目与孔径） / Internal surface area + size and number of stomata | **Supplement**（8.3 S4） |
+| 蒸腾计操作（水下剪枝、密封、读气泡）与“测的是吸水速率” / Potometer procedure and what it measures | **Core**（8.3 C3 的探究装置） |
+| 萎蔫（失水 > 吸水 → 失去膨压 → 细胞松弛 flaccid → 叶片下垂） / Wilting | **Supplement**（8.3 S7） |
+| 源与库的定义 + 例子 / Source vs sink definitions + examples | **Supplement**（8.4 S2） |
+| 韧皮部运输蔗糖 + 氨基酸 = translocation / Translocation | **Supplement**（8.4 S1） |
+| 同一器官在不同时期可兼作源与库 / The same organ may be source or sink at different times | **Supplement**（8.4 S3） |
