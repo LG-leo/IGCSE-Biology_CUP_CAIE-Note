@@ -1,6 +1,6 @@
 # IGCSE Biology 0610 – Topic 13: Excretion in Humans
 
-## 🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)
+> **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 
 > This document is based on the latest CAIE syllabus, over 15 past papers and official mark schemes. It covers the definition of excretion, major excretory organs, kidney structure and function, nephron (ultrafiltration, selective reabsorption, urine formation), the role of the liver (deamination), assimilation, importance of excretion, and all other key topics.  
 > Each concept includes **standard definitions**, **keywords**, **structure‑function links** and **exam traps** – ready for Paper 2 and Paper 4.
@@ -9,14 +9,14 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-## 13.1 Definition and Major Excretory Organs
+## 13.1 Excretion in humans
 
-### Definition of Excretion
+### 13.1.1 Definition of Excretion
 
 - **Excretion**: the removal of **metabolic waste products**, toxic substances and excess substances from the body.  
 - **Key point**: Excretory products are produced by cell metabolism, not undigested food residues.
 
-### Difference between Excretion and Egestion
+### 13.1.2 Difference between Excretion and Egestion
 
 | Term | Definition | Origin of waste |
 | :--- | :--- | :--- |
@@ -25,7 +25,7 @@
 
 > **Trap**: Egestion (defecation) is NOT excretion because faeces have never entered cells and are not metabolic waste.
 
-### Major Excretory Organs
+### 13.1.3 Major Excretory Organs
 
 | Organ | Excretory product | System |
 | :--- | :--- | :--- |
@@ -35,7 +35,7 @@
 
 ---
 
-## 13.2 Excretion of Carbon Dioxide via the Lungs
+### 13.1.4 Excretion of Carbon Dioxide via the Lungs
 
 - **Source**: a waste product of aerobic respiration.  
 - **Transport**: CO₂ diffuses into the blood and is transported mainly as bicarbonate ions to the lungs.  
@@ -44,11 +44,11 @@
 
 ---
 
-## 13.3 Urinary System
+### 13.1.5 Urinary System
 
 The urinary system filters blood and produces and excretes urine.
 
-### Main Structures and their Functions
+#### 13.1.5.1 Main Structures and their Functions
 
 | Structure (Chinese) | English | Function |
 | :--- | :--- | :--- |
@@ -61,21 +61,21 @@ The urinary system filters blood and produces and excretes urine.
 
 > **Trap**: Distinguish between the **ureter** (connects kidney to bladder) and **urethra** (carries urine out of the body).
 
-### Internal Structure of the Kidney (Supplement)
+#### 13.1.5.2 Internal Structure of the Kidney (Supplement)
 
 - **Cortex**: outer layer, darker in colour, contains glomeruli and renal tubules.
 - **Medulla**: inner layer, lighter in colour, contains renal pyramids and tubules.
 
 ---
 
-## 13.4 Basic Structure and Function of the Kidney
+### 13.1.6 Basic Structure and Function of the Kidney
 
-### Two Main Functions of the Kidney
+#### 13.1.6.1 Two Main Functions of the Kidney
 
 1.  Regulate water content of the blood (essential for maintaining blood pressure).
 2.  Remove toxic metabolic products (e.g., urea) and excess substances (e.g., salts).
 
-### Nephron
+#### 13.1.6.2 Nephron
 
 The nephron is the functional unit of the kidney; each kidney contains about one million nephrons. It begins in the cortex (Bowman’s capsule and glomerulus), goes down into the medulla, returns to the cortex, and finally joins a collecting duct.
 
@@ -85,11 +85,11 @@ Afferent arteriole → glomerulus (capillary knot) → Bowman’s capsule (surro
 
 ---
 
-## 13.5 Urine Formation
+### 13.1.7 Urine Formation
 
 Urine formation consists of three core steps: **ultrafiltration**, **selective reabsorption**, and **urine formation**.
 
-#### Step 1: Ultrafiltration
+#### 13.1.7.1 Step 1: Ultrafiltration
 
 - **Process**: Blood is filtered under high pressure through the glomerulus to form filtrate.  
 - **Mechanism**:
@@ -99,7 +99,7 @@ Urine formation consists of three core steps: **ultrafiltration**, **selective r
   4.  Blood cells and large proteins remain in the blood because they are too large.
 - **Filtrate composition**: glucose, water, urea, ions (no blood cells or large proteins).
 
-#### Step 2: Selective Reabsorption
+#### 13.1.7.2 Step 2: Selective Reabsorption
 
 In selective reabsorption, **all glucose**, **most water** and **some ions** are reabsorbed back into the blood.
 
@@ -116,13 +116,13 @@ In selective reabsorption, **all glucose**, **most water** and **some ions** are
   - **Sites of reabsorption**: various parts of the nephron (including loop of Henle and collecting duct).
   - **Mechanism**: diffusion or active transport.
 
-#### Step 3: Urine Formation
+#### 13.1.7.3 Step 3: Urine Formation
 
 - **Definition**: substances that are not reabsorbed form urine.  
 - **Composition**: **urea**, **excess water** and **excess ions**.  
 - **Pathway**: Urine drains from the collecting duct into the renal pelvis, travels via the **ureter** to the **bladder** for storage, and is finally expelled through the **urethra**.
 
-### Summary Table of Urine Formation
+#### 13.1.7.4 Summary Table of Urine Formation
 
 | Process | Location | Purpose | Mechanism |
 | :--- | :--- | :--- | :--- |
@@ -132,11 +132,11 @@ In selective reabsorption, **all glucose**, **most water** and **some ions** are
 
 ---
 
-## 13.6 Role of the Liver in Excretion
+### 13.1.8 Role of the Liver in Excretion
 
 The liver converts excess amino acids into urea and also synthesises proteins. This process is essential for removing nitrogenous waste.
 
-### Deamination
+#### 13.1.8.1 Deamination
 
 - **Definition**: the process of removing the nitrogen‑containing part (amino group) from an amino acid to form urea.
 - **Location**: **liver**.
@@ -150,7 +150,7 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 - **Importance**:
   - Urea is less toxic than ammonia, but it is still harmful if allowed to accumulate. It must be excreted by the kidneys to maintain homeostasis.
 
-### Assimilation
+#### 13.1.8.2 Assimilation
 
 - **Definition**: the process by which absorbed nutrients are converted into complex molecules needed by body cells.
 - **Role of the liver in assimilation**:
@@ -159,7 +159,7 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 
 ---
 
-## 13.7 Importance of Excretion (high‑frequency exam topic)
+### 13.1.9 Importance of Excretion (high‑frequency exam topic)
 
 - **Removal of toxic metabolic waste**: accumulation of urea, CO₂ etc. disrupts normal cell function.
 - **Maintaining homeostasis**: regulates body water, salt and pH balance.
@@ -168,22 +168,22 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 
 ---
 
-## 📌 Common Exam Traps (Paper 2)
+## Appendix A Common Exam Traps
 
 | Wrong idea | Correct statement | Sub‑topic |
 | :--- | :--- | :--- |
 | Defecation is excretion | Egestion removes undigested food that never entered cells → not excretion | 13.1 |
 | Lungs excrete water | Lungs mainly excrete CO₂; most water excretion occurs via the urinary system | 13.1 |
-| Urea is produced in the kidneys | Urea is produced in the **liver** by deamination | 13.6 |
-| Confusing ureter and urethra | Ureter connects kidney to bladder; urethra connects bladder to the outside | 13.3 |
-| Filtrate contains proteins and blood cells | Filtrate (in Bowman’s capsule) contains no blood cells or large proteins | 13.5 |
-| Glucose is reabsorbed in the collecting duct | Glucose is reabsorbed only in the **proximal convoluted tubule** by active transport | 13.5 |
-| All water is reabsorbed in the proximal tubule | Most water is reabsorbed in PCT and loop of Henle; final regulation occurs in collecting duct (ADH) | 13.5 |
-| Kidney only excretes urea | Kidney also excretes excess water, excess ions and regulates blood pH | 13.1/13.5 |
+| Urea is produced in the kidneys | Urea is produced in the **liver** by deamination | 13.1.8 |
+| Confusing ureter and urethra | Ureter connects kidney to bladder; urethra connects bladder to the outside | 13.1.5 |
+| Filtrate contains proteins and blood cells | Filtrate (in Bowman’s capsule) contains no blood cells or large proteins | 13.1.7 |
+| Glucose is reabsorbed in the collecting duct | Glucose is reabsorbed only in the **proximal convoluted tubule** by active transport | 13.1.7 |
+| All water is reabsorbed in the proximal tubule | Most water is reabsorbed in PCT and loop of Henle; final regulation occurs in collecting duct (ADH) | 13.1.7 |
+| Kidney only excretes urea | Kidney also excretes excess water, excess ions and regulates blood pH | 13.1/13.1.7 |
 
 ---
 
-## ✅ Topic 13 Revision Checklist
+## Appendix B Revision Checklist
 
 - [ ] Define excretion and distinguish it from egestion.
 - [ ] Identify the major excretory organs and their products (lungs: CO₂; kidneys: urea/water/ions; skin: water/salt/small amount of urea).
