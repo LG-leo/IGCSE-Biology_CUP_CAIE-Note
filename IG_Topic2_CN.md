@@ -1,6 +1,6 @@
 # IGCSE Biology 0610/0970 – Topic 2: Organisation of the Organism
 
-## 🔬 完整知识点手册（覆盖 Core & Supplement，匹配 2026–2028 考纲）
+> **🔬 完整知识点手册（覆盖 Core & Supplement，匹配 2026–2028 考纲）**
 
 > 本文档基于 CAIE 最新考纲、超过 15 份历年真题（2018–2025）及权威备考资源整理，涵盖细胞结构、细胞器功能、动植物细胞差异、细菌细胞、细胞分化、组织器官系统、显微镜等全部考点。  
 > 每个概念均给出 **标准定义**、**关键词**、**常见例子** 和 **考试陷阱**，可直接用于 Paper 2 和 Paper 4 备考。
@@ -9,9 +9,10 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-## 2.1 细胞结构 (Cell Structure)
 
-### 2.1.1 动植物细胞 (Animal and Plant Cells)
+## 2.1 细胞结构 (Cell structure)
+
+### 2.1.1 动植物细胞 (Animal and plant cells)
 
 | 细胞器 | 功能 | 动植物共有？ | 关键考试点 |
 |:---|:---|:---|:---|
@@ -36,35 +37,9 @@
 
 > **⭐ Paper 4 答题模板**：如果题目问 "State two structures present in plant cells but absent in animal cells"，写出 **cell wall, chloroplast, large vacuole** 中任意两个即可得分。但需注意 chloroplast 仅存在于光合作用部位。
 
-### 2.1.2 特殊细胞的适应 (Specialised Cells)
-
-#### 动物细胞
-
-| 细胞类型 | 适应特征 | 功能 | 与 Topic 1 联系 |
-|:---|:---|:---|:---|
-| **红细胞 (Red blood cell)** | biconcave disc (增加表面积/体积比), no nucleus (更多空间容纳血红蛋白), contains haemoglobin | transport oxygen | Topic 9 血液循环 |
-| **精子 (Sperm cell)** | flagellum (尾部) 用于运动; midpiece with many mitochondria (提供能量); acrosome (顶体) 含酶以穿透卵细胞 | fertilisation (生殖) | Topic 16 生殖 |
-| **神经元 (Neurone)** | long axon (传递冲动), branched dendrites (接收信号), myelin sheath (绝缘、加速传导) | transmit nerve impulses | Topic 14 协调 |
-| **肌肉细胞** | contain many mitochondria (提供收缩能量); 纤丝 (actin & myosin) | movement | Topic 1 运动 |
-| **吞噬细胞 (Phagocyte)** | 可改变形状以包围病原体; contain lysosomes (含消化酶) | engulf and digest pathogens | Topic 10 免疫 |
-| **纤毛上皮细胞 (Ciliated epithelial cell)** | has **cilia** (tiny hair‑like structures) that beat rhythmically | move mucus (in airways) or egg cells (in oviducts) | Topic 11 (气体交换), Topic 16 (生殖) |
-
-#### 植物细胞
-
-| 细胞类型 | 适应特征 | 功能 | 与 Topic 1 联系 |
-|:---|:---|:---|:---|
-| **根毛细胞 (Root hair cell)** | long projection (增大表面积), many mitochondria (提供能量 for active transport) | absorb water and mineral ions from soil | Topic 8 植物运输 |
-| **栅栏叶肉细胞 (Palisade mesophyll)** | 很多叶绿体 (近上表皮), 圆柱形紧密排列 | photosynthesis (吸收最多光能) | Topic 6 植物营养 |
-| **海绵叶肉细胞 (Spongy mesophyll)** | irregular shape, air spaces (便于气体扩散), fewer chloroplasts | gas exchange (CO₂ in, O₂ out) | Topic 6 & 11 |
-| **保卫细胞 (Guard cell)** | 含叶绿体, 细胞壁厚度不均匀（靠气孔侧壁厚） | open/close stomata to control gas exchange and water loss | Topic 8 (蒸腾) |
-| **筛管细胞 (Sieve tube element)** | no nucleus, few organelles, 端壁有筛孔 | translocate sucrose and amino acids (phloem) | Topic 8 |
-| **导管细胞 (Xylem vessel)** | dead, hollow, no end walls, lignin‑thickened walls | transport water and minerals (xylem);提供支持 | Topic 8 |
-
-> **⚠️ 陷阱**：根毛细胞没有叶绿体（在地下无光），但 **有很多线粒体** 因为主动运输吸收离子需要大量能量。
-
 ---
 
-## 2.2 细菌细胞 (Bacterial Cell) – Supplement (Extended)
+### 2.1.2 细菌细胞 (Bacterial cell)（Supplement）
 
 细菌属于 **Prokaryotae** 界，其结构区别于真核生物（动植物、真菌）。
 
@@ -93,9 +68,37 @@
 
 ---
 
-## 2.3 细胞分化与组织层次 (Cell Differentiation & Levels of Organisation)
+### 2.1.3 特殊细胞的适应 (Specialised cells)
 
-### 2.3.1 分化 (Differentiation)
+#### 2.1.3.1 动物细胞
+
+| 细胞类型 | 适应特征 | 功能 | 与 Topic 1 联系 |
+|:---|:---|:---|:---|
+| **红细胞 (Red blood cell)** | biconcave disc (增加表面积/体积比), no nucleus (更多空间容纳血红蛋白), contains haemoglobin | transport oxygen | Topic 9 血液循环 |
+| **精子 (Sperm cell)** | flagellum (尾部) 用于运动; midpiece with many mitochondria (提供能量); acrosome (顶体) 含酶以穿透卵细胞 | fertilisation (生殖) | Topic 16 生殖 |
+| **神经元 (Neurone)** | long axon (传递冲动), branched dendrites (接收信号), myelin sheath (绝缘、加速传导) | transmit nerve impulses | Topic 14 协调 |
+| **肌肉细胞** | contain many mitochondria (提供收缩能量); 纤丝 (actin & myosin) | movement | Topic 1 运动 |
+| **吞噬细胞 (Phagocyte)** | 可改变形状以包围病原体; contain lysosomes (含消化酶) | engulf and digest pathogens | Topic 10 免疫 |
+| **纤毛上皮细胞 (Ciliated epithelial cell)** | has **cilia** (tiny hair‑like structures) that beat rhythmically | move mucus (in airways) or egg cells (in oviducts) | Topic 11 (气体交换), Topic 16 (生殖) |
+
+#### 2.1.3.2 植物细胞
+
+| 细胞类型 | 适应特征 | 功能 | 与 Topic 1 联系 |
+|:---|:---|:---|:---|
+| **根毛细胞 (Root hair cell)** | long projection (增大表面积), many mitochondria (提供能量 for active transport) | absorb water and mineral ions from soil | Topic 8 植物运输 |
+| **栅栏叶肉细胞 (Palisade mesophyll)** | 很多叶绿体 (近上表皮), 圆柱形紧密排列 | photosynthesis (吸收最多光能) | Topic 6 植物营养 |
+| **海绵叶肉细胞 (Spongy mesophyll)** | irregular shape, air spaces (便于气体扩散), fewer chloroplasts | gas exchange (CO₂ in, O₂ out) | Topic 6 & 11 |
+| **保卫细胞 (Guard cell)** | 含叶绿体, 细胞壁厚度不均匀（靠气孔侧壁厚） | open/close stomata to control gas exchange and water loss | Topic 8 (蒸腾) |
+| **筛管细胞 (Sieve tube element)** | no nucleus, few organelles, 端壁有筛孔 | translocate sucrose and amino acids (phloem) | Topic 8 |
+| **导管细胞 (Xylem vessel)** | dead, hollow, no end walls, lignin‑thickened walls | transport water and minerals (xylem);提供支持 | Topic 8 |
+
+> **⚠️ 陷阱**：根毛细胞没有叶绿体（在地下无光），但 **有很多线粒体** 因为主动运输吸收离子需要大量能量。
+
+---
+
+### 2.1.4 细胞分化与组织层次 (Cell differentiation and levels of organisation)
+
+#### 2.1.4.1 分化 (Differentiation)
 
 - **定义**：the process by which a cell becomes specialised to perform a specific function.
 - **干细胞 (Stem cell)**：an undifferentiated cell that can divide to produce more stem cells or differentiate into specialised cell types.
@@ -103,7 +106,7 @@
 - **动物干细胞实例**：骨髓中的造血干细胞可分化为红细胞、白细胞等。
 - **植物干细胞实例**：分生组织 (meristem) 持续分裂分化产生新细胞。
 
-### 2.3.2 组织层次 (Levels of Organisation)
+#### 2.1.4.2 组织层次 (Levels of organisation)
 
 | 层次 | 定义 | IGCSE 例子 |
 |:---|:---|:---|
@@ -120,9 +123,9 @@
 
 ---
 
-## 2.4 显微镜与测量 (Microscopy & Measurement)
+## 2.2 尺寸与测算 (Size of specimens)
 
-### 2.4.1 光学显微镜 vs 电子显微镜 (Light Microscope vs Electron Microscope)
+### 2.2.1 光学显微镜 vs 电子显微镜 (Light microscope vs electron microscope)（超纲拓展）
 
 | 特征 | 光学显微镜 | 电子显微镜 |
 |:---|:---|:---|
@@ -134,7 +137,7 @@
 | **应用** | 观察细胞、组织、小型生物 | 观察细胞超微结构（如线粒体嵴、核糖体、病毒） |
 | **考试常见** | 识别细胞核、叶绿体等 | 识别更精细的细胞器，如核糖体、细胞膜双层 |
 
-### 2.4.2 使用显微镜与计算
+### 2.2.2 使用显微镜与计算 (Magnification and measurement)
 
 - **总放大倍数** = 目镜倍数 × 物镜倍数。
 - **计算公式**：
@@ -150,24 +153,24 @@
 
 ---
 
-## 📌 常见考试陷阱汇总（Paper 2 选择题）
+## 附录 A 常见考试陷阱
 
 | 错误观念 | 正确说法 | 对应子主题 |
 |:---|:---|:---|
 | 植物细胞都有叶绿体 | 只有绿色部位（叶）有叶绿体，根细胞无 | 2.1 |
-| 细菌细胞有真正的细胞核 | 细菌是原核生物，没有核膜，DNA 游离 | 2.2 |
-| 所有细胞的细胞壁成分相同 | 植物细胞壁 = 纤维素；细菌细胞壁 = 肽聚糖 | 2.1 & 2.2 |
+| 细菌细胞有真正的细胞核 | 细菌是原核生物，没有核膜，DNA 游离 | 2.1.2 |
+| 所有细胞的细胞壁成分相同 | 植物细胞壁 = 纤维素；细菌细胞壁 = 肽聚糖 | 2.1.1 & 2.1.2 |
 | 动物细胞有细胞壁 | ❌ 动物细胞无细胞壁 | 2.1 |
 | 线粒体是光合作用场所 | 线粒体是 **有氧呼吸** 场所；光合作用在叶绿体 | 2.1 |
 | 核糖体有膜 | 核糖体无膜结构 | 2.1 |
 | 红细胞有细胞核 | 哺乳动物成熟红细胞无细胞核 | 2.1 |
 | 植物细胞的能量储存物质是糖原 | 植物储 **淀粉**，动物储 **糖原** | 2.1 |
-| 筛管细胞有细胞核 | 成熟筛管细胞无细胞核，由伴胞提供代谢支持 | 2.3 |
-| 电子显微镜可观察活细胞 | 电子显微镜样品需固定脱水，不能观察活细胞 | 2.4 |
+| 筛管细胞有细胞核 | 成熟筛管细胞无细胞核，由伴胞提供代谢支持 | 2.1.4 |
+| 电子显微镜可观察活细胞 | 电子显微镜样品需固定脱水，不能观察活细胞 | 2.2 |
 
 ---
 
-## ✅ 考纲自查清单（Topic 2）
+## 附录 B 学习自检清单
 
 - [ ] 能绘出动植物细胞简图并标注主要细胞器（细胞膜、细胞核、细胞质、线粒体、核糖体；植物加细胞壁、叶绿体、大液泡）——注意叶绿体仅绿色部位
 - [ ] 能说出各细胞器的功能（线粒体、叶绿体、核糖体、细胞膜等）
@@ -185,7 +188,9 @@
 
 > 本文档覆盖 IGCSE Biology Topic 2 全部考纲内容，基于 15+ 份真题和官方评分标准逐项核对。已修正“植物细胞叶绿体”表述，补充纤毛上皮细胞，删除超纲分化机制，增加显微镜比较章节。**根毛细胞描述已优化**（去掉冗余的“无叶绿体”，保留“大量线粒体”并注明功能）。如需其他 Topic 笔记，请参考相应专题。
 
-### 📌 五、如何使用本资料
+---
+
+## 附录 C 如何使用本资料
 
 1. **Paper 2 (选择题)**：重点复习 **第一部分 (高频考点)** 和 **第三部分 (常见陷阱)**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
 2. **Paper 4 (理论题)**：重点复习 **第二部分 (答题模板)**。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。

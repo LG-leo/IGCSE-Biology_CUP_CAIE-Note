@@ -1,6 +1,6 @@
 # IGCSE Biology 0610/0970 – Topic 2: Organisation of the Organism
 
-## 🔬 Complete Notes (Core & Supplement, 2026–2028 Syllabus)
+> **🔬 Complete Notes (Core & Supplement, 2026–2028 Syllabus)**
 
 > Compiled using the latest CAIE syllabus, over 15 past papers (2018–2025) and trusted revision resources. Covers cell structure, organelle functions, animal vs plant cells, bacterial cells, differentiation, levels of organisation, microscopy, and more.  
 > Each concept includes **standard definitions**, **keywords**, **examples** and **exam traps** – ready for Paper 2 and Paper 4.
@@ -9,9 +9,12 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-## 2.1 Cell Structure
 
-### 2.1.1 Animal and Plant Cells
+---
+
+## 2.1 Cell structure
+
+### 2.1.1 Animal and plant cells
 
 | Organelle | Function | Present in both? | Key exam point |
 |:---|:---|:---|:---|
@@ -36,35 +39,9 @@
 
 > **⭐ Paper 4 template**: If asked “State two structures present in plant cells but absent in animal cells”, give **cell wall**, **chloroplast**, **large vacuole** (any two). But remember chloroplasts are only found in photosynthetic parts.
 
-### 2.1.2 Specialised Cells
-
-#### Animal cells
-
-| Cell type | Adaptations | Function | Link to Topic 1 |
-|:---|:---|:---|:---|
-| **Red blood cell** | biconcave disc (↑ SA:vol), no nucleus (more space for haemoglobin), contains haemoglobin | transport oxygen | Topic 9 (circulation) |
-| **Sperm cell** | flagellum (tail) for movement; midpiece with many mitochondria (energy); acrosome (enzymes to penetrate egg) | fertilisation | Topic 16 (reproduction) |
-| **Neurone** | long axon (transmits impulses), branched dendrites (receive signals), myelin sheath (insulation, faster conduction) | transmit nerve impulses | Topic 14 (coordination) |
-| **Muscle cell** | many mitochondria (energy for contraction); actin & myosin filaments | movement | Topic 1 (movement) |
-| **Phagocyte** | can change shape to engulf pathogens; contains lysosomes (digestive enzymes) | engulf and digest pathogens | Topic 10 (immunity) |
-| **Ciliated epithelial cell** | has **cilia** (tiny hair‑like structures) that beat rhythmically | move mucus (in airways) or egg cells (in oviducts) | Topic 11 (gas exchange), Topic 16 (reproduction) |
-
-#### Plant cells
-
-| Cell type | Adaptations | Function | Link to Topic 1 |
-|:---|:---|:---|:---|
-| **Root hair cell** | long projection (↑ SA), many mitochondria (energy for active transport) | absorb water and mineral ions from soil | Topic 8 (plant transport) |
-| **Palisade mesophyll** | many chloroplasts (near upper surface), cylindrical, tightly packed | photosynthesis (capture maximum light) | Topic 6 (plant nutrition) |
-| **Spongy mesophyll** | irregular shape, air spaces (allow gas diffusion), fewer chloroplasts | gas exchange (CO₂ in, O₂ out) | Topics 6 & 11 |
-| **Guard cell** | contains chloroplasts, unevenly thickened cell walls (thicker on stomatal side) | open/close stomata to control gas exchange and water loss | Topic 8 (transpiration) |
-| **Sieve tube element** | no nucleus, few organelles, end walls with sieve plates | translocate sucrose and amino acids (phloem) | Topic 8 |
-| **Xylem vessel** | dead, hollow, no end walls, lignin‑thickened walls | transport water and minerals (xylem); support | Topic 8 |
-
-> **⚠️ Trap**: Root hair cells have **no chloroplasts** (they are underground), but they have **many mitochondria** because active transport of ions requires a lot of energy.
-
 ---
 
-## 2.2 Bacterial Cell – Supplement (Extended)
+### 2.1.2 Bacterial cell (Supplement)
 
 Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryotes (animals, plants, fungi).
 
@@ -93,9 +70,37 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 
 ---
 
-## 2.3 Cell Differentiation & Levels of Organisation
+### 2.1.3 Specialised cells
 
-### 2.3.1 Differentiation
+#### 2.1.3.1 Animal cells
+
+| Cell type | Adaptations | Function | Link to Topic 1 |
+|:---|:---|:---|:---|
+| **Red blood cell** | biconcave disc (↑ SA:vol), no nucleus (more space for haemoglobin), contains haemoglobin | transport oxygen | Topic 9 (circulation) |
+| **Sperm cell** | flagellum (tail) for movement; midpiece with many mitochondria (energy); acrosome (enzymes to penetrate egg) | fertilisation | Topic 16 (reproduction) |
+| **Neurone** | long axon (transmits impulses), branched dendrites (receive signals), myelin sheath (insulation, faster conduction) | transmit nerve impulses | Topic 14 (coordination) |
+| **Muscle cell** | many mitochondria (energy for contraction); actin & myosin filaments | movement | Topic 1 (movement) |
+| **Phagocyte** | can change shape to engulf pathogens; contains lysosomes (digestive enzymes) | engulf and digest pathogens | Topic 10 (immunity) |
+| **Ciliated epithelial cell** | has **cilia** (tiny hair‑like structures) that beat rhythmically | move mucus (in airways) or egg cells (in oviducts) | Topic 11 (gas exchange), Topic 16 (reproduction) |
+
+#### 2.1.3.2 Plant cells
+
+| Cell type | Adaptations | Function | Link to Topic 1 |
+|:---|:---|:---|:---|
+| **Root hair cell** | long projection (↑ SA), many mitochondria (energy for active transport) | absorb water and mineral ions from soil | Topic 8 (plant transport) |
+| **Palisade mesophyll** | many chloroplasts (near upper surface), cylindrical, tightly packed | photosynthesis (capture maximum light) | Topic 6 (plant nutrition) |
+| **Spongy mesophyll** | irregular shape, air spaces (allow gas diffusion), fewer chloroplasts | gas exchange (CO₂ in, O₂ out) | Topics 6 & 11 |
+| **Guard cell** | contains chloroplasts, unevenly thickened cell walls (thicker on stomatal side) | open/close stomata to control gas exchange and water loss | Topic 8 (transpiration) |
+| **Sieve tube element** | no nucleus, few organelles, end walls with sieve plates | translocate sucrose and amino acids (phloem) | Topic 8 |
+| **Xylem vessel** | dead, hollow, no end walls, lignin‑thickened walls | transport water and minerals (xylem); support | Topic 8 |
+
+> **⚠️ Trap**: Root hair cells have **no chloroplasts** (they are underground), but they have **many mitochondria** because active transport of ions requires a lot of energy.
+
+---
+
+### 2.1.4 Cell differentiation and levels of organisation
+
+#### 2.1.4.1 Differentiation
 
 - **Definition**: the process by which a cell becomes specialised to perform a specific function.
 - **Stem cell**: an undifferentiated cell that can divide to produce more stem cells or differentiate into specialised cell types.
@@ -103,7 +108,7 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 - **Animal stem cell example**: haematopoietic stem cells in bone marrow → red blood cells, white blood cells.
 - **Plant stem cell example**: meristem tissue (shoot and root tips) – continuously divides and differentiates.
 
-### 2.3.2 Levels of Organisation
+#### 2.1.4.2 Levels of organisation
 
 | Level | Definition | IGCSE example |
 |:---|:---|:---|
@@ -120,9 +125,9 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 
 ---
 
-## 2.4 Microscopy & Measurement
+## 2.2 Size of specimens
 
-### 2.4.1 Light Microscope vs Electron Microscope
+### 2.2.1 Light microscope vs electron microscope (Beyond syllabus)
 
 | Feature | Light microscope | Electron microscope |
 |:---|:---|:---|
@@ -134,7 +139,7 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 | **Use** | observe cells, tissues, small organisms | observe ultrastructure (e.g. cristae, ribosomes, viruses) |
 | **Exam focus** | identify nucleus, chloroplasts, etc. | identify finer organelles (ribosomes, double membrane) |
 
-### 2.4.2 Using a Microscope & Calculations
+### 2.2.2 Using a microscope and calculations
 
 - **Total magnification** = eyepiece magnification × objective magnification.
 - **Formulae**:
@@ -150,24 +155,24 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 
 ---
 
-## 📌 Common Exam Traps (Paper 2)
+## Appendix A Common Exam Traps
 
 | Wrong idea | Correct statement | Sub‑topic |
 |:---|:---|:---|
 | All plant cells have chloroplasts | Only green parts (e.g. leaves) have chloroplasts – root cells have none | 2.1 |
-| Bacteria have a true nucleus | Bacteria are prokaryotes – no nuclear membrane, DNA free in cytoplasm | 2.2 |
-| All cell walls have the same composition | Plant cell wall = cellulose; bacterial cell wall = peptidoglycan | 2.1 & 2.2 |
+| Bacteria have a true nucleus | Bacteria are prokaryotes – no nuclear membrane, DNA free in cytoplasm | 2.1.2 |
+| All cell walls have the same composition | Plant cell wall = cellulose; bacterial cell wall = peptidoglycan | 2.1.1 & 2.1.2 |
 | Animal cells have a cell wall | ❌ Animal cells do not have a cell wall | 2.1 |
 | Mitochondria are the site of photosynthesis | Mitochondria = **aerobic respiration**; chloroplasts = photosynthesis | 2.1 |
 | Ribosomes have a membrane | Ribosomes are non‑membranous | 2.1 |
 | Red blood cells have a nucleus | Mature mammalian red blood cells have **no nucleus** | 2.1 |
 | Plants store energy as glycogen | Plants store **starch**; animals store **glycogen** | 2.1 |
-| Sieve tube elements have a nucleus | Mature sieve tube elements have no nucleus – they are supported by companion cells | 2.3 |
-| Electron microscopes can observe living cells | Electron microscopes require fixed, dehydrated specimens – **cannot observe living cells** | 2.4 |
+| Sieve tube elements have a nucleus | Mature sieve tube elements have no nucleus – they are supported by companion cells | 2.1.4 |
+| Electron microscopes can observe living cells | Electron microscopes require fixed, dehydrated specimens – **cannot observe living cells** | 2.2 |
 
 ---
 
-## ✅ Syllabus Checklist (Topic 2)
+## Appendix B Syllabus Checklist
 
 - [ ] Draw and label animal and plant cells (cell membrane, nucleus, cytoplasm, mitochondria, ribosomes; plant add cell wall, chloroplasts, large vacuole) – note chloroplasts only in green parts.
 - [ ] State the functions of organelles (mitochondria, chloroplasts, ribosomes, cell membrane, etc.)
