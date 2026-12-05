@@ -41,3 +41,13 @@
 - `.DS_Store` 仍被 git 跟踪；缺 `.gitignore`。
 - `Translate from md to word/terminal_run.txt` 写的是 `md2docx.py`，实际文件为 `md2docs.py`；无 `requirements.txt`。
 - 文件名不统一：`IG_topica10.cn.md`（点号）、`IG_topica10_2en.md`（`_2en`）、12 个文件含 `topica` 拼写错误。
+
+## F. 重组过程中新发现、已裁定「暂不改」
+
+| # | 位置 | 问题 | 裁定 |
+|---|---|---|---|
+| F1 | `IG_topica14_cn.md` 附录 D 第 2 条 | 「重点复习 **第二部分 (答题模板)**」指向**从未存在过的目标**：T14 全篇没有"答题模板"内容（`grep 答题模板` 只命中该行自身） | 不改。不新增内容则不臆造目标，待补写 T14 答题模板后再回填 |
+| F2 | `IG_topic3_en.md` 3.2.4.2 | 大小写不一致：`Effects on animal cells (a critical comparison)`（sentence case）与同级 `Support in Plants`（Title Case）并存 | 记台账，最终做一次全局标题大小写归一 |
+| F3 | 全仓附录命名 | 「教学大纲对照」被编为**附录 A 却排在文首**（T3/T7/T14/T16），语义上它不是附录而是导航表 | 记台账。若后续统一，建议改名为 `## 考纲对照 (Syllabus mapping)` 并把附录字母顺延，避免"附录出现在正文之前" |
+| F4 | `IG_topic12_*` 12.1.3 | 官方 12.1 Core 2（酵母温度实验）仓库无内容，已建空壳 + `> ⚠ 待补` | 保留空壳，后续补写实验内容 |
+| F5 | Topic 6 节内顺序 | 6.1 内部为「矿质营养 → 限制因素 → 实验 → 昼夜」，未按官方 Core 6/7/8/9 顺序 | 不改。Core 8 与"限制因素"内容重叠，重排收益低于 diff 成本 |
