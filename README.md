@@ -1,5 +1,9 @@
 # IGCSE Biology 0610 (2026–2028) – Extended Study Guide
 
+> **国内镜像**：<https://gitcode.com/oiiioiiiooiiioio/IGCSE_biology_NOTE>
+> GitHub 在国内经常超时，GitCode 为同步镜像；若发现内容落后，以 GitHub 主仓库为准。
+> **China mirror**: <https://gitcode.com/oiiioiiiooiiioio/IGCSE_biology_NOTE> (GitCode syncs from GitHub; GitHub is the source of truth.)
+
 <a href="https://github.com/LG-leo/IGCSE-Biology_CUP_CAIE-Note">IGCSE biology Note</a> © 2026 by <a href="https://github.com/LG-leo">Leo Yang</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
