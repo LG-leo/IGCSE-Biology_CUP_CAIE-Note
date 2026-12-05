@@ -32,6 +32,8 @@ def discover():
     """按 H1 里的 Topic 号建立 topic -> {lang: path} 映射。"""
     found = {}
     for p in sorted(ROOT.glob("*.md")):
+        if p.name.startswith("syllabus"):
+            continue
         head = [l for l in p.read_text(encoding="utf-8").splitlines()[:12] if l.startswith("#")]
         if not head:
             continue

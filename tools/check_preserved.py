@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""对比 pre-align 基线，确认重组过程没有丢正文。
+"""对比 base-clean 基线，确认重组过程没有丢正文。
 
 判定口径：非标题、非空行的内容行，按「去首尾空白 + 压缩内部空白」后做多重集比较。
 标题行、纯分隔线不计入（重组本来就要改它们）。
@@ -7,7 +7,7 @@
 """
 import subprocess, sys, pathlib, re, collections
 
-BASE = "pre-align"
+BASE = "base-clean"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 def body_lines(text):
