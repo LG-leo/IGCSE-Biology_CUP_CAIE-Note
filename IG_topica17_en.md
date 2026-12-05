@@ -68,7 +68,7 @@
 | **Growth** | Increase in cell number allows the organism to grow |
 | **Repair of damaged tissues** | New cells replace damaged or dead cells |
 | **Replacement of cells** | e.g. skin cells, blood cells are constantly replaced |
-| **Asexual reproduction** | e.g. vegetative propagation in plants, binary fission in bacteria |
+| **Asexual reproduction** | e.g. vegetative propagation in plants (potato tubers, strawberry runners). ⚠️ Bacteria divide by **binary fission**, which is *not* mitosis |
 
 ### 17.2.3 🔹 Stem Cells
 

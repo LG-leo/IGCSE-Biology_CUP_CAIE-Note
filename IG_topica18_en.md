@@ -34,7 +34,7 @@
 - **Mutation**: a **genetic change** (a change in the DNA).
 - Mutation is the **way in which new alleles are formed** — it is the **ultimate source of all genetic variation**.
 - **Factors that increase mutation rate**:
-  - **Ionising radiation** (e.g. X-rays, UV radiation, gamma rays)
+  - **Ionising radiation** (X-rays, gamma rays) and **non-ionising radiation** (ultraviolet)
   - **Some chemicals** (e.g. certain toxins, carcinogens)
 
 ### 18.1.4 🔹 Supplement: Gene Mutation
@@ -103,7 +103,7 @@ Natural selection is the process by which organisms better adapted to their envi
 
 | Step | Description |
 |------|-------------|
-| **(a) Genetic variation** | Individuals within a population show **genetic variation** (due to mutation, meiosis, random fertilisation) |
+| **(a) Genetic variation** | Individuals within a population show **genetic variation** (due to mutation, meiosis, random mating, random fertilisation) |
 | **(b) Overproduction** | Populations produce **many offspring** — more than the environment can support |
 | **(c) Struggle for survival** | There is a **struggle for survival** due to limited resources (food, water, shelter, mates) — this includes **competition** |
 | **(d) Differential survival & reproduction** | Individuals with **adaptive features** that are better suited to the environment are **more likely to survive and reproduce** |
@@ -185,3 +185,41 @@ Variation and Selection
     │   └── Examples: crop plants, domesticated animals
     └── Natural vs Artificial Selection
 ```
+
+---
+
+## Appendix B Common Exam Traps
+
+| Trap | Correct understanding | Typical wrong-option features |
+| :--- | :--- | :--- |
+| **Confusing continuous and discontinuous variation** | Continuous variation: a range with no distinct categories (e.g. height); discontinuous variation: distinct categories with no intermediates (e.g. blood groups). | Options that state “height is discontinuous variation” or “blood group is continuous variation”. |
+| **Confusing the causes of variation** | Continuous variation is caused by **genes and the environment** together; discontinuous variation is caused by **genes only**. | Options that state “continuous variation is caused by genes only” or “discontinuous variation is caused by the environment”. |
+| **Confusing the sources of variation** | The sources of heritable variation are **mutation, meiosis, random mating and random fertilisation** (four sources, see 18.1.5); **environmental** change causes **phenotypic** variation, which is not inherited. | Options that state “environment causes genetic variation”. |
+| **Mutation is the only source of new alleles** | **Mutation** is the only way new alleles are produced; meiosis and random fertilisation reshuffle existing alleles but do not produce new alleles. | Options that state “meiosis produces new alleles” or “random fertilisation creates new alleles”. |
+| **Understanding “selection pressure” in natural selection** | Selection pressure is imposed by the environment (e.g. predators, disease, antibiotics); **organisms cannot adapt on demand**. | Options that state “bacteria become resistant because they need to survive” or “organisms choose to adapt”. |
+| **Misunderstanding the mechanism of antibiotic resistance** | Resistance is driven by **natural selection**; bacteria do not “learn” to resist antibiotics. | Options that state “bacteria learn to become resistant to antibiotics”. |
+| **Outcome of selective breeding** | Selective breeding **reduces genetic diversity** and may lead to inbreeding depression (Beyond syllabus). | Options that state “selective breeding increases genetic diversity”. |
+| **Confusing the outcomes of natural selection and selective breeding** | Natural selection → the population becomes better adapted to the environment; selective breeding → the features humans want become more pronounced. | Options that state “natural selection produces traits that humans want”. |
+| **Misunderstanding the purpose of adaptive features** | Adaptive features help an organism **survive and reproduce**; they do not necessarily make it “stronger”. | Options that state “adaptive features make an organism stronger” or “faster”. |
+
+---
+
+## Appendix C Single-point Questions
+
+| Single-point question | Answer |
+| :--- | :--- |
+| Define the term variation. | Differences between individuals of the same species. |
+| State one example of continuous variation. | Height / body mass / hand span. |
+| State one example of discontinuous variation. | ABO blood group / seed shape in peas. |
+| State the type of variation that is caused by both genes and the environment. | Continuous variation. |
+| State the type of variation that is caused by genes only. | Discontinuous variation. |
+| What is a mutation? | A genetic change / a change in the base sequence of DNA. |
+| Name one factor that can increase the rate of mutation. | Ionising radiation / UV light / certain chemicals. |
+| State the name of the process that is the only source of new alleles. | Mutation. |
+| Define an adaptive feature. | An inherited feature that helps an organism survive and reproduce in its environment. |
+| Name the type of plant that is adapted to live in dry conditions. | Xerophyte. |
+| Name one adaptation of a xerophyte. | Thick waxy cuticle / sunken stomata / reduced leaves. |
+| State the name of the process by which organisms better adapted to the environment survive and reproduce more successfully. | Natural selection. |
+| State the name of the process by which humans select individuals with desirable traits to breed together. | Selective breeding / artificial selection. |
+| Give one example of natural selection. | Antibiotic-resistant bacteria / development of pesticide resistance. |
+| What does MRSA stand for? | Methicillin-resistant Staphylococcus aureus. |

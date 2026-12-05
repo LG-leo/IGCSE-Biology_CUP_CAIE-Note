@@ -5,15 +5,15 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-## 附录 A 核心知识点一览表
+## 📌 卷首速查 (Quick reference)
 
-| 知识点分类 | 核心要点 | 典型考题链接与说明 |
-| :--- | :--- | :--- |
-| **生物技术 (Biotechnology) 基础** | 定义、微生物（特别是细菌）在生物技术中的应用优势。 | IITian Academy (Paper 4) 详细列举了细菌在生物技术中的应用优势。 |
-| **生物技术的应用** | 面包制作（酵母发酵产CO₂）、果汁生产（果胶酶）、生物燃料（酵母无氧呼吸产乙醇）、生物酶洗衣粉（酶分解污渍）。 | Sparkl (2019 Paper 4) 有专门的面包制作流程题目；Save My Exams 提供了相关的酶与发酵题目。 |
-| **基因改造 (Genetic Modification)** | 定义、载体（质粒）、关键酶（限制性内切酶、DNA连接酶）、生产人胰岛素等应用。 | Save My Exams 笔记详细介绍了基因改造的全过程；IITian Academy (Paper 2) 有关于质粒和DNA连接酶的选择题。 |
-| **工业发酵 (Industrial Fermenter)** | 需控制的**条件**（温度、pH、氧气、养分、无菌环境）及其目的。 | Save My Exams 笔记详细列出了需控制的条件及其原因；Sparkl 有多份关于发酵罐的试卷题目。 |
-| **转基因生物 (GMO) 的应用与争议** | **应用**：抗虫/抗除草剂作物、增加营养（如黄金大米）。<br>**争议**：生态影响、伦理问题等。 | Save My Exams 笔记有关于GM作物应用的详细列表；IITian Academy (Paper 3) 有关于GMO优势的题目。 |
+| 知识点分类 | 核心要点 |
+| :--- | :--- |
+| **生物技术 (Biotechnology) 基础** | 定义、微生物（特别是细菌）在生物技术中的应用优势。 |
+| **生物技术的应用** | 面包制作（酵母发酵产 CO₂）、果汁生产（果胶酶）、生物燃料（酵母无氧呼吸产乙醇）、生物酶洗衣粉（酶分解污渍）。 |
+| **基因改造 (Genetic Modification)** | 定义、载体（质粒）、关键酶（限制性内切酶、DNA 连接酶）、生产人胰岛素等应用。 |
+| **工业发酵 (Industrial Fermenter)** | 需控制的**条件**（温度、pH、氧气、养分、废物产物）及其目的。 |
+| **转基因生物 (GMO) 的应用与争议** | **应用**：抗虫/抗除草剂作物、增加营养（如黄金大米）。<br>**争议**：生态影响、伦理问题等。 |
 
 ---
 ## 21.1 生物技术与基因改造 (Biotechnology and genetic modification)
@@ -69,7 +69,7 @@
 
 - **乳糖酶** 将乳糖（牛奶中的糖）分解为 **葡萄糖 (glucose)** 和 **半乳糖 (galactose)**。
 - 用于生产 **无乳糖牛奶 (lactose-free milk)**，供 **乳糖不耐受 (lactose intolerant)** 的人饮用。
-- 方法：将乳糖酶固定在藻酸盐珠上，牛奶流过时乳糖被分解。
+- 方法（超纲拓展）：将乳糖酶固定在藻酸盐珠 (alginate beads) 上，牛奶流过时乳糖被分解。
 
 ### 21.2.6 🔹 发酵罐 (Fermenters) — 大规模生产（补充）
 
@@ -121,7 +121,7 @@
 | **(b) 切割细菌质粒 DNA** | 使用 **相同的限制性内切酶** 切割细菌质粒 DNA，形成 **互补的黏性末端** |
 | **(c) 插入人类 DNA** | 使用 **DNA 连接酶 (DNA ligase)** 将人类 DNA 插入细菌质粒 DNA，形成 **重组质粒 (recombinant plasmid)** |
 | **(d) 将重组质粒插入细菌** | 将重组质粒导入细菌细胞（具体细节不要求掌握） |
-| **(e) 细菌增殖** | 含有重组质粒的细菌进行 **有丝分裂**，大量繁殖，复制重组质粒 |
+| **(e) 细菌增殖** | 含有重组质粒的细菌通过 **二分裂 (binary fission)** 增殖，大量繁殖，重组质粒随之复制 |
 | **(f) 表达人类基因** | 细菌表达人类基因，**生产人类蛋白质**（如胰岛素） |
 
 **过程总结：**
@@ -144,13 +144,13 @@ DNA 连接酶连接 → 重组质粒
 | **提高产量** — 抗虫、抗除草剂使作物损失减少 | **长期健康影响未知** — 转基因食品的安全性仍有争议 |
 | **减少农药使用** — 抗虫作物减少了对化学杀虫剂的需求 | **可能引起过敏反应** — 新基因可能引入新的过敏原 |
 | **改善营养价值** — 如黄金水稻富含维生素 A | **基因流动到野生近缘种** — 转基因作物可能与野生植物杂交，产生"超级杂草" |
-| **提高抗逆性** — 可培育抗旱、抗盐的作物 | **降低生物多样性** — 单一转基因品种的大规模种植减少遗传多样性 |
+| **提高抗逆性（超纲拓展）** — 可培育抗旱、抗盐的作物 | **降低生物多样性** — 单一转基因品种的大规模种植减少遗传多样性 |
 | **降低生产成本** — 减少农药和劳动力投入 | **伦理问题** — 一些人认为基因改造"违背自然" |
 | **解决粮食短缺** — 帮助养活不断增长的全球人口 | **跨国公司控制种子供应** — 农民可能依赖大公司购买种子 |
 
 ---
 
-## 附录 B 知识框架速览
+## 附录 A 知识框架速览
 
 ```
 生物技术与基因改造 (Biotechnology and Genetic Modification)
@@ -176,13 +176,13 @@ DNA 连接酶连接 → 重组质粒
 ```
 
 ---
-## 附录 C 考点答案要点与关键词
-> 以下内容已整合官方大纲与Past Papers（2022-2024年）的最新考查趋势。
 
-### Biotechnology 生物技术
+## 附录 B 考点答案要点与关键词
+
+### 附录 B.1 生物技术 (Biotechnology)
 *   **定义**：利用活的有机体来生产对人类有用的产品。
 *   **细菌在生物技术中的优势**：
-    *   **关键词**：rapid reproduction rate, produce complex molecules, contain plasmids (extended), same genetic code, few ethical concerns。
+    *   **关键词**：rapid reproduction rate, produce complex molecules, contain plasmids (Supplement), same genetic code, few ethical concerns。
     *   **答案要点**：繁殖速度快，能大量生产产品；能产生复杂的分子（如抗生素）；含有质粒，便于进行基因改造；遗传密码通用，便于插入外源基因；伦理争议少。
 *   **面包制作**：
     *   **关键词**：Yeast (Saccharomyces cerevisiae), anaerobic respiration, carbon dioxide (CO₂)。
@@ -200,7 +200,7 @@ DNA 连接酶连接 → 重组质粒
     *   **关键词**：Lactase, break down lactose, glucose and galactose。
     *   **答案要点**：乳糖酶可将牛奶中的乳糖分解为葡萄糖和半乳糖，用于生产无乳糖牛奶。
 
-### Genetic Modification 基因改造
+### 附录 B.2 基因改造 (Genetic Modification)
 *   **定义**：通过移除、改变或插入特定基因来改变生物体的遗传物质。
 *   **步骤**：
     1.  **Isolation**：用**限制性内切酶**从供体DNA上切下目标基因，并切开细菌**质粒**，产生**粘性末端**。
@@ -215,19 +215,19 @@ DNA 连接酶连接 → 重组质粒
     *   **关键词**：Contain plasmids, rapid reproduction, same genetic code。
     *   **答案要点**：含质粒（理想载体）、繁殖快、遗传密码通用（能表达外源基因）、伦理争议少。
 
-### Industrial Fermenter 工业发酵罐
+### 附录 B.3 工业发酵罐 (Industrial Fermenter)
 *   **控制的**条件**及原因**：
-    *   **关键词**：Temperature, pH, oxygen, nutrient supply, aseptic conditions。
+    *   **关键词**：Temperature, pH, oxygen, nutrient supply, aseptic conditions（超纲拓展）。
     *   **答案要点**：
         *   **Temperature**：控制温度在最适范围，防止酶失活；发酵过程产热，需冷却。
         *   **pH**：维持最适pH，防止酶变性。
         *   **Oxygen**：根据需要提供充足氧气（好氧发酵）或无氧环境（厌氧发酵）。
         *   **Nutrients**：提供足量碳源、氮源等，保证微生物生长和产物合成。
-        *   **Aseptic conditions**：防止杂菌污染，避免与目标微生物竞争营养或产生有害物质。
+        *   **Aseptic conditions（超纲拓展）**：防止杂菌污染，避免与目标微生物竞争营养或产生有害物质。
 
 ---
 
-## 附录 D 关键词词汇表
+## 附录 C 关键词词汇表
 > **核心定义**：biotechnology 生物技术 - The use of living organisms to produce products that are useful to humans。
 *   **Genetic modification (GM)**: 基因改造 - Changing the genetic material of an organism by removing, changing or inserting individual genes。
 *   **Transgenic organism**: 转基因生物 - An organism that contains DNA from another organism。
@@ -242,17 +242,17 @@ DNA 连接酶连接 → 重组质粒
 
 ---
 
-## 附录 E 参考过往试卷列表
-以下列表包含了经过核实的、与Topic 21相关的考试试卷，确保涵盖不同年份和题型：
-1.  **Cambridge IGCSE Biology - 0610 - Supplement Paper 4 2019 Summer Zone 2**: 面包制作
-2.  **Cambridge IGCSE Biology - 0610 - Supplement Paper 4 2019 Winter Zone 3**: 生物技术应用
-3.  **Cambridge IGCSE Biology - 0610 - Supplement Paper 4 2021 Winter Zone 3**: 工业发酵
-4.  **Cambridge IGCSE Biology - 0610 - Supplement Paper 4 2023 Spring Zone 2**: DNA碱基序列
-5.  **iGCSE Biology (0610)-21.1 Biotechnology and genetic modification- iGCSE Style Questions Paper 1**: 生物乙醇生产
-6.  **iGCSE Biology (0610)-21.2 Biotechnology - iGCSE Style Questions Paper 4**: 细菌应用、发酵
-7.  **iGCSE Biology (0610)-21.3 Genetic modification - iGCSE Style Questions Paper 3**: GM作物、酶活性
-8.  **iGCSE Biology (0610)-21.1 Biotechnology and genetic modification- iGCSE Style Questions Paper 2**: 质粒
-9.  **iGCSE Biology (0610)-21.2 Biotechnology - iGCSE Style Questions Paper 2**: DNA连接酶
-10. **Biotechnology and Genetic Modification - Past Paper Question Pack (Tes)**: 综合试题包
-11. **0610_s19_qp_42.pdf (Sparkl)**: 面包制作与生物技术
-12. **0610_w19_ms_43.pdf (Sparkl)**: 生物技术评分方案
+## 附录 D 参考过往试卷
+
+> **卷号格式**：`0610/卷号/variant/考季/年份`。考季代码：`M/J` = May/June，`O/N` = October/November，`F/M` = Feb/March（CAIE 不使用 "Spring" / "Summer" / "Zone" 这类写法）。
+> 本表每条都给出「卷号 + 题号 + 考查内容」，题号与题干描述据公开真题整理，**若与原卷有出入，以官方原件为准**；未核实的条目不收录，本表不做完整覆盖。
+> **结构约束**：21.2 与 21.3 全部属 **Supplement** 内容，因此只可能出现在 **Paper 2 / Paper 4（考 Supplement 内容的卷）**；Paper 1 与 Paper 3 只考 Core 内容，不可能出现 21.3 的题目。
+
+| 卷号 | 卷型 | 题号 | 考查内容 |
+| :--- | :--- | :--- | :--- |
+| `0610/21/M/J/26` | Paper 2 选择题 | Q40 | 基因改造所用酶的分工：限制性内切酶 vs DNA 连接酶 |
+| `0610/22/O/N/25` | Paper 2 选择题 | Q40 | 质粒被切割 → 形成黏性末端 |
+| `0610/23/O/N/25` | Paper 2 选择题 | Q40 | 细菌生产人胰岛素：基因改造与生产的步骤排序 |
+| `0610/42/M/J/21` | Paper 4 理论题 | Q5 | 细菌二分裂（图解题）、质粒如何被切割、细菌用于生物技术的理由 |
+| `0610/42/M/J/25` | Paper 4 理论题 | Q3 | GM 玉米：基因转移、为何先培育多代、GM 作物的优势 |
+| `0610/43/M/J/25` | Paper 4 理论题 | Q5 | 青霉素生产与发酵罐条件、面包与生物燃料所用微生物 |

@@ -58,7 +58,7 @@
 
 - **Lactase** breaks down lactose (the sugar in milk) into **glucose** and **galactose**.
 - Used to produce **lactose-free milk** for people who are **lactose intolerant**.
-- Method: lactase is immobilised on alginate beads; as milk flows over the beads, the lactose is broken down.
+- Method (Beyond syllabus): lactase is immobilised on alginate beads; as milk flows over the beads, the lactose is broken down.
 
 ### 21.2.6 🔹 Fermenters — Large-scale Production (Supplement)
 
@@ -110,7 +110,7 @@ Using **bacterial production of a human protein** as an example:
 | **(b) Cutting of bacterial plasmid DNA** | Use the **same restriction enzymes** to cut the bacterial plasmid DNA, forming **complementary sticky ends** |
 | **(c) Insertion of human DNA** | Use **DNA ligase** to join the human DNA into the bacterial plasmid DNA, forming a **recombinant plasmid** |
 | **(d) Insertion of recombinant plasmids into bacteria** | The recombinant plasmid is introduced into bacterial cells (specific details are not required) |
-| **(e) Multiplication of bacteria** | Bacteria containing the recombinant plasmid **divide by mitosis**, producing many copies of the plasmid |
+| **(e) Multiplication of bacteria** | Bacteria containing the recombinant plasmid multiply by **binary fission**, producing many copies of the plasmid |
 | **(f) Expression of the human gene** | Bacteria express the human gene and **produce the human protein** (e.g. insulin) |
 
 **Process Summary:**
@@ -133,7 +133,7 @@ Using **soya, maize, and rice** as examples:
 | **Increased yield** — pest and herbicide resistance reduce crop losses | **Unknown long-term health effects** — safety of GM foods is still debated |
 | **Reduced pesticide use** — pest-resistant crops need fewer chemical insecticides | **Possible allergic reactions** — new genes may introduce new allergens |
 | **Improved nutritional value** — e.g. Golden Rice is rich in vitamin A | **Gene flow to wild relatives** — GM crops may hybridise with wild plants, creating "superweeds" |
-| **Increased stress tolerance** — can develop drought-resistant or salt-tolerant crops | **Reduced biodiversity** — large-scale planting of single GM varieties reduces genetic diversity |
+| **Increased stress tolerance (Beyond syllabus)** — can develop drought-resistant or salt-tolerant crops | **Reduced biodiversity** — large-scale planting of single GM varieties reduces genetic diversity |
 | **Lower production costs** — reduced need for pesticides and labour | **Ethical concerns** — some people believe genetic modification is "unnatural" |
 | **Addressing food shortages** — helps feed the growing global population | **Corporate control of seed supply** — farmers may become dependent on large companies for seeds |
 
@@ -163,3 +163,69 @@ Biotechnology and Genetic Modification
         ├── Advantages: higher yield, less pesticide, better nutrition, stress tolerance
         └── Disadvantages: unknown health effects, allergies, gene flow, reduced biodiversity, ethics
 ```
+
+---
+
+## Appendix B Key Answer Points and Keywords
+
+### Appendix B.1 Biotechnology 生物技术
+*   **Definition**: the use of living organisms to produce products that are useful to humans.
+*   **Advantages of bacteria in biotechnology**:
+    *   **Keywords**: rapid reproduction rate, produce complex molecules, contain plasmids (Supplement), same genetic code, few ethical concerns.
+    *   **Answer points**: they reproduce rapidly, so large quantities of product can be made; they can make complex molecules (e.g. antibiotics); they contain plasmids, which makes genetic modification easier; the genetic code is universal, so inserted genes can be expressed; there are few ethical concerns.
+*   **Bread-making**:
+    *   **Keywords**: Yeast (Saccharomyces cerevisiae), anaerobic respiration, carbon dioxide (CO₂).
+    *   **Answer points**: under anaerobic conditions yeast respires anaerobically using sugar, producing carbon dioxide gas, which makes the dough rise.
+*   **Fruit juice production**:
+    *   **Keywords**: Pectinase, break down pectin, cell walls, clear juice.
+    *   **Answer points**: pectinase breaks down pectin (a component of plant cell walls), so the cell walls break down; this releases more juice and produces clearer juice.
+*   **Biofuels**:
+    *   **Keywords**: Yeast, anaerobic respiration, glucose → ethanol + carbon dioxide (+ energy).
+    *   **Answer points**: yeast respires anaerobically, breaking glucose down into ethanol and carbon dioxide; the ethanol can be used as a biofuel.
+*   **Biological washing powders**:
+    *   **Keywords**: Enzymes (protease, lipase), break down stains, lower temperatures.
+    *   **Answer points**: proteases and lipases break down protein and fat stains and work effectively at lower temperatures, saving energy and protecting fabrics.
+*   **Lactose intolerance**:
+    *   **Keywords**: Lactase, break down lactose, glucose and galactose.
+    *   **Answer points**: lactase breaks down the lactose in milk into glucose and galactose and is used to produce lactose-free milk.
+
+### Appendix B.2 Genetic Modification 基因改造
+*   **Definition**: changing the genetic material of an organism by removing, changing or inserting specific genes.
+*   **Steps**:
+    1.  **Isolation**: **restriction enzymes** cut the target gene out of the donor DNA and cut open the bacterial **plasmid**, producing **sticky ends**.
+    2.  **Ligation**: **DNA ligase** joins the target gene to the plasmid, forming a **recombinant plasmid**.
+    3.  **Transformation**: the recombinant plasmid is inserted into a recipient cell (e.g. a bacterium).
+    4.  **Expression**: the recipient cell (bacterium) multiplies and expresses the target gene, producing the required product.
+*   **Key concepts**: vector (plasmid), restriction enzyme, DNA ligase, sticky ends, recombinant DNA.
+*   **Applications of GM crops**:
+    *   **Keywords**: herbicide resistance, pest resistance (e.g. Bt toxin), increased yield, improved nutritional qualities (e.g. Golden Rice).
+    *   **Answer points**: resistance to herbicides, resistance to pests, increased yield, improved nutritional quality (e.g. Golden Rice contains more vitamin A).
+*   **Advantages of bacteria in genetic engineering**:
+    *   **Keywords**: contain plasmids, rapid reproduction, same genetic code.
+    *   **Answer points**: they contain plasmids (ideal vectors), reproduce rapidly, have a universal genetic code (so foreign genes can be expressed), and raise few ethical concerns.
+
+### Appendix B.3 Industrial Fermenter 工业发酵罐
+*   **Conditions controlled and the reasons for controlling them**:
+    *   **Keywords**: temperature, pH, oxygen, nutrient supply, aseptic conditions (Beyond syllabus).
+    *   **Answer points**:
+        *   **Temperature**: keep the temperature at the optimum so that enzymes are not denatured; fermentation produces heat, so cooling is needed.
+        *   **pH**: maintain the optimum pH to prevent enzyme denaturation.
+        *   **Oxygen**: supply oxygen for aerobic fermentation, or keep the conditions anaerobic for anaerobic fermentation.
+        *   **Nutrients**: supply enough carbon and nitrogen sources for microbial growth and product synthesis.
+        *   **Aseptic conditions (Beyond syllabus)**: prevent contamination by unwanted microorganisms, which would compete for nutrients or produce harmful substances.
+
+---
+
+## Appendix C Glossaries
+
+> **Core definition**: biotechnology 生物技术 — The use of living organisms to produce products that are useful to humans.
+*   **Genetic modification (GM)** 基因改造: Changing the genetic material of an organism by removing, changing or inserting individual genes.
+*   **Transgenic organism** 转基因生物: An organism that contains DNA from another organism.
+*   **Recombinant DNA** 重组DNA: DNA that contains genetic material from different sources.
+*   **Plasmid** 质粒: A small, circular piece of extra-chromosomal DNA found in bacteria.
+*   **Restriction enzyme** 限制性内切酶: An enzyme that cuts DNA at specific sequences, often leaving sticky ends.
+*   **DNA ligase** DNA连接酶: An enzyme that joins two pieces of DNA together.
+*   **Vector** 载体: A vehicle (e.g. a plasmid) used to transfer foreign genetic material into another organism.
+*   **Fermenter** 发酵罐: A vessel used to grow microorganisms on a large scale under controlled conditions.
+*   **Pectinase** 果胶酶: An enzyme that breaks down pectin, used in fruit juice production to release more juice and make it clearer.
+*   **Lactase** 乳糖酶: An enzyme that breaks down lactose into glucose and galactose, used to produce lactose-free milk.

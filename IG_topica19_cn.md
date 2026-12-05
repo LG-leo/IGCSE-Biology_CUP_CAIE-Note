@@ -1,15 +1,16 @@
 # IGCSE Biology 0610 – Topic 19: 生物与环境 (Organisms and their environment)
 
 > **Paper 2 & Paper 4 – 真题考点与答题要点 (Cambridge CAIE IGCSE Biology 0610)**
+>
+> 本资料基于 Cambridge IGCSE Biology (0610) 2026–2028 考纲及历年真题整理。
+> 所有答案均按 **CAIE官方评分标准 (Mark Scheme)** 提炼，可直接用于备考。
 
-本资料基于Cambridge IGCSE Biology (0610) 2026–2028考纲及历年真题整理。  
-所有答案均按 **CAIE官方评分标准 (Mark Scheme)** 提炼，可直接用于备考。
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-## 附录 A 考纲速览
+## 📌 卷首速查 (Quick reference)
 
 | 考纲小节 | 内容 | 考试要求 |
 | :--- | :--- | :---: |
@@ -236,7 +237,7 @@
 
 ---
 
-## 附录 B 知识框架速览
+## 附录 A 知识框架速览
 
 ```
 生物与环境 (Organisms and Their Environment)
@@ -261,7 +262,7 @@
 
 ---
 
-## 附录 C 常见考试陷阱
+## 附录 B 常见考试陷阱
 
 | 陷阱 | 正确理解 | 错误选项特征 |
 | :--- | :--- | :--- |
@@ -278,7 +279,7 @@
 
 ---
 
-## 附录 D 单点考题示例
+## 附录 C 单点考题示例
 
 | 单点考题 | 答案 |
 | :--- | :--- |
@@ -304,9 +305,9 @@
 
 ---
 
-## 附录 E 如何使用本资料
+## 附录 D 如何使用本资料
 
-1. **Paper 2 (选择题)**：重点复习正文各 `N.x` 小节中的**加粗定义与关键词**及**附录 C 常见考试陷阱**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
+1. **Paper 2 (选择题)**：重点复习正文各 `N.x` 小节中的**加粗定义与关键词**及**附录 B 常见考试陷阱**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
 2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：Topic 19常结合**种群调查（样方法）**、**食物网分析**、**碳/氮循环图表分析**出题。熟悉实验设计、变量控制、结果解释。

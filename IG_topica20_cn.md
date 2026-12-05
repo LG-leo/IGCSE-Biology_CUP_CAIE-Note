@@ -1,11 +1,13 @@
 # IGCSE Biology 0610 – Topic 20: 人类对生态系统的影响 (Human influences on ecosystems)
 
 > **Paper 2 & Paper 4 – 真题考点与答题要点 (Cambridge CAIE IGCSE Biology 0610)**
+>
+> 本资料基于 Cambridge IGCSE Biology (0610) 2026–2028 考纲及历年真题整理。
+> 所有答案均按 **CAIE官方评分标准 (Mark Scheme)** 提炼，可直接用于备考。
+
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
-本资料基于Cambridge IGCSE Biology (0610) 2026–2028考纲及历年真题整理。  
-所有答案均按 **CAIE官方评分标准 (Mark Scheme)** 提炼，可直接用于备考。
 
 ---
 
@@ -42,7 +44,7 @@
 | **过度捕捞的影响** | Explain how overfishing affects the ecosystem. | Removing a large number of fish reduces food availability for predators (e.g., seabirds, larger fish). It may cause population increase in prey species (e.g., zooplankton). This disrupts the balance of the food web and can lead to collapse of fish stocks. |
 | **保护濒危物种的方法** | Describe how endangered species can be conserved. | **Monitoring and protecting species and habitats**; **Education** to raise awareness; **Captive breeding programmes** to increase population numbers; **Seed banks** to preserve genetic diversity of plant species. |
 | **单一栽培的优缺点** | Discuss the advantages and disadvantages of large-scale monocultures of crop plants. | **Advantages**: efficient for planting, management, and harvesting using machinery; high yields. **Disadvantages**: lack of genetic variation makes crops vulnerable to disease or pests; reduces biodiversity; depletes soil nutrients. |
-| **生物富集** | Explain how pesticides can accumulate in food chains. | Pesticides are non-biodegradable and persist in the environment. They are absorbed by plants or small organisms. When animals eat these organisms, the pesticide accumulates in their bodies. Concentration increases at each trophic level (biomagnification), causing harm to top predators. |
+| **生物富集（超纲拓展）** | Explain how pesticides can accumulate in food chains. | Pesticides are non-biodegradable and persist in the environment. They are absorbed by plants or small organisms. When animals eat these organisms, the pesticide accumulates in their bodies. Concentration increases at each trophic level (biomagnification), causing harm to top predators. |
 | **减少污染的方法** | Suggest ways to reduce pollution from fertilisers. | Use organic fertilisers instead of chemical fertilisers; apply fertilisers in appropriate amounts (not excess); use buffer strips of vegetation to absorb runoff; plant cover crops to reduce nutrient leaching. |
 
 ---
@@ -53,7 +55,7 @@
 | :--- | :--- | :--- |
 | **混淆温室效应与增强温室效应** | 温室效应是自然过程，使地球保持温暖；**增强温室效应**由人类活动（燃烧化石燃料、森林砍伐）导致，引起全球变暖。 | 选项中写“greenhouse effect is caused by humans” (混淆两者)。 |
 | **混淆富营养化的原因和结果** | 富营养化由**过量营养盐（硝酸盐、磷酸盐）** 引起，不是由氧气减少引起。氧气减少是**结果**，不是原因。 | 选项中写“lack of oxygen causes eutrophication”。 |
-| **混淆化肥和杀虫剂的环境影响** | 化肥 → 富营养化；杀虫剂 → 生物富集/生物放大。 | 选项中写“fertilisers cause bioaccumulation”。 |
+| **混淆化肥和杀虫剂的环境影响** | 化肥 → 富营养化；杀虫剂 → 生物富集/生物放大（超纲拓展）。 | 选项中写“fertilisers cause bioaccumulation”。 |
 | **混淆森林砍伐对CO₂的影响** | 森林砍伐**增加**大气CO₂（光合作用减少 + 燃烧/腐烂释放CO₂）。 | 选项中写“deforestation decreases CO₂”。 |
 | **混淆可持续资源与不可再生资源** | 可持续资源（如森林、鱼类）可在消耗的同时**再生**；化石燃料是**不可再生**资源。 | 选项中写“fossil fuels are sustainable resources”。 |
 | **混淆人工授精和体外受精** | 人工授精 (AI)：精子注入雌性体内，**体内受精**；体外受精 (IVF)：精卵在体外融合，**体外受精**，再将胚胎植入子宫。 | 选项中混淆两者定义。 |

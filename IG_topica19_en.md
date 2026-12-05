@@ -240,3 +240,46 @@ Organisms and Their Environment
     ├── Affecting factors: food, competition, predation, disease
     └── Sigmoid curve: Lag phase → Exponential phase → Stationary phase → Death phase
 ```
+
+---
+
+## Appendix B Common Exam Traps
+
+| Trap | Correct understanding | Typical wrong-option features |
+| :--- | :--- | :--- |
+| **Confusing population and community** | Population = individuals of one species; community = all the populations of different species. | Options that describe “all the animals in a forest” as a population (it is a community). |
+| **Confusing a food chain and a food web** | A food chain is a linear pathway; a food web is several interconnected chains. | Options that describe a food web as “a single pathway of energy flow”. |
+| **Confusing a pyramid of numbers and a pyramid of biomass** | A pyramid of numbers can be inverted (e.g. oak tree → insects); a pyramid of biomass is usually a normal pyramid. | Options that state “pyramid of numbers is always pyramid-shaped”. |
+| **Confusing nitrification, nitrogen fixation and denitrification** | Nitrification: NH₄⁺ → NO₃⁻; nitrogen fixation: N₂ → NH₃; denitrification: NO₃⁻ → N₂. | Options that state “denitrification converts N₂ to NO₃⁻”. |
+| **Ignoring the main causes of energy loss** | Energy is lost mainly through **respiration (as heat)**, uneaten parts and excretory waste. | Options that mention only “animals do not eat all parts of their prey” and leave out respiration. |
+| **Confusing decomposers and consumers** | Decomposers (bacteria, fungi) break down dead organic matter; consumers feed on other organisms. | Options that state “decomposers are primary consumers”. |
+| **Misunderstanding the stationary phase of a sigmoid curve** | In the stationary phase the population fluctuates around the carrying capacity; it is not completely constant. | Options that state “population stops growing completely”. |
+| **Confusing the processes that add and remove CO₂** | Respiration, combustion and decomposition → CO₂ ↑; photosynthesis → CO₂ ↓. | Options that state “respiration decreases atmospheric CO₂”. |
+| **Misunderstanding energy transfer efficiency** | Energy transfer efficiency is about 10%, not 90%. | Options that state “90% of energy is transferred to the next trophic level”. |
+| **Confusing recyclable and non-recyclable nutrients** | Carbon and nitrogen are recycled within ecosystems; **energy** flows one way and is not recycled. | Options that state “energy is recycled in ecosystems”. |
+
+---
+
+## Appendix C Single-point Questions
+
+| Single-point question | Answer |
+| :--- | :--- |
+| State the principal source of energy input into biological systems. | The Sun. |
+| Define a population. | A group of organisms of the same species living in the same area at the same time. |
+| Define a community. | All the populations of different species in an ecosystem. |
+| Define an ecosystem. | The community of organisms and their environment interacting together. |
+| What do the arrows in a food chain represent? | The flow of energy. |
+| Name the organism that makes its own food using sunlight. | Producer (e.g., plant, alga). |
+| Name the organism that feeds on dead or waste organic material. | Decomposer (e.g., bacteria, fungi). |
+| State one reason why energy is lost between trophic levels. | Energy is lost as heat during respiration / uneaten parts / excretory waste. |
+| State the approximate percentage of energy transferred from one trophic level to the next. | 10%. |
+| State one advantage of using a pyramid of biomass instead of a pyramid of numbers. | It accounts for the size / mass of organisms. |
+| Name the process by which plants absorb carbon dioxide from the atmosphere. | Photosynthesis. |
+| Name the gas that is released when fossil fuels are burnt. | Carbon dioxide (CO₂). |
+| Name the group of bacteria that convert nitrogen gas into ammonium compounds. | Nitrogen-fixing bacteria. |
+| Name the process that converts ammonium ions into nitrates. | Nitrification. |
+| Name the process that converts nitrates back into nitrogen gas. | Denitrification. |
+| Name the phase of the population growth curve where growth is slow at the beginning. | Lag phase. |
+| Name the phase of the population growth curve where the population grows rapidly. | Exponential (log) phase. |
+| Name the phase of the population growth curve where the population size reaches the carrying capacity. | Stationary phase. |
+| State one factor that can limit population growth. | Food supply / disease / predation / competition. |
