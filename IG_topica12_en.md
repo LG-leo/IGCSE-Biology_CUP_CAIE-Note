@@ -11,6 +11,8 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 
 ## 12.1 Respiration
 
+> **⚠️ Syllabus warning (part of this section is A-Level extension)**: the following material – **ATP as an 'energy currency'**, the **internal structure of the mitochondrion (cristae / matrix / Krebs cycle / mitochondrial DNA)**, the precise figure of **30–32 ATP**, the **actin–myosin sliding filament / sarcomere** model, the **sodium–potassium pump and action potentials**, and the **12–15% ethanol toxicity threshold** – is A-Level extension content and is **not examined** in 0610 (2026–2028). It is kept only to aid understanding. For the exam you need 12.1 Core 1 (seven uses of energy), the yeast temperature investigation in 12.1.3 (Core 2), the definitions and equations in 12.2, and the comparison plus oxygen debt in 12.3.
+
 ### 12.1.1 The nature of respiration
 
 #### 12.1.1.1 What is respiration?
@@ -31,7 +33,7 @@ The ATP produced by respiration is used in the following seven essential energy�
 
 #### 12.1.2.1 Muscle contraction
 
-- ATP provides energy for the actin and myosin filaments in muscle cells to slide past each other, shortening the sarcomeres and ultimately producing muscle contraction.
+- ATP provides energy for the actin and myosin filaments in muscle cells to slide past each other, shortening the sarcomeres and ultimately producing muscle contraction. (Beyond syllabus: actin/myosin and sarcomeres are A-Level terms; in 0610 you only need 'ATP supplies the energy for muscle contraction'.)
 - This process powers all types of movement: voluntary movements (e.g. walking, writing), involuntary movements (e.g. heart beating, peristalsis) and the act of breathing itself all require ATP.
 
 #### 12.1.2.2 Protein synthesis
@@ -54,7 +56,7 @@ The ATP produced by respiration is used in the following seven essential energy�
 
 #### 12.1.2.6 Passage of nerve impulses
 
-- Nerve cells need to maintain concentration differences of ions across their cell membranes: sodium ions (Na⁺) are more concentrated outside the cell, potassium ions (K⁺) are more concentrated inside. The maintenance of these gradients depends on the **sodium‑potassium pump**, which requires ATP.
+- Nerve cells need to maintain concentration differences of ions across their cell membranes: sodium ions (Na⁺) are more concentrated outside the cell, potassium ions (K⁺) are more concentrated inside. The maintenance of these gradients depends on the **sodium‑potassium pump**, which requires ATP. (Beyond syllabus: the sodium–potassium pump and action potentials are A-Level content.)
 - After a nerve impulse (an action potential) has passed, the cell must rapidly pump the ions back to their original positions to prepare for the next impulse. The huge amount of information processed in the brain and nervous system makes this one of the most energy‑expensive processes in the body.
 
 #### 12.1.2.7 Maintenance of a constant body temperature
@@ -93,7 +95,7 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 - **Aerobic respiration** is the form of cell respiration that takes place when **sufficient oxygen** is available. It breaks down glucose **completely**, oxidising it to simple inorganic substances (carbon dioxide and water), and **releases a large amount of energy**.
 - “Complete oxidation” means that all the carbon–carbon and carbon–hydrogen bonds in the glucose molecule have been broken and all the extractable energy has been released.
 
-### 12.2.2 Where it occurs — the mitochondrion
+### 12.2.2 Where it occurs — the mitochondrion (Beyond syllabus)
 
 - Aerobic respiration takes place in **mitochondria**. A mitochondrion is an organelle bounded by a double membrane and is found in virtually all eukaryotic cells (except bacteria).
 - The structure of a mitochondrion is highly specialised:
@@ -114,7 +116,7 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 
 - This equation is the exact reverse of the **photosynthesis** equation, but it is crucial to understand that they are two separate sets of reactions that take place in different organelles and are catalysed by completely different enzymes. If an exam question asks for the “equation for respiration”, you must never write the equation for photosynthesis.
 
-### 12.2.4 Efficiency
+### 12.2.4 Efficiency (Beyond syllabus)
 
 - Theoretically, the complete oxidation of one molecule of glucose through aerobic respiration can yield about **30–32 molecules of ATP** (some older textbooks quote 38 ATP, which is the theoretical maximum for the entire pathway).
 - Regardless of the exact number, the key point is that the energy yield of aerobic respiration is far higher than that of anaerobic respiration.
@@ -157,12 +159,12 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
   1. **Bread making**: The **carbon dioxide** produced by anaerobic respiration of yeast in the dough becomes trapped in the gluten network, causing the dough to rise and become light and spongy. The **ethanol** evaporates during baking and does not affect the flavour of the bread.
   2. **Brewing**: In sealed fermentation vessels that exclude air, yeast converts the sugars in grape juice or malted barley into **ethanol**, producing wine, beer and other alcoholic beverages.
   3. **Biofuel**: Large‑scale fermentation of sugars from sugar cane or maize produces ethanol, which can be used as a renewable motor fuel.
-- **Toxicity limitation**: Ethanol is itself toxic to yeast. When the ethanol concentration in the fermentation liquor reaches about 12–15%, the yeast is killed and fermentation stops naturally. This is why naturally fermented alcoholic drinks have a maximum alcohol content of around this level.
+- **Toxicity limitation (Beyond syllabus)**: Ethanol is itself toxic to yeast. When the ethanol concentration in the fermentation liquor reaches about 12–15%, the yeast is killed and fermentation stops naturally. This is why naturally fermented alcoholic drinks have a maximum alcohol content of around this level.
 
 ### 12.3.4 Comparison of energy yields
 
 - Anaerobic respiration produces a net gain of only about **2 molecules of ATP** per molecule of glucose.
-- Compared with aerobic respiration, the energy yield is only about **1/19**.
+- Compared with aerobic respiration, the energy yield is only about **1/15–1/16** (using the 30–32 ATP adopted in these notes: 2/30 ≈ 1/15 and 2/32 = 1/16; the figure of 1/19 only follows from the older 38 ATP value).
 - This is because most of the energy in the glucose molecule remains locked in the chemical bonds of lactic acid or ethanol and is not released.
 
 ### 12.3.5 The mechanism of oxygen debt
@@ -207,3 +209,24 @@ The following comparison table is essential for clearly distinguishing between t
 | **ATP yield per glucose molecule** | **High (about 30–32)** | **Low (only 2)** | **Low (only 2)** |
 | **Effect on organism** | Provides continuous, efficient energy | Lactic acid accumulation causes muscle fatigue, limiting exercise duration | Ethanol accumulation is toxic to yeast, limiting fermentation concentration |
 | **Typical situation** | Normal resting state, sustained exercise | Short bursts of intense exercise (e.g. sprinting, weightlifting) | Anaerobic fermentation environments (e.g. brewing, bread making)|
+
+---
+
+## Appendix A Exam Tips by Paper
+
+### Paper 2 (Multiple Choice)
+- **Definitions**: respiration (chemical reactions in cells) vs breathing/ventilation (a physical process); aerobic vs anaerobic; complete vs incomplete breakdown.
+- **Equation direction**: the respiration equation is the **reverse** of photosynthesis – never write it the wrong way round. Be able to write both the balanced aerobic equation **C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O** (Supplement) and the yeast anaerobic equation **C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂** (Supplement).
+- **Seven uses of energy**: match a context to a use – e.g. 'root hair cell absorbing very dilute nitrate ions' → **active transport**; 'heartbeat, peristalsis' → **muscle contraction**.
+- **End products**: animal muscle → **lactic acid**; yeast → **ethanol + carbon dioxide**.
+- **Site**: aerobic → **mitochondria**; anaerobic → **cytoplasm**.
+
+### Paper 4 (Structured Questions)
+- **Yeast temperature investigation (Core 2)**: independent variable (temperature) / dependent variable (bubbles per minute or gas volume) / controlled variables / control (boiled then cooled yeast) / the mechanism of **denaturation** above the optimum / the **rise-then-fall** curve – all are standard mark-scheme points.
+- **Oxygen debt (Supplement 7(a)(b)(c))**: all three steps must appear – ① heart rate stays high (lactic acid transported in the blood to the liver); ② breathing stays deep and fast (supplying oxygen); ③ **aerobic** breakdown of lactic acid in the liver (partly converted back to glucose).
+- **Aerobic vs anaerobic comparison**: cover at least oxygen requirement / site / degree of breakdown / end products / energy yield.
+
+### Common traps
+- Writing 'the enzyme is killed by high temperature' → write **denatured** (and **irreversible**).
+- Writing 'anaerobic respiration produces 38 ATP' → anaerobic yields only **2 ATP** per glucose.
+- Confusing 'respiration increases' with 'breathing gets faster' → the first is a chemical reaction in cells, the second is ventilation.

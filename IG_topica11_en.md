@@ -2,7 +2,7 @@
 
 > **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 
-> This document is based on the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. It covers the features of gas exchange surfaces, structure of the breathing system, ventilation mechanism, composition of inspired vs expired air, effects of physical activity on breathing, defence mechanisms of the respiratory system, **cholera**, and the effects of smoking.  
+> This document is based on the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. It covers the features of gas exchange surfaces, structure of the breathing system, ventilation mechanism, composition of inspired vs expired air, effects of physical activity on breathing, and the defence mechanisms of the respiratory system.  
 > Each concept is provided with **standard definitions**, **keywords**, **structure‑function links**, **examples** and **exam traps** – ready for Paper 2 and Paper 4.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -19,7 +19,7 @@ Efficient gas exchange in the alveoli requires the following four features:
 | :--- | :--- | :--- |
 | **Large surface area** | Millions of alveoli provide a total surface area of ~70 m². More space for simultaneous gas exchange. | Faster diffusion of O₂ and CO₂ |
 | **Thin surface** | Alveolar wall is one cell thick; capillary wall is also one cell thick. Shortest diffusion distance. | Extremely fast diffusion |
-| **Good blood supply** | Dense capillary network surrounds each alveolus, continuously carrying deoxygenated blood away. | Maintains steep concentration gradient |
+| **Good blood supply** | Dense capillary network surrounds each alveolus, continuously bringing deoxygenated blood to the alveoli and carrying oxygenated blood away. | Maintains steep concentration gradient |
 | **Good ventilation** | Breathing constantly refreshes air in the alveoli. | Keeps O₂ high and CO₂ low in the alveolar air |
 
 ### 11.1.2 Structural Adaptations of Alveoli (Detailed)
@@ -54,7 +54,7 @@ Efficient gas exchange in the alveoli requires the following four features:
 | **Lungs** | inside the thorax | main site of gas exchange |
 | **Diaphragm** | dome‑shaped muscle below lungs | contracts → flattens → increases thoracic volume → inhalation |
 | **Ribs** | surround the thorax | protect lungs and heart; assist breathing movements |
-| **Intercostal muscles** | between ribs | external intercostals contract → lift ribs → increase volume |
+| **Intercostal muscles (internal & external)** | between ribs | external intercostals contract → lift ribs up and out → increase thoracic volume (inhalation); internal intercostals contract in forced exhalation → pull ribs down and in → reduce thoracic volume |
 | **Larynx** | top of trachea | voice production; air passage |
 | **Trachea** | in front of oesophagus | air passage; supported by C‑shaped cartilage rings |
 | **Bronchi** | two branches from trachea into each lung | air passage |
@@ -130,6 +130,14 @@ During exercise, muscle cells respire more → **more CO₂ produced** → CO₂
 
 > **Paper 4 template**: “Increased CO₂ → pH decrease → chemoreceptors in brain detect → impulses to diaphragm and intercostal muscles → rate and depth increase → more O₂ taken in, more CO₂ removed.”
 
+#### 11.1.8.3 Investigation: effect of physical activity on rate and depth of breathing (Core 5)
+
+- **Measuring rate**: after the subject has sat still for 2 min, count the **number of breaths in 1 min** (one rise and fall of the chest/abdomen = one breath) and record the resting value.
+- **Applying exercise**: the subject runs on the spot / steps up and down for **2 min**; the breathing rate is counted for 1 min **immediately after** the exercise, then **re-measured every 1 min** during recovery until it returns to the resting value (record the recovery time).
+- **Measuring depth**: depth is the volume of air moved per breath (**tidal volume**). It can be compared semi-quantitatively with a chest band (the distance the band stretches as the chest expands), or measured with a simple spirometer.
+- **Variables**: independent variable = rest vs after exercise (and exercise intensity); dependent variables = breathing rate (breaths min⁻¹) and tidal volume; controlled variables = same subject, same posture, every count lasting 60 s, same measuring site, same duration of exercise.
+- **Expected result**: after exercise both rate and tidal volume increase, and both fall gradually during recovery → physical activity increases the **rate and depth** of breathing.
+
 ---
 
 ### 11.1.9 Defence Mechanisms of the Respiratory System (Supplement)
@@ -175,21 +183,26 @@ During exercise, muscle cells respire more → **more CO₂ produced** → CO₂
 - [ ] Describe the limewater test for CO₂ and its positive result
 - [ ] Explain how physical activity increases breathing rate and depth (CO₂ → pH → chemoreceptors → increased muscle contraction)
 - [ ] Describe the defence mechanism of goblet cells, mucus and ciliated cells
-- [ ] Describe cholera: pathogen, transmission, toxin mechanism (Cl⁻ secretion → osmosis → diarrhoea)
-- [ ] State the treatment (ORS) and prevention (clean water, sanitation) of cholera
 
 ---
 
-> This document covers all IGCSE Biology Topic 11 content for the 2026–2028 syllabus, including the required supplement on **cholera**. Based on 15+ past papers and official mark schemes. For other topics, please refer to the corresponding notes.
+## Appendix C Key Exam Question Types
+
+| Question type | Mark-scheme points |
+| :--- | :--- |
+| **Explain why the alveoli are adapted for efficient gas exchange.** | large surface area; thin walls (short diffusion distance); moist lining (gases dissolve); good blood supply (maintains concentration gradient); good ventilation (maintains concentration gradient). |
+| **Describe the differences in composition between inspired and expired air.** | O₂ decreases (21% → 16%) because oxygen is used in respiration; CO₂ increases (0.04% → 4%) because it is a waste product of respiration; water vapour increases because air is humidified in the airways; N₂ stays at 78%. |
+| **Explain the link between physical activity and increased breathing rate.** | Muscles respire more → more CO₂ produced → CO₂ diffuses into blood → blood pH decreases → chemoreceptors in medulla detect → send impulses to diaphragm and intercostal muscles → rate and depth of breathing increase → more O₂ absorbed, more CO₂ removed. |
+| **State the function of cartilage in the trachea.** | Keeps the trachea open (prevents collapse) during inhalation when pressure drops. |
+| **Explain how smoking causes lung disease.** (Beyond syllabus – extension only) | Tar contains carcinogens (lung cancer); smoke inflames airways (chronic bronchitis); enzymes break down alveolar walls (emphysema). |
 
 ---
 
-## Appendix C Beyond syllabus
+## Appendix D Beyond syllabus
 
 ### Effects of smoking
 
 > The 0610 (2026–2028) Topic 11 syllabus has no smoking statement; the following is commonly-taught extension material.
-
 
 | Disease / effect | Causing agent | Mechanism |
 | :--- | :--- | :--- |
@@ -198,4 +211,8 @@ During exercise, muscle cells respire more → **more CO₂ produced** → CO₂
 | **Lung cancer** | carcinogens in tar (e.g. benzopyrene) | DNA mutation in lung cells → uncontrolled cell division → tumour |
 | **Cardiovascular effects** | nicotine, carbon monoxide | CO binds to haemoglobin (irreversibly) reducing oxygen‑carrying capacity; nicotine causes vasoconstriction and raises blood pressure |
 
-> *Note: The detailed effects of smoking are not required in the gas exchange syllabus for 2026–2028, but they are often tested in other topics (e.g. Topic 15 Drugs).*
+> *Note: The detailed effects of smoking are not examined in the 0610 (2026–2028) syllabus; they are kept here for background only.*
+
+---
+
+> This document covers all IGCSE Biology Topic 11 content for the 2026–2028 syllabus (gas exchange only); cholera is covered in Topic 10 (10.1.9). Based on 15+ past papers and official mark schemes. For other topics, please refer to the corresponding notes.

@@ -2,7 +2,7 @@
 
 > **🔬 完整学习笔记（覆盖 Core & Supplement，匹配 2026–2028 考纲）**
 
-> 本文档基于 CAIE 最新考纲、超过 15 份历年真题（2018–2025）及官方评分标准整理。内容包括气体交换表面的特征、呼吸系统结构、通气机制、吸入气与呼出气差异、运动对呼吸的影响、吸烟的危害及肺部防御机制等全部必考点。每个概念均给出 **标准定义**、**关键词**、**结构‑功能联系**、**常见例子** 和 **考试陷阱**，可直接用于 Paper 2 和 Paper 4 备考。
+> 本文档基于 CAIE 最新考纲、超过 15 份历年真题（2018–2025）及官方评分标准整理。内容包括气体交换表面的特征、呼吸系统结构、通气机制、吸入气与呼出气差异、运动对呼吸的影响及肺部防御机制等全部必考点（吸烟相关内容不在 Topic 11 考纲内，仅作拓展，见附录 E）。每个概念均给出 **标准定义**、**关键词**、**结构‑功能联系**、**常见例子** 和 **考试陷阱**，可直接用于 Paper 2 和 Paper 4 备考。
 
 > **⚠️ 重要提醒**：Topic 11 与 Topic 12 考试时经常被放在同一大题中，因为这两个章节约 **10 个考点** 会互相交叉。复习 Topic 11 时务必同时回顾 Topic 12 的内容！
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -33,7 +33,7 @@
 | **丰富毛细血管网** | 每个肺泡被数百条毛细血管包围 | 持续带走 O₂，带来 CO₂ | maintains steep concentration gradient |
 | **通气机制** | 呼吸运动使空气不断进出 | 保持肺泡内 O₂ 高、CO₂ 低 | maintains concentration gradient |
 
-> 潮湿表面：当肺活量计或毛细管中测量 CO₂ 时，水不是直接测量物质，但是肺泡表面的湿润环境能帮助气体溶解后通过液体扩散。
+> 潮湿表面：肺泡内表面覆盖一层薄薄的液体，气体必须先溶解在这层液体中才能扩散，因此溶解后扩散 **速度快得多**。
 
 ### 11.1.3 浓度梯度的含义 (Concentration gradient)
 
@@ -162,6 +162,14 @@
 
 > ⭐ **Paper 4 答题模板**：答案必须包含以下关键词：**carbon dioxide increases → pH decreases → chemoreceptors in brain detect → send impulses to diaphragm and intercostal muscles → rate and depth of breathing increase**。
 
+#### 11.1.8.3 实验：体力活动对呼吸频率与深度的影响 (Investigate, Core 5)
+
+- **测频率**：受试者静坐休息 2 min 后，数 **1 min 内的呼吸次数**（胸腹起伏一次算一次呼吸），记录静息值。
+- **施加运动**：原地高抬腿／上下台阶 **2 min**，**一结束立即** 再数 1 min 呼吸次数；随后在 **恢复期每 1 min 复测一次**，直到回到静息值，记录恢复时间。
+- **测深度**：深度即每次呼吸进出的气量（**潮气量**），可用呼吸带（rubber band／胸带）随胸廓扩张的位移大小做半定量比较，或用简易肺量计测每次呼出气体积；也可比较"呼吸带被拉长的最大幅度"。
+- **变量**：自变量 = 静息 vs 运动后（及运动强度）；因变量 = 呼吸频率（次·min⁻¹）与潮气量；控制变量 = 同一受试者、同一姿势、每次计数均为 60 s、同一测量部位、运动时长相同。
+- **预期结果**：运动后频率明显升高、潮气量增大，二者都在恢复期逐渐回落 → 说明体力活动同时增加呼吸的 **频率与深度**。
+
 ---
 
 ### 11.1.9 呼吸系统防御机制 (Defence mechanisms of the respiratory system)（Supplement）
@@ -195,7 +203,7 @@
 | 运动时呼吸加快是因为缺氧 | 主要驱动信号是 **CO₂ 增加**，不是直接因缺氧 | 11.1.8 |
 | 肺主要由肌肉组成 | 肺主要由弹性组织构成；呼吸的动力来自膈肌和肋间肌 | 11.1.5 |
 | 肺泡干燥 | 肺泡表面一直保持 **湿润**，帮助气体溶解 | 11.1.2 |
-| 吸烟只会影响呼吸系统 | 吸烟影响呼吸系统（肺癌、肺气肿、慢性支气管炎）和心血管系统（心脏病） | 11.1.9 |
+| 吸烟只会影响呼吸系统 | 吸烟影响呼吸系统（肺癌、肺气肿、慢性支气管炎）和心血管系统（心脏病） | 附录 E 超纲拓展 |
 
 ---
 
@@ -233,7 +241,7 @@
 - [ ] 能描述杯状细胞、粘液和纤毛细胞在呼吸系统保护中的作用
 - [ ] 能解释粘液‑纤毛清除系统的功能
 
-### 吸烟的影响
+### 吸烟的影响（超纲拓展，不在 0610 考纲内）
 - [ ] 能列出吸烟对呼吸系统的主要疾病及致病物质（慢性支气管炎、肺气肿、肺癌）
 - [ ] 能解释吸烟对心血管系统的影响（一氧化碳降低携氧能力；尼古丁升高血压）
 - [ ] 能解释一氧化碳如何降低血液的载氧能力
@@ -253,11 +261,8 @@
 | **Describe the differences in composition between inspired and expired air.** | O₂ decreases (21% → 16%) because oxygen is used in respiration; CO₂ increases (0.04% → 4%) because it is a waste product of respiration; water vapour increases because air is humidified in the airways; N₂ stays at 78%. |
 | **Explain the link between physical activity and increased breathing rate.** | Muscles respire more → more CO₂ produced → CO₂ diffuses into blood → blood pH decreases → chemoreceptors in medulla detect → send impulses to diaphragm and intercostal muscles → rate and depth of breathing increase → more O₂ absorbed, more CO₂ removed. |
 | **State the function of cartilage in the trachea.** | Keeps the trachea open (prevents collapse) during inhalation when pressure drops. |
-| **Explain how smoking causes lung disease.** | Tar contains carcinogens (lung cancer); smoke inflames airways (chronic bronchitis); enzymes break down alveolar walls (emphysema). |
+| **Explain how smoking causes lung disease.**（超出考纲，仅拓展） | Tar contains carcinogens (lung cancer); smoke inflames airways (chronic bronchitis); enzymes break down alveolar walls (emphysema). |
 
----
-
-> 本文档覆盖 IGCSE Biology Topic 11 全部考纲内容，基于 15+ 份真题和官方评分标准逐项核对。如需其他 Topic 笔记，请参考相应专题。
 ---
 
 ## 附录 D 如何使用本资料
@@ -269,14 +274,11 @@
 
 ---
 
-
-
 ## 附录 E 超纲拓展（不在 0610 考纲内）
 
 ### 吸烟对气体交换系统的影响 (Effects of smoking)
 
 > 官方 0610（2026–2028）Topic 11 无 smoking 条目，以下为常见拓展内容。
-
 
 #### 吸烟对肺部的主要危害 (Main harmful effects on the lungs)
 
@@ -293,3 +295,7 @@
 - **焦油 (Tar)**：含致癌物；刺激并损伤肺组织，导致慢性支气管炎和肺癌。
 - **一氧化碳 (Carbon monoxide)**：与血红蛋白结合形成 **羧基血红蛋白 (carboxyhaemoglobin)**，减少血液携氧量。
 - **颗粒物 (Particulates)**：刺激肺泡，导致炎症和肺功能下降。
+
+---
+
+> 本文档覆盖 IGCSE Biology Topic 11 全部考纲内容，基于 15+ 份真题和官方评分标准逐项核对。如需其他 Topic 笔记，请参考相应专题。

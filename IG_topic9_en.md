@@ -41,8 +41,6 @@
 8. plasma vs serum: plasma = liquid component of blood with clotting factors; serum = plasma minus clotting factors (mainly fibrinogen)
 9.  coronary arteries: supply oxygen and nutrients to heart muscle.
 
-
-
 ### 9.1.3 Single vs Double Circulation
 
 #### 9.1.3.1 Single circulation in fish
@@ -51,10 +49,11 @@
 - Path: ventricle → gills → body → atrium → ventricle
 - Blood pressure drops after passing through gill capillaries, leading to slower flow
 
-#### 9.1.3.2 Reptilian heart (three‑chambered – Supplement) paper 4 only.
+#### 9.1.3.2 Reptilian heart (three-chambered) (Beyond syllabus)
 - Heart has **three chambers**: 2 atria + 1 ventricle
 - The ventricle is partially divided, but some mixing of oxygenated and deoxygenated blood still occurs
 - Transitional type between fish (two chambers) and mammals (four chambers)
+- Not in the 0610 (2026–2028) syllabus: 9.1 Supplement lists only single circulation in fish, double circulation in mammals and the advantages of double circulation. Kept for background only.
 
 #### 9.1.3.3 Double circulation in mammals
 - Heart has **four chambers**: 2 atria + 2 ventricles
@@ -93,6 +92,8 @@
 | **Cardiac muscle** | heart wall | contracts rhythmically to generate pumping force |
 
 > The left ventricle has the thickest wall because it must generate high pressure to pump blood to the whole body. The right ventricle has a thinner wall because it only pumps blood to the nearby lungs.
+>
+> **Atrial wall vs ventricular wall (Supplement 8(b))**: the walls of the atria are the **thinnest** of all the heart chambers, because the atria only have to push blood into the **adjacent** ventricles – a short distance with little resistance, so no large pressure is needed. The ventricles, by contrast, must pump blood to the lungs (pulmonary circulation) or to the whole body (systemic circulation) – a long distance against high resistance – so their walls are much thicker.
 
 ### 9.2.2 Heart Sounds (lub‑dub)
 
@@ -110,10 +111,12 @@ The cardiac cycle is the sequence of events in one complete heartbeat. It has tw
 
 | Phase | What happens | Valve movements | Sound |
 |:---|:---|:---|:---|
+| **0. Atrial contraction** | Atria contract → pressure in atria rises above ventricular pressure → AV valves are pushed open → blood is forced into the ventricles | AV valves **open** (pushed open by the pressure difference) | — |
 | **1. Ventricular contraction (systole)** | Ventricles contract → pressure inside ventricles rises → blood is pushed into arteries | AV valves **close** (prevent backflow into atria) → semilunar valves **open** (blood enters arteries) | **Lub** (AV valves closing) |
 | **2. Ventricular relaxation (diastole)** | Ventricles relax → pressure drops → arteries push blood back → semilunar valves close → AV valves open → blood flows from atria into ventricles | Semilunar valves **close** (prevent backflow from arteries) → AV valves **open** (ventricles fill with blood) | **Dub** (semilunar valves closing) |
 
 **Step-by-step sequence**:
+0. Atria contract → pressure in the atria exceeds ventricular pressure → AV valves are pushed open → blood flows into the ventricles
 1. Heart muscle (cardiac muscle) contracts
 2. Pressure inside chambers increases
 3. AV valves close → "lub"
@@ -124,11 +127,9 @@ The cardiac cycle is the sequence of events in one complete heartbeat. It has tw
 8. AV valves open → blood flows from atria into ventricles
 9. Cycle repeat.
 
-
 **Key feature of cardiac muscle**:
 - Contracts **rhythmically** (without nerve signal)
 - Never gets tired (has many mitochondria + rich blood supply from coronary arteries)
-
 
 ### 9.2.3 Blood Flow Pathway Through the Heart
 
@@ -155,7 +156,6 @@ Normal coronary artery: ⭕ wide open → plenty of blood flow
 Narrowed coronary artery: 🟤 narrow → reduced blood flow
 Blocked coronary artery: ❌ blocked → no blood flow → heart attack
 
-
 **Progression**:
 
 Fatty plaque buildup → lumen narrows → less blood reaches heart muscle
@@ -165,7 +165,6 @@ Angina (chest pain during exercise)
 Complete blockage → heart attack (myocardial infarction)
 ↓
 Part of heart muscle dies (irreversible)
-
 
 #### 9.2.5.2 Risk Factors
 
@@ -177,6 +176,7 @@ Part of heart muscle dies (irreversible)
 | **Genetic predisposition** | Some people inherit higher risk (family history) |
 | **Stress** | Raises blood pressure, increases heart workload |
 | **Age** | Risk increases as you get older |
+| **Sex** | Men have a higher risk of CHD and develop it earlier than women |
 
 #### 9.2.5.3 Prevention
 
@@ -198,6 +198,29 @@ Part of heart muscle dies (irreversible)
 | **Heart attack** | Complete blockage → part of heart muscle dies |
 | **Prevention** | Diet, exercise, no smoking |
 
+### 9.2.6 Effect of Physical Activity on Heart Rate (Core 4 + Supplement 11)
+
+#### 9.2.6.1 How to measure it (Investigate, Core 4)
+
+- **Method**: at rest, measure the **pulse rate** first (radial artery at the wrist or carotid artery in the neck; the heartbeat can also be counted directly with a stethoscope) by counting the beats in **60 s** – this gives beats per minute (bpm).
+- The subject then performs a fixed amount of exercise (e.g. running on the spot / stepping up and down for 2 min) and the pulse rate is measured again **immediately after the exercise** for 60 s.
+- The pulse rate is then re-measured **every 1 min** until it falls back to the resting value; the time taken is the **recovery time**.
+- **Independent variable**: exercise / intensity of exercise. **Dependent variable**: heart rate (beats min⁻¹) and recovery time. **Controlled variables**: the same subject, the same posture (sitting), every count lasting exactly 60 s, the same measuring site, the same room temperature.
+
+#### 9.2.6.2 Observed results (Core 4)
+
+- Heart rate **rises as the intensity of exercise increases**: light exercise causes a small rise, while vigorous exercise can raise it to 2–3 times the resting value.
+- After exercise stops the heart rate **does not fall immediately**; a **recovery period** is needed before it returns to the resting level, and the more vigorous the exercise, the longer the recovery time.
+
+#### 9.2.6.3 Explanation of the mechanism (Supplement 11 – essential for Paper 4)
+
+1. The working muscles **respire faster** → they need more O₂ and glucose and produce more **CO₂**.
+2. CO₂ diffuses into the blood → blood CO₂ concentration rises and pH falls slightly.
+3. **Chemoreceptors** in the medulla detect the change → impulses travel along the **sympathetic nerves** to the heart, and the **adrenal glands secrete adrenaline**.
+4. Sympathetic impulses and adrenaline act on cardiac muscle → **heart rate increases and contraction becomes more forceful**.
+5. Result: blood delivers **O₂ and glucose** to the muscles faster and carries **CO₂** away faster, so the rate of supply and removal matches the metabolic rate of the muscles.
+
+> **How this differs from Topic 11**: the rise in heart rate (this section, Topic 9) and the increase in the rate and depth of breathing (11.1.8 in Topic 11) are driven by the same CO₂ signal, but the effector organs are different – the heart versus the diaphragm and intercostal muscles. Paper 4 often examines both in one question.
 
 ---
 
@@ -215,6 +238,14 @@ Part of heart muscle dies (irreversible)
 | **Blood flow speed** | fast | very slow | slow |
 | **Typical blood pressure** | high (aortic systolic ~120 mmHg, diastolic ~80 mmHg) | low (arterial end ~30 mmHg, venous end ~10 mmHg) | very low (~0–10 mmHg) |
 | **Function** | carry blood away from heart | site of exchange | return blood to heart |
+
+**Structure → function causal chains for capillaries (Supplement 5 – the three chains examiners want)**:
+
+1. **Wall only one cell thick (single layer of endothelium) → short diffusion distance**: O₂, CO₂, glucose and urea cross an extremely thin wall between blood and tissue cells, so diffusion is fast.
+2. **Very narrow lumen (only one red blood cell wide) → slow blood flow → longer time for exchange**: red blood cells pass through in single file, flow slows down, and each red blood cell stays in contact with the surrounding tissue for longer, so exchange is more complete.
+3. **Very numerous and branching into networks → large total surface area**: capillaries penetrate every tissue, so their total cross-sectional area is enormous and provides the largest possible surface for exchange.
+
+**Function in full**: capillaries are the only site of exchange between blood and tissue cells – O₂ and glucose move from blood into tissue cells, while CO₂ and urea move from tissue cells into blood.
 
 **Blood pressure changes along the circulation**:
 - **Aorta** receives high‑pressure ejection from the left ventricle – highest pressure.
@@ -271,7 +302,9 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 | **Plasma proteins** | albumin, globulins, fibrinogen | osmotic pressure; lipid transport; clotting |
 | **Heat** | — | body temperature distribution |
 
-### 9.4.2 Blood Serum
+### 9.4.2 Blood Serum (Beyond syllabus)
+
+> The 0610 (2026–2028) Topic 9 syllabus has **no** serum statement in 9.4; the following is beyond the syllabus and is kept only to help you distinguish plasma from serum.
 
 **Definition**: After blood clots, **fibrinogen** in plasma is converted to insoluble **fibrin**, forming a clot. The remaining straw‑coloured liquid is **serum**.
 
@@ -315,18 +348,38 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 ## Appendix B Revision Checklist
 
 - [ ] Define the circulatory system and the heart as a pump
-- [ ] Compare single circulation in fish, three‑chambered heart in reptiles, and double circulation in mammals
+- [ ] Compare single circulation in fish, three‑chambered heart in reptiles (beyond syllabus), and double circulation in mammals
 - [ ] List the advantages of double circulation
 - [ ] Label a diagram of the heart (four chambers, septum, valves, coronary arteries)
 - [ ] Memorise the blood flow pathway (including oxygen changes)
 - [ ] Explain the lub‑dub heart sounds (AV valve closure, semilunar valve closure)
 - [ ] Compare pressure in arteries and veins; explain the role of venous valves
-- [ ] Distinguish between plasma and serum
+- [ ] Distinguish between plasma and serum (serum is beyond syllabus)
 - [ ] Describe the adaptations and functions of red blood cells, phagocytes, lymphocytes and platelets
 - [ ] List risk factors for coronary heart disease and ways to reduce risk
 - [ ] Identify renal artery, renal vein, hepatic artery, hepatic portal vein, hepatic vein
 - [ ] Describe the clotting process (fibrinogen → fibrin)
-- [ ] Describe the formation of tissue fluid and the role of lymph
+- [ ] Describe the formation of tissue fluid and the role of lymph (beyond syllabus – see Appendix C)
+
+---
+
+## Appendix C Beyond syllabus
+
+### Lymphatic system
+
+> The 0610 (2026–2028) Topic 9 syllabus has no lymphatic system statement in 9.1–9.4; the content below is beyond the syllabus and is kept only to help you understand how tissue fluid is returned to the blood.
+
+#### Formation of tissue fluid
+
+- At the arterial end of a capillary the blood pressure is relatively high, so water, glucose, amino acids, oxygen and ions are filtered out through the capillary wall to form **tissue fluid**, which bathes the cells.
+- About **90%** is reabsorbed at the venous end of the capillary.
+- The remaining **~10%** enters **lymph capillaries** and becomes **lymph**.
+
+#### Functions of lymph
+
+- Returns excess tissue fluid to the blood circulation
+- Transports fat absorbed in the small intestine (chyle)
+- Filters pathogens in **lymph nodes** as part of immune defence
 
 ---
 

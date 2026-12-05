@@ -169,3 +169,25 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 ---
 
 **This document fully covers the Topic 10 syllabus requirements for CAIE IGCSE Biology 0610 (2026–2028). It is designed for deep first‑time learning and provides all the theoretical knowledge and practical skills needed to answer exam questions confidently.**
+
+---
+
+## Appendix D Single-point Questions
+
+| 单点考题 | 答案 |
+| :--- | :--- |
+| Name the four types of pathogen. | Virus, bacterium, fungus, protoctist |
+| State one way in which a pathogen can be transmitted. | Direct contact / through contaminated water / through air (droplets) / by a vector |
+| Name the disease caused by the bacterium *Vibrio cholerae*. | Cholera |
+| Which component of blood produces antibodies? | White blood cells / lymphocytes |
+| State the type of immunity gained by being vaccinated against a disease. | Active immunity |
+| Name one chemical barrier in the body. | Stomach acid / mucus |
+| What is the role of memory cells in immunity? | Enable rapid antibody production upon re‑infection (long‑term immunity) |
+| State the name of the bacterium that causes cholera. | *Vibrio cholerae* |
+| How is HIV transmitted? | Sexual contact / contact with infected blood / mother to child |
+| Which cells produce mucus? | Goblet cells |
+| What is the function of the skin in defence? | Physical barrier preventing pathogen entry |
+| State one way sewage treatment helps control disease spread. | Removes pathogens from waste water before it enters water sources |
+| What is a transmissible disease? | A disease in which the pathogen can be passed from one host to another |
+
+---
