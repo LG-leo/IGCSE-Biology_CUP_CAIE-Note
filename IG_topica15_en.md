@@ -18,7 +18,7 @@
 
 A **drug** is any substance taken into the body that **modifies or affects chemical reactions** in the body.
 
-Drugs are commonly split into medicinal, recreational and performance-enhancing groups (**an illustrative classification, not in the statements – see Appendix E**).
+Drugs are commonly split into medicinal, recreational and performance-enhancing groups (**an illustrative classification, not in the statements – see Appendix D**).
 The classification is not the exam point; the exam point is **how to use the definition**: any substance that is *taken into the body* and *modifies or affects chemical reactions* is a drug, and "legal or not / medical use or not" is **not** the test.
 
 **What each part of the definition is there to rule out (learn it through this logic and the sentence will not come out mangled)**:
@@ -94,7 +94,7 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 **Ways to limit development of antibiotic resistance:**
 1. **Only take antibiotics when prescribed** by a doctor for a bacterial infection. Do not take antibiotics for viral infections (e.g. colds, flu).
 2. **Take the full prescribed course** (**Beyond syllabus | mark scheme not yet verified**: 15.1 contains no such statement, but past mark schemes commonly use it, so it is kept with the wording below) – if you stop as soon as symptoms improve, bacteria are still alive (the **individuals relatively less sensitive to the drug are the ones most likely to survive**); they keep multiplying → the infection **returns**, and in the returning population the **proportion of resistant individuals is higher**. Two cautions: ① do **not** write "to make sure all the bacteria are killed" – the bacteria in the body are never all killed (the normal flora alone rules that out) and it cannot explain why resistance rises; ② phrase it as "**take the full prescribed course**", not "you must finish every tablet".
-3. **Cut unnecessary use in other settings**: growth promotion in agriculture, cross-infection in hospitals and the community, and the pipeline of new drugs – these three are illustrative only; details are in **Appendix E** (beyond syllabus).
+3. **Cut unnecessary use in other settings**: growth promotion in agriculture, cross-infection in hospitals and the community, and the pipeline of new drugs – these three are illustrative only; details are in **Appendix D** (beyond syllabus).
 
 > For marks, the first two points (use only when essential / take the full prescribed course) are the backbone; the last three are worth half a sentence each – do not spend your answer on them.
 
@@ -151,7 +151,7 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 
 > Written against the CAIE 0610 (2026–2028) syllabus section by section; content outside the syllabus is labelled *(Beyond syllabus)*.
 
-## Appendix E Beyond syllabus: examples not in the statements
+## Appendix D Beyond syllabus: examples not in the statements
 
 > Everything here lies outside the 15.1 statements. Its only job is to give concrete settings for "use antibiotics only when essential"; **you do not need to learn it**. Omitting it costs no marks, and including it earns none.
 
