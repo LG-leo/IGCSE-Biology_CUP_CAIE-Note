@@ -79,6 +79,9 @@ const UI = {
 // ---------------------------------------------------------------- markdown helpers
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const stripTags = (s) => s.replace(/<[^>]+>/g, '');
+const decodeEntities = (s) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
+const plainText = (html) => decodeEntities(stripTags(html));
 
 function slugifyId(text, used) {
   const num = /^(\d+(?:\.\d+)*)/.exec(text.replace(/^<[^>]+>/g, '').trim());
@@ -104,7 +107,7 @@ function markdownToHtml(md, lang = 'cn') {
   const used = new Set();
   const headings = [];
   html = html.replace(/<h([1-4])>([\s\S]*?)<\/h\1>/g, (_m, lvl, inner) => {
-    const text = stripTags(inner).replace(/\s+/g, ' ').trim();
+    const text = plainText(inner).replace(/\s+/g, ' ').trim();
     const id = lvl === '1' ? 'top' : slugifyId(text, used);
     headings.push({ lvl: +lvl, id, text });
     const body = inner.replace(/^(\s*)([\s\S]*?)(\s*)$/, '$2');
@@ -124,6 +127,13 @@ function markdownToHtml(md, lang = 'cn') {
     return `<blockquote class="callout callout--${kind}">`;
   });
 
+  // verbatim code must never be rewritten: stash it, restore after the label pass
+  const stash = [];
+  html = html.replace(/<(pre|code)\b[\s\S]*?<\/\1>/g, (m) => {
+    stash.push(m);
+    return `\u0000${stash.length - 1}\u0000`;
+  });
+
   // syllabus labels -> badges
   html = html
     .replace(/(（Supplement）|\(Supplement\))/g, '<span class="b b--sup">Supplement</span>')
@@ -132,9 +142,14 @@ function markdownToHtml(md, lang = 'cn') {
     // statement-indexed form used by some files: (Syllabus Core 5) / (Syllabus Supplement 7)
     .replace(/[（(]Syllabus\s+(Core|Supplement)\s+([0-9][0-9a-z ,–\-]*(?:\([a-z]\))?)[)）]/g,
       (_m, kind, num) => `<span class="b b--${kind === 'Core' ? 'core' : 'sup'}">${kind} ${num.trim()}</span>`)
+    // statement + gloss form: （Core 6：diet 与 exercise 的作用）
+    .replace(/[（(](Core|Supplement)\s+(\d+(?:\.\d+)*[a-z]?(?:\([a-z]\))?)\s*[：:]\s*([^）)]{1,120})[)）]/g,
+      (_m, kind, num, txt) => `<span class="b b--${kind === 'Core' ? 'core' : 'sup'}">${kind} ${num}</span>（${txt.trim()}）`)
     // bold-only form used inside "syllabus mapping" tables: **Core**（8.1 C1）
     .replace(/<strong>(Core|Supplement)<\/strong>/g,
       (_m, kind) => `<span class="b b--${kind === 'Core' ? 'core' : 'sup'}">${kind}</span>`);
+
+  html = html.replace(/\u0000(\d+)\u0000/g, (_m, i) => stash[+i]);
 
   // local diagrams: rewrite markdown images to bundled files, add alt/lazy/class
   html = html.replace(/<img\b([^>]*)>/g, (m, attrs) => {
@@ -249,12 +264,12 @@ function topicPage(topic, lang) {
     const m = /^<h([23]) id="([^"]+)">([\s\S]*?)<\/h\1>/.exec(part);
     if (m) {
       if (cur.x.trim()) chunks.push(cur);
-      const headTxt = stripTags(m[3].replace(/<a class="hlink"[\s\S]*?<\/a>/, '')).replace(/\s+/g, ' ').trim();
+      const headTxt = plainText(m[3].replace(/<a class="hlink"[\s\S]*?<\/a>/, '')).replace(/\s+/g, ' ').trim();
       cur = { id: m[2], h: headTxt, x: stripTags(part.slice(m[0].length)) };
     } else cur.x += ' ' + stripTags(part);
   }
   if (cur.x.trim()) chunks.push(cur);
-  for (const c of chunks) c.x = c.x.replace(/\s+/g, ' ').trim().slice(0, 1400);
+  for (const c of chunks) c.x = plainText(c.x).replace(/\s+/g, ' ').trim().slice(0, 1400);
   return { u: SLUG(topic, lang), n: topic.n, g: lang, title: topic[lang].title, s: chunks.filter((c) => c.x) };
 }
 
