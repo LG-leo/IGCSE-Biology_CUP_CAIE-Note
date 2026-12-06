@@ -364,6 +364,40 @@ A **tropism** is a directional growth response of a plant, in which the directio
 
 > **Exam points**: (1) you must state the independent → dependent variable link, the controlled variables and the control group; "I shone light from one side" alone rarely earns full marks. (2) Keeping the gravitropism set‑up **in the dark** removes phototropism as a confounding factor – a favourite exam point. (3) The conclusion must name which tropism the root and the shoot each show; "it bent" is not enough.
 
+### 14.5.6 Experiment 3: Tip treatments — locating the light-sensitive region
+
+> **Why this experiment is still needed**: Experiment 1 shows only that "a shoot bends towards light"; it **cannot distinguish** "the whole stem senses light" from "only the tip senses light". And 14.5.4 asserts that "**auxin is made in the shoot tip**" – an assertion that the original two experiments in 14.5.5 **never tested**. To test it you must **treat the tip itself** and set up the controls.
+
+**Set-up**: take **3 groups (a 4th untreated group may be added as a blank control) of seedlings of the same vigour**, place them all in a **light-proof box with a single hole on one side**, keep temperature, moisture and duration (e.g. 3–5 days) the same, and **change only the treatment of the shoot tip**.
+
+| Group | Treatment of the tip | Expected result | What this group proves |
+| :--- | :--- | :--- | :--- |
+| **1** | **Light-proof foil** (tin/aluminium foil) wrapped over the tip | **Grows straight up, no bending towards the light** | The tip **cannot sense light** → auxin is not redistributed to the shaded side → no bending. Shows that the light-sensitive region is the **shoot tip**, not the whole stem |
+| **2** | **Transparent cap** (glass / clear plastic) over the tip | **Bends towards the light** (as an untreated seedling does) | Light reaches the tip → normal bending. This group **rules out a mechanical effect of covering the tip**: the only difference between groups 1 and 2 is whether the cover is transparent |
+| **3** | **Shoot tip cut off** (remove the top 2–3 mm) | **No bending**, and the shoot hardly elongates any further (only limited elongation of cells already present in the internodes) | Bending needs **auxin**, and auxin is made **only in the shoot tip** → no tip, no source of auxin |
+| **4** (optional blank control) | **No treatment**, one-sided light only | Bends towards the light | Gives the baseline "normal response", so you can judge whether group 2 really matches the normal case |
+
+- **Independent variable**: the treatment of the shoot tip (covered with foil / covered with a clear cap / removed / untreated).
+- **Dependent variable**: whether the shoot bends, the direction of bending, and the angle of bending (quantifiable).
+- **Controlled variables**: species, age and height of the seedlings; direction and intensity of the one-sided light; temperature; water supply; number of days; no light leaks except the hole.
+- **Conclusion**: **the part that senses light and produces auxin is the shoot tip** – the tip both detects the direction of light and is the source of auxin; without either, phototropic bending cannot happen.
+
+> **Exam points**: (1) If asked "why cover a tip with a transparent cap as well?", answer "it is the control for the light-proof foil, ruling out a **mechanical effect of the cover itself**". (2) For group 3 write only "tip removed → no bending", not "the tip was damaged so it cannot grow well" – the point is that there is **no source of auxin**. (3) The one thing that varies between the groups is always "does the tip receive light / does a tip exist"; do not also change the temperature or light intensity.
+
+### 14.5.7 The "roots" half of Core 3: record root growth in the phototropism experiment
+
+> The wording of official 14.5 Core 3 is "Investigate and describe gravitropism and phototropism in **shoots and roots**" – **both shoots and roots**. But Experiment 1 in 14.5.5 records only the direction of shoot bending; the root half of the data is missing.
+
+- **How to add it**: keep the dark box and one-sided light of Experiment 1, but sandwich the germinating seeds between **two layers of moist filter paper** (pressed against the wall of the dish so the roots can be seen) and make the **initial direction of the roots the same, at right angles to the incoming light**; after 3–5 days **record the angle of both the shoot and the root away from the direction of the light**.
+
+| What is recorded | How to observe it | Expected result |
+| :--- | :--- | :--- |
+| **Shoot** | angle between the shoot axis and the incoming light | **bends towards the light** (positive phototropism) |
+| **Root** | angle between the direction of root growth and the incoming light (positive = away from the light) | grows **away from the light** (negative phototropism); the bend is usually smaller than in the shoot |
+
+- **Conclusion**: on the same seedling the shoot shows **positive phototropism** and the root shows **negative phototropism** – which is exactly why Core 3 says "shoots **and** roots".
+- **Caution (confounding variable)**: roots also respond to gravity. If the seeds are placed so that the root is not horizontal, the gravity effect can outweigh the light effect, so the initial root direction must be standardised; and **gravitropism must still be tested separately in Experiment 2 (kept in the dark)** – the two experiments act as controls for each other, which is how the "light" and "gravity" stimuli are separated.
+
 ---
 
 ## Appendix B Glossary

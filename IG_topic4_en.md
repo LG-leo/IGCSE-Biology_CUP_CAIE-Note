@@ -29,18 +29,23 @@
 | Item | Details |
 |:---|:---|
 | **Reagent** | Iodine solution |
+| **Procedure** | Add **2–3 drops** of iodine solution to the sample and observe: a solid sample is placed in the well of a white spotting tile; a liquid sample is placed in a test‑tube or a well of the tile. **No heating is needed.** |
 | **Positive result** | Yellow/brown → **blue‑black** |
 | **Negative result** | Remains yellow/brown |
 | **Note** | After starch digestion by amylase, iodine stays yellow/brown |
+| **Marking point** | The answer must give **both the starting colour** (yellow/brown) **and the final colour** (blue‑black) – that is two marks; writing only “turns blue” earns half |
 
 #### 4.1.2.2 Reducing sugar test (Benedict’s test)
 
 | Item | Details |
 |:---|:---|
 | **Reagent** | Benedict's solution |
+| **Procedure** | Put an **equal volume of sample** (e.g. 2 cm³) in a test‑tube, add an **equal volume** of Benedict's solution (about 2 cm³) and shake; heat in a **boiling water bath** for 2–5 min |
 | **Conditions** | Heat (boiling water bath for 2–5 minutes) |
 | **Positive result** | Blue → green (trace) → yellow → orange → **brick‑red precipitate** (large amount) |
+| **Negative result** | **Stays blue** (no green/yellow/brick‑red precipitate) |
 | **Note** | Non‑reducing sugars (e.g. sucrose) must be hydrolysed first |
+| **Marking point** | “Equal volume of sample + equal volume of Benedict's” is worth **a separate mark** – omitting “equal” loses it |
 
 * **Reducing sugars**: the **monosaccharides** (glucose, fructose, galactose) and the disaccharides **maltose** and **lactose** have free **aldehyde or ketone groups**, so they reduce Cu²⁺ in Benedict's solution to Cu⁺ and form a precipitate – these are the reducing sugars.
 
@@ -85,8 +90,43 @@
 | **Principle** | Vitamin C reduces DCPIP (turns it colourless) |
 | **Procedure** | 1. Add a fixed volume of DCPIP. 2. Add sample drop by drop, shaking after each drop. 3. Record number of drops needed to decolourise DCPIP. |
 | **Positive result** | Blue → colourless |
+| **Negative result** | **No decolourisation**: still blue after more than 20 drops (no vitamin C in the sample) |
+| **Control** | (i) Negative control: use an **equal volume of distilled water** instead of the sample → no decolourisation; (ii) standard control: run the same test with a **vitamin C solution of known concentration** and compare the number of drops |
+| **Repeats and precision** | Repeat each test **3 times and take the mean number of drops** (reduces random error); use the **same syringe/pipette** so that each drop has the same volume, and keep the starting volume of DCPIP fixed |
 | **Semi‑quantitative use** | Fewer drops needed → higher vitamin C concentration (compare with standard) |
 | **Note** | Fresh samples required; vitamin C destroyed by heat, light, oxygen. |
+
+#### 4.1.2.6 General Experimental Design for Food Tests
+
+Food tests are a core area of Paper 5 / Paper 6. Syllabus 4.1 Core 3 only requires you to “describe the use of” each test, but the mark schemes award a separate set of marks for **experimental design**. The four points below apply to all five tests.
+
+**① Control the variables** (you must be able to list them one by one):
+- **Amount of sample**: the same amount each time (e.g. 2 cm³ of liquid, 1 g of solid).
+- **Volume of reagent**: 2 cm³ of Benedict's, 2–3 drops of iodine, fixed numbers of drops of NaOH and CuSO₄ for the biuret test, a fixed volume of DCPIP.
+- **Water bath temperature**: Benedict's test uses a boiling water bath (about 90–100 °C) – all tubes in the same bath.
+- **Heating time**: 2–5 min, all tubes started and removed together.
+- Others: size of test‑tube, number and duration of shakes, standing time before observing.
+- Purpose: so that **any difference in colour can only come from the amount/presence of the substance being tested for**, not from extra reagent or two minutes less heating.
+
+**② Use a control**: replace the sample with an **equal volume of distilled water**, keeping every other step identical → this gives the negative baseline and shows that the colour change comes from the sample, not from the reagent, the heating or a dirty tube.
+
+**③ Repeat and average**: carry out each treatment **3 times (3 parallel samples)**; only consistent results are reliable. Judgements such as “how deep the colour is” are **subjective**, so grade them against a single colour chart (e.g. none / trace / moderate / large) or have one person judge them all, to reduce random error.
+
+**④ Safety**:
+- **Ethanol is flammable** → the ethanol emulsion test must be kept **away from any naked flame**; if heating is needed use a water bath, never heat an ethanol‑containing tube directly over a flame.
+- **Goggles**: Benedict's solution contains Cu²⁺, the biuret test uses corrosive NaOH, and DCPIP stains – splashes are a hazard to the eyes.
+- **Scalds**: use test‑tube holders for a boiling water bath, never point the tube mouth at anyone, and let the tube cool before judging the precipitate.
+- Never taste any sample or reagent; wash your hands afterwards.
+
+**Variables for the five tests**:
+
+| Test | Independent variable | Dependent variable (what is observed) | Key controlled variables |
+| :--- | :--- | :--- | :--- |
+| Iodine (starch) | Presence/amount of starch in the sample | Colour: yellow‑brown → blue‑black | Number of drops of iodine, observation time, no heating |
+| Benedict's (reducing sugar) | Concentration of reducing sugar | Colour/precipitate: blue → green → yellow → orange → brick‑red | Amount of sample, volume of Benedict's, water bath temperature and time |
+| Biuret (protein) | Presence of protein | Colour: blue → violet | Excess NaOH to keep it alkaline, number of drops of CuSO₄ |
+| Ethanol emulsion (fat) | Presence of lipid | Whether a milky‑white emulsion forms | Ethanol : water volume ratio, shaking time |
+| DCPIP (vitamin C) | Concentration of vitamin C | Number of drops needed to decolourise | Starting volume of DCPIP, drop size (same syringe), shaking |
 
 ---
 

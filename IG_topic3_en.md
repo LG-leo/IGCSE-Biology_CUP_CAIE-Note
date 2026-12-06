@@ -44,6 +44,40 @@ Diffusion is essential for gas exchange and solute transport:
 - **Absorption of digested food**: After digestion, the concentration of small soluble molecules (e.g. glucose, amino acids) in the small intestine is high; they diffuse into the blood.
 - **Nerve impulses**: At synapses, neurotransmitters are released and diffuse across the synaptic gap to bind to receptors on the next neurone.
 
+### 3.1.4 Investigating the Rate of Diffusion: Agar Blocks and Dye (Model Experiment)
+
+Syllabus 3.1 Core 5 requires you to “investigate the factors that influence diffusion, limited to: surface area, temperature, concentration gradient and distance”. The experiment below turns two of these factors – **surface area : volume ratio** and **diffusion distance** – into a measurable model: the bigger the block, the further the centre is from the surface, and the smaller the surface area per unit volume.
+
+**Materials**: agar blocks from the same batch and the same concentration; dye solution (e.g. methylene blue), or “indicator agar + penetrating solution” (e.g. agar containing phenolphthalein made pink with dilute alkali, placed in dilute acid); ruler, blade, forceps, filter paper, stopwatch, 3 beakers, water bath or a steady room temperature.
+
+**Procedure**:
+1. From the same batch of agar, cut cubes with sides of **1 cm, 2 cm and 3 cm**, **3 cubes of each size** (measure with a ruler; keep faces flat and remove broken corners).
+2. Put all three sizes into the **same** beaker of dye solution **at the same time**, fully submerged, and start the stopwatch.
+3. Keep the temperature constant (same water bath or same bench) and treat all groups identically (normally leave them still, without stirring).
+4. After a fixed time (e.g. **10 min**), remove all cubes together and **blot the surface dry in the same standard way**.
+5. Cut each cube in half and measure the **depth to which the dye has penetrated** (mm, measured to the colour boundary, averaged over four sides).
+   - Alternative dependent variable: the **time taken for the whole cube to become coloured** (s, timed with a stopwatch, mean of 3 cubes).
+6. Take the mean of the 3 cubes for each side length; show the range or error bars if required.
+7. **Negative control** (optional but recommended): a cube of the same size in pure water (no dye) shows no colour change after the same time → the colour change really comes from diffusion of the dye, not from the agar or from soaking.
+
+**Variables table**:
+
+| Variable type | Details | How it is set or measured |
+| :--- | :--- | :--- |
+| Independent variable | Side length of the agar cube (1 / 2 / 3 cm) | Cut after measuring with a ruler; same batch of agar |
+| Dependent variable | Depth of dye penetration (mm), or time for the whole cube to change colour (s) | Measured with a ruler after cutting; timed with a stopwatch |
+| Controlled variables | Dye concentration, temperature, soaking time, agar concentration and batch, stirring, blotting method | Same beaker of dye, same water bath, same stopwatch, same batch of agar |
+
+**Processing the data**:
+- Surface area : volume = 6L² : L³ = **6 : L**. Side 1 cm → 6 : 1; 2 cm → 3 : 1; 3 cm → 2 : 1.
+- Compare “penetration depth ÷ half the side length” (the proportion penetrated in the same time), or simply compare the “time to become completely coloured”.
+
+**Expected conclusion**: the smaller the cube → the larger the surface area : volume ratio and the shorter the distance from the centre to the surface → the larger the proportion of the block penetrated in a given time, and the shorter the time needed for the whole block to change colour. So the rate of diffusion rises as the **distance falls** and the **surface area : volume ratio rises** – exactly the *surface area* and *distance* factors of 3.1 Core 5.
+
+**Link to organisms**: alveoli, villi, gill filaments and root hairs are all “thin (short distance) + large surface area” structures that keep the rate of exchange high enough; a large organism cannot rely on diffusion alone and needs a transport system (see Topic 9).
+
+**Safety and errors**: cutting agar with a blade → use a cutting board, keep the edge pointing away, keep fingers behind the blade; dye stains skin and clothing → wear goggles and, if required, gloves; the blotting force and time must be the same for all groups; uneven cut faces and subjective colour boundaries cause reading errors, which is why 3 cubes per size are averaged.
+
 ---
 
 ## 3.2 Osmosis
@@ -79,6 +113,104 @@ Diffusion is essential for gas exchange and solute transport:
   - **High water potential (pure water or very dilute solution)**: Water enters the cells. They swell and become **turgid** (firm). The pressure of the cell contents against the cell wall is called **turgor pressure**.
   - **Isotonic solution (same concentration as the cell sap)**: There is no net movement of water and the cell is neither turgid nor plasmolysed; turgor pressure is not maintained and the cell becomes **flaccid**. Note: *flaccid* means that **water has been lost and turgor pressure has fallen** – being “at equilibrium” is not its definition.
   - **Low water potential (concentrated solution)**: Water leaves the cells. The cell membrane pulls away from the cell wall – this is **plasmolysis**. The cell becomes flaccid, and the plant wilts.
+
+#### 3.2.3.1 Dialysis Tubing (Visking Tubing) Experiment: Protocol and Variables Table
+
+Syllabus 3.2 Core 4 requires you to “investigate osmosis using materials such as dialysis tubing”. The line above gives only the conclusion (lower water potential inside → water enters → level rises); the exam asks for a **workable procedure, variables, controls and a rate calculation**.
+
+**Materials**: dialysis (Visking) tubing – a partially permeable membrane; sucrose solutions (**0 / 0.2 / 0.4 / 0.6 / 0.8 / 1.0 mol dm⁻³**); distilled water; beaker; narrow glass tube (or capillary tube); cotton thread/clips; measuring cylinder; syringe; stopwatch; ruler; electronic balance; thermometer.
+
+**Procedure**:
+1. Soak the tubing in distilled water to soften it, tie one end tightly with thread (or knot it) and check that it does not leak.
+2. Using a syringe, fill it with about **10 cm³** of a known sucrose solution, **removing as much air as possible**.
+3. Insert the narrow glass tube into the open end and tie the tubing tightly around it, so that liquid rises into the tube and forms a column.
+4. Stand the bag in a beaker of distilled water: the bag is fully submerged but the water level is below the top of the glass tube.
+5. Record the **initial liquid level** in the tube with a ruler (eye level with the meniscus; read the bottom of the meniscus).
+6. Start the stopwatch and record the level every 5 min for **30 min**; record the final level.
+7. Calculate Δh = final level − initial level (mm). The **mass of the whole bag** can also be measured before and after, giving mass change as a second dependent variable (the two should agree).
+
+**Variables table**:
+
+| Variable type | Details | How it is set or measured |
+| :--- | :--- | :--- |
+| Independent variable | Concentration of the sucrose solution inside the bag (0 / 0.2 / 0.4 / 0.6 / 0.8 / 1.0 mol dm⁻³); or the type of liquid inside the bag (distilled water / sucrose solution) | Same batch of solutions, measured with a syringe or measuring cylinder |
+| Dependent variable | Change in height of the liquid column, Δh (mm); or change in mass of the whole bag (g) | Read with a ruler; measured with an electronic balance |
+| Controlled variables | Temperature, time, diameter and length of the bag, volume of liquid inside (10 cm³), position and tightness of the tie, volume and type of liquid outside, air bubbles | Same water bath, same stopwatch, same type of tubing, same measuring cylinder |
+
+**Reverse control (essential)**: bag filled with **distilled water**, beaker containing **1.0 mol dm⁻³ sucrose solution** → water leaves the bag → the level **falls**. This group proves that the rise in level is really caused by osmosis due to the water potential difference, and not by leakage, evaporation or the bag slipping.
+**Blank control**: distilled water inside and outside → the level stays almost unchanged (no net movement of water), showing that the readings themselves are stable.
+
+**Why does the level stop at a particular height?**
+- At first the water potential inside the bag is lower than that of the pure water outside, so water enters and the column rises.
+- As the column rises, the liquid inside presses inwards on the membrane – **hydrostatic pressure** (the term is Beyond syllabus) – pushing water back out of the bag.
+- When the “push” of osmosis (water potential difference) equals the “push back” of hydrostatic pressure, there is no net movement of water and the level stops rising: it settles at a particular height.
+- Note: sucrose cannot pass through the membrane, so at equilibrium the water potential inside is **still lower** than that of the pure water outside; it is simply balanced by hydrostatic pressure. This is *not* “the two concentrations becoming equal”.
+
+**Calculating a rate (common in Paper 6)**: take the nearly straight first 5–10 min of the curve and calculate rate = Δh ÷ Δt (mm min⁻¹). Comparing **initial rates** between concentrations is more reliable than comparing final heights, because the final height is limited by the elasticity and maximum volume of the bag.
+
+**Safety and errors**: the glass tube is fragile – check for leaks before starting; sucrose solution must not be tasted; trapped air is compressed and makes Δh too small, so remove all bubbles; reading the level from an angle causes a systematic error of ±1–2 mm, so keep your eye level with the meniscus each time.
+
+#### 3.2.3.2 Experiment with Plant Tissue (Potato Strips)
+
+Syllabus 3.2 Core 5 requires you to “investigate and describe the effects on plant tissues of immersing them in solutions of different concentrations”. The text in 3.2.3 describes the **cell-level** states (turgid / flaccid / plasmolysed); this section adds the **tissue- and whole-material-level** protocol and data handling, which is how the experiment is actually examined in Paper 4 and Paper 6.
+
+**Materials**: one fresh potato; cork borer (one diameter) or knife; ruler; filter paper; electronic balance (0.01 g); forceps; 6 beakers or large test-tubes; sucrose solutions **0 / 0.2 / 0.4 / 0.6 / 0.8 / 1.0 mol dm⁻³**; measuring cylinder; timer; marker pen; water bath or constant-temperature room.
+
+**Procedure**:
+1. Using the **same** cork borer, take strips from the **same** potato, cut off both ends and trim them all to the same length (e.g. **30 mm**) – same variety, same region, same batch, to reduce variation between strips.
+2. Blot the surface gently with filter paper and weigh each strip to find the **initial mass m₁** (record to 0.01 g).
+3. Put **3 strips** into each concentration with an **equal volume** of solution (e.g. 20 cm³), fully submerged, and label the tubes.
+4. Start timing from the same moment for **30 min**; keep all tubes in the same water bath or the same place so the temperature is the same.
+5. Remove the strips and **blot the surface solution dry with filter paper** (same method, same number of presses and same force for every group), then immediately weigh to find the **final mass m₂**.
+6. Calculate the % change in mass for each of the 3 strips at each concentration, then take the mean.
+7. Plot the mean % change in mass (y-axis) against sucrose concentration (x-axis) and join the points with a smooth curve.
+8. Also record **how the strip feels** (firm, soft, whether it can be bent) as qualitative data to check against the mass data.
+
+**Why the surface must be blotted before weighing** (a separate mark):
+- Solution or water clinging to the surface is weighed together with the strip: in pure water or dilute solutions the surface water makes m₂ too large → **water uptake is overestimated**; in concentrated solutions the sucrose solution on the surface contaminates the reading in the same way.
+- How much clings depends on the shape of the strip, how quickly it is removed and how much it is shaken – an **uncontrolled extra variable**. Blotting “gently with filter paper” in a standard way turns this into a controlled step; otherwise the error becomes random noise and the curve jitters.
+- So: weighing without blotting → the % change is systematically too positive, replicates vary more, and the zero point cannot be read accurately.
+
+**Formula for the % change in mass**:
+
+> % change in mass = (final mass m₂ − initial mass m₁) ÷ initial mass m₁ × 100%
+
+- A **positive** value = net uptake of water (the external solution has a higher water potential than the cell sap).
+- A **negative** value = net loss of water (the external solution has a lower water potential than the cell sap).
+
+**Why use % change rather than absolute mass** (another separate mark):
+- The strips do not start with the same mass (position in the tuber, number of vascular bundles, differences in tissue density). If the absolute change in mass (m₂ − m₁) were compared, a strip that started heavier would naturally show a bigger change and would look as if it “absorbed more water”, when in fact this is only a difference in size.
+- Dividing by m₁ **normalises each strip against itself**: the “amount of change” becomes a “proportion of change”. Only then can concentrations be compared, and data from different batches or varieties can be plotted on the same graph.
+
+**Expected results and explanation**:
+
+| Sucrose concentration | Water potential outside vs cell sap | Net movement of water | State of cell / tissue | % change in mass |
+| :--- | :--- | :--- | :--- | :--- |
+| 0 (distilled water) | Outside higher | Water enters the cells | Turgid; strip firm and crisp | Largest positive value |
+| A concentration below the zero point (e.g. 0.2; which ones these are must be decided from the curve) | Outside higher | A little water enters | Still turgid, turgor pressure rises | Positive; smaller nearer the zero point |
+| Zero point (read from the curve) | Equal | No net movement | Critical: neither turgid nor plasmolysed | ≈ 0 |
+| A concentration above the zero point (e.g. 0.6 / 0.8 / 1.0) | Outside lower | Water leaves the cells | Flaccid → plasmolysed; strip soft and bendy | Negative; larger in size at higher concentration |
+
+**Caution (a common logical error)**: do not assume that “0.4 mol dm⁻³ must be a low concentration, so the cells must take up water”. Whether a given concentration lies above or below the zero point depends on **the cell sap concentration of that particular batch of potato** and can only be decided from the curve you obtained. So whenever you write “low concentration” or “high concentration”, also state the evidence (the sign of the % change in mass) instead of judging by the size of the number alone.
+
+**Reading the curve: the zero point (the concentration with the same water potential as the cell sap)**:
+- The point where the curve **crosses the x-axis (% change in mass = 0)** is the sucrose concentration at which there is no net movement of water.
+- At that concentration the water potential outside equals the water potential of the potato cell sap – i.e. **the sucrose concentration that has the same water potential as the cell sap** (the zero point / isotonic concentration).
+- The cell sap concentration varies with variety, storage time and the part of the tuber sampled, so **this crossing point must be read from the experimental curve and must not be memorised as a fixed number** (as a sanity check, different potatoes usually fall in the 0.2–0.5 mol dm⁻³ range).
+- (Supplement) The more concentrated the cell sap → the lower its water potential → the higher the zero point concentration.
+
+**Safety**:
+- Cork borers and blades are sharp: use a cutting board, keep the edge pointing away, keep fingers behind the blade; never push the borer with the palm of your hand.
+- Sucrose solution must not be drunk or tasted; broken glassware is disposed of as instructed by your teacher; wipe up spilt sugar solution at once (it is sticky and slippery).
+- If a hot water bath is used to keep the temperature constant, avoid scalding – use test-tube holders.
+
+**Sources of error and improvements**:
+- Strips of different size/mass → same cork borer and a ruler for equal lengths, 3 strips per concentration averaged.
+- Surface moisture → standard “gentle blotting with filter paper”, same number of presses.
+- Timing and temperature not identical → same stopwatch, same water bath, all started together.
+- Insufficient balance precision → use a 0.01 g balance; if the change is very small, soak for longer or use a more precise balance.
+- Looking only at mass and not at the tissue → record how the strip feels (firm/soft) and check it against the mass data.
+
 
 ### 3.2.4 Osmotic Phenomena in Plant and Animal Cells
 

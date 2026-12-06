@@ -86,6 +86,31 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 2. After the optimum, use the word **denaturation**; do not say the enzyme is "killed".
 3. "Why use the same volume of yeast suspension each time?" → to keep the **amount of enzyme** the same.
 
+#### 12.1.3.1 Set-up: making it truly anaerobic, and testing the CO₂
+
+- **How to exclude oxygen** (without this you are not measuring anaerobic respiration): fill the reaction vessel with yeast suspension + glucose solution and **add a thin layer of oil** (liquid paraffin / cooking oil) on top of the liquid to seal it from the air, or stopper the vessel tightly with the delivery tube dipping only into limewater (so air cannot flow back). Without the oil layer, the air in the vessel and the dissolved oxygen make the yeast respire **aerobically as well**, so the CO₂ produced has mixed origins and the rate cannot be attributed to anaerobic respiration.
+- **How to test for CO₂**: bubble the gas through **limewater** (calcium hydroxide solution) → it turns **milky / cloudy** (insoluble calcium carbonate forms); or use **hydrogencarbonate indicator** → as CO₂ increases it changes from **red** to **orange** to **yellow**.
+- **A related interference to rule out**: the volume of a gas depends on its temperature (it expands when warmed), so you may only compare "bubbles or volume produced per unit time **at the same temperature**"; never treat readings taken at the same moment in different water baths as a comparison of rates.
+
+#### 12.1.3.2 Equilibration and replicates: reach the set temperature first, then time; 3 repeats per temperature
+
+- **Equilibrate the temperature before timing**: put the vessel of yeast suspension **into the water bath at the set temperature for about 5 minutes** first, and only add the glucose (or start the clock) once the suspension is at that temperature. Otherwise the liquid is not yet at the set temperature at the start, so the measured rate belongs to no particular temperature and cannot be repeated.
+- **Repeat each temperature 3 times and average**: run **3 parallel set-ups** (3 repeats) at every temperature and plot/compare the **mean**. Purpose: to reduce **random error** and stop a single outlier (leaking seal, coalescing bubbles) from ruining the whole curve.
+- If one repeat is far from the other two, **find the cause and repeat the run** – do not simply delete the data that "looks wrong".
+
+#### 12.1.3.3 Units of rate (a very common mark-losing point)
+
+- A rate must be written as **a number plus a unit**, e.g. **2.5 cm³ min⁻¹** (2.5 cubic centimetres per minute) or **18 bubbles min⁻¹**.
+- **Mark-losing point: writing m instead of min.** `min` is minutes; `m` is metres – `cm³ m⁻¹` is not a rate at all in dimensional terms, and this kind of unit error scores no unit mark in Paper 4/6.
+- If the question asks for "per second", remember **1 min⁻¹ = 1/60 s⁻¹** (you must **divide** by 60, not multiply).
+
+#### 12.1.3.4 Methodological warning: net gas change ≈ 0 under aerobic conditions
+
+- When yeast respires **aerobically** on a carbohydrate substrate, the volume of O₂ taken in is **almost equal** to the volume of CO₂ given out: `C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O` (1 glucose uses 6 O₂ and releases 6 CO₂).
+- So **under aerobic conditions the net gas change ≈ 0**: **bubble counting / gas collection by displacement of water does not measure the rate of respiration** when air is present – it shows only "almost no net gas change", and the rate reads as 0 or as noise.
+- Bubble counting works in 12.1.3 only because **12.1.3.1 has already excluded oxygen** – now CO₂ is released but no O₂ is used up, so the bubble count (or gas volume) is proportional to the rate of respiration.
+- To measure the rate of **aerobic** respiration you must use a **respirometer to measure O₂ uptake directly**, not the total gas volume. (Beyond syllabus: the details of a respirometer and the use of an alkali to absorb CO₂ are A-Level content; for 0610 you only need the idea "measure O₂ uptake".)
+
 ---
 
 ## 12.2 Aerobic respiration

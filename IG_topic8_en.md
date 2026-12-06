@@ -140,6 +140,67 @@ A potometer measures **water uptake rate** by the plant. Assuming most water tak
 
 > **Important**: The potometer does NOT directly measure transpiration — it measures water uptake, which is an estimate.
 
+#### 8.3.5.3 From bubble distance to a rate — formula and worked example
+
+A potometer reading is only a **distance**. It must be divided by the time to give a rate, otherwise different runs cannot be compared:
+
+```
+rate of water uptake = distance moved by the air bubble (mm) ÷ time taken (s)
+```
+
+**Worked example**: the bubble moves **135 mm** in **300 s** →
+rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**
+If the question asks for a rate per minute: 0.45 mm s⁻¹ × 60 = **27 mm min⁻¹**.
+
+| Time (s) | Distance moved (mm) | Rate (mm s⁻¹) |
+|:---|:---|:---|
+| 300 | 90 | 0.30 |
+| 300 | 135 | **0.45** |
+| 300 | 210 | 0.70 |
+
+> **Three points that must be written correctly**
+> 1. **Never leave out the unit**: "0.45" alone scores nothing; it must be **mm s⁻¹** (or mm min⁻¹).
+> 2. **Use the same counting time**: in every run read over the same interval (e.g. 300 s), otherwise the rates are not directly comparable.
+> 3. Syllabus 8.3 Core 3 says *investigate **and describe** the effects*: the description must be in terms of a **rate** — "the rate increased from 0.30 to 0.70 mm s⁻¹", not merely "the bubble moved faster".
+
+#### 8.3.5.4 Variables, repeats and resetting the bubble
+
+| Type of variable | What it is | How to handle it |
+|:---|:---|:---|
+| **Independent variable** | **Wind speed** (fan setting 1/2/3, or distance from fan to shoot 10/20/30 cm); alternatively **temperature**, **humidity** or **light intensity** | Change **one at a time**; keep all the others fixed |
+| **Dependent variable** | **Distance moved by the bubble per unit time** (mm s⁻¹) — i.e. water uptake rate ≈ transpiration rate | Same graduated capillary, same counting interval, every run starting at the 0 mark |
+| **Controlled variables** | ① **Same shoot** (same leaf area) ② shoot **freshly cut**, and cut **underwater** ③ all joints **sealed** with petroleum jelly, no leaks ④ **same room temperature** ⑤ **same light intensity** | Re-check the seal and the temperature after every change; **do not hold the shoot or the capillary in your hand** (body heat shifts the temperature) |
+
+**Repeats**: carry out each condition **three times** and calculate the **mean** — this reduces random error and exposes an abnormal run (e.g. a leak makes the bubble jump forward). If one run is clearly out, state the reason (leak / broken bubble / damaged leaf) and repeat it; do **not** simply delete the inconvenient figure and keep a nicer one.
+
+**Resetting the bubble after each reading**: once the bubble reaches the end of the scale you cannot keep counting, so reset it:
+1. **Open the tap on the reservoir** so water from the reservoir enters the capillary and pushes the bubble back towards the **0 mark**; or
+2. **slowly push water in with a syringe** connected to the tubing until the bubble is back at 0;
+3. close the tap, **wait about 1 min** for the system to settle (the shoot returns to a steady uptake rate), then start the next timing.
+
+> Do not blow into the tubing or flick it to "bounce" the bubble back — that splits the bubble into two, or warms the water with your hand.
+
+#### 8.3.5.5 Full investigation: effect of wind speed on transpiration rate (covers 8.3 Core 3 "Investigate")
+
+**Question**: how does increasing wind speed affect the rate of transpiration?
+
+**Hypothesis**: the greater the wind speed, the greater the distance the bubble moves per unit time (the higher the rate) — moving air carries water vapour away from the leaf surface, making the water vapour concentration gradient between the leaf and the air steeper, so diffusion is faster.
+
+| Stage | What to do |
+|:---|:---|
+| **Apparatus** | Potometer (same graduated capillary) + leafy shoot from the same plant (similar leaf area, freshly cut) + electric fan + thermometer + hygrometer + stopwatch + petroleum jelly |
+| **Quantifying wind speed** | Use fan **settings 1/2/3** with the fan fixed in **the same position at the same distance (e.g. 30 cm)**; for a stricter design read the speed directly with an **anemometer** in m s⁻¹. **Setting 0 (fan off) = the control** |
+| **Controlling temperature** | Run all groups in the **same room, same position, same time of day**; record the thermometer reading each time and require the temperatures to be within 1 °C, otherwise wait until the room returns to its original temperature |
+| **Controlling humidity** | Same room and position; record relative humidity (RH) with a hygrometer and require groups to be within 5% RH; if room humidity drifts, put the **whole apparatus, fan included**, inside the same large plastic box with a damp cloth / silica gel to hold RH at a similar value |
+| **Reading** | Reset the bubble to 0 before each run; time for **300 s** and read the distance moved (mm); **repeat each group 3 times** and average |
+| **Calculate** | rate = distance ÷ time (see 8.3.5.3); tabulate the rates for settings 0/1/2/3 side by side |
+| **Expected result** | Rate rises as the setting rises. Example: 0.30 → 0.45 → 0.62 → 0.70 mm s⁻¹ |
+| **Conclusion** | With temperature, humidity, light and shoot kept the same, **a higher wind speed increases the transpiration rate**: wind removes water vapour from near the leaf surface, maintaining a steep water vapour concentration gradient, so water vapour diffuses out faster |
+
+> **Safety and reducing error**: do not leave the fan blowing on a person for long; take care when cutting underwater (sharp blade); read with your **eye level with the meniscus** (avoid parallax); the counting interval must be identical in every group.
+>
+> **(Beyond syllabus)** At very high wind speeds the rate may stop rising or even fall (the leaf is cooled, or loses water so fast that the stomata close). Core only requires "higher wind speed → higher rate" — do **not** write "the stronger the wind, the faster the rate, without limit".
+
 ---
 
 ### 8.3.6 Wilting (Supplement)
@@ -204,6 +265,7 @@ The same organ can change its role:
 | Phloem transport is only downwards | Phloem transport is **bidirectional** — depends on source-sink | 8.1, 8.4 |
 | Water enters root hairs by active transport | Water enters root hairs by **osmosis** — no energy required | 8.2 |
 | Potometer directly measures transpiration | Potometer measures **water uptake rate** — used as an estimate | 8.3.5 |
+| A potometer reading is itself a rate | Rate = **distance moved ÷ time** (135 mm ÷ 300 s = **0.45 mm s⁻¹**) — the unit must be given | 8.3.5.3 |
 | Wilting increases turgor pressure | Wilting **decreases** turgor pressure — cells become flaccid | 8.3.6 |
 | Transpiration only happens during the day | Transpiration is highest during the day, but some occurs at night through the cuticle | 8.3 |
 | Plants absorb minerals by osmosis | Minerals are absorbed by **active transport** (requires ATP) | 8.2 |
@@ -222,6 +284,9 @@ The same organ can change its role:
 - [ ] Describe effects of light intensity, temperature, humidity, and wind speed on transpiration rate
 - [ ] Explain how the internal surface area of the air spaces and the size and number of stomata affect water loss (8.3.7)
 - [ ] Describe how a potometer works and the procedure
+- [ ] Calculate a rate from a potometer reading (rate = distance ÷ time) and state the unit
+- [ ] List the independent, dependent and controlled variables of a potometer experiment, repeat 3 times and average, reset the bubble between runs
+- [ ] Describe the full design for the effect of wind speed on transpiration rate (quantify the wind, control temperature and humidity, expected trend and conclusion)
 - [ ] Explain wilting (water loss > uptake → loss of turgor → cells become flaccid → leaf droops)
 - [ ] Define source and sink, give examples, explain source-sink change
 - [ ] Describe the dye experiment and its conclusion (xylem pathway)

@@ -99,15 +99,38 @@ Before any of these experiments the plant must be **destarched**: keep it in dar
 
 The final steps are the same for all three: **decolourise in ethanol (water bath) → add iodine solution**. Blue‑black = starch present = photosynthesis occurred; yellow‑brown = no starch.
 
+**Errors and improvements (starch test – a Paper 4/6 favourite)**
+
+| Source of error | Consequence | Improvement |
+|---|---|---|
+| **Incomplete destarching** (less than 48 h in the dark) | Leftover starch → regions that never photosynthesised still turn blue‑black → a **false positive**, so you cannot tell which starch was newly made | Leave the plant in the dark for **more than 48 h** (72 h if necessary); before the experiment, test one spare leaf with iodine as a **pre‑check** that the whole plant is starch‑free |
+| **Incomplete decolourisation** (ethanol not hot enough, too short, leaf too thick) | Green chlorophyll left in the leaf **masks** the blue‑black / yellow‑brown of the iodine, so the result is misread | Heat the ethanol **in a water bath** (boiling water bath is enough, about 70–80 °C; **never over a naked flame** – ethanol is flammable) until the leaf is **completely pale**; change the ethanol if necessary |
+| **Aluminium foil causing local heating** (foil pressed onto the leaf absorbs heat and blocks air movement) | The covered part may be warmer than the control part → light and temperature change **at the same time** (a confounding variable) | Leave a small air gap and **wrap the foil loosely**; or use **opaque card** clipped on both sides of the leaf; run the experiment in a cool, temperature‑stable place |
+| **Soda lime that has gone off** (old stock, already damp or saturated with CO₂) | CO₂ in the container is not absorbed → a leaf that should have no starch turns blue‑black → you wrongly conclude that CO₂ is not needed | Use **freshly opened** soda lime; run the “with soda lime” and “without soda lime” set‑ups **at the same time and place**; do not keep opening the sealed container |
+| **Only one leaf tested per condition** | A single result is affected by leaf‑to‑leaf variation and uneven lighting, and outliers cannot be spotted | Use **3 leaves (or 3 repeats) per condition** and only draw a conclusion when the results agree; when comparing within a leaf, use **different regions of the same leaf** to cancel individual variation |
+
 #### 6.1.5.2 Aquatic plant bubble count (measuring photosynthesis rate)
 
 **Material**: pondweed, e.g., *Elodea*.
 
-**Method**: place pondweed under water, count oxygen bubbles released per minute under different conditions.
+**Principle**: photosynthesis releases O₂, which escapes from the cut end of the stem as **bubbles**. The more O₂ released per unit time, the higher the rate of photosynthesis.
 
-**Variables**:
-- Independent: light intensity, CO₂ concentration (add sodium hydrogencarbonate); light **wavelength** may also be varied – *Beyond syllabus*
-- Controlled: temperature, plant size, same light source distance
+**Method (8 lines – ready to copy into an exam)**:
+1. Take a single strand of **pondweed (*Elodea*)**, cut it to the **same length** each time (e.g. 5 cm) and put it in a test tube of water with the **cut end upwards**; wait 2 min for the bubbling to settle before you start counting.
+2. **How to vary light intensity**: put **the same lamp** at **different distances** from the plant (10, 20, 30, 40, 50 cm) and **measure each distance with a metre rule**, recording the distance in the results table. The further away the lamp, the weaker the light *(Beyond syllabus: intensity is inversely proportional to the square of the distance, so doubling the distance gives about ¼ of the intensity – at IGCSE you only need “further away = weaker”)*.
+3. **How to control temperature**: place a **large beaker filled with water between the lamp and the plant as a heat screen**, and put a **thermometer** in the water around the plant, reading and recording it throughout.
+4. **Why the heat screen is essential**: a lamp (especially a filament or halogen lamp) **also heats the water** while it shines, so the water temperature rises during the experiment. **A higher temperature by itself speeds up photosynthesis**, so “closer lamp → brighter light” and “closer lamp → warmer water” change together: temperature becomes a **confounding variable** and you can no longer attribute the change in rate to light intensity. The heat screen absorbs the infrared (heat) radiation from the lamp and lets only light through, so temperature stays controlled. – “Why must a heat screen be used?” is a mark in its own right.
+5. **Carbon dioxide series**: use the concentration of **sodium hydrogencarbonate solution** to represent the CO₂ supply – **0 (distilled water, as the control), 0.25%, 0.5%, 0.75%, 1.0%**, with an **equal volume** in each tube (e.g. 50 cm³) and everything else the same.
+6. **Temperature series**: stand the tube of pondweed in **water baths at 10, 20, 30, 40, 50 °C**, allowing 5 min to equilibrate before timing; while temperature is the variable, **light intensity (lamp distance) and CO₂ concentration must be fixed**.
+7. **Counting and conversion**: use a stopwatch to **count the bubbles released in 1 min**, counting 3 times in a row and averaging; if a **capillary tube or a syringe** is fitted over the cut end, read the **volume of gas (cm³)** collected in 1 min, giving a rate in **cm³ min⁻¹**. Bubble counts are only approximate (bubbles vary in size and merge after leaving the stem), so **prefer the volume whenever you can read one** (same reasoning as Topic 5 → 5.1.4.3).
+8. **Repeat each condition 3 times** and average; plot rate against the independent variable and mark the **light saturation point** and the **optimum temperature**.
+
+**Variables (change only one at a time)**:
+- **Independent**: **light intensity** (change the **distance between the lamp and the plant**); or **CO₂ concentration** (concentration of sodium hydrogencarbonate solution); or **temperature** (water bath). Light **wavelength** may also be varied – *Beyond syllabus* (coloured filters).
+- **Controlled**: **temperature** (kept constant with the heat screen plus a water bath/thermometer – except when temperature is the variable), species and length of the plant strand, volume of solution, length of the light/counting period (e.g. always count for 1 min), **the lamp‑to‑plant distance when CO₂ or temperature is the variable**, the same lamp, the same thermometer.
+- **Dependent**: **bubbles per unit time** (or the **cm³ min⁻¹** read from a capillary tube / syringe).
+
+> ⚠ **Common mistake**: treating “same distance from the light source” as a control variable that never changes. **When light intensity is the variable, the distance IS the independent variable**; the distance only has to be fixed when CO₂ or temperature is being varied.
 
 **Limitations**: bubble number can be affected by temperature, plant condition; repeat and average.
 
@@ -121,7 +144,15 @@ The final steps are the same for all three: **decolourise in ethanol (water bath
 | Light (with plant) | decreases (photosynthesis absorbs CO₂) | rises (alkaline) | **purple** |
 | Dark (with plant) | increases (respiration releases CO₂) | falls (acidic) | **yellow** |
 
+**Steps (4 steps – miss one and the answer is incomplete)**:
+1. **Record the initial colour first**: after setting up each tube and before sealing it, note the **starting colour** of the indicator (with atmospheric CO₂ it should be **orange**). Why this step is examined on its own: the colour change is a **relative** change, so without the starting colour you cannot tell “turned purple (CO₂ removed)” from “turned yellow (CO₂ added)”; and if the indicator had already gone slightly yellow from long storage, “turning yellow” would prove nothing about respiration.
+2. **How to produce darkness**: **wrap the tube in aluminium foil**, or put it in a **light‑tight box / drawer**, or **switch the lights off** and move the apparatus away from the window. The illuminated tube is kept in the **same place for the same length of time** but is not wrapped.
+3. **Length of illumination**: keep it going for **30–60 min** – too short and the colour change is barely visible; too long and the CO₂ in the tube may be used up to its limit so the colour stops changing. Both treatments must run for the **same time**.
+4. **Equal amounts**: the **volume of indicator must be the same** in every tube (e.g. 5 cm³), and the **amount and type of plant material must be the same** (same pondweed, also cut to 5 cm). Otherwise the depth of colour cannot be compared.
+
 **Control**: a tube with indicator only (no plant) should remain orange, proving that colour change is caused by the plant.
+
+**Mechanism (one sentence to memorise)**: **purple = CO₂ absorbed by photosynthesis > CO₂ released by respiration** → less CO₂ in solution → pH rises (more alkaline) → indicator turns purple; **yellow = CO₂ released by respiration > CO₂ absorbed by photosynthesis** (e.g. in the dark) → more CO₂ → pH falls (more acidic) → indicator turns yellow; orange = photosynthesis ≈ respiration, or equilibrium with atmospheric CO₂.
 
 ---
 

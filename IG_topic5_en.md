@@ -120,22 +120,23 @@ _pH is also a very common examination topic, often compared with temperature._
 
 The syllabus requires you to **"investigate and describe the effect of changes in temperature and pH on enzyme activity"** . (Syllabus Core 5) This means you need to be able to suggest a suitable investigation and explain the variables.
 
-**Typical exam approach**: You are asked to design an experiment using **catalase** or **amylase** as your enzyme. Catalase is extremely common in past papers because the reaction produces oxygen, which can be easily measured as foam height or bubble count.
+**Typical exam approach**: You are asked to design an experiment using **catalase** or **amylase** as your enzyme. Catalase is extremely common in past papers because the reaction produces oxygen, which can be collected in a **gas syringe and read as a volume** in order to get a rate (foam height is only qualitative – see 5.1.4.3); with amylase you use **iodine** to find out when the starch has been digested (see 5.1.4.2).
 
 **Example investigation using catalase (potato)**:
 - **Enzyme source**: Potato tissue (contains catalase).  Hydrogen peroxide (H₂O₂) is the substrate.
 - **Reaction**: 2H₂O₂ → 2H₂O + O₂.
-- **Measuring the rate**: Measure the height of oxygen foam produced in a fixed time using a ruler, or count the number of oxygen bubbles per minute.
+- **Measuring the rate (recommended: collect the gas volume)**: collect the O₂ in a **gas syringe** (or an inverted measuring cylinder) and read the **volume of gas (cm³)** produced in a fixed time, then **rate = volume ÷ time (cm³ min⁻¹)**; counting bubbles per minute is an acceptable alternative. **Foam height (mm, measured with a ruler) is only a qualitative comparison** – it lets you rank two sets under identical handling, but it **cannot be converted into a volume, so it cannot give a rate** (see 5.1.4.3).
 - **Independent variable**: The factor you change (e.g., temperature by using water baths at different temperatures, or pH by using different buffer solutions).
-- **Dependent variable**: The variable you measure (e.g., foam height, number of bubbles).
+- **Dependent variable**: The variable you measure (e.g., the volume of O₂ collected (cm³) converted to cm³ min⁻¹, or the number of bubbles per minute).
 - **Control variables**: Variables that must be kept the same to make the investigation a fair test (e.g., volume of hydrogen peroxide, concentration of hydrogen peroxide, size/mass of potato tissue, time for reaction).
 - **Key exam point**: Why use identical potato cylinders? To ensure the same amount of catalase is present in each test, so any difference in results is due to the independent variable alone.
 
 | Variable Type | Example | Why It Must Be Controlled |
 | :--- | :--- | :--- |
 | **Independent** | Temperature (e.g. 0°C, 20°C, 30°C, 40°C, 60°C) or pH (e.g. buffer solutions at pH 2, 4, 7, 9, 11) | This is what you deliberately change to observe its effect. |
-| **Dependent** | Height of foam (mm) / number of bubbles per minute | This is what you measure; it tells you how active the enzyme was. |
+| **Dependent** | Volume of O₂ collected (cm³) → rate (cm³ min⁻¹); or bubbles per minute. Foam height (mm) for qualitative comparison only | This is what you measure; it tells you how active the enzyme was. |
 | **Control** | Volume and concentration of hydrogen peroxide; mass/size of potato tissue; time allowed for reaction | Everything else must stay the same so you can be confident that the independent variable alone caused the effect you see. |
+| **Equilibration – 5 min (the control most often forgotten)** | The enzyme solution and the substrate are **stood in the water bath for 5 min separately, then mixed**; start timing at the moment of mixing | Without pre-warming, the mixture takes tens of seconds to reach the set temperature, so the initial rate does not correspond to the temperature you recorded and the whole curve is distorted. “Leave both tubes in the water bath for 5 min before mixing” is **a mark in its own right** (see 5.1.4.2). |
 
 - **Important**: Boiled (cooked) potato is sometimes used as a control to show that denatured catalase will not produce any oxygen. This is a common P2/P4 question: "Explain why no foam was produced when cooked potato was used." The answer is that the high temperature during cooking caused the catalase enzyme to denature (the active site shape was permanently destroyed).
 
@@ -148,11 +149,82 @@ The syllabus requires you to **"investigate and describe the effect of changes i
 This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 - Effervescence (O₂ bubbles)
 - The glowing splint test (relights → oxygen)
-- Rate measured by: time for disc to rise / volume of gas collected
+- Rate measured by: **volume of gas collected (cm³ min⁻¹)** where possible (see 5.1.4.3); time for a disc to rise gives time data, which must be treated as 1/t (see 5.1.4.4); foam height is only a qualitative comparison
 - Effect of pH: rate highest at optimum pH, lower at acidic or alkaline pH (denaturation)
 - Effect of temperature: rate increases up to optimum, then drops sharply (denaturation)
 - Control variables: enzyme concentration, substrate concentration, temperature (if not the variable being tested), pH (if not the variable being tested), etc.
 - Common mistakes: forgetting to include a control, not measuring rate properly, not keeping variables constant, etc.
+
+#### 5.1.4.2 Amylase + iodine method (a parallel method – very common in Paper 4/6)
+
+The catalase route measures “how much O₂ is produced”; the amylase route measures “how long the substrate takes to be digested”. Both give a rate, but **amylase + iodine** is the version that is easiest to write out fully in an exam, so learn it alongside the catalase method above.
+
+- **Reagents**: 1% starch solution (substrate) + 1% amylase solution (enzyme). Starch + iodine → **blue‑black**. Once amylase has hydrolysed the starch to maltose, iodine is **no longer blue‑black** but **orange‑brown / yellow‑brown** (the colour of the iodine itself).
+- **Reading the colour**: **spotting tile** – put one drop of iodine in each well beforehand, then every **30 s** transfer one drop of the reaction mixture with a glass rod onto the next well of iodine.
+- **Colour end‑point**: the moment a sample **no longer turns blue‑black** (it is orange‑brown / yellow‑brown) gives the **time taken for the starch to disappear, t**. You are looking for the blue‑black → orange‑brown **jump**; one sample is enough, you do not wait for the colour to fade completely.
+
+**Procedure (8 steps)**:
+1. Number the wells of the spotting tile in time order and put one drop of iodine in each well first.
+2. Put 5 cm³ of 1% starch solution in one large test tube and 5 cm³ of 1% amylase solution in another.
+3. **Stand both tubes in the water bath at the chosen temperature to equilibrate for 5 min** (last row of the variable table below).
+4. After 5 min pour the enzyme into the starch, stir, and **start the stopwatch at the moment of mixing** – that instant is t = 0.
+5. Every **30 s** transfer one drop to the next iodine well and record the colour.
+6. Record the time t (in seconds) of the first sample that is **not blue‑black**.
+7. **Repeat each condition 3 times** and average (or repeat until the results are consistent).
+8. Calculate the rate from t (see 5.1.4.4) and plot rate against the independent variable.
+
+| Variable | How to write it (ready to copy into an exam) |
+| :--- | :--- |
+| **Independent** | **Temperature**: water baths at 0, 20, 30, 40, 50, 60 °C (set with a thermostatic bath, or ice/water checked with a thermometer); or **pH**: make up the starch and enzyme solutions in **buffer** solutions of pH 2, 4, 7, 9, 11 (the buffer also acts as a control variable). |
+| **Dependent** | **Time t (s) to reach the colour end‑point**, then rate = 1000 ÷ t (s⁻¹) (see 5.1.4.4). **The shorter the time, the more active the enzyme.** |
+| **Controls** | **5 cm³ of starch and 5 cm³ of enzyme**; **both at 1%**; the **same buffer / same pH** when temperature is the variable; **same water bath and same thermometer**; same number of iodine drops; same sampling interval (30 s); identical test tubes. |
+| **Equilibration – 5 min** | The enzyme and the starch must **each be pre‑warmed in the target water bath for 5 min before mixing**. If you mix straight away the liquid has not reached the target temperature, so the first 30 s of reaction happens while the mixture is still warming up, t is too long and the whole curve is shifted. This is the most frequently missed mark in this practical. |
+
+> **Why 1% is the usual concentration**: if the starch is too concentrated it is hydrolysed before the 30 s sampling interval can catch the end‑point; if it is too dilute the reaction is too slow to finish in a lesson. 1% is the working concentration that gives an end‑point within a minute or two. – This is a design trade‑off, not a syllabus statement.
+
+#### 5.1.4.3 Measuring the rate: collect the gas volume; foam height is only qualitative
+
+- **Recommended method (gives a rate)**: collect the O₂ in a **gas syringe** (or by displacement of water into an inverted measuring cylinder), read the **volume of gas (cm³)** collected in a fixed time, and **rate = volume ÷ time**, in **cm³ min⁻¹** (or cm³ s⁻¹).
+- **Why foam height can only be qualitative**: the volume of foam is **not** the volume of gas released – the foam contains liquid, and bubble size and foam stability depend on **surface activity, protein concentration and how the tube was shaken**. The same amount of O₂ can give tall, watery foam or short, dense foam. So “foam height (mm)” can only **rank sets handled in exactly the same way**; it **cannot be converted to cm³** and therefore **cannot produce a rate in cm³ min⁻¹**.
+- **What to write in the exam**: if the question asks for a rate/`rate` with units (cm³ min⁻¹, cm³ s⁻¹), you must write “**collect the gas in a syringe, read the volume and divide by the time**”. Foam height is acceptable only when the question just asks which set‑up is faster/higher.
+- **Consequence for the apparatus**: because you are reading a volume, the apparatus must be **sealed** – a one‑hole bung with delivery tubing to the syringe, and the bung pushed in **immediately after adding the enzyme, starting the clock at the same moment**. A leak makes the volume systematically too small and the rate too low.
+
+#### 5.1.4.4 Calculating the rate (worked examples)
+
+- **General formula**: `rate = amount changed ÷ time`. There are two kinds of data in this topic:
+    - **Gas‑volume data**: `rate = volume ÷ time`, in cm³ min⁻¹ or cm³ s⁻¹.
+    - **Time data** (time for starch to disappear, time for a disc to rise): **the shorter the time, the faster the rate**, so take the **reciprocal**: `rate ∝ 1 ÷ t`.
+- **The form used in mark schemes**: `rate = 1000 ÷ t` (t in **seconds**, s; the answer is in **s⁻¹**). Multiplying by 1000 only scales the numbers into a convenient range for comparison and for plotting – it does not change which set is faster. Strictly speaking, **1 ÷ t already is the rate in s⁻¹**; `1000 ÷ t` is the same rate rescaled (the number of “events per 1000 s”). **Use one form throughout a paper** – never 1/t for one row and 1000/t for another.
+- **Worked examples**:
+
+| Temperature | Time for starch to disappear, t | rate = 1 ÷ t | rate = 1000 ÷ t |
+| :--- | :--- | :--- | :--- |
+| 20 °C | 80 s | 0.0125 s⁻¹ | **12.5 s⁻¹** |
+| 40 °C | 40 s | 0.025 s⁻¹ | **25 s⁻¹** |
+
+> **How to read it**: the rate at 40 °C (25 s⁻¹) is **twice** the rate at 20 °C (12.5 s⁻¹) because the time needed is **halved** (40 s vs 80 s). Rate and time are **inversely proportional** – the commonest place to lose marks in this type of question.
+>
+> **Units**: `1000 ÷ t` gives **s⁻¹** (“how many per second”), not cm³ min⁻¹ (that unit belongs to the gas‑volume method).
+
+#### 5.1.4.5 How to write a control (3 examples you can write in the exam)
+
+| Control | What you do | What it proves |
+| :--- | :--- | :--- |
+| **① Boil the enzyme** | **Boil the enzyme solution (or the potato/liver tissue) for 5 min, then cool it**; keep everything else identical | High temperature **denatures** the enzyme (the active site shape is permanently destroyed), so **no O₂ is produced / the starch is not digested** → the reaction is catalysed by the **enzyme**, not by H₂O₂ breaking down on its own or by the iodine changing colour by itself |
+| **② Add water instead of enzyme** | Replace the enzyme solution with an **equal volume of distilled water**; keep everything else the same | Rules out “the bubbles come from the water / from shaking / from the substrate decomposing by itself”; with no enzyme the rate ≈ 0 → the bubbles come from the enzyme‑catalysed reaction |
+| **③ No substrate** | Replace the H₂O₂ (or the starch solution) with an **equal volume of distilled water**, keeping the enzyme | Rules out “the gas comes from the enzyme solution itself”; for the iodine method it also gives the colour baseline (iodine alone is orange‑brown / yellow‑brown) |
+
+- **Exam technique**: when you write “control” you must give **how the control is set up** *and* **what it rules out**. For example: “Boiled enzyme is used as a control to show that denaturation destroys activity, so the bubbles come from enzyme catalysis and not from the substrate decomposing on its own.” Just writing “set up a control” usually scores nothing.
+- Do **not** say the boiled enzyme was “killed” – the enzyme is **denatured**, not killed (see Trap 1 in 5.1.5).
+
+#### 5.1.4.6 Errors and improvements (the list Paper 4/6 expects)
+
+| Source of error | Consequence | Improvement |
+| :--- | :--- | :--- |
+| Temperature intervals too wide (e.g. one point every 10 °C) | The peak is missed, so the optimum can only be located as a broad range | Do a rough run (10 °C intervals) first, then **narrow the interval to 1–2 °C around the peak** to locate the optimum temperature precisely |
+| Sampling interval too coarse (30 s) and end‑point judged by eye | t is over‑ or underestimated, giving a ±30 s quantisation error; colour judgement varies between people | Reduce the sampling interval to **10 s** near the peak; have the same person judge the colour in the same lighting; use a colorimeter if available |
+| Water‑bath temperature drifts during the reaction (tube not in the bath, room temperature) | The actual temperature ≠ the set temperature, so the whole curve is shifted | Keep the reaction tube **immersed in the water bath** with a thermometer in it throughout; use a **large volume of water** for stability; record the temperature every 30 s |
+| Only one run per condition | Outliers cannot be identified and the conclusion is unreliable | **Repeat each condition 3 times and average**, discarding an obvious outlier and saying why |
 
 ### 5.1.5 Exam Traps and Key Distinctions
 
@@ -216,11 +288,13 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 - **Practical‑based questions**: You could be asked to plan an investigation into the effect of temperature or pH on enzyme activity. Always specify:
     - The enzyme and substrate you would use (e.g., catalase + hydrogen peroxide).
     - How you will change and measure the independent variable (e.g., water baths at 20°C, 30°C, 40°C, 50°C, 60°C using a thermometer).
-    - How you will measure the dependent variable (e.g., height of foam in mm after 2 minutes).
+    - How you will measure the dependent variable (e.g., the volume of O₂ collected in a gas syringe in 2 minutes, in cm³, converted to cm³ min⁻¹; foam height may only be used qualitatively).
     - The control variables you will keep the same (volume and concentration of hydrogen peroxide, mass of potato, time of reaction).
     - How you will ensure reliability (repeat experiment three times, calculate average).
     - Safety precautions (wear goggles, hydrogen peroxide is an irritant).
 - **Expect graph‑drawing**: In Paper 4, you may be asked to plot a graph of enzyme activity vs. a given variable. Always use a sharp pencil, label axes with quantity and units, use appropriate scales, and draw a smooth curve of best fit through the points.
+
+The practical write‑ups for this topic are in 5.1.4.2 (amylase + iodine method), 5.1.4.3 (how to measure the rate), 5.1.4.4 (rate calculations), 5.1.4.5 (three controls) and 5.1.4.6 (errors and improvements).
 
 ---
 

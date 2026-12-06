@@ -112,6 +112,25 @@ Changes during inspiration (inhalation) and expiration (exhalation):
 - **Positive result**: turns from colourless to **milky/cloudy** (due to formation of calcium carbonate precipitate).
 - **Uses**: this proves that expired air contains CO₂. It can also be used to compare inspired and expired air: inspired air has **very little CO₂ but not zero** (~0.04%), so bubbling **enough** inspired air through limewater **will also turn it cloudy – just much more slowly**. The two tubes must therefore be compared by **the time taken to turn cloudy** or **the number of bubbles needed to turn the limewater cloudy**, not by claiming that inspired air "does not turn it cloudy at all".
 
+#### 11.1.7.4 Controlled two-tube experiment (the "Investigate" half of 11.1 Core 3)
+
+Bubbling exhaled air through limewater once only gives a **qualitative** result. To **compare** inspired and expired air the test must be set up as a **controlled comparison**. Four steps:
+
+| Step | What to do |
+| :--- | :--- |
+| **① Prepare two tubes** | Take two **identical** test tubes and put **equal volumes of the same concentration** of **fresh** limewater in each (e.g. 10 cm³ measured from the same bottle with the same measuring cylinder); make the **liquid levels equal** (mark the level on the outside of each tube) |
+| **② Connect the gas** | **Tube A = inspired air** (the subject **breathes in** through the delivery tube, or air is drawn into a large syringe and slowly pushed through); **Tube B = expired air** (the same subject **breathes out** through the tube); use the **same apparatus, same tube diameter, same depth of tube below the surface** for both |
+| **③ Pass equal amounts of gas** | The subject breathes **10 times in each case** (or equal volumes, e.g. 100 cm³ each, are pushed in with a syringe), at the **same rate** |
+| **④ Observe and record** | Record the **time taken to turn cloudy (s)** or the **number of bubbles needed to turn the limewater cloudy**; compare A and B. Tube B turning cloudy sooner / needing fewer bubbles → higher CO₂ concentration in expired air |
+
+| Controlled variable | Why it must be controlled |
+| :--- | :--- |
+| **Same subject** | Different people have different metabolic rates and therefore different CO₂ concentrations in expired air → the tubes would not be comparable |
+| **Same breathing rate and depth** (same 10 breaths at the same speed) | A different volume of air passed through means a different total amount of CO₂, so the time taken would no longer reflect concentration |
+| **Same tube diameter and liquid level** (equal volume and concentration of limewater) | The volume and height of limewater determine how much CO₂ is needed to turn it cloudy, and hence how long it takes |
+
+> ⚠ **How the conclusion may be worded**: inspired air contains **very little CO₂ but not zero** (~0.04%), so after **enough** bubbles tube A **also turns cloudy — just much more slowly** (see 11.1.7.3). The conclusion may therefore only say "**tube B turns cloudy faster** (or needs fewer bubbles) than tube A" — it must **not** say "inspired air cannot turn limewater cloudy".
+
 ---
 
 ### 11.1.8 Effect of Physical Activity on Breathing
@@ -137,6 +156,42 @@ During exercise, muscle cells respire more → **more CO₂ produced** → CO₂
 - **Measuring depth**: depth is the volume of air moved per breath (**tidal volume**). It can be compared semi-quantitatively with a chest band (the distance the band stretches as the chest expands), or measured with a simple spirometer.
 - **Variables**: independent variable = rest vs after exercise (and exercise intensity); dependent variables = breathing rate (breaths min⁻¹) and tidal volume; controlled variables = same subject, same posture, every count lasting 60 s, same measuring site, same duration of exercise.
 - **Expected result**: after exercise both rate and tidal volume increase, and both fall gradually during recovery → physical activity increases the **rate and depth** of breathing.
+
+#### 11.1.8.4 Data processing: from counting to minute ventilation
+
+**① Count for 20 s → breaths min⁻¹**: count the breaths in **20 s**, then **× 3** to convert to breaths per minute.
+
+> Example: **5 breaths** in 20 s → 5 × 3 = **15 breaths min⁻¹**.
+> Why 20 s rather than a full 60 s: the breathing rate falls quickly once exercise stops, so a long count flattens the peak — and the subject tires and loses the rhythm.
+
+**② Minute ventilation** = breathing rate × tidal volume:
+
+```
+minute ventilation (dm³ min⁻¹) = breathing rate (breaths min⁻¹) × tidal volume (dm³)
+```
+
+> **Unit trap**: tidal volume is often quoted in **cm³** (e.g. 500 cm³), so divide by 1000 first to get **dm³** (0.5 dm³). 1 dm³ = 1 L = 1000 cm³.
+
+> **Consistent with 11.1.8.3**: the procedure in 11.1.8.3 says “count for a full 1 min”, which is also correct — either method works, **but the two groups within one experiment must be counted over the same length of time**. For the count taken **immediately** after exercise, 20 s is preferable: the rate is falling fast, so a full minute flattens the peak.
+
+**③ Table: resting vs immediately after exercise (work it out first, then check)**
+
+| State | Breaths counted in 20 s | Breathing rate (breaths min⁻¹) | Tidal volume (dm³) | Minute ventilation (dm³ min⁻¹) |
+| :--- | :--- | :--- | :--- | :--- |
+| Resting | 5 | 15 | 0.5 | **7.5** |
+| Immediately after exercise | 10 | 30 | 2.0 | **60.0** |
+
+- Ratio: 60.0 ÷ 7.5 = **8 times greater**
+- Percentage increase: (60.0 − 7.5) ÷ 7.5 × 100% = **+700% (a 700% increase)**
+
+> **Answer wording**: for "how many times greater" write **8 times**; for "percentage increase" write **700%**. The two must not be mixed up — rising to 8 times the original value is a 700% increase; "an 800% increase" would mean 9 times.
+
+#### 11.1.8.5 Safety and methodological points
+
+- **Measure immediately after exercise**: rate and depth begin to fall within **seconds** of stopping, so counting must start the moment the exercise ends (a partner gives the countdown and works the stopwatch, starting and stopping on the word).
+- **Same subject, before-and-after comparison**: the resting and post-exercise values come from **the same person**, so individual differences (lung capacity, fitness, age, sex) cancel out. Do **not** compare one student's resting value with another student's post-exercise value.
+- **Repeat three times and average**: run the whole sequence (rest → exercise → immediate count) **3 times**, allowing full recovery to the resting rate in between, then average (and quote the range so the spread is visible).
+- **Safety**: warm up first; anyone with asthma, a heart condition or a fever must **not** take part; keep the intensity at "can talk but slightly breathless", never an all-out sprint; use a non-slip floor with clear space around the subject; do not sit or lie down immediately after the test.
 
 ---
 
@@ -181,7 +236,9 @@ During exercise, muscle cells respire more → **more CO₂ produced** → CO₂
 - [ ] Complete a table of inspired vs expired air composition (O₂, CO₂, H₂O, N₂)
 - [ ] Explain the differences in composition (O₂ decrease, CO₂ increase)
 - [ ] Describe the limewater test for CO₂ and its positive result
+- [ ] Design a **controlled two-tube** comparison of inspired and expired air (equal volume/concentration of limewater, same subject and apparatus, same 10 breaths, compare time to turn cloudy / bubble count) and state 3 controlled variables
 - [ ] Explain how physical activity increases breathing rate and depth (CO₂ → pH → chemoreceptors → increased muscle contraction)
+- [ ] Calculate breathing rate from a 20 s count (× 3) and minute ventilation = breathing rate × tidal volume (dm³ min⁻¹), then express the change as a ratio or a percentage increase
 - [ ] Describe the defence mechanism of goblet cells, mucus and ciliated cells
 
 ---

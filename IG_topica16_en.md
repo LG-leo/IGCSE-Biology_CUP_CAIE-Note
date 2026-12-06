@@ -229,6 +229,40 @@ The three environmental conditions required for seed germination are **water, ox
 
 > **Exam points**: (1) The "boiled water plus oil layer" set‑up in dish C is a favourite diagram question – its purpose is "to remove dissolved oxygen and exclude air, creating oxygen‑free conditions". (2) At least two controlled variables must be stated to earn full marks for variable control. (3) The expected result must be "germinates / does not germinate", not "grows faster / slower".
 
+#### 16.3.6.2 Variant design: a continuous gradient of water volume and the rate of germination
+
+> The A–D dishes above answer only "**is** water **needed**?" (present / absent); they cannot answer "**how much** water gives the fastest germination". That is exactly what 0610/63 O/N 2022 Q2 asks: the effect of different volumes of water on the **rate** of germination. Such a question needs a **continuous gradient design**, not a present/absent control.
+
+**Design**: use **5 identical Petri dishes**, each with **10 viable seeds** of the same batch, size and dormancy-broken state, and add **2 / 4 / 6 / 8 / 10 cm³ of water** respectively (an evenly spaced continuous gradient). **Everything else is identical**: same type and amount of cotton wool (or filter paper), same room and position, room temperature, plenty of air (lids not sealed, no oil layer), the same light conditions, started on the same day and observed at the same time each day.
+
+| Dish | Water added (cm³) | Everything else | What is recorded |
+| :--- | :--- | :--- | :--- |
+| **1** | 2 | identical | number of **newly germinated** seeds each day |
+| **2** | 4 | identical | number of **newly germinated** seeds each day |
+| **3** | 6 | identical | number of **newly germinated** seeds each day |
+| **4** | 8 | identical | number of **newly germinated** seeds each day |
+| **5** | 10 | identical | number of **newly germinated** seeds each day |
+
+- **Independent variable**: volume of water added (cm³) – a **continuous variable**: each group takes one **numerical value**, not "water / no water".
+- **Dependent variable**: the **number of newly germinated seeds per day**, converted to a **cumulative germination percentage**:
+  `cumulative germination (%) = (total seeds germinated in that dish ÷ total number of seeds in that dish) × 100`
+- **Criterion for "germinated"**: count a seed as germinated once the **radicle has broken through the seed coat and emerged by about 2 mm**, using the **same criterion in all 5 dishes** and counting at the **same time each day**. Otherwise the groups use different definitions of "germinated" and the cumulative percentages cannot be compared.
+- **How to plot it**: time (days) on the x-axis, cumulative germination (%) on the y-axis, with **all 5 curves on the same graph**, each labelled with its water volume. **Do not use a bar chart** – time is a continuous variable and a bar chart throws away the "fast / slow" information.
+- **How to read "rate of germination"**: (1) the **slope at the steepest part** of the curve (unit **% day⁻¹**; a larger value means faster); (2) the **number of days to reach 50% germination (T₅₀)** (smaller = faster). A rate must **carry a unit**; "faster"/"slower" alone is not a rate.
+- **Expected result (rises then falls)**: too little water → the seed cannot absorb enough water, the enzymes are not activated and the seed coat does not split → slow or no germination; a moderate volume (e.g. around 6 cm³) → fastest germination; too much water (e.g. 10 cm³) → the seeds are flooded, water pushes the air out and they become **short of oxygen** → aerobic respiration is limited, germination slows and the seeds may even rot.
+- **Controlled variables**: number / species / size / age of the seeds; amount and area of cotton wool or filter paper; size of the dish; whether a lid is used; temperature; light; total number of days; the time of day at which observations are made.
+- **Extra point**: failure caused by too much water is really failure caused by **lack of oxygen** – so this gradient also tests the interaction of the "water" and "oxygen" requirements. In an answer you must separate "not enough water" from "too much water causing oxygen shortage"; do not write "the water was unsuitable" for both.
+
+#### 16.3.6.3 Two different designs: proving a requirement vs finding the optimum
+
+| Question to answer | Design to use | Example in this topic |
+| :--- | :--- | :--- |
+| "**Is this condition necessary?**" | **Present / absent control**: change one variable only, compare "with" against "without", and compare with the dish where water, oxygen and temperature are all suitable | dishes A–D in 16.3.6.1 (water, oxygen and temperature each "with vs without") |
+| "**How much is best (the optimum)?**" | **Continuous gradient design**: at least 5 groups with evenly spaced values, differing in that one quantity only | 2 / 4 / 6 / 8 / 10 cm³ of water in 16.3.6.2 |
+
+- **Why dish D (4 °C) cannot answer "what is the optimum temperature"**: dish D has only two levels ("room temperature" and "4 °C") and its design purpose is a present/absent judgement, so it proves only that **the temperature must be suitable** – it gives no value for the optimum. To find the optimum temperature you need a separate **temperature gradient** (e.g. 10 / 15 / 20 / 25 / 30 / 35 °C, everything else identical, comparing the germination rate in each group) – that is the "find the optimum" design.
+- **One-line summary**: **a present/absent control answers "is it needed?", a gradient design answers "how much is best"**. When the exam question asks about a **rate** or an **optimum**, a present/absent control alone **scores no design marks**.
+
 ---
 
 ## 16.4 Sexual reproduction in humans
