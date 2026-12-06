@@ -145,8 +145,13 @@ function markdownToHtml(md, lang = 'cn') {
     // statement + gloss form: （Core 6：diet 与 exercise 的作用）
     .replace(/[（(](Core|Supplement)\s+(\d+(?:\.\d+)*[a-z]?(?:\([a-z]\))?)\s*[：:]\s*([^）)]{1,120})[)）]/g,
       (_m, kind, num, txt) => `<span class="b b--${kind === 'Core' ? 'core' : 'sup'}">${kind} ${num}</span>（${txt.trim()}）`)
-    // bold-only form used inside "syllabus mapping" tables: **Core**（8.1 C1）
-    .replace(/<strong>(Core|Supplement)<\/strong>/g,
+    // "Supplement only" / "仅 Supplement" — whole-section supplements (8.4, 17.2/17.3)
+    .replace(/[（(](Supplement only|仅\s?Supplement)[)）]/g,
+      (_m, label) => `<span class="b b--sup">${label}</span>`)
+    // bold-only label inside syllabus-mapping tables: **Core**（8.1 C1）
+    // Only when it reads as a label (followed by a bracket/colon/separator/end of cell),
+    // otherwise it is ordinary emphasis: "the **Core** statements …" must stay prose.
+    .replace(/<strong>(Core|Supplement)<\/strong>(?=\s*[（()）：:，,、<]|\s*$)/g,
       (_m, kind) => `<span class="b b--${kind === 'Core' ? 'core' : 'sup'}">${kind}</span>`);
 
   html = html.replace(/\u0000(\d+)\u0000/g, (_m, i) => stash[+i]);
@@ -161,7 +166,15 @@ function markdownToHtml(md, lang = 'cn') {
   });
 
   html = html.replace(/^\s*<hr>\s*/, '');
-  return { html, headings };
+
+  // the rail TOC must show exactly what the article shows (badges included),
+  // so it is collected from the transformed HTML, not from the raw heading text
+  const tocItems = [];
+  html.replace(/<h([23]) id="([^"]+)">([\s\S]*?)<\/h\1>/g, (_m, lvl, id, inner) => {
+    tocItems.push({ lvl: +lvl, id, html: inner.replace(/<a class="hlink"[\s\S]*?<\/a>/, '').trim() });
+    return '';
+  });
+  return { html, headings, tocItems };
 }
 
 // ---------------------------------------------------------------- page chrome
@@ -185,17 +198,16 @@ function pagerHtml(topic, lang) {
   return a(prev, 'pg--prev', '← ' + t.prev) + a(next, 'pg--next', t.next + ' →');
 }
 
-function tocHtml(headings) {
-  const items = headings.filter((h) => h.lvl === 2 || h.lvl === 3);
-  if (!items.length) return '';
+function tocHtml(items) {
+  if (!items || !items.length) return '';
   const out = [];
   let open = false;
   for (const h of items) {
     if (h.lvl === 2) {
       if (open) out.push('</ul></li>');
-      out.push(`<li class="toc-h2"><a href="#${h.id}">${esc(h.text)}</a><ul>`);
+      out.push(`<li class="toc-h2"><a href="#${h.id}">${h.html}</a><ul>`);
       open = true;
-    } else out.push(`<li class="toc-h3"><a href="#${h.id}">${esc(h.text)}</a></li>`);
+    } else out.push(`<li class="toc-h3"><a href="#${h.id}">${h.html}</a></li>`);
   }
   if (open) out.push('</ul></li>');
   return `<ul>${out.join('')}</ul>`;
@@ -226,7 +238,7 @@ function topicPage(topic, lang) {
   const h1i = lines.findIndex((l) => /^#\s/.test(l));
   const h1 = lines[h1i].replace(/^#\s*/, '').trim();
   const body = lines.slice(h1i + 1).join('\n');
-  const { html, headings } = markdownToHtml(body, lang);
+  const { html, headings, tocItems } = markdownToHtml(body, lang);
 
   const kicker = `<div class="doc-kicker"><span class="kicker-num">T${String(topic.n).padStart(2, '0')}</span><span>${esc(t.kicker(topic.n, topic.sections.length))}</span></div>`;
   const title = h1.replace(/^IGCSE Biology 0610\s*[–-]\s*/, '').replace(/^Topic\s+\d+\s*:\s*/, '');
@@ -241,7 +253,7 @@ function topicPage(topic, lang) {
     OTHER_LANG_TITLE: other === 'cn' ? '切换到中文' : 'Switch to English',
     FOOT_NOTE: t.foot, TOPIC_NO: topic.n,
     CRUMBS: crumbsHtml([{ label: t.home, href: 'index.html' }, { label: `Topic ${topic.n}` }]),
-    SIDEBAR: sidebarHtml(topic.n, lang), TOC: tocHtml(headings),
+    SIDEBAR: sidebarHtml(topic.n, lang), TOC: tocHtml(tocItems),
     PAGER: pagerHtml(topic, lang), BODY: kicker + h1html + html,
     I18N: JSON.stringify({ searchEmpty: t.searchEmpty, searchCount: t.searchCount(0).replace(/^0\s*/, ''), toc: t.toc, copied: lang === 'cn' ? '链接已复制' : 'Link copied' }).replace(/</g, '\\u003c'),
   };
@@ -315,14 +327,14 @@ function indexPage(lang) {
 function docPage(srcFile, outFile, title, crumbLabel, lang) {
   const t = UI[lang], other = lang === 'cn' ? 'en' : 'cn';
   const src = fs.readFileSync(path.join(ROOT, srcFile), 'utf8');
-  const { html, headings } = markdownToHtml(src, lang);
+  const { html, headings, tocItems } = markdownToHtml(src, lang);
   writePage(outFile, render({
     HTML_LANG: t.htmlLang, LANG: lang, TITLE: `${title} · ${SITE}`, DESC: title,
     SEARCH_PH: t.searchPh, THEME_LABEL: t.theme, TOTOP_LABEL: t.toTop, SIDEBAR_LABEL: t.sidebar,
     TOC_LABEL: t.toc, PAGER_LABEL: t.pager, ABOUT_LABEL: t.about, SYLLABUS_LABEL: t.syllabusNav, FOOT_NOTE: t.foot, TOPIC_NO: 0,
     OTHER_LANG: other, OTHER_LANG_HREF: outFile, OTHER_LANG_LABEL: t.other, OTHER_LANG_TITLE: t.other,
     CRUMBS: crumbsHtml([{ label: t.home, href: 'index.html' }, { label: crumbLabel }]),
-    SIDEBAR: sidebarHtml(0, lang), TOC: tocHtml(headings), PAGER: '', BODY: html,
+    SIDEBAR: sidebarHtml(0, lang), TOC: tocHtml(tocItems), PAGER: '', BODY: html,
     I18N: JSON.stringify({ searchEmpty: t.searchEmpty }),
   }));
   return headings;
