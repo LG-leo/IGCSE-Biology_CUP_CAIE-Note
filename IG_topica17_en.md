@@ -22,6 +22,21 @@
   - X sperm + X egg → Female (XX)
   - Y sperm + X egg → Male (XY)
 
+**Proving the 1 : 1 sex ratio with a genetic diagram** (17.1 Core 4 asks you to *describe the inheritance of sex in humans with reference to X and Y chromosomes*; writing "the father decides it" alone is not a description – the diagram has to be there):
+
+- Parental genotypes (written in terms of the sex chromosomes): mother **XX** × father **XY**
+- Gametes: the mother produces only **X** gametes; the father produces **X** and **Y** gametes in a **1 : 1** ratio (X and Y, a homologous pair, separate at random in meiosis)
+
+| Paternal gamete ＼ Maternal gamete | X |
+| :--- | :--- |
+| **X** | **XX** – daughter |
+| **Y** | **XY** – son |
+
+- Offspring genotype ratio: XX : XY = **1 : 1**
+- Offspring phenotype ratio: daughters : sons = **1 : 1**
+- **Why it is exactly 1 : 1**: there is no variable on the mother's side (only X), so the ratio is decided entirely by the ratio of the father's two kinds of sperm; X- and Y-bearing sperm are produced in equal numbers (½ each) and combine with the egg at random, so XX and XY each account for half.
+- **Reading it backwards (often asked)**: a family with all daughters or all sons is **random fluctuation in a small sample**, not a change in the ratio – 1 : 1 is the expected value for a **large number** of offspring, not a promise that every couple has one of each.
+
 ### 17.1.3 🔹 Supplement Content
 
 - The **sequence of bases** in a gene determines the **sequence of amino acids**, which determines the specific protein produced.
@@ -30,11 +45,20 @@
 
 ### 17.1.4 🔹 Protein Synthesis (Simplified)
 
-1. The **gene** coding for the protein **remains in the nucleus**.
-2. **mRNA (messenger RNA)** is a **copy of the gene**, made in the nucleus.
-3. mRNA molecules **move from the nucleus to the cytoplasm**.
-4. The mRNA **passes through ribosomes**.
-5. The ribosome **assembles amino acids into protein molecules** in the specific order determined by the base sequence of the mRNA.
+The syllabus (17.1 Supplement 8) lists **six** items. They must be written **one item per point**, not merged:
+
+| # | Syllabus wording | In one line |
+| :--- | :--- | :--- |
+| 1 | the gene coding for the protein remains in the nucleus | The **gene** (DNA) **stays in the nucleus** and never leaves it |
+| 2 | messenger RNA (mRNA) is a copy of a gene | **mRNA is a copy of a gene** (it transcribes the base sequence of the DNA) |
+| 3 | mRNA molecules are made in the nucleus and move to the cytoplasm | mRNA is **made in the nucleus** and then **moves into the cytoplasm** |
+| 4 | the mRNA passes through ribosomes | The mRNA **passes through ribosomes** |
+| 5 | the ribosome assembles amino acids into protein molecules | The ribosome **assembles amino acids into protein molecules** |
+| 6 | the specific sequence of amino acids is determined by the sequence of bases in the mRNA | **The order of the amino acids is determined by the base sequence of the mRNA** (i.e. base sequence → amino acid sequence) |
+
+> **Item 6 has to stand alone**: it is the **final link** in the causal chain "the information in DNA becomes the amino-acid order of a protein". Writing "the ribosome assembles amino acids into protein in the order given by the mRNA" squeezes items 5 and 6 into one sentence, and in a question marked point by point that usually scores only one. **Keep the order right too**: first "assembled into a protein molecule" (item 5), then "the sequence is determined by the base sequence" (item 6).
+
+**Why the gene must stay in the nucleus (the reason behind item 1)**: DNA is the master archive – if it left the nucleus it could be damaged or degraded, and copying a full set to carry out every time would cost a great deal of energy. The cell therefore **keeps the archive inside the nucleus and sends out only the photocopy (mRNA) it needs**. "The gene remains in the nucleus" is not an incidental detail; it is the premise that makes the whole mechanism work.
 
 > ⚠️ Knowledge of the details of transcription or translation is **not required**.
 
@@ -51,6 +75,16 @@
 | **Diploid nucleus** | A nucleus containing **two sets** of chromosomes |
 | Human diploid cell | Contains **23 pairs** (46 chromosomes) |
 
+**"Two sets" and "23 pairs" are two sides of the same fact – the syllabus (17.1 Supplement 12) has three layers, and all three are needed**:
+
+| Layer | Content | How to read it |
+| :--- | :--- | :--- |
+| ① | A diploid cell contains **two sets** of chromosomes | "Set" is the **counting unit**: one set = one complete basic complement (n = 23 in humans) |
+| ② | **There is a pair of each type of chromosome** – the two **homologous chromosomes** have the same shape, size and gene loci and come one from each parent | This is what "set" actually **means** – not 46 chromosomes in two arbitrary heaps, but **paired type by type**: chromosome 1 with chromosome 1, chromosome 2 with chromosome 2 … and X with X (female) or X with Y (male) |
+| ③ | A human diploid cell has **23 pairs = 46 chromosomes** | The direct consequence of ②: 23 types × 2 of each |
+
+> **Why "there is a pair of each type" must be written**: saying only "two sets" or only "23 pairs" skips the pairing, and **homologous chromosomes being paired** is exactly what allows them to separate two-by-two in meiosis and halve the chromosome number (17.3). Writing "there is a pair of each type of chromosome" is closer to the syllabus wording than "two sets".
+
 ---
 
 ## 17.2 Mitosis (Supplement only)
@@ -60,6 +94,16 @@
 - **Mitosis**: a type of **nuclear division** that gives rise to **genetically identical** daughter cells.
 - **Exact replication of chromosomes** occurs **before mitosis**.
 - During mitosis, the **copies of chromosomes separate**, maintaining the **same chromosome number** in each daughter cell.
+
+**Why "replication → separation" necessarily keeps the number the same (this link must not be skipped)**:
+
+1. **Replication**: before division each chromosome is copied into **2 identical sister chromatids** held together at the centromere. The **number of chromosomes has not changed** (1 chromosome = 2 chromatids), but the **amount of DNA has doubled**.
+2. **Separation**: at division the sister chromatids **separate from each other**, each becoming an independent chromosome, and one goes into **each of the two daughter cells**.
+3. **Counting it out**: a parent cell with 2n chromosomes → still 2n chromosomes after replication (but 4n DNA) → after separation each daughter cell receives **2n chromosomes**, the **same as the parent**.
+
+> **The causal loop**: **replication gives every daughter cell something to receive; separation gives each daughter cell exactly one share.** Drop either and the conclusion fails – if the chromosomes **did not replicate** before dividing into two cells, each would get only half (that is meiosis); if they replicated but **did not separate**, each daughter cell would get a double share. So "the chromosome number stays the same" is not a rule to memorise, it is the **inevitable result of "copy first, then share out equally"**.
+>
+> **One confusion to clear up**: "number unchanged" here means the **number of chromosomes** (2n → 2n). The DNA content before and after division is also the same (2 copies before replication vs 2 copies in each daughter cell), but in between there is a brief 4-copy stage – **chromosome number and number of DNA molecules are not the same quantity**, so say which one the question is asking about.
 
 ### 17.2.2 🔹 Roles of Mitosis
 
@@ -98,7 +142,31 @@
 | Genotype of daughter cells | All **genetically different** |
 | Significance | Restores chromosome number at fertilisation; increases genetic variation |
 
+**Why meiosis produces "genetically different" cells (the mechanism behind the statement)**: 17.3 Supplement 2 only asks you to state that the result is *genetically different cells* – it does **not** ask for the reason (details of the stages are not required). But if you can supply the mechanism, "explain" questions and the natural-selection questions in Topic 18 connect up. There are three reasons, **all of them from 18.1 (Supplement 10), not from 17.3**:
+
+1. **Crossing over** – in prophase of the first meiotic division, non-sister chromatids of **homologous chromosomes** exchange segments, producing **new combinations of alleles** on one chromosome (alleles that were linked are separated).
+2. **Random assortment of homologous chromosomes** – at the first division, which chromosome of each pair goes to which pole is **independent and random**; with 23 pairs in humans the number of combinations is enormous (**2²³ ≈ 8 million** – the number itself is **beyond syllabus**; you only need to know "very many").
+3. **Random fertilisation** – which sperm fuses with which egg is random, squaring that number again.
+
+> In addition, **mutation** is the only source of *new* alleles (18.1 Core 7/8); without mutation, the reshuffling above only deals the alleles that already exist. **Note the scope**: these four points are **18.1 content**; for a 17.3 question it is enough to write "meiosis produces genetically different cells" – only expand when the question asks *why*, and say the basis comes from 18.1.
+
 > ⚠️ Details of the stages of meiosis are **not required**.
+
+### 17.3.3 🔹 Mitosis vs meiosis
+
+| Feature | Mitosis | Meiosis |
+| :--- | :--- | :--- |
+| **Where it happens** | Almost all body cells (growth, repair, replacement) | Reproductive organs: testes (sperm), ovaries (egg cells) |
+| **Number of daughter cells** | 2 | 4 (in animals: 4 sperm, or 1 egg + 3 polar bodies) |
+| **Chromosome number** | **Unchanged** (2n → 2n) | **Halved** (2n → n) |
+| **Daughter cells vs parent** | **Genetically identical** (clones) | **Genetically different** from each other and from the parent |
+| **Homologous pairing / crossing over** | **Does not occur** | **Occurs** (crossing over in prophase I) |
+| **What separates** | **Sister chromatids** | **Homologous chromosomes** (first division), then sister chromatids (second division) |
+| **Number of divisions** | 1 | **2 in succession** (meiosis I and II) |
+| **Status in 0610** | 17.2 **Supplement only** | 17.3 **Supplement only** |
+| **Function** | Growth, repair of damaged tissues, replacement of cells, asexual reproduction | Produces gametes; restores the diploid number at fertilisation; generates genetic variation |
+
+> **The two most easily confused**: ① **mitosis separates sister chromatids**, whereas the **first meiotic division separates homologous chromosomes** – that is what makes meiosis halve the number while mitosis does not; ② **mitosis produces clones (identical to each other), meiosis produces cells that differ from each other**.
 
 ---
 
@@ -116,10 +184,29 @@
 | **Dominant allele** | An allele that is **expressed if present** in the genotype (shown with a capital letter, e.g. A) |
 | **Recessive allele** | An allele that is **only expressed when no dominant allele** is present (shown with a lowercase letter, e.g. a) |
 
+**What "masking" actually is – a dominant allele codes a *functional* protein** (the mechanism follows from 17.1 Supplement 2 and 7: a gene codes for a protein, and proteins control cell function)
+
+- One gene → one protein → one phenotype, so "dominant/recessive" is ultimately about **whether the protein works**:
+  - A **dominant allele** usually codes **a functional protein** (e.g. an enzyme that can catalyse pigment synthesis). In the heterozygote Aa that one copy **is enough**, the pigment is still made, and the dominant phenotype shows.
+  - A **recessive allele** usually codes **no protein at all, or an inactive one** (a changed base sequence → changed amino-acid sequence → changed protein shape → distorted active site → no catalytic activity). It does not need to be "suppressed": it simply **cannot make the pigment**.
+- So the accurate version of "the dominant allele masks the recessive allele" is: **the heterozygote carries two different alleles, but only the dominant one produces a functional protein; when enough of that product is made, the phenotype is decided by it**, and the recessive allele's product is either absent or useless, so **its presence cannot be seen in the phenotype**. Only when there is **no dominant allele (aa)** is no functional product made at all, and the recessive phenotype appears.
+- **The same logic explains two other things**: ① why **codominance** is not "one masking the other" – there both alleles **each produce a functional, different protein** (A antigen, B antigen), so both phenotypes appear together (see 17.4.5.2); ② why in **sex linkage males are affected more often** – a male has only one X, so if the allele on that X is a recessive non-functional version, **there is no second copy to produce the product** and it shows directly (see 17.4.5.3).
+
 ### 17.4.2 🔹 Pure-breeding
 
-- **Two identical homozygous individuals** that breed together will be **pure-breeding** (all offspring show the same trait).
-- A **heterozygous individual** will **not be pure-breeding** (offspring will show variation).
+The syllabus (17.4 Core 5) reads: **two *identical* homozygous individuals that breed together will be pure-breeding**. The key word is **identical** – being homozygous is necessary but not sufficient.
+
+| Case | Are both parents homozygous? | Are all offspring like the parents? | Pure-breeding? |
+| :--- | :--- | :--- | :--- |
+| AA × AA | Yes | Yes (all AA) | **Yes** |
+| aa × aa | Yes | Yes (all aa) | **Yes** |
+| **AA × aa** | **Yes (both are homozygous)** | **No** – all offspring are **Aa**, so although the phenotype matches the AA parent, **neither parent's genotype is reproduced** | **No** |
+
+> **The question most often got wrong**: in AA × aa both parents **are** homozygous, yet the cross is **not** pure-breeding – because pure-breeding requires the two individuals to be **identical**, and AA and aa are **different** homozygotes; their offspring are uniform in phenotype but their **genotype** matches neither parent. **Two tests**: ① are both parents homozygous? ② do the two parents have the **same genotype**? Only when both are answered yes is it pure-breeding.
+>
+> The converse also holds: **a heterozygous individual (Aa) is never pure-breeding** – Aa × Aa gives AA : Aa : aa (phenotypes 3 : 1), so the offspring do not "always show the same feature".
+
+- **What "pure-breeding" is for in practice**: after several generations of selfing/intercrossing the offspring stop segregating and the characteristic becomes stable and predictable – which is exactly why **selective breeding (Topic 18)** aims to establish pure lines.
 
 ### 17.4.3 🔹 Genetic Diagrams & Predictions
 
@@ -138,6 +225,15 @@ Parental genotypes: Aa × Aa
 | **a** | Aa (Purple) | aa (White) |
 
 Phenotypic ratio: Purple : White = **3 : 1**
+
+**Where the 3 : 1 comes from (four causal steps; none may be skipped)**:
+
+1. **Each parent produces two kinds of gamete in a 1 : 1 ratio**: in meiosis the **pair of alleles** A and a go into different gametes, so the gametes are **A (½) and a (½)**.
+2. **Male and female gametes combine at random**: the 4 combinations (A×A, A×a, a×A, a×a) are **equally likely**, ¼ each – which is why the 4 cells of the square can simply be added up. **If fertilisation were not random (e.g. if A sperm fertilised more easily) the ratio would no longer be 3 : 1**, so "random fertilisation" is a premise of this step and must be written.
+3. **Genotype ratio 1 AA : 2 Aa : 1 aa** (the two Aa cells are combined).
+4. **Phenotype ratio 3 : 1**: because **A is completely dominant over a**, both AA and Aa are purple (3 shares) and only aa is white (1 share).
+
+> **The three premises of 3 : 1**: ① both parents must be **heterozygous Aa** (AA × AA gives 1 : 0, aa × aa gives 0 : 1, AA × aa gives 1 : 0); ② **complete dominance** (with codominance or incomplete dominance Aa shows a third phenotype and the ratio becomes 1 : 2 : 1); ③ **random fertilisation + a large enough sample** (with few offspring the observed ratio drifts away from 3 : 1, which does not mean the rule is wrong).
 
 ### 17.4.4 🔹 Pedigree Diagrams
 
@@ -227,12 +323,27 @@ Now set out Ⅰ-1 × Ⅰ-2 as a genetic diagram:
 - **Method**: Cross the individual with a **homozygous recessive (aa)** individual.
 - **Results analysis**:
   - If **all offspring show the dominant trait** → parent is **homozygous dominant (AA)**
-  - If **offspring show a 1:1 ratio** of dominant to recessive → parent is **heterozygous (Aa)**
+  - If **offspring show a 1 : 1 ratio** of dominant to recessive → parent is **heterozygous (Aa)**
 
 ```
 AA × aa → all Aa (all dominant)
-Aa × aa → ½ Aa (dominant) : ½ aa (recessive) = 1:1
+Aa × aa → ½ Aa (dominant) : ½ aa (recessive) = 1 : 1
 ```
+
+**Why the offspring ratio reads off the unknown parent's genotype (the logic of the test cross)**:
+
+> **The aa parent produces only a gametes (100%) – it acts as a transparent control that contributes no uncertain allele to the offspring.** Therefore:
+>
+> | Gametes of the unknown parent | Offspring after combining with a | Offspring phenotype |
+> | :--- | :--- | :--- |
+> | Only A (i.e. AA) | all Aa | **All dominant** |
+> | A ½ + a ½ (i.e. Aa) | ½ Aa + ½ aa | **Dominant : recessive = 1 : 1** |
+>
+> **In one line**: because the aa side contributes **only a**, the **phenotype ratio of the offspring equals the ratio of A to a gametes produced by the unknown parent**. A 1 : 1 offspring ratio therefore means "the unknown parent produced A and a gametes in a 1 : 1 ratio", which means it is **Aa**. **That is exactly why the test-cross parent must be homozygous recessive** – use an Aa or AA parent instead and it contributes A of its own, scrambling the ratio so the unknown parent's information can no longer be read.
+>
+> **Testing it the other way**: use AA as the test-cross parent (AA × unknown) and, whether the unknown is AA or Aa, **all** offspring show the dominant phenotype – the two genotypes **cannot be distinguished**, so AA cannot serve as a test-cross parent.
+
+**The limitation of a test cross**: 1 : 1 is an **expected ratio** and is only reliable when there are **enough offspring**. Three offspring that all happen to be dominant could come from AA or from Aa – so a test-cross conclusion should say "with a large enough sample".
 
 #### 17.4.5.2 Codominance
 
@@ -279,7 +390,11 @@ Aa × aa → ½ Aa (dominant) : ½ aa (recessive) = 1:1
 
 - Use genetic diagrams and Punnett squares to predict the results of crosses involving **codominance** or **sex linkage**, and calculate phenotypic ratios.
 
-The official requirement (17.4 Supplement 18) is to write out the **whole chain of reasoning**, not just a ratio. The usual Paper 4 marking points (e.g. 0610/41 O/N 2024 Q5(b)) are: **parental phenotypes → parental genotypes → gametes → offspring genotypes → offspring phenotypes → probability**. The **gametes** line is the one most often left out, yet it is the only thing that explains where the ratio comes from, so it must be written on its own line.
+The official requirement (17.4 Supplement 18) is to write out the **whole chain of reasoning**, not just a ratio. This note uses **one single 7-step template** throughout (both examples below follow it, and Appendix A points to it):
+
+**① parental phenotypes → ② parental genotypes → ③ gametes (each kind and its ratio) → ④ Punnett square → ⑤ offspring genotypes and ratio → ⑥ offspring phenotypes and ratio → ⑦ probability**
+
+The **gametes** line is the one most often left out, yet it is the only thing that explains where the ratio comes from, so it must be written on its own line; and **you cannot jump from ② to ⑥** – without the gamete line the ratio in ⑥ appears out of nowhere.
 
 **Example 1 (sex linkage): carrier female × colour-blind male**
 
@@ -354,7 +469,7 @@ Inheritance
 │   └── Daughter cells are genetically different
 └── 17.4 Monohybrid Inheritance
     ├── Key terms: genotype, phenotype, homozygous, heterozygous, dominant, recessive
-    ├── 1:1 and 3:1 ratios
+    ├── Ratios: 1 : 1 and 3 : 1 (7-step template, see 17.4.5.4)
     ├── Punnett squares & Pedigree diagrams
     ├── Test cross
     ├── Codominance → ABO blood groups

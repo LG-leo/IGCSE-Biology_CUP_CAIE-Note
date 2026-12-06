@@ -63,13 +63,15 @@
 
 ### 20.2.2 🔹 栖息地破坏的原因
 
-| 原因 | 解释 |
+> ⚠️ **编号以考纲为准**：官方 20.2 Core 2 只有 **(a)(b)(c) 三项**。早期版本把 (a) 拆成三项、顺延成 (a)–(e)，会让"考生写 (e) pollution"与考纲的 (c) 对不上。下表**恢复官方 3 个字母**，housing / crop / livestock 作为 **(a) 下面的三个子项**。
+
+| 原因（官方编号） | 解释 |
 |------|------|
-| **(a) 住房用地增加** | 不断增长的人口需要更多土地用于住房和城市发展 |
-| **(b) 作物种植面积增加** | 更多土地被开垦用于种植粮食 |
-| **(c) 畜牧业用地增加** | 土地被清理用于放牧或种植动物饲料 |
-| **(d) 自然资源开采** | 采矿、采石、伐木和石油钻探破坏自然栖息地 |
-| **(e) 淡水和海洋污染** | 工业、农业和生活污水污染破坏水生栖息地 |
+| **(a) 为住房、作物种植和畜牧业提供更多土地** | 同一项的三个子项：<br>• **(a)(i) 住房用地增加** — 不断增长的人口需要更多土地用于住房和城市发展<br>• **(a)(ii) 作物种植面积增加** — 更多土地被开垦用于种植粮食<br>• **(a)(iii) 畜牧业用地增加** — 土地被清理用于放牧或种植动物饲料 |
+| **(b) 开采自然资源** | 采矿、采石、伐木和石油钻探破坏自然栖息地 |
+| **(c) 淡水和海洋污染** | 工业、农业和生活污水污染破坏水生栖息地 |
+
+> **三项背后的共同机制（一句话串起来）**：(a) 是 **把栖息地改成另一种用途**（面积直接被占），(b) 是 **从栖息地里取走物质与结构**（森林、矿层被挖走，栖息地结构消失），(c) 是 **把有害物质倒进栖息地**（水质/土壤条件变坏）。**三种破坏方式不同，但结果都是"原有的物种不再能在这里生存"** → 生物多样性下降。
 
 ### 20.2.3 🔹 人类通过食物网的影响
 
@@ -92,10 +94,30 @@
 
 ### 20.3.1 🔹 水污染 — 未经处理的污水与过量肥料
 
-| 污染物 | 对水生生态系统的影响 |
-|--------|---------------------|
-| **未经处理的污水** | 含有有机物和病原体 → 分解者分解它们消耗氧气 → **氧气水平下降** → 鱼类和其他水生生物死亡 |
-| **过量肥料** | 从农田流入河流和湖泊 → 导致 **富营养化**（见下文） |
+**两类污染物要拆成两条独立的链——机制不同，不能合并**（这是本节最容易写错的地方）：
+
+**① 未经处理的污水 (untreated sewage)** —— 这里其实是 **两条不同的危害**，必须分开写：
+
+| 成分 | 危害链 | 说明 |
+| :--- | :--- | :--- |
+| **有机物 (organic matter)** | 有机物进入水体 → **分解者（细菌、真菌）大量繁殖并以它为食** → 分解者进行 **有氧呼吸**，消耗水中的 **溶解氧** → 溶解氧 ↓ → **需要氧气的鱼类等水生生物窒息死亡** | 耗氧的 **主体是有机物**（被分解者分解时耗氧），**不是病原体** |
+| **病原体 (pathogens)** | 病原体（细菌、病毒、寄生虫）进入水体 → **直接使人、畜患病**（霍乱、伤寒、痢疾等），或感染水生生物 | **病原体的真实效应是"致病"，不是"耗氧"**。病原体 **不会被分解者当作食物大量分解**，也不会因为水中缺氧而自行消失——所以把"病原体"写进耗氧链是 **机制错置** |
+
+> **一句话记住两条链**：**有机物 → 分解者 → 耗氧 → 缺氧死鱼**；**病原体 → 致病（人/畜）**。两条链 **并列**，不要写成一条。
+
+**② 过量肥料 (excess fertiliser)** —— 完整因果链，Core 要求就能答全（不必等 Supplement 的富营养化小节）：
+
+| 步 | 发生什么 | 方向 |
+| :--- | :--- | :--- |
+| 1 | 肥料（含 **硝酸盐、磷酸盐**）随雨水 **淋洗/径流进入河流湖泊** | 营养盐 ↑ |
+| 2 | 这些离子是植物的"肥料" → 水中的 **生产者（藻类、浮游植物）暴发式生长（藻华）** | 生产者 ↑↑ |
+| 3 | 藻类死亡后沉入水底 → **分解者大量繁殖** 分解这些有机物 | 分解者 ↑↑ |
+| 4 | 分解者进行 **有氧呼吸**，消耗水中 **溶解氧** | 溶解氧 ↓ |
+| 5 | **溶解氧降到鱼类等需氧生物无法生存的水平 → 鱼类死亡** | 鱼类 ↓ |
+
+> **施肥为什么能提高作物产量（补上被跳过的中间环）**：化学肥料提供 **硝酸盐（供氮）、磷酸盐（供磷）** 等 **矿质离子** → 这些离子是植物合成 **氨基酸与蛋白质（需要氮）、核酸与磷脂与 ATP（需要磷）** 的原料 → 原料充足 → **蛋白质与叶绿素等合成加快 → 光合作用与生长速率提高 → 生物量增加 → 产量提高**。**不是"施了肥就长得快"**——中间必须有"离子 → 原料 → 合成有机物 → 生物量"这几环。
+>
+> **同一件事的两个后果**（答题时别混）：**在田里** 施肥 = 提高产量（对人有好处）；**肥料流进水体** = 富营养化（对生态有害）。所以"过量"才是问题——够用是养分，过量是污染物。
 
 ### 20.3.2 🔹 富营养化 (Eutrophication) — 补充
 
@@ -113,20 +135,26 @@
 
 > **一句话链**：肥料淋洗入水 → 藻华 → 遮光、水下植物死亡 → 分解者繁殖 → 有氧呼吸耗氧 → 溶解氧下降 → 鱼类死亡
 
-> ⚠️ **考纲口径**：`syllabus_whole.md` 20.3 Supplement 4 的必答要点是 6 条 —— ①硝酸盐和其他离子可用性增加 ②生产者生长增加 ③生产者死亡后分解增加 ④分解者有氧呼吸增加 ⑤溶解氧减少 ⑥需要溶解氧的生物死亡。上表第 ③ 步（遮光）是教材常见补充，已标**超纲拓展**；答题时 6 条必写，③ 可写可不写。但**编号一律按上表的 7 步**，与附录 B 保持一致。
+> ⚠️ **编号与"必写条数"的统一口径（全文只有这一套，附录 B / 附录 G 都按它）**
+>
+> - **官方必写 = 6 条**（20.3 Supplement 4）：① 硝酸盐和其他离子可用性增加 → ② 生产者生长增加 → ③ 生产者死亡后 **分解增加** → ④ 分解者 **有氧呼吸** 增加 → ⑤ **溶解氧减少** → ⑥ **需要溶解氧的生物死亡**。
+> - 本表的 **7 步编号** 是为了把"遮光"这一条常见教材补充也放进去；它在表中的编号是 **第 3 步**，性质是 **（超纲拓展）**，**可写可不写**。
+> - **对照关系（照这个记，两边就不会打架）**：官方①=表1　官方②=表2　**官方③=表4**　**官方④=表5**　**官方⑤=表6**　**官方⑥=表7**；**表3（遮光）没有对应的官方条目，是选写项**。
+> - 所以：**答题写 6 条（表 1、2、4、5、6、7）就能拿满；表 3 写了不扣分、不写也不失分**。
 
 ### 20.3.3 🔹 不可生物降解塑料 (Non-biodegradable Plastics)
 
-- **不可生物降解塑料** 在环境中不会自然分解。
-- **对水生生态系统的影响**：动物摄入塑料（误认为是食物）→ 堵塞消化系统 → 饥饿和死亡；微塑料进入食物链。
-- **对陆地生态系统的影响**：塑料在土壤中积累，阻止水分吸收；动物可能被塑料废物缠住。
+- **不可生物降解塑料 (non-biodegradable plastics)**：**不会被微生物分解（not biodegraded）**，因此会在环境中 **长期存在**（可存续数百至上千年）。
+- **注意不要写成"塑料不会分解"与"分解成微塑料"两句并存**——这两句字面上矛盾。准确说法是：塑料 **不是被生物降解**，而是被 **紫外线、风浪、摩擦、温度变化** 等物理化学作用 **破碎/碎裂 (fragmented) 成越来越小的碎片**，直至 **微塑料 (microplastics，直径 < 5 mm)**。**"破碎 (fragmentation)" ≠ "分解 (decomposition)"**：前者只是"越变越小"，聚合物的分子结构没有改变，依然是塑料；后者才是有机物被分解成无机物。所以正确表述是 **"破碎成微塑料，并非生物降解"**。
+- **对水生生态系统的影响**：① 动物 **误食** 塑料（误认为是食物）→ 堵塞消化道、产生虚假饱腹感 → **饥饿、死亡**；② 大型动物被 **缠绕 (entanglement)** → 受伤、溺水、无法捕食；③ **微塑料** 被浮游动物、鱼类摄入 → **沿食物链传递**（并可能吸附水中的有毒污染物一起传递）。
+- **对陆地生态系统的影响**：① 塑料碎片在土壤中 **积累**，改变土壤的孔隙结构，**阻碍水分下渗与根系伸展**；② 陆生动物 **误食或缠绕**；③ 微塑料进入土壤食物链。
 
 ### 20.3.4 🔹 空气污染 — 甲烷与二氧化碳
 
 | 气体 | 来源 | 影响 |
 |------|------|------|
 | **二氧化碳 (CO₂)** | 燃烧化石燃料（煤、石油、天然气）、森林砍伐、工业过程 | **增强温室效应** → 全球变暖 → **气候变化** |
-| **甲烷 (CH₄)** | 养牛（消化过程）、水稻田、垃圾填埋场、天然气泄漏 | **增强温室效应**（甲烷是比 CO₂ 更强的温室气体） |
+| **甲烷 (CH₄)** | 养牛（反刍动物的消化过程）、水稻田（淹水缺氧的土壤）、垃圾填埋场、天然气泄漏 | **增强温室效应** → **全球变暖** → **气候变化**（甲烷是比 CO₂ 强得多的温室气体；但它在大气中停留时间比 CO₂ 短） |
 
 **温室效应的机制（先有"自然"，才谈"增强"）：**
 
@@ -143,9 +171,29 @@
 
 | 概念 | 解释 |
 |------|------|
-| **生物富集 (bioaccumulation)** | 农药（如杀虫剂）多为**非生物降解 (non-biodegradable)**，被生物体吸收后难以排出，在体内逐渐积累。 |
-| **生物放大 (biomagnification)** | 沿食物链向上，每一营养级的**浓度逐级升高** → **顶级捕食者体内浓度最高、受害最重**（如猛禽、人类）。 |
-| **与化肥的区别** | **化肥** → 富营养化 (eutrophication)；**杀虫剂** → 生物富集 / 生物放大，两者不要混答（见附录 C）。 |
+| **生物富集 (bioaccumulation)** | 同一 **个体** 一生中体内某物质的 **浓度不断升高**（摄入 > 排出）。 |
+| **生物放大 (biomagnification)** | 沿食物链 **向上**，每一营养级的 **浓度逐级升高** → **顶级捕食者体内浓度最高、受害最重**（如猛禽、人类）。 |
+| **与化肥的区别** | **化肥** → 富营养化 (eutrophication)；**杀虫剂（如 DDT）** → 生物富集 / 生物放大，两者不要混答（见附录 C）。 |
+
+**一条物质要发生生物富集/生物放大，必须同时满足 3 个条件（缺一条就"富集不起来"）**：
+
+| # | 条件 | 为什么必需 | 反例（不满足会怎样） |
+| :--- | :--- | :--- | :--- |
+| **1** | **难降解 (non-biodegradable / persistent)** | 物质在体内或环境中 **不被分解**，才可能长期存在并累积 | 有机磷类杀虫剂在环境中很快被分解 → 不会沿食物链放大 |
+| **2** | **难排出 (not easily excreted)** | 被吸收后 **不能被排出或代谢掉**，进入量 > 排出量，净积累为正 | 水溶性物质（如尿素、酒精）能被肾脏/肝脏迅速排出 → 累积不起来 |
+| **3** | **脂溶性 (fat-soluble / lipid-soluble)** | 这类物质 **溶在脂肪里**，储存在脂肪组织（皮下脂肪、肝脏、乳汁）中，没有"排出通道"——脂肪不像水那样容易被冲走 | 水溶性物质留在体液中 → 随尿、汗、呼气 **很快排出** |
+
+> **第 3 条最容易被漏掉，也是最关键的一条**：DDT 之所以能富集，正是因为它是 **脂溶性、难降解、难排出** 的氯代烃——它溶在脂肪里，动物 **没有代谢它的酶**，所以"吃进来容易、排出去几乎不可能"。**答题时三条件要一起写**：题目问 "why do pesticides accumulate in food chains?"，只答"它们有毒/不降解"通常只给 1 分。
+
+**"浓度为什么逐级升高"——三环叠加，缺一环浓度都不会升**：
+
+| 环 | 机制 | 数值直觉（以 DDT 为例） |
+| :--- | :--- | :--- |
+| **① 吃得多（捕食者一生吃掉大量猎物）** | 一个捕食者一生要吃 **许多** 个猎物个体，把每一只猎物体内的 DDT **全部并入** 自己体内 | 一只猛禽一生要吃 **上千只** 小鸟/鼠 |
+| **② 排得少（摄入 > 排出）** | 因为难降解 + 脂溶性，"进来的"几乎全留下，"出去的"几乎为零 → **净积累为正** | 每吃一顿都在"再叠一层" |
+| **③ 生物量沿食物链递减（同量的物质被装进更少的身体）** | 由于 10% 能量传递律，**上一级的生物量远小于下一级**；同样是这一份 DDT，被 **少得多的生物量** 分摊 → **单位质量的浓度** 反而升高 | 100 kg 浮游生物里的 DDT，被 10 kg 小鱼吃掉 → 小鱼体内浓度约为原来的 10 倍 |
+
+> **"浓度升高"是①+②+③ 的算术结果**，不是"毒素自己变浓了"：**总量** 沿食物链其实是在 **减少**（因为①并非每一份都被传递到），但 **每千克体重含有的量** 在 **增加**。所以答"concentration increases up the food chain"时必须写出"**因为每一级都把猎物体内的毒素并入自身、而排不出去，且上一级的生物量小得多**"。**经典 DDT 案例**：水体 0.000003 ppm → 浮游植物 0.04 ppm → 小鱼 0.5 ppm → 大鱼 2 ppm → **猛禽 25 ppm**（约 800 万倍）——顶级捕食者受害最重，DDT 还会使鸟类 **蛋壳变薄**、繁殖失败。
 
 ---
 
@@ -259,7 +307,7 @@
 | 题型 | 真题关键词 | 答题模板 (按评分标准) |
 | :--- | :--- | :--- |
 | **森林砍伐的影响** | Explain the undesirable effects of deforestation. | **Reduced biodiversity**: loss of habitats for many species, leading to extinction. **Loss of soil**: tree roots hold soil together; without them, soil is easily eroded by rain and wind. **Flooding**: less water absorbed by trees and soil, increased surface runoff leads to flooding. **Increase in atmospheric CO₂**: fewer trees for photosynthesis and burning/rotting trees release CO₂. |
-| **富营养化过程 (6 分题；7 步编号)** | Explain the process of eutrophication. | **7 步，编号与正文 20.3.2 完全一致：** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 3. Algae block light → underwater plants die *(Beyond syllabus)*. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. |
+| **富营养化过程 (6 分题；7 步编号)** | Explain the process of eutrophication. | **编号与正文 20.3.2 完全一致；官方必写 6 条 = 第 1、2、4、5、6、7 步：** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. **（第 3 步 "Algae block light → underwater plants die" 是超纲拓展，可写可不写，不影响得分。）** |
 | **温室效应增强** | Explain the enhanced greenhouse effect and how it leads to climate change. | Human activities (burning fossil fuels, deforestation, agriculture) release greenhouse gases (CO₂, methane). These gases trap infrared (thermal) radiation in the atmosphere. This causes the enhanced greenhouse effect, leading to global warming and climate change (rising sea levels, extreme weather). |
 | **可持续森林管理** | Describe how forests can be conserved sustainably. | **Education**: teaching the importance of forests and sustainable use. **Protected areas**: establishing national parks and reserves. **Quotas**: limiting the amount of timber harvested. **Replanting**: planting new trees to replace those cut down. |
 | **可持续渔业管理** | Describe how fish stocks can be conserved sustainably. | **Education**: educating fishermen about sustainable practices. **Closed seasons**: banning fishing during breeding seasons. **Protected areas**: creating marine protected areas. **Controlled net types and mesh size**: using nets that allow small/young fish to escape. **Quotas**: setting limits on total catch. **Monitoring**: regularly assessing fish populations. |
@@ -267,6 +315,10 @@
 | **保护濒危物种的方法** | Describe how endangered species can be conserved. | **Monitoring and protecting species and habitats**; **Education** to raise awareness; **Captive breeding programmes** to increase population numbers; **Seed banks** to preserve genetic diversity of plant species. |
 | **单一栽培的优缺点** | Discuss the advantages and disadvantages of large-scale monocultures of crop plants. | **Advantages**: efficient for planting, management, and harvesting using machinery; high yields. **Disadvantages**: lack of genetic variation makes crops vulnerable to disease or pests; reduces biodiversity; depletes soil nutrients. |
 | **生物富集与生物放大**（见 §20.3.5） | Explain how pesticides can accumulate in food chains. | Pesticides are non-biodegradable and persist in the environment. They are absorbed by plants or small organisms. When animals eat these organisms, the pesticide accumulates in their bodies. Concentration increases at each trophic level (biomagnification), causing harm to top predators. |
+| **集约化畜牧业的优缺点** | Discuss the advantages and disadvantages of intensive livestock production. | **优点**：**productivity higher**（动物生长更快，单位时间产出的肉/奶/蛋更多）；**cost lower**（规模化、自动化 → 单位产品成本下降 → 食品价格更低）；**year-round production**（可控环境不受季节限制）；**land use smaller**（同样的产量占用土地更少，间接减少对栖息地的占用）。**缺点**：**animal welfare poor**（拥挤、不自然的环境，无法表现自然行为）；**disease spreads faster**（高密度 → 病原体在个体间迅速传播，常需预防性用药 → 又加剧抗生素耐药性）；**energy use high**（供暖、照明、通风、饲料运输耗能 → 碳排放高）；**waste disposal**（大量粪便集中 → 硝酸盐/磷酸盐淋洗 → 富营养化；并释放甲烷）。 |
+| **不可生物降解塑料（水生 + 陆地）** | Describe the effects of non-biodegradable plastics in both aquatic and terrestrial ecosystems. | **共同点**：塑料 **不被微生物降解（not biodegraded）**，只被紫外线/摩擦 **破碎 (fragmented) 成微塑料**，所以长期存在。**水生**：① 动物 **误食** → 堵塞消化道、虚假饱腹 → 饥饿死亡；② 大型动物 **被缠绕** → 受伤、溺水、无法捕食；③ **微塑料沿食物链传递**，并可能携带吸附的污染物。**陆地**：① 碎片在土壤中 **积累**，改变土壤孔隙 → **阻碍水分下渗与根系伸展**；② 陆生动物 **误食或缠绕**；③ 微塑料进入土壤食物链。**答题要"分两个生态系统各写 2 点"**，只写水生会丢一半分。 |
+| **濒危与灭绝的原因** | Explain why organisms become endangered or extinct. | 六个原因各配一句机制：**climate change**（温度与天气模式改变 → 栖息地不再适合该物种的生理耐受范围）；**habitat destruction**（栖息地被清除/分割 → 无立足之地，且小片栖息地养不活可繁殖的种群）；**hunting**（因肉、皮毛、象牙或"运动"被直接杀死 → 死亡率 > 出生率）；**overharvesting**（取走速度 > 繁殖速度）；**pollution**（有毒物质直接致死，或通过生物富集在顶级捕食者体内达到致死浓度）；**introduced species**（外来种竞争、捕食本地种，或带来本地种没有免疫力的疾病）。**共同点：都是"死亡率升高 / 出生率降低 / 遗传变异减少"三条路径之一。** |
+| **小种群的遗传风险** | Explain the risks to a species if its population size decreases, reducing genetic variation. | 链条：**种群变小 → 参与繁殖的个体数少 → 遗传变异（等位基因种类）减少** → ① **近亲繁殖 (inbreeding)**：亲缘个体交配 → **有害隐性等位基因配成对**（aa）而被表现 → 幼体畸形、成活率低；② **适应能力下降**：面对 **新疾病、气候变化** 等新压力时，种群里 **可能本来就缺少** 能应对的等位基因 → 无法通过自然选择适应；③ **灭绝风险升高**：小种群还易受 **随机事件**（疾病、火灾、性别比失衡）打击，"一灾即灭"。**注意：不需要写 genetic drift（遗传漂变）**。 |
 | **减少污染的方法（超纲拓展）** | Suggest ways to reduce pollution from fertilisers. | Use organic fertilisers instead of chemical fertilisers; apply fertilisers in appropriate amounts (not excess); use buffer strips of vegetation to absorb runoff; plant cover crops to reduce nutrient leaching. |
 
 ---
@@ -280,10 +332,12 @@
 | **混淆化肥和杀虫剂的环境影响** | 化肥 → 富营养化；杀虫剂 → 生物富集/生物放大（超纲拓展）。 | 选项中写“fertilisers cause bioaccumulation”。 |
 | **混淆森林砍伐对CO₂的影响** | 森林砍伐**增加**大气CO₂（光合作用减少 + 燃烧/腐烂释放CO₂）。 | 选项中写“deforestation decreases CO₂”。 |
 | **混淆可持续资源与不可再生资源** | 可持续资源（如森林、鱼类）可在消耗的同时**再生**；化石燃料是**不可再生**资源。 | 选项中写“fossil fuels are sustainable resources”。 |
-| **混淆人工授精和体外受精** | 人工授精 (AI)：精子注入雌性体内，**体内受精**；体外受精 (IVF)：精卵在体外融合，**体外受精**，再将胚胎植入子宫。 | 选项中混淆两者定义。 |
+| **混淆人工授精和体外受精** | **人工授精 (AI)**：收集精子后注入雌性的生殖道，**受精发生在雌性体内**；**体外受精 (IVF)**：把卵子与精子在实验室里放在一起，**受精发生在体外（in vitro，字面意思"在玻璃器皿中"）**，然后把胚胎植入子宫。（0610 不使用 "internal/external fertilisation" 这套术语，答题时说明"受精发生在哪儿"即可，不要生造标签。） | 选项中混淆两者定义，或写成"IVF 的胚胎在整个孕期都在母体外发育"。 |
 | **混淆杀虫剂和除草剂** | **杀虫剂** (insecticides) 杀死昆虫；**除草剂** (herbicides) 杀死杂草/植物。 | 选项中写“insecticides kill weeds”。 |
 | **混淆灭绝的原因** | 栖息地破坏、过度捕捞、污染、气候变化、引入外来物种都可能导致灭绝。 | 选项中只列出一个原因，或列出无关原因。 |
 | **错误认为所有污染物都不可生物降解** | 一些污染物（如污水中的有机物）可被微生物**分解**；塑料和重金属**不可生物降解**。 | 选项中写“all pollutants are non-biodegradable”。 |
+| **把"生物多样性"理解成"个体数量"** | **生物多样性 = 一个区域内不同物种的数目 (the number of different species)**，不是个体总数，也不是遗传变异。判断依据：**一个只有 1 万只同种蝗虫的农田，生物多样性很低**；一个只有 50 个物种各几十只的湿地，生物多样性高。 | 选项中写“biodiversity is the total number of organisms in an area”或“a field with many locusts has high biodiversity”。 |
+| **把富营养化里"藻类死亡"与"水下植物死亡"混为一谈（因果顺序搞反）** | **两者的原因完全不同**：**水下植物死亡的原因是"被藻类遮光"**（藻类活着的时候把它们的光挡住了）→ 所以"遮光"必须发生在"水下植物死亡"**之前**；**藻类死亡的原因是"藻华把养分耗尽 / 藻类寿命结束"**（发生在藻华之后），它们是 **分解者食物的来源**。**如果说成"藻类死亡 → 遮光 → 水下植物死亡"，因果就颠倒了**：死掉的藻类不会再遮光。 | 选项中写“dead algae block light and kill underwater plants”或“underwater plants die first, then algae grow”。 |
 
 ---
 
@@ -350,5 +404,21 @@
 1. **Paper 2 (选择题)**：重点复习正文各 `N.x` 小节中的**加粗定义与关键词**及**附录 C 常见考试陷阱**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
 2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
-4. **实验重点**：Topic 20 常结合富营养化过程 (eutrophication) 的排序题出题。按**正文 20.3.2 的 7 步编号**（与附录 B 同一套）背熟顺序与因果关系：① 肥料淋洗入水 → ② 藻华 → ③ 遮光、水下植物死亡 → ④ 分解者繁殖 → ⑤ 有氧呼吸耗氧 → ⑥ 溶解氧下降 → ⑦ 鱼类等需氧生物死亡。
+4. **实验重点**：Topic 20 常结合富营养化过程 (eutrophication) 的排序题出题。按**正文 20.3.2 的 7 步编号**（与附录 B 同一套）背熟顺序与因果关系：① 肥料淋洗入水 → ② 藻华 → ③ 遮光、水下植物死亡 → ④ 分解者繁殖 → ⑤ 有氧呼吸耗氧 → ⑥ 溶解氧下降 → ⑦ 鱼类等需氧生物死亡。**但注意条数：官方必写是 6 条（表 1、2、4、5、6、7），第 ③ 步（遮光）是超纲拓展、写不写都不影响得分**——不要因为"背了 7 步"就以为必须写满 7 条，也不要因为"只需 6 条"就把第 ④ 步（分解增加）漏掉（它和第 ③ 步最容易混）。
 5. **跨 Topic 联系**：Topic 20 常与 **Topic 19 (Organisms and their environment)**（碳循环、氮循环、食物网）结合出题。
+
+---
+
+## 附录 H Command words 对照 (Command words)
+
+> 官方条文里的动词决定"答到多深才算答完"。下表只列 **Topic 20 条文里真正出现过的动词**。
+
+| 条文动词（官方原文） | 要求你做什么 | 本主题的落点 | 常见失分 |
+| :--- | :--- | :--- | :--- |
+| **Describe** | 按 **顺序或类别** 写关键词链，不要求解释原因 | 人类如何增加食物产量 (a)–(d)（20.1 **Core 1**）；生物多样性 = 不同物种的数目（20.2 **Core 1**）；不可降解塑料在水生与陆地生态系统中的影响（20.3 **Core 2**）；甲烷与 CO₂ 的来源与影响（20.3 **Core 3**）；可持续资源的定义（20.4 **Core 1**）；濒危物种的 4 种保护方法（20.4 **Core 4**）；保护计划的理由 (a)–(d)（20.4 **Supp 7**）；AI 与 IVF 的使用（20.4 **Supp 8**） | 塑料只写水生、漏掉陆地；保护方法只写 2 种（官方列 4 种） |
+| **State** | 一句话给事实，**不需要 because** | 通过改变食物链/食物网，人类可对栖息地产生负面影响（20.2 **Core 3**）；森林与鱼类资源可以可持续管理（20.4 **Core 2**） | 把 `state` 写成一段解释 |
+| **Explain** | 每一环都要有"**原因 → 结果**" | 森林砍伐的五项不良影响（20.2 **Core 4**）；富营养化的全过程（20.3 **Supp 4**）；生物濒危/灭绝的原因（20.4 **Core 3**）；森林如何可持续保护（20.4 **Supp 5**）；鱼类资源如何可持续保护（20.4 **Supp 6**）；小种群的遗传风险（20.4 **Supp 9**） | 只写结论（"会富营养化"）不写"营养盐↑→生产者↑→分解者↑→耗氧→溶解氧↓→鱼死"六环；或把 6 条写成 4 条 |
+| **Discuss** | **正反两面都给**，并说明取舍 | 大规模单一栽培的优缺点（20.1 **Core 2**）；集约化畜牧业的优缺点（20.1 **Core 3**） | 只写缺点；或优缺点混在同一句，评卷无法分辨 |
+| **Outline** | 只给 **要点骨架** | 选择性育种如何经过许多世代改良作物与家畜（20.1 **Core 1(e)**） | 把 `outline` 写成大段散文 |
+
+**一句话总则**：`state` 给 **词**，`describe` 给 **链**，`explain` 给 **因果**，`discuss` 给 **两面 + 取舍**，`outline` 给 **骨架**。看到 `explain` 就先数"这条链有几环"，再逐环写；少一环就少一分。

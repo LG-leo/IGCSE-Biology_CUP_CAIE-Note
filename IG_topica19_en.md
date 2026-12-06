@@ -33,6 +33,28 @@
 | **Food web** | A **network of interconnected food chains** |
 | **Trophic level** | The **position of an organism** in a food chain, food web, or ecological pyramid |
 
+**How to write a food chain (the `construct` half of Core 2: arrow direction and starting point – neither may be wrong)**
+
+- **The arrow shows the direction of energy flow**, i.e. "**is eaten by**": `A → B` reads "**A is eaten by B**" and energy flows from A to B. **Never draw the arrow as "who eats whom"** – writing `cat → mouse` is wrong.
+- **It must start with a producer** (an organism that makes its own organic nutrients), because a food chain describes energy being transferred **beginning with a producer**.
+- **The arrows never point backwards or branch**: one food chain is a **single line**; the moment it branches it is a food web.
+
+**Three standard examples (write `construct` answers in this format, naming the trophic level at each step)**
+
+| Food chain | Producer | Primary consumer | Secondary consumer | Tertiary consumer |
+| :--- | :--- | :--- | :--- | :--- |
+| ① Grassland: `grass → locust → frog → snake` | grass | locust (herbivore) | frog (carnivore) | snake (carnivore) |
+| ② Aquatic: `phytoplankton → zooplankton → small fish → large fish` | phytoplankton | zooplankton | small fish | large fish |
+| ③ Farmland: `wheat → mouse → owl` | wheat | mouse | owl | — (only three levels) |
+
+**Reading a food chain (the `interpret` half of Core 2 – three questions that must be answered)**
+
+1. **Count the trophic levels**: start from the producer = trophic level 1, primary consumer = 2, secondary = 3, and so on.
+2. **Name the role**: what each organism is (producer / primary / secondary / tertiary consumer / herbivore / carnivore).
+3. **Give the direction of the change in numbers or energy**: if one level decreases, then the level it **feeds on** will **increase** and its **predators** will **decrease** (see the four-step chain in 19.2.3).
+
+> **A trophic level is not a fixed property of a species** (a very common trap): the level depends on **what it eats in that chain**, so **the same species can occupy different trophic levels in different chains**. For example **humans**: eating vegetables makes us **primary consumers (trophic level 2)**, eating beef makes us **secondary consumers (trophic level 3)**; a **bird**: eating seeds it is a primary consumer, eating insects it is a secondary consumer. If a question asks "which trophic level is organism X", you must **say which food chain you mean**.
+
 ### 19.2.2 🔹 Classification of Organisms
 
 | Term | Definition |
@@ -51,47 +73,142 @@
 
 | Human Activity | Impact |
 |---------------|--------|
-| **Overharvesting** | Overharvesting a food species disrupts the balance of food chains/webs, potentially causing population explosions or extinction of other species |
+| **Overharvesting** | Overharvesting a food species disrupts the balance of food chains/webs, potentially causing population explosions or extinction of other species (causal chain below) |
 | **Introducing foreign species** | Foreign species may become new predators or competitors, disrupting the original food web structure, causing native species to decline or go extinct |
+
+**The four-step chain of overharvesting (writing only "it upsets the balance" scores nothing – the chain has to be run through)**
+
+Taking `phytoplankton → small fish → large fish → seals` and assuming humans harvest **large fish** heavily:
+
+| Step | What happens | Direction |
+| :--- | :--- | :--- |
+| **① The target species is removed in large numbers** | Fishing makes **large fish** fall rapidly | large fish ↓↓ |
+| **② Its prey loses its predator → increases** | Large fish eat small fish; with fewer large fish, predation pressure on **small fish** eases → small fish numbers **rise** | small fish ↑↑ |
+| **③ Its predator runs short of food → decreases** | Seals depend on large fish; fewer large fish → seals short of food → **seal** numbers **fall** | seals ↓ |
+| **④ Knock-on effects may change the whole community** | A population explosion of small fish grazes down the **phytoplankton** → phytoplankton ↓; since phytoplankton are the energy entry point of the community, this drags down the whole food web and some species may become **locally extinct** | phytoplankton ↓, community structure altered |
+
+> **Two points for reading diagrams and answering questions**: ① for the level that **decreases**, the level it **feeds on increases** and its **predators decrease** – the direction is often the opposite of intuition, so always write the "because… therefore…"; ② a species in a food web usually has **several food sources and several predators**, so the effect is **partly buffered** (less violent than in a single chain), and adding "the size of the effect depends on how many links it has in the web" makes the answer more complete.
 
 ### 19.2.4 🔹 Ecological Pyramids
 
+> The syllabus requires **Draw, describe and interpret** for all three pyramids (19.2 Core 11 and Supp 15). Each subsection therefore follows **① draw (shape) → ② describe (what it measures, units) → ③ interpret (what it does and does not tell you)**.
+
 #### 19.2.4.1 Pyramid of Numbers
 
-- Shows the **number of organisms** at each trophic level.
-- **Disadvantage**: Can sometimes be **inverted** (e.g. one large tree supporting many insects — few producers, many consumers), so it does not accurately represent energy relationships.
+**① How to draw it**: bar length = the **number of individuals** at that trophic level; the bottom layer is always the **producer**.
+
+```
+【Upright】e.g. grass → locust → frog → snake
+
+  snake      ▏               trophic level 4, fewest individuals
+  frog       ▎               trophic level 3
+  locust     ████████        trophic level 2, very many individuals
+  grass      ██████████████  trophic level 1, most individuals
+
+【Inverted】e.g. one oak tree → thousands of insects → dozens of small birds
+
+  small birds ███              trophic level 3
+  insects     ██████████████   trophic level 2, far more numerous than the producer
+  oak tree    █                trophic level 1, just one tree
+```
+
+**② Describe**: shows the **number of organisms** at each trophic level (unit: individuals).
+
+**③ Interpret – three questions**:
+1. **What is at the bottom?** Always the **producer** – a pyramid always has the producer at the bottom.
+2. **Why does it invert?** Because the size of "one individual" can differ by **orders of magnitude**: one oak tree is a single individual yet supports thousands of insects. **Inversion shows that "number" ignores size**, so it **cannot** be used to compare amounts of energy.
+3. **What can and cannot be deduced?** You can deduce "how many individuals are in each level"; you **cannot** deduce "which level has more energy".
 
 #### 19.2.4.2 Pyramid of Biomass
 
-- Shows the **total dry mass of organisms** at each trophic level.
-- **Advantage**: **More accurate** than a pyramid of numbers because biomass reflects the actual amount of organic material present; it is usually not inverted.
+**① How to draw it**: bar length = the **total biomass (dry mass)** of that trophic level; unit **g or kg dry mass per m²** ("dry mass" because water content varies enormously between species).
+
+```
+【Usually upright】e.g. grass → locust → frog
+
+  frog       ▎                  smallest dry mass
+  locust     ███
+  grass      ██████████████
+
+【Can invert】e.g. aquatic: phytoplankton → zooplankton → small fish
+
+  small fish     ▎
+  zooplankton    ██████████    at one moment the standing crop exceeds that of the phytoplankton
+  phytoplankton  ████          small standing crop, but very rapid turnover and high production
+```
+
+**② Describe**: shows the **total dry mass of organisms** at each trophic level (the **standing crop at one moment in time**).
+
+**③ Interpret – three questions**:
+1. **What is at the bottom?** Still the **producer**.
+2. **Why can it invert in water?** Because a pyramid of biomass measures **"how much is standing there at one moment" (standing crop)**, not "how much was produced over a period". Phytoplankton **reproduce extremely fast and are grazed extremely fast** (turnover measured in days), so their **standing crop** at any moment can be smaller than that of the zooplankton while their **annual production** is far larger. **The inversion comes from "standing crop ≠ production"**, not from energy flowing backwards.
+3. **What can and cannot be deduced?** You can deduce "how much organic matter is present at one moment at each level"; you **cannot** use it directly as a pyramid of energy (it has no time dimension).
 
 #### 19.2.4.3 Pyramid of Energy — Supplement
 
-- Shows the **energy stored** per unit area per unit time at each trophic level.
-- **Advantage**: The **most accurate** representation because:
-  - Energy pyramids are **never inverted**
-  - They directly show energy flow, unaffected by organism size or number
+**① How to draw it**: bar length = the energy fixed at that trophic level **per unit area per unit time**.
+
+```
+【Always upright】e.g. grass → locust → frog → snake (about 10% transfer; values illustrative)
+
+  snake      ▏                 10    kJ m⁻² yr⁻¹
+  frog       ▎                100
+  locust     ███             1000
+  grass      ██████         10000
+```
+
+**② Describe**: shows the energy contained (or fixed) at each trophic level **per unit area per unit time**, in **kJ m⁻² yr⁻¹** (or J m⁻² yr⁻¹) – **the unit is compulsory**; a "pyramid of energy" without area and time is half an answer.
+
+**③ Interpret – three questions**:
+1. **What is at the bottom?** The producer. **The ratio of two adjacent bar lengths = the efficiency of energy transfer** (about 10% in the example above).
+2. **Why can it never invert?** See "the underlying reason" below.
+3. **What can and cannot be deduced?** You can deduce "which level receives more energy and why a food chain cannot be long"; you **cannot** deduce "which level has more individuals" (energy and numbers are different quantities).
+
+**Why a pyramid of energy can never be inverted (do not memorise the conclusion – be able to derive it)**:
+
+1. **Thermodynamics**: every transfer of energy is accompanied by **respiration**, and a substantial part of that energy is lost as **heat** which **cannot be recovered by the next trophic level** (heat does not spontaneously flow from cool to warm to do work). So "the energy received by the level above" is **necessarily smaller** than "the energy supplied by the level below".
+2. **The same measuring convention**: a pyramid of energy uses **"per unit area × per unit time"** at every level, so there is no illusion caused by "individual size" (as in a pyramid of numbers) or by "standing crop vs production" (as in a pyramid of biomass).
+3. The **overall energy account is therefore one-way and decreasing**: energy at level n+1 = energy at level n − (heat from respiration + not eaten + indigestible + excretory waste) < energy at level n. **As long as these three hold, an inversion is mathematically impossible.**
+
+#### 19.2.4.4 Comparing the three pyramids (the core of multiple-choice and Paper 4 comparison questions)
+
+| Feature | Pyramid of numbers | Pyramid of biomass | Pyramid of energy |
+| :--- | :--- | :--- | :--- |
+| **What it measures** | **Number** of individuals | **Total dry mass** (standing crop at one moment) | Energy **per unit area per unit time** |
+| **Unit** | individuals (dimensionless) | g or kg dry mass m⁻² | **kJ m⁻² yr⁻¹** |
+| **Can it invert?** | **Often inverted** (one tree → many insects) | **Can invert** (aquatic: phytoplankton → zooplankton) | **Never inverted** |
+| **Cause of inversion** | Enormous differences in **individual size** | **Standing crop ≠ production** (different turnover rates) | — (no inversion possible, see above) |
+| **Accuracy** | Lowest | Intermediate | **Highest** |
+| **Biggest advantage** | Easiest to count, most intuitive | Takes **individual size** into account, more reliable than numbers | Reflects **energy flow** directly, unaffected by size, number or turnover |
+| **Syllabus requirement** | Core 11: draw, describe, interpret | Core 11: draw, describe, interpret; Core 12: discuss its advantage over numbers | Supp 15: draw, describe, interpret; Supp 16: discuss its advantage over the other two |
+
+> **How to choose, in one line**: comparing "**how many**" → pyramid of numbers; comparing "**how much organic matter**" → pyramid of biomass; comparing "**how energy flows and why the chain cannot be longer**" → **pyramid of energy** (the only one that cannot mislead).
 
 ### 19.2.5 🔹 Energy Transfer Efficiency (Supplement)
 
 #### 19.2.5.1 Why is the transfer of energy from one trophic level to another often not efficient?
 
-Reasons for energy loss between trophic levels:
+Reasons for energy loss between trophic levels – **five in total** (miss one and you lose a mark):
 
-| Reason for Energy Loss | Explanation |
-|------------------------|-------------|
-| **Respiration, including movement and maintaining body temperature** | Respiration breaks down organic compounds; only part of the released chemical energy is used for **muscle movement and maintaining body temperature**, and the rest is lost to the environment as **heat** |
-| **Energy in excretory waste (urine)** | Urea and other nitrogenous waste formed by deamination still contain energy and leave the body in urine, so this energy is **not** passed to the next trophic level |
-| **Not digested/absorbed (faeces)** | Some food is not absorbed and is egested as faeces, so its energy is never assimilated |
-| **Not eaten** | Some organisms die before being eaten by the next trophic level; their energy passes to decomposers |
+| # | Reason for energy loss | Explanation | The key distinction |
+| :--- | :--- | :--- | :--- |
+| **1** | **Heat from respiration** | When organic compounds are oxidised, only part of the chemical energy is converted into **ATP** for life processes (synthesis, muscle contraction, active transport); **the ATP is used and turns back into heat**, and the part never converted to ATP is released as **heat** as well | This heat **can never be recovered by any organism**; it is the largest loss (usually the great majority) |
+| **2** | **Indigestible / inedible parts** | Some parts **cannot be eaten or digested at all**: **bone, hair, horn, keratin, shell, lignin (wood)** and so on. They may pass through unchanged or be discarded | This is loss because **the material itself is unusable**, regardless of whether it can be reached |
+| **3** | **Not eaten** | Some individuals **die before being eaten** by the next trophic level (disease, old age, killed by something other than a predator), and their energy goes straight to **decomposers**, never passing up the chain | Loss because it **was never eaten** |
+| **4** | **Not digested or absorbed (faeces)** | Eaten food that is **not digested or absorbed** is egested as faeces; its energy was **never assimilated** into the organism | The energy in faeces **never belonged** to this trophic level |
+| **5** | **Energy in excretory products (urine)** | Material assimilated but surplus: **urea** from **deamination** and other nitrogenous waste **still contain energy** and leave the body in urine | The energy in urine **has been assimilated** – it is "used leftovers", unlike faeces |
 
-> ⚠️ **"Growth" is not a reason for energy loss**: energy used for growth becomes biomass, and it **can still be passed on** if the organism is eaten by the next trophic level — so growth is not a loss.
+> **Why "maintaining body temperature" must not be listed as a separate item (this is where the account contradicts itself)**: a homoeotherm uses ATP to generate heat for keeping warm, but **the heat generated is the heat lost** – it is not "spend one portion on keeping warm and lose the remainder as heat". **The correct account**: of the chemical energy released in respiration, part is temporarily stored as ATP for life processes and **all of it finally leaves as heat** (maintaining body temperature is simply the result of that heat being used to keep the body warm – it is still a loss). So item 1 should only say **"respiration (lost as heat)"**; do not split it into "used to maintain body temperature" + "the rest lost as heat".
+>
+> **Two more common misconceptions**:
+> - ⚠️ **"Growth" is not a reason for energy loss**: energy used for growth becomes biomass, and it **can still be passed on** if the organism is eaten by the next trophic level – so growth is transferable energy, not a loss.
+> - ⚠️ **"Excretory products" must not lump faeces and urine together**: **faeces** are **undigested food residues** whose energy was **never assimilated**; **urine** contains nitrogenous waste from **deamination after assimilation**, so its energy **has been assimilated**. They come from different places and are **two different** losses (items 4 and 5 above).
 
 #### 19.2.5.2 Why do food chains usually have fewer than five trophic levels?
 
-- Because there is **significant energy loss** between each trophic level (typically only about **10%** of energy is transferred to the next level).
-- After 4-5 transfers, the remaining energy is **too little** to support a population at a higher trophic level.
+- Because there is **significant energy loss** between each trophic level (adding up the five losses in 19.2.5.1, typically only about **10%** of the energy is transferred to the next level).
+- Do the arithmetic: starting from 10000 kJ m⁻² yr⁻¹ at the producer and transferring 10% each time, level 4 has only **10** and level 5 only **1**. **After 4–5 transfers the remaining energy is too little** to support a self-sustaining population at a higher level (too few individuals, and easily wiped out by chance events).
+- So "food chains usually have fewer than five trophic levels" is the **arithmetic result of "10% efficiency + a finite energy input"**, not a separate rule.
 
 #### 19.2.5.3 Why is it more energy efficient for humans to eat crop plants than to eat livestock?
 
@@ -109,14 +226,16 @@ Reasons for energy loss between trophic levels:
 
 The carbon cycle describes the flow of carbon between living organisms and the non-living environment. Key processes include:
 
-| Process | Direction | Explanation |
-|---------|-----------|-------------|
-| **Photosynthesis** | Atmospheric CO₂ → Plants | Plants use CO₂ and light energy to make organic compounds |
-| **Respiration** | Organisms → Atmospheric CO₂ | All living organisms release CO₂ through respiration |
-| **Feeding** | One organism → Another organism | Carbon is transferred through food chains |
-| **Decomposition** | Dead organisms → Atmospheric CO₂ | Decomposers break down organic matter, releasing CO₂ |
-| **Formation of fossil fuels** | Organic matter → Fossil fuels | Ancient organisms buried under anaerobic conditions over millions of years form coal, oil, and natural gas |
-| **Combustion** | Fossil fuels → Atmospheric CO₂ | Burning fossil fuels releases CO₂ |
+| Process | Who does it (organism group / non-living) | Direction | Explanation |
+|---------|-----------|-------------|-------------|
+| **Photosynthesis** | **Producers** (plants, algae, some bacteria) | Atmospheric CO₂ → organic matter | Uses light energy to fix CO₂ into organic compounds; the **only entry point** of carbon into the biosphere |
+| **Respiration** | **All organisms** (producers, consumers, decomposers) | Organic matter → atmospheric CO₂ | Breaks down organic compounds to release energy; CO₂ leaves as a waste product |
+| **Feeding** | **Consumers** | One organism → another organism | Carbon passes along the food chain and does **not** go straight back to the air |
+| **Decomposition** | **Decomposers** (bacteria, fungi) | Dead bodies/faeces → decomposers → atmospheric CO₂ | Decomposers break organic matter down and release CO₂ in their own respiration |
+| **Formation of fossil fuels** | **Non-living process** (no organism involved; needs anaerobic burial) | Remains → coal/oil/natural gas | Ancient remains buried **without oxygen** over millions of years |
+| **Combustion** | **Human activity (non-living process)** | Fossil fuels → atmospheric CO₂ | Burning releases carbon that had been **locked away** for millions of years |
+
+> **Why the "who does it" column matters**: the arrows of the carbon cycle look symmetrical, but the **agents differ** – only **producers** fix carbon "downwards", every other process releases carbon "upwards". When asked to "describe the carbon cycle", writing "process + agent + direction" for each line is far more complete than giving arrow directions alone.
 
 **Carbon cycle (arrow form – every arrow carries its own direction, so nothing depends on column alignment):**
 
@@ -260,9 +379,9 @@ Organisms and Their Environment
 | :--- | :--- | :--- |
 | **Confusing population and community** | Population = the individuals of **one** species in an area at the same time; community = **all** the populations of different species (plants, animals and microorganisms). | Options that describe “all the animals in a forest” as a population — it contains several species, so it is **not a population**; and it is **not a community** either, because a community must also include plants and microorganisms. |
 | **Confusing a food chain and a food web** | A food chain is a linear pathway; a food web is several interconnected chains. | Options that describe a food web as “a single pathway of energy flow”. |
-| **Confusing a pyramid of numbers and a pyramid of biomass** | A pyramid of numbers can be inverted (e.g. oak tree → insects); a pyramid of biomass is usually a normal pyramid. | Options that state “pyramid of numbers is always pyramid-shaped”. |
+| **Confusing a pyramid of numbers and a pyramid of biomass** | A pyramid of numbers is **often** inverted (e.g. oak tree → insects); a pyramid of biomass is **usually** upright but **can also be inverted** – phytoplankton → zooplankton in water is the classic counter-example (small standing crop, extremely rapid turnover); only a **pyramid of energy is never inverted**. | Options that state “pyramid of numbers is always pyramid-shaped”, or “a pyramid of biomass can never be inverted”. |
 | **Confusing nitrification, nitrogen fixation and denitrification** | Nitrification: NH₄⁺ → NO₃⁻; nitrogen fixation: N₂ → NH₃; denitrification: NO₃⁻ → N₂. | Options that state “denitrification converts N₂ to NO₃⁻”. |
-| **Ignoring the main causes of energy loss** | Energy is lost mainly through **respiration (as heat)**, uneaten parts and excretory waste. | Options that mention only “animals do not eat all parts of their prey” and leave out respiration. |
+| **Ignoring the main causes of energy loss** | Energy is lost in **five** ways (see 19.2.5.1): **① heat from respiration　② inedible/indigestible parts (bone, hair, keratin, lignin)　③ not eaten　④ not digested or absorbed (faeces)　⑤ excretory products (urine)**. | Options that mention only “animals do not eat all parts of their prey” and leave out respiration; or that treat **faeces and urine as the same loss**. |
 | **Confusing decomposers and consumers** | Decomposers (bacteria, fungi) break down dead organic matter; consumers feed on other organisms. | Options that state “decomposers are primary consumers”. |
 | **Misunderstanding the stationary phase of a sigmoid curve** | In the stationary phase the population fluctuates around the carrying capacity; it is not completely constant. | Options that state “population stops growing completely”. |
 | **Confusing the processes that add and remove CO₂** | Respiration, combustion and decomposition → CO₂ ↑; photosynthesis → CO₂ ↓. | Options that state “respiration decreases atmospheric CO₂”. |
@@ -282,7 +401,7 @@ Organisms and Their Environment
 | What do the arrows in a food chain represent? | The flow of energy. |
 | Name the organism that makes its own food using sunlight. | Producer (e.g., plant, alga). |
 | Name the organism that feeds on dead or waste organic material. | Decomposer (e.g., bacteria, fungi). |
-| State one reason why energy is lost between trophic levels. | Energy is lost as heat during respiration / uneaten parts / excretory waste. |
+| State one reason why energy is lost between trophic levels. | Any **one** of the five in 19.2.5.1: heat from respiration / inedible parts (bone, hair, keratin, lignin) / not eaten / faeces (undigested food) / excretory waste (urine). |
 | State the approximate percentage of energy transferred from one trophic level to the next. | 10%. |
 | State one advantage of using a pyramid of biomass instead of a pyramid of numbers. | It accounts for the size / mass of organisms. |
 | Name the process by which plants absorb carbon dioxide from the atmosphere. | Photosynthesis. |
