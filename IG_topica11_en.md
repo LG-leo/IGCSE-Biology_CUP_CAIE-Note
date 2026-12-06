@@ -118,7 +118,11 @@ Changes during inspiration (inhalation) and expiration (exhalation):
 
 > ⚠ **Quiet exhalation is passive and does not need the internal intercostals**: as the external intercostals and the diaphragm relax, elastic recoil of the thorax is enough to push the air out. The **internal intercostals contract only in forced exhalation** (vigorous exercise, coughing, blowing). Putting "the internal intercostals contract" into quiet exhalation is the most common error in this section.
 
-> **Forced exhalation (Supplement)**: the internal intercostal muscles contract, pulling the ribs **more strongly downwards and inwards**, so thoracic volume decreases by more and air is expelled faster and harder. In quiet exhalation the internal intercostals take **no part** (see the note under the table in 11.1.6).
+#### 11.1.6.1 Forced exhalation (Supplement)
+
+The internal intercostal muscles contract, pulling the ribs **more strongly downwards and inwards**, so thoracic volume decreases by more and air is expelled faster and harder.
+
+In **quiet** exhalation the internal intercostals take **no part** – quiet exhalation is passive (relaxation of the diaphragm and external intercostals plus elastic recoil of the lungs). Writing "the internal intercostals contract during quiet breathing" is a common error.
 
 ---
 
@@ -260,6 +264,8 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 
 ### 11.1.9 Defence Mechanisms of the Respiratory System (Supplement)
 
+#### 11.1.9.1 Roles of goblet cells, mucus and ciliated cells
+
 | Structure | Location | Function |
 | :--- | :--- | :--- |
 | **Goblet cells** | in trachea and bronchus epithelium | secrete **mucus** – traps dust, bacteria, viruses |
@@ -292,17 +298,49 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 
 ## Appendix B Revision Checklist
 
-- [ ] List the four features of a gas exchange surface and explain how each helps gas exchange
-- [ ] Identify all parts of the breathing system in a diagram
-- [ ] Describe the function of cartilage in the trachea
-- [ ] Explain the roles of ribs, intercostal muscles and diaphragm in ventilation
-- [ ] Complete a table of inspired vs expired air composition (O₂, CO₂, H₂O, N₂)
-- [ ] Explain the differences in composition (O₂ decrease, CO₂ increase)
+### Features of a gas exchange surface
+- [ ] State the four features of a gas exchange surface and illustrate each with the lungs
+- [ ] Explain why a large surface area, a thin surface, good ventilation and a good blood supply speed up gas exchange
+- [ ] Explain what a "concentration gradient" is and what it does in gas exchange
+- [ ] (**Supplement**) Explain how a good blood supply helps maintain the concentration gradient
+- [ ] Identify the adaptations of alveoli and link each to faster gas exchange
+
+### Structure and identification of the breathing system
+- [ ] Identify and label in a diagram: lungs, diaphragm, ribs, intercostal muscles, larynx, trachea, bronchi, bronchioles, alveoli and associated capillaries
+- [ ] Describe the path of air (nose/mouth → trachea → bronchi → bronchioles → alveoli)
+- [ ] State the function of the C-shaped cartilage in the trachea
+- [ ] (**Supplement**) Identify the internal and external intercostal muscles and state their roles in ventilation and in forced exhalation
+- [ ] Distinguish **tidal volume** (air moved per breath) from **minute ventilation** (volume per minute), including cm³ ↔ dm³ conversion
+
+### Mechanism of ventilation
+- [ ] Describe inhalation fully: diaphragm contracts and flattens → external intercostals contract → ribs lift up and out → thoracic volume increases → intrapulmonary pressure falls below atmospheric → air enters (wrong order or wrong direction loses marks)
+- [ ] Describe exhalation fully: diaphragm relaxes → external intercostals relax → ribs move down and in → thoracic volume decreases → intrapulmonary pressure rises above atmospheric → air is expelled
+- [ ] Explain why breathing rate and depth increase during physical activity (CO₂ ↑ → pH ↓ → detected by the brain → nerve impulses → stronger muscle contraction)
+
+### Inspired and expired air
+- [ ] List the main components of inspired and expired air with typical percentages
+- [ ] (**Supplement**) Explain the differences in composition (O₂ falls, CO₂ and water vapour rise)
 - [ ] Describe the limewater test for CO₂ and its positive result
-- [ ] Design a **controlled two-tube** comparison of inspired and expired air (equal volume/concentration of limewater, same subject and apparatus, same 10 breaths, compare time to turn cloudy / bubble count) and state 3 controlled variables
-- [ ] Explain how physical activity increases breathing rate and depth (CO₂ → pH → chemoreceptors → increased muscle contraction)
-- [ ] Calculate breathing rate from a 20 s count (× 3) and minute ventilation = breathing rate × tidal volume (dm³ min⁻¹), then express the change as a ratio or a percentage increase
-- [ ] Describe the defence mechanism of goblet cells, mucus and ciliated cells
+- [ ] Design a **controlled two-tube** experiment comparing inspired and expired air (equal volume/concentration of limewater, same subject and apparatus, same 10 breaths, compare time to turn cloudy / bubble count) and state 3 controlled variables
+
+### Effect of physical activity on breathing (Supplement)
+- [ ] State the effect of physical activity on breathing rate and depth
+- [ ] Calculate breathing rate from a 20 s count (× 3), then minute ventilation = breathing rate × tidal volume (dm³ min⁻¹) and express the change as a ratio or percentage increase
+- [ ] Explain the full mechanism by which physical activity changes breathing
+
+### Defence mechanisms of the respiratory system (Supplement)
+- [ ] Describe the roles of goblet cells, mucus and ciliated cells in defending the respiratory system
+- [ ] Explain the function of the mucus–cilia escalator
+
+### Smoking – checklist (Beyond syllabus – not in the 0610 statements)
+- [ ] List the main smoking-related diseases of the respiratory system with the causative substance (chronic bronchitis, emphysema, lung cancer)
+- [ ] Explain the effects of smoking on the cardiovascular system (CO lowers oxygen-carrying capacity; nicotine raises blood pressure)
+- [ ] Explain how carbon monoxide reduces the oxygen-carrying capacity of blood
+
+### Common exam pitfalls
+- [ ] Distinguish Topic 11 (gas exchange) from Topic 12 (respiration), and recognise questions that cross the two
+- [ ] Distinguish "breathing" from "respiration"
+- [ ] Place oxygenated and deoxygenated blood in the right vessels (especially the capillaries around the alveoli)
 
 ---
 
@@ -333,6 +371,8 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 ### Effects of smoking
 
 > The 0610 (2026–2028) Topic 11 syllabus has no smoking statement; the following is commonly-taught extension material.
+
+#### Main harmful effects on the lungs
 
 | Disease / effect | Causing agent | Mechanism |
 | :--- | :--- | :--- |

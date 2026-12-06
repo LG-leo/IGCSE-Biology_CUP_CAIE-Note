@@ -220,7 +220,19 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 
 > **Diaphragm** (the breathing muscle between thorax and abdomen): covered in detail in **Topic 11 (Gas exchange)**. The official 1.3 requirements do not include the diaphragm, so do not learn it as a "unique mammalian feature" here.
 
+#### 1.3.4.4 ⚠️ Common exam traps (Paper 2 multiple choice)
+
+| Stem / option | True? | Why |
+|:---|:---|:---|
+| "All fish have scales." | ❌ | Some fish (e.g. catfish) have no scales. Paper 2 has used "all" as the trap word |
+| "All birds can fly." | ❌ | Ostriches and penguins cannot fly |
+| "Amphibians rely only on lungs for gas exchange." | ❌ | The skin is an important gas-exchange surface (cutaneous respiration) |
+| "Reptiles' skin is moist." | ❌ | Reptile skin is dry and scaly |
+| "Mammals are the only vertebrates with hair." | ✅ | Mammals are the only vertebrates with hair/fur |
+
 ### 1.3.5 Arthropod Classes
+
+#### 1.3.5.1 Features shared by all arthropods
 
 **Features shared by all arthropods** (the basis for placing an organism in this group):
 - **Exoskeleton** of chitin (must be shed for growth – ecdysis / moulting)
@@ -234,6 +246,17 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 | **Arachnids** | 4 pairs (8) | none | cephalothorax + abdomen | spider, scorpion |
 | **Crustaceans** | **more than 4 pairs of legs**, typically **5 pairs (10 legs)**; the number need not be memorised – the criterion is "more than 4 pairs"; first pair may be claws | 2 pairs | often two main parts | crab, shrimp |
 | **Myriapods** | variable – 1 pair per segment (centipede), 2 pairs per segment (millipede); every segment has legs | 1 pair | long segmented body | centipede, millipede |
+
+#### 1.3.5.2 ⚠️ Arthropod traps (Paper 2 multiple choice)
+
+| Stem / option | True? | Why |
+|:---|:---|:---|
+| "All insects have wings." | ❌ | Some insects (e.g. ants, worker termites) are wingless |
+| "All arthropods have antennae." | ❌ | Arachnids have no antennae |
+| "All arthropods have 6 legs." | ❌ | Only **insects have 3 pairs (6 legs)**; **arachnids 4 pairs (8)**; **crustaceans usually 5 pairs (10)**; **myriapods 1–2 pairs per segment** (centipede 1, millipede 2) – very many legs |
+| "All arthropods have an exoskeleton." | ✅ | Every arthropod has an exoskeleton – this is a shared feature |
+| "Crustaceans always live in water." | ❌ | Most are aquatic, but some (e.g. woodlice) live in damp terrestrial habitats |
+| "Myriapods include centipedes and millipedes." | ✅ | Myriapods = centipedes + millipedes |
 
 ### 1.3.6 Classify practice: placing organisms into groups
 
