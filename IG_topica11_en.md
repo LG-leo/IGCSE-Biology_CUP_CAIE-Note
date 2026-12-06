@@ -381,6 +381,13 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 | **Lung cancer** | carcinogens in tar (e.g. benzopyrene) | DNA mutation in lung cells → uncontrolled cell division → tumour |
 | **Cardiovascular effects** | nicotine, carbon monoxide | CO binds to haemoglobin (irreversibly) reducing oxygen‑carrying capacity; nicotine causes vasoconstriction and raises blood pressure |
 
+#### Harmful substances in tobacco smoke
+
+- **Nicotine**: causes addiction; constricts blood vessels and raises blood pressure.
+- **Tar**: contains carcinogens; **paralyses and destroys the airway cilia**, so the mucus–cilia escalator fails (mucus and particles stagnate – see 11.1.9); it also irritates and damages lung tissue, causing chronic bronchitis and lung cancer.
+- **Carbon monoxide**: binds to haemoglobin to form **carboxyhaemoglobin**, reducing the oxygen-carrying capacity of the blood.
+- **Particulates**: irritate the alveoli, causing inflammation and reduced lung function.
+
 > *Note: The detailed effects of smoking are not examined in the 0610 (2026–2028) syllabus; they are kept here for background only.*
 
 ---

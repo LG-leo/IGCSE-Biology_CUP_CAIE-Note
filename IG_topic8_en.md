@@ -231,7 +231,8 @@ If the question asks for a rate per minute: 0.45 mm s⁻¹ × 60 = **27 mm min�
 | **Controls** | **Wind fixed** (fan off or the same setting at the same distance), **humidity fixed** (same room / same closed box), **light fixed** (same lamp, same distance), same shoot, same counting interval (300 s) |
 | **Reading** | Reset the bubble to 0 before each run, time for **300 s**, read the distance moved (mm); **repeat each temperature 3 times** and average |
 | **Calculate** | rate = distance ÷ time (8.3.5.3); tabulate the four temperatures side by side |
-| **Expected result (example)** | Distances of 66 / 90 / 135 / 198 mm in 300 s → **0.22 / 0.30 / 0.45 / 0.66 mm s⁻¹**: higher temperature → higher rate |
+| **Expected result (example)** | Distances of 75 / 120 / 150 / 165 mm in 300 s → **0.25 / 0.40 / 0.50 / 0.55 mm s⁻¹**: higher temperature → higher rate (the increments get smaller)
+> Note: these numbers and the 90 / 135 / 210 mm of the wind-speed experiment are **two independent example data sets – they cannot be converted into each other or cross-referenced**, because the independent variable is different. |
 | **Conclusion** | With wind, humidity, light and shoot kept the same, **a higher temperature increases the transpiration rate**: more kinetic energy → faster evaporation → more vapour in the air spaces → steeper gradient → faster diffusion through the stomata |
 | **Caution** | Temperature also changes **enzyme activity and stomatal aperture**; above about 35 °C the leaf may lose water so fast that the **stomata close** and the rate falls again – the curve may therefore rise and then fall |
 
