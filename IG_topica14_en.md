@@ -187,7 +187,7 @@ Key characteristics of hormones:
 | Gland | Location | Hormone Secreted | Main Function | Target organ |
 | :--- | :--- | :--- | :--- | :--- |
 | **Adrenal glands** | On top of each kidney | **Adrenaline** | Prepares body for 'fight or flight' response | **Heart** (raises heart rate), **breathing muscles / respiratory centre** (raises breathing rate), **radial muscles of the iris** (widens the pupil), **liver** (breaks glycogen down to raise blood glucose) |
-| **Pancreas** | Behind the stomach, in the upper abdomen | **Insulin** (and **glucagon** — Supplement) | Lowers blood glucose concentration (insulin); raises blood glucose (glucagon) | **Liver and muscle cells** (insulin: take up glucose, build glycogen); **liver** (glucagon: break glycogen down) |
+| **Pancreas** | Behind the stomach, in the upper abdomen | **Insulin** and **glucagon** (Supplement) | Lowers blood glucose concentration (insulin); raises blood glucose (glucagon) | **Liver and muscle cells** (insulin: take up glucose, build glycogen); **liver** (glucagon: break glycogen down) |
 | **Testes** | In the scrotum (male) | **Testosterone** | Controls development of male secondary sexual characteristics (voice deepening, muscle growth, body hair) | Many tissues (e.g. reproductive organs, muscle, bone, skin and hair) |
 | **Ovaries** | One on each side of the uterus (female) | **Oestrogen** | Controls development of female secondary sexual characteristics and regulates the menstrual cycle | **Uterus**, the ovaries themselves, mammary glands and other tissues |
 

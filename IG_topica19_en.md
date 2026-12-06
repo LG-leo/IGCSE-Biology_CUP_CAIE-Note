@@ -144,7 +144,7 @@ Taking `phytoplankton → small fish → large fish → seals` and assuming huma
 2. **Why can it invert in water?** Because a pyramid of biomass measures **"how much is standing there at one moment" (standing crop)**, not "how much was produced over a period". Phytoplankton **reproduce extremely fast and are grazed extremely fast** (turnover measured in days), so their **standing crop** at any moment can be smaller than that of the zooplankton while their **annual production** is far larger. **The inversion comes from "standing crop ≠ production"**, not from energy flowing backwards.
 3. **What can and cannot be deduced?** You can deduce "how much organic matter is present at one moment at each level"; you **cannot** use it directly as a pyramid of energy (it has no time dimension).
 
-#### 19.2.4.3 Pyramid of Energy — Supplement
+#### 19.2.4.3 Pyramid of Energy (Supplement)
 
 **① How to draw it**: bar length = the energy fixed at that trophic level **per unit area per unit time**.
 
@@ -258,7 +258,7 @@ ATMOSPHERE (CO2)
 4. **Decomposition**: dead bodies/faeces --> decomposers --> atmospheric CO2; the decomposers' own respiration belongs to the "respiration" class.
 5. **Fossil fuels**: formed from remains buried under anaerobic conditions over millions of years; carbon only returns to the atmosphere on combustion.
 6. In an exam you are given a **cycle diagram**: first count the arrows entering and leaving the atmosphere, then match each one against the table above (process -> from -> to). Do not guess from the drawing's layout.
-### 19.3.2 🔹 Nitrogen Cycle — Supplement
+### 19.3.2 🔹 Nitrogen Cycle (Supplement)
 
 The nitrogen cycle describes the transformation of nitrogen in the environment. Key processes include:
 
@@ -334,7 +334,7 @@ Population Size
   └────────────────────────→ Time
 ```
 
-### 19.4.4 🔹 Limiting Factors — Supplement
+### 19.4.4 🔹 Limiting Factors (Supplement)
 
 - **Limiting factors**: Environmental factors that prevent a population from continuing to grow.
 - At the end of the exponential phase, limiting factors begin to take effect, causing growth to slow and eventually reach the stationary phase.

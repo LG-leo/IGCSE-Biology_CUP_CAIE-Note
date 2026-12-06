@@ -114,7 +114,7 @@
 >
 > **Two consequences of the same act** (do not confuse them when answering): **in the field**, fertiliser = higher yield (good for people); **fertiliser running into water** = eutrophication (harmful to the ecosystem). That is why "excess" is the problem – enough is a nutrient, too much is a pollutant.
 
-### 20.3.2 🔹 Eutrophication (富营养化) — Supplement
+### 20.3.2 🔹 Eutrophication (富营养化) (Supplement)
 
 Eutrophication is the process by which excess nutrients (nitrates, phosphates) cause severe damage to aquatic ecosystems. The steps are (**the full 7-step chain; the same numbering is used here and in Appendix B**):
 
