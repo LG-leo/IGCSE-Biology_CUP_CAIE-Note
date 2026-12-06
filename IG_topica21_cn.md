@@ -40,30 +40,37 @@
 
 - **酵母菌 (Yeast)** 在 **无氧条件 (anaerobic conditions)** 下进行 **无氧呼吸 (anaerobic respiration)**，将糖转化为 **乙醇 (ethanol)** 和 **二氧化碳 (CO₂)**。
 - 乙醇可用作 **生物燃料 (biofuel)**（如生物乙醇，可添加到汽油中作为汽车燃料）。
+- **为什么必须无氧**：有氧时酵母改用**有氧呼吸**（葡萄糖 → 二氧化碳 + 水），**乙醇产量骤降甚至为零**，所以发酵容器必须**密封隔氧**（装置见 21.2.6.1）。
+- **工业链条（超纲拓展，了解即可）**：原料（甘蔗汁、糖蜜，或玉米淀粉先糖化成糖）→ 灭菌防杂菌 → 无氧发酵 → **蒸馏**（发酵液中乙醇约 10–15% 时酵母即被自身产物抑制，必须蒸出）→ 与汽油掺混（如 E10）。乙醇算"可再生"燃料，是因为原料植物生长时通过光合作用固定 CO₂。
 
-> 反应式：葡萄糖 → 乙醇 + 二氧化碳 + 能量（少量）
+> 反应式（词方程）：**葡萄糖 → 乙醇 + 二氧化碳（+ 能量）**。
+> 官方 12.3 Core 3 的词方程原文是 `glucose → alcohol + carbon dioxide`，**不含能量项**；括号里的"+能量"只是提示能量释放，不写也不算错。
 
 ### 21.2.2 🔹 酵母菌的无氧呼吸 — 面包制作
 
 - 在面包制作中，酵母菌通过无氧呼吸产生 **二氧化碳 (CO₂)**。
 - CO₂ 气体在面团中形成 **气泡**，使面团 **膨胀/发酵 (rise)**。
-- 烘烤过程中，乙醇蒸发，面包定型。
+- 烘烤过程中：高温**杀死酵母** → 产气停止；面团中的**蛋白质（面筋）与淀粉受热凝固、糊化** → 把气泡结构固定下来 → 面包定型。乙醇在烘烤中挥发。
 
 ### 21.2.3 🔹 果胶酶 (Pectinase) 在果汁生产中的应用
 
-- **果胶酶** 是一种酶，用于分解 **果胶 (pectin)**（果胶是水果细胞壁中的一种物质，使果汁浑浊）。
+- **果胶酶** 是一种酶，用于分解 **果胶 (pectin)**。
+- **为什么果胶会让果汁出不来、还浑浊**：果胶是**细胞壁中层（胞间层）的胶结物质**，把相邻细胞粘在一起；它又是能悬浮在水里的多糖，使果汁**浑浊、黏稠**。
 - 使用果胶酶可以：
-  - **提高果汁产量** — 释放更多果汁
-  - **使果汁更清澈** — 分解果胶使果汁澄清
+  - **提高果汁产量** — 果胶被分解 → 细胞之间的"胶"松开、组织软化 → 压榨时更多细胞破裂、更多液泡里的果汁流出
+  - **使果汁更清澈** — 果胶被分解 → 悬浮颗粒失去胶体保护而沉降、黏度降低 → 果汁澄清、也更容易过滤
 
 ### 21.2.4 🔹 含酶生物洗衣粉 (Biological Washing Powders)
 
 - 生物洗衣粉含有 **酶 (enzymes)**，例如：
   - **蛋白酶 (Proteases)** — 分解蛋白质污渍（如血渍、蛋渍、草渍）
   - **脂肪酶 (Lipases)** — 分解脂肪/油渍
+  - **淀粉酶 (Amylases)** — 分解淀粉类污渍（如食物残渣）
 - **优点**：
   - 在 **较低温度** 下有效工作 → 节省能源和金钱
   - 有效去除 **有机污渍**
+- **为什么低温也有效**：酶是**催化剂**，它靠**降低反应的活化能**直接水解污渍中的蛋白质/脂肪/淀粉，不需要高温；传统洗衣粉靠高温下漂白剂与表面活性剂起作用，所以温度要求高得多。
+- **限制与禁忌**（"describe the use" 的失分点）：① 水温过高（约 45 ℃ 以上）酶变性失活；② **蛋白酶会水解羊毛、丝绸这类蛋白质纤维**，所以不能用来洗毛料和真丝；③ 酶可**引起皮肤过敏**，手洗时可能刺激；④ 与含氯漂白剂同用会使酶失活。
 
 #### 21.2.4.1 🔹 探究实验：不同条件下生物洗衣粉的去污效果 (Investigating washing powders)
 
@@ -86,9 +93,9 @@
 | **因变量** | **去污程度**：污渍残留面积 (mm²) 或灰度 / 等级评分（1–5） |
 | **控制变量** | 布片材质与大小、污渍种类与用量、水量、洗衣粉浓度、洗涤时间、搅动速度、水的 pH |
 
-**为什么温度不是越高越好（必背一句）**：酶是蛋白质，**超过约 40–50 ℃ 酶变性 (denature)**，活性位点形状被破坏、无法再与底物结合，所以去污力**反而下降**——这就是"高温反而不行"的原因，也是生物洗衣粉宣称"40 ℃ 以下省电"的根据。60 ℃ 组去污变差，正是酶变性失活的证据。
+**为什么温度不是越高越好（必背一句）**：酶是蛋白质，**约 45 ℃ 以上开始明显变性 (denature)**，活性位点形状被破坏、无法再与底物结合，所以去污力**反而下降**——这就是"高温反而不行"的原因，也是生物洗衣粉宣称"40 ℃ 以下省电"的根据。60 ℃ 组去污变差，正是酶变性失活的证据。
 
-**结论怎么写**：在 20–40 ℃ 范围内，温度升高去污增强，最适温度通常在 **40 ℃ 附近**（不同产品配方不同）；到 60 ℃ 含酶洗衣粉去污力**明显下降**（酶变性）。同一温度下，含酶洗衣粉对**蛋白 / 脂肪类**污渍的去污力优于不含酶洗衣粉；而对**泥渍等非蛋白、非脂肪污渍**并无优势——这正是**酶具有专一性 (specificity)** 的体现。
+**结论怎么写**：在 20–40 ℃ 范围内，温度升高去污增强，最适温度通常在 **35–40 ℃**（不同产品配方不同）；**约 45 ℃ 以上**变性开始占上风，到 60 ℃ 含酶洗衣粉去污力**明显下降**（酶迅速失活）。**注意别把"最适"和"变性起点"写成同一个温度**：在最适温度处酶活性最高，变性是**超过**最适之后才逐渐占主导。同一温度下，含酶洗衣粉对**蛋白 / 脂肪类**污渍的去污力优于不含酶洗衣粉；而对**泥渍等非蛋白、非脂肪污渍**并无优势——这正是**酶具有专一性 (specificity)** 的体现。
 
 **为什么用"含酶 vs 不含酶"作对照**：它把"酶到底有没有贡献"单独隔离出来——两组除酶以外全部相同，因此去污差异只能归因于酶。
 
@@ -116,7 +123,7 @@
 |------|---------------|
 | **温度 (Temperature)** | 微生物有最适生长温度；温度过高会杀死微生物，过低会减慢生长 |
 | **pH 值** | 微生物有最适 pH 值；偏离最适 pH 会抑制酶活性和生长 |
-| **氧气 (Oxygen)** | 好氧微生物需要氧气进行有氧呼吸；厌氧微生物需要无氧条件 |
+| **氧气 (Oxygen)** | 好氧工艺：**有氧呼吸每分子葡萄糖释放的能量远多于无氧呼吸**，所以供氧才能让微生物快速生长、单位时间产物更多（青霉素等次级代谢产物合成也需要氧）。厌氧工艺（乙醇、面包）：必须**隔氧**，否则酵母改走有氧呼吸，乙醇产量骤降 |
 | **营养供应 (Nutrient supply)** | 微生物需要营养物质（糖、氮源等）来生长和合成产品 |
 | **废物产物 (Waste products)** | 废物积累会抑制微生物生长，需要定期清除 |
 
@@ -127,9 +134,9 @@
 | 条件 | 控制手段 (How it is controlled) |
 |------|-------------------------------|
 | **温度 (Temperature)** | 罐壁的 **水套 (water jacket)** 通 **冷水** 带走发酵产生的热（微生物呼吸放热，必须持续冷却），需要升温时改通温水或用加热器；罐内 **温度探针 (temperature probe/sensor)** 连续监测，信号回传给控制器自动开关阀门 |
-| **氧气 (Oxygen)** | 好氧工艺：从罐底通入 **无菌空气 (sterile air)**，同时用 **搅拌器 (stirrer/paddle)** 把气泡打散（有的罐另加 **气体分布器 sparger** 产生细小气泡），增大气液接触面积，使氧气溶入培养液；厌氧工艺（乙醇、面包面团）则 **密封、不通气** |
+| **氧气 (Oxygen)** | 好氧工艺：从罐底通入 **无菌空气 (sterile air)**，同时用 **搅拌器 (stirrer/paddle)** 把气泡打散（有的罐另加 **气体分布器 sparger** 产生细小气泡——sparger 属**超纲拓展**，条文只要求"如何通气"），增大气液接触面积，使氧气溶入培养液；厌氧工艺（乙醇、面包面团）则 **密封、不通气** |
 | **pH** | 罐内 **pH 探针 (pH probe)** 连续监测，偏离最适 pH 时控制器 **自动滴加酸或碱**（如 HCl / NaOH） |
-| **养分 (Nutrient supply)** | 开始前配好培养基，发酵过程中 **定期补加培养液**（补糖源、氮源等），维持微生物生长与产物合成 |
+| **养分 (Nutrient supply)** | 开始前配好培养基，发酵过程中 **定期补加培养液**（补糖源、氮源等），维持微生物生长与产物合成。→ 这种"边补料边收获"的方式叫 **补料分批 (fed-batch)**（超纲拓展）；课本说的 **分批培养 (batch culture)** 是**一次性投料、结束时一次收获**，两者别混 |
 | **产物/废物积累 (Waste products)** | **定期排出** 含废物的培养液或产物，避免废物抑制生长；长到一定程度后整罐 **收获 (harvest)**，即 **分批培养 (batch culture)（超纲拓展）**，然后清洗、灭菌、重新接种开始下一批 |
 | **无菌 (Aseptic conditions)（超纲拓展）** | 罐体、管道先 **灭菌 (sterilise)**，通入的空气经过滤除菌，防止杂菌与目标微生物竞争养分 |
 
@@ -170,9 +177,14 @@
 | **(a) 分离人类基因** | 使用 **限制性内切酶 (restriction enzymes)** 切割含有人类目标基因的 DNA，形成 **黏性末端 (sticky ends)** |
 | **(b) 切割细菌质粒 DNA** | 使用 **相同的限制性内切酶** 切割细菌质粒 DNA，形成 **互补的黏性末端** |
 | **(c) 插入人类 DNA** | 使用 **DNA 连接酶 (DNA ligase)** 将人类 DNA 插入细菌质粒 DNA，形成 **重组质粒 (recombinant plasmid)** |
-| **(d) 将重组质粒插入细菌** | 将重组质粒导入细菌细胞（具体细节不要求掌握） |
+| **(d) 将重组质粒插入细菌** | 将重组质粒导入细菌细胞（**具体细节不要求掌握**；实操上常用 CaCl₂ 处理使细菌壁通透性增大 + 短暂热激，属超纲拓展） |
 | **(e) 细菌增殖** | 含有重组质粒的细菌通过 **二分裂 (binary fission)** 增殖，大量繁殖，重组质粒随之复制 |
 | **(f) 表达人类基因** | 细菌表达人类基因，**生产人类蛋白质**（如胰岛素） |
+
+**两个必须讲清的"为什么"（Paper 4 就考这两处）**：
+
+1. **为什么必须用"相同的"限制酶**：一种限制酶只识别一种特定碱基序列，并**在该序列处以固定方式切断**。所以用同一种酶切人类 DNA 和质粒，切出来的**单链突出端（黏性末端）碱基序列相同**——两边正好**互补**，可以靠**氢键**暂时配对。若换成两种不同的酶，突出端序列不互补，就接不上。
+2. **DNA 连接酶连接的是什么**：氢键只是把两段 DNA"粘"在一起，真正把骨架接上的是连接酶——它催化相邻核苷酸之间形成**磷酸二酯键**，把糖-磷酸骨架连成一条连续的链。
 
 **过程总结：**
 
@@ -185,7 +197,9 @@ DNA 连接酶连接 → 重组质粒
 插入细菌 → 细菌繁殖 → 生产人类蛋白质
 ```
 
-#### 21.3.3.1 🔹 为什么 GM 作物要先繁育多代？
+#### 21.3.3.1 🔹 （跨主题综合 · 17.4 应用）为什么 GM 作物要先繁育多代？
+
+> **口径说明**：官方 21.3 没有单列"繁育多代"这一条——Supplement 3 只限定 (a)–(f) 的细菌产人蛋白流程，Supplement 4 只讲优缺点。本节是把 **17.4 单杂交遗传**（纯合/杂合、自交分离）与 **21.3.2 的 GM 作物**接起来的综合应用，属于**跨主题推理**，不是 21.3 的条文内容；写答案时按 17.4 的术语作答
 
 - 转入的外源基因在第一代（T₀）通常只是 **杂合** 的：繁育多代并逐代自交/筛选，才能得到 **纯合 (homozygous)** 株系，使该基因 **稳定遗传**，后代不再出现性状分离。
 - 外源基因插入染色体上的位置是随机的，不同株系的 **表达水平差别很大**，有的几乎不表达、甚至被 **沉默 (gene silencing)（超纲拓展）**；所以必须繁育多代并检测，**筛掉这些不表达的株系**。
@@ -255,8 +269,9 @@ DNA 连接酶连接 → 重组质粒
 ### 附录 B.1 生物技术 (Biotechnology)
 *   **定义**：利用活的有机体来生产对人类有用的产品。
 *   **细菌在生物技术中的优势**：
-    *   **关键词**：rapid reproduction rate, produce complex molecules, contain plasmids (Supplement), same genetic code, few ethical concerns。
-    *   **答案要点**：繁殖速度快，能大量生产产品；能产生复杂的分子（如抗生素）；含有质粒，便于进行基因改造；遗传密码通用，便于插入外源基因；伦理争议少。
+    *   **关键词**：rapid reproduction rate, produce complex molecules, contain plasmids (Supplement), few ethical concerns。
+    *   **答案要点**：繁殖速度快，能大量生产产品；能产生复杂的分子（如抗生素）；含有质粒，便于进行基因改造；伦理争议少。
+    *   **（超纲拓展·机制解释）遗传密码通用**：细菌能表达插入的人类基因，是因为**遗传密码在不同生物间通用**。但这一点**不在** 21.1 Supplement 2 的 `limited to` (a)(b) 清单内（官方只限"伦理问题少"与"含质粒"），所以**不要把它当官方关键词背**；它的用处是解释 21.3.3(f)「expression in bacteria of the human gene」。
 *   **面包制作**：
     *   **关键词**：Yeast (Saccharomyces cerevisiae), anaerobic respiration, carbon dioxide (CO₂)。
     *   **答案要点**：酵母菌在无氧条件下，利用糖进行无氧呼吸，产生二氧化碳气体，使面团膨胀。
@@ -269,25 +284,28 @@ DNA 连接酶连接 → 重组质粒
 *   **生物酶洗衣粉**：
     *   **关键词**：Enzymes (protease, lipase), break down stains, lower temperatures；investigate：same cloth, same stain, vary temperature (20/40/60 ℃) or enzyme vs non-enzyme powder, compare cleanliness。
     *   **答案要点**：蛋白酶、脂肪酶等能分解蛋白质和脂肪类污渍，且可在较低温下有效工作，节能、保护织物。
-    *   **探究题要点**（21.2 Core 4）：同种布片 + 同量同种污渍 → 改变温度（20/40/60 ℃）或换含酶 / 不含酶洗衣粉 → 其余（水量、浓度、时间、搅动、布片）全同 → 用残留面积或灰度评分比去污程度；**超过约 40–50 ℃ 酶变性**，所以 60 ℃ 组反而更差。
+    *   **探究题要点**（21.2 Core 4）：同种布片 + 同量同种污渍 → 改变温度（20/40/60 ℃）或换含酶 / 不含酶洗衣粉 → 其余（水量、浓度、时间、搅动、布片）全同 → 用残留面积或灰度评分比去污程度；**约 45 ℃ 以上酶开始明显变性**，所以 60 ℃ 组反而更差。
 *   **乳糖不耐受**：
     *   **关键词**：Lactase, break down lactose, glucose and galactose。
     *   **答案要点**：乳糖酶可将牛奶中的乳糖分解为葡萄糖和半乳糖，用于生产无乳糖牛奶。
 
 ### 附录 B.2 基因改造 (Genetic Modification)
 *   **定义**：通过移除、改变或插入特定基因来改变生物体的遗传物质。
-*   **步骤**：
-    1.  **Isolation**：用**限制性内切酶**从供体DNA上切下目标基因，并切开细菌**质粒**，产生**粘性末端**。
-    2.  **Ligation**：用**DNA连接酶**将目标基因和质粒连接起来，形成**重组质粒**。
-    3.  **Transformation**：将重组质粒导入受体细胞（如细菌）。
-    4.  **Expression**：受体细胞（细菌）繁殖，表达目标基因，生产所需产品。
+*   **步骤**（与正文 21.3.3 的 (a)–(f) 六步一一对应，不要背成四步）：
+    1.  **(a) 分离人类基因**：用**限制性内切酶**从供体 DNA 上切下目标基因，产生**黏性末端**。
+    2.  **(b) 切割质粒**：用**相同的（同一种）限制性内切酶**切开细菌**质粒**，产生**互补的黏性末端**。
+    3.  **(c) 连接**：用**DNA 连接酶**形成**磷酸二酯键**，把目标基因与质粒骨架接起来，形成**重组质粒**。
+    4.  **(d) 导入 (Transformation)**：将重组质粒导入受体细胞（如细菌）。
+    5.  **(e) 增殖**：含重组质粒的细菌通过**二分裂 (binary fission)** 大量繁殖，质粒随之复制。
+    6.  **(f) 表达**：受体细胞表达目标基因，生产所需产品（如人胰岛素）。
 *   **关键概念**：Vector (plasmid), Restriction enzyme, DNA ligase, Sticky ends, Recombinant DNA。
 *   **转基因作物的应用**：
     *   **关键词**：Herbicide resistance, pest resistance (e.g., Bt toxin), increased yield, improved nutritional qualities (e.g., Golden Rice)。
     *   **答案要点**：抗除草剂、抗虫害、增加产量、改善营养品质（如黄金大米增加维生素A）。
 *   **细菌在基因工程中的优势**：
-    *   **关键词**：Contain plasmids, rapid reproduction, same genetic code。
-    *   **答案要点**：含质粒（理想载体）、繁殖快、遗传密码通用（能表达外源基因）、伦理争议少。
+    *   **关键词**：Contain plasmids, rapid reproduction。
+    *   **答案要点**：含质粒（理想载体）、繁殖快、伦理争议少。
+    *   **（超纲拓展·机制解释）遗传密码通用**：同上——细菌能"读"人类基因，靠的是遗传密码通用；本条不属官方关键词，只作机制解释。
 
 ### 附录 B.3 工业发酵罐 (Industrial Fermenter)
 *   **控制的**条件**及原因**：
@@ -309,14 +327,21 @@ DNA 连接酶连接 → 重组质粒
 ---
 
 ## 附录 C 关键词词汇表
-> **核心定义**：biotechnology 生物技术 - The use of living organisms to produce products that are useful to humans。
+> **常用定义（非考纲条文）**：biotechnology 生物技术 - The use of living organisms to produce products that are useful to humans。
+> 官方 Topic 21 没有给"生物技术"下定义的条文（21.1 Core 1 只说细菌有用），此定义供理解用。
 *   **Genetic modification (GM)**: 基因改造 - Changing the genetic material of an organism by removing, changing or inserting individual genes。
-*   **Transgenic organism**: 转基因生物 - An organism that contains DNA from another organism。
+*   **Transgenic organism**: 转基因生物（术语补充，非条文用词） - An organism that contains DNA from another organism。
 *   **Recombinant DNA**: 重组DNA - DNA that contains genetic material from different sources。
 *   **Plasmid**: 质粒 - A small, circular piece of extra-chromosomal DNA found in bacteria。
 *   **Restriction enzyme**: 限制性内切酶 - An enzyme that cuts DNA at specific sequences, often leaving sticky ends。
 *   **DNA ligase**: DNA连接酶 - An enzyme that joins two pieces of DNA together。
-*   **Vector**: 载体 - A vehicle (e.g., a plasmid) used to transfer foreign genetic material into another organism。
+*   **Vector**: 载体（术语补充，非条文用词） - A vehicle (e.g., a plasmid) used to transfer foreign genetic material into another organism。
+*   **Sticky end**: 黏性末端 - A short single-stranded overhang produced when a restriction enzyme cuts DNA; two sticky ends made by the *same* enzyme are complementary and pair by hydrogen bonds。
+*   **Recombinant plasmid**: 重组质粒 - A plasmid into which foreign DNA has been inserted。
+*   **Mycoprotein**: 菌蛋白 - Protein from fungal cells used as a high-protein food (e.g. Quorn)。
+*   **Biofuel**: 生物燃料 - Fuel made from biological material (e.g. ethanol from yeast fermentation)。
+*   **Pectin**: 果胶 - A polysaccharide in the middle lamella of plant cell walls; it makes fruit juice cloudy and traps juice in the tissue。
+*   **Lactose**: 乳糖 - The disaccharide sugar in milk, hydrolysed by lactase to glucose and galactose。
 *   **Fermenter**: 发酵罐 - A vessel used to grow microorganisms on a large scale under controlled conditions。
 *   **Pectinase**: 果胶酶 - An enzyme that breaks down pectin, used in fruit juice production to release more juice and make it clearer。
 *   **Lactase**: 乳糖酶 - An enzyme that breaks down lactose into glucose and galactose, used to produce lactose-free milk。

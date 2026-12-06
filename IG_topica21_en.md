@@ -29,30 +29,37 @@
 
 - **Yeast** carries out **anaerobic respiration** under **anaerobic conditions**, converting sugar into **ethanol** and **carbon dioxide (CO₂)**.
 - Ethanol can be used as a **biofuel** (e.g. bioethanol, which can be added to petrol as a vehicle fuel).
+- **Why it must be anaerobic**: if oxygen is present the yeast switches to **aerobic respiration** (glucose → carbon dioxide + water) and the **ethanol yield falls sharply, often to zero**, so the vessel must be **sealed from air** (see 21.2.6.1).
+- **Industrial chain (Beyond syllabus – for context)**: raw material (sugar-cane juice, molasses, or maize starch first broken down to sugar) → sterilise to prevent contamination → anaerobic fermentation → **distillation** (fermentation stops at roughly 10–15% ethanol because the yeast is inhibited by its own product, so the ethanol must be distilled off) → blended with petrol (e.g. E10). Ethanol counts as "renewable" because the crop fixed CO₂ by photosynthesis while it grew.
 
-> Equation: glucose → ethanol + carbon dioxide + energy (small amount)
+> Word equation: **glucose → ethanol + carbon dioxide (+ energy)**.
+> The wording in the 12.3 Core 3 statement is `glucose → alcohol + carbon dioxide` and it contains **no energy term**; the "(+ energy)" only reminds you that energy is released, and omitting it is not wrong.
 
 ### 21.2.2 🔹 Anaerobic Respiration in Yeast — Bread-making
 
 - In bread-making, yeast produces **carbon dioxide (CO₂)** through anaerobic respiration.
 - CO₂ gas forms **bubbles** in the dough, causing the dough to **rise**.
-- During baking, the ethanol evaporates and the bread sets.
+- During baking, the high temperature **kills the yeast** → gas production stops; the **gluten (protein) and starch set and gelatinise** → the bubble structure is fixed → the bread sets. The ethanol evaporates during baking.
 
 ### 21.2.3 🔹 Use of Pectinase in Fruit Juice Production
 
-- **Pectinase** is an enzyme used to break down **pectin** (a substance in plant cell walls that makes fruit juice cloudy).
+- **Pectinase** is an enzyme used to break down **pectin**.
+- **Why pectin traps the juice and makes it cloudy**: pectin is the **cement of the middle lamella** that sticks neighbouring cells together, and it is a polysaccharide that stays suspended in water, making the juice **cloudy and viscous**.
 - Using pectinase can:
-  - **Increase juice yield** — more juice is released from the fruit
-  - **Make the juice clearer** — breaking down pectin clarifies the juice
+  - **Increase juice yield** — pectin is broken down → the "glue" between cells loosens and the tissue softens → pressing bursts more cells and releases more juice from the vacuoles
+  - **Make the juice clearer** — pectin is broken down → suspended particles lose their colloidal protection and settle, and viscosity falls → the juice clears and filters more easily
 
 ### 21.2.4 🔹 Biological Washing Powders
 
 - Biological washing powders contain **enzymes**, such as:
   - **Proteases** — break down protein stains (e.g. blood, egg, grass)
   - **Lipases** — break down fat/grease stains
+  - **Amylases** — break down starch-based stains (e.g. food residues)
 - **Advantages**:
   - Work effectively at **lower temperatures** → saves energy and money
   - Effectively remove **organic stains**
+- **Why they work at low temperature**: enzymes are **catalysts** – they **lower the activation energy** of the hydrolysis of protein/fat/starch, so no high temperature is needed. Traditional powders rely on bleach and surfactants working at high temperature, so they need much hotter water.
+- **Limits and warnings** (the part of "describe the use" that loses marks): ① above about 45 ℃ the enzymes denature; ② **proteases hydrolyse protein fibres such as wool and silk**, so the powder must not be used on wool or silk; ③ enzymes can **cause skin allergies** in hand-washing; ④ using the powder with chlorine bleach inactivates the enzymes.
 
 #### 21.2.4.1 🔹 Investigating washing powders — how to design the experiment
 
@@ -75,9 +82,9 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 | **Dependent** | **Cleanliness**: area of stain remaining (mm²) or grey-scale score (1–5) |
 | **Controlled** | Fabric and size of cloth, type and amount of stain, volume of water, powder concentration, washing time, speed of agitation, pH of the water |
 
-**Why a higher temperature is not better (one sentence you must know)**: enzymes are proteins, and **above about 40–50 ℃ they denature** – the shape of the active site is destroyed so the substrate no longer fits and the cleaning power **falls**. That is why "high temperature does not work", and why biological powders are advertised as working below 40 ℃. The poorer result at 60 ℃ is the evidence of denaturation.
+**Why a higher temperature is not better (one sentence you must know)**: enzymes are proteins, and **above about 45 ℃ they start to denature noticeably** – the shape of the active site is destroyed so the substrate no longer fits and the cleaning power **falls**. That is why "high temperature does not work", and why biological powders are advertised as working below 40 ℃. The poorer result at 60 ℃ is the evidence of denaturation.
 
-**How to write the conclusion**: between 20 and 40 ℃ cleaning improves as temperature rises, with the optimum usually **around 40 ℃** (it varies between products); at 60 ℃ the enzyme powder's performance **drops clearly** (denaturation). At the same temperature, the biological powder removes **protein / fat** stains better than the non-biological powder, but has **no advantage against stains such as mud** that are neither protein nor fat – a demonstration of enzyme **specificity**.
+**How to write the conclusion**: between 20 and 40 ℃ cleaning improves as temperature rises, with the optimum usually **between 35 and 40 ℃** (it varies between products); **above about 45 ℃** denaturation starts to dominate, and at 60 ℃ the enzyme powder's performance **drops clearly** (rapid loss of activity). **Do not write the same temperature as both the optimum and the onset of denaturation**: activity is highest *at* the optimum, and denaturation only takes over *beyond* it. At the same temperature, the biological powder removes **protein / fat** stains better than the non-biological powder, but has **no advantage against stains such as mud** that are neither protein nor fat – a demonstration of enzyme **specificity**.
 
 **Why use "enzyme vs no enzyme" as the control**: it isolates the contribution of the enzyme – the two sets differ in nothing else, so any difference in cleaning must be due to the enzyme.
 
@@ -105,8 +112,8 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 |-----------|-------------------------------|
 | **Temperature** | Microorganisms have an optimum growth temperature; too high will kill them, too low will slow growth |
 | **pH** | Microorganisms have an optimum pH; deviation inhibits enzyme activity and growth |
-| **Oxygen** | Aerobic microorganisms need oxygen for aerobic respiration; anaerobic microorganisms need oxygen-free conditions |
-| **Nutrient supply** | Microorganisms need nutrients (sugar, nitrogen sources, etc.) for growth and product synthesis |
+| **Oxygen** | Aerobic processes: **aerobic respiration releases far more energy per glucose molecule than anaerobic respiration**, so supplying oxygen allows rapid growth and a higher yield of product per unit time (the synthesis of secondary metabolites such as penicillin also needs oxygen). Anaerobic processes (ethanol, bread): the culture must be **sealed from air**, otherwise the yeast respires aerobically and the ethanol yield falls sharply |
+| **Nutrient supply** | Microorganisms need nutrients (sugar, nitrogen sources, etc.) for growth and product synthesis. Continuous topping-up while the vessel is running makes this a **fed-batch** process (beyond syllabus); textbook **batch culture** means **one batch of medium, harvested once at the end** – do not mix the two |
 | **Waste products** | Accumulation of waste products inhibits microbial growth and needs to be removed regularly |
 
 #### 21.2.6.1 🔹 How are these conditions controlled?
@@ -116,7 +123,7 @@ The syllabus asks not only **what** must be controlled but **how** fermenters ar
 | Condition | How it is controlled |
 |-----------|----------------------|
 | **Temperature** | A **water jacket** around the vessel carries **cold water** to remove the heat produced by respiration (microbial growth releases heat, so cooling must be continuous); warm water or a heater is used if the vessel needs warming. A **temperature probe/sensor** inside the vessel monitors continuously and feeds back to a controller that opens and closes the valves |
-| **Oxygen** | Aerobic processes: **sterile air** is pumped in at the base of the vessel while a **stirrer (paddle)** breaks the air into small bubbles (some vessels add a **sparger** to make finer bubbles); this increases the surface area for gas exchange so oxygen dissolves in the culture. Anaerobic processes (ethanol, bread dough) are **sealed and not aerated** |
+| **Oxygen** | Aerobic processes: **sterile air** is pumped in at the base of the vessel while a **stirrer (paddle)** breaks the air into small bubbles (some vessels add a **sparger** to make finer bubbles – the sparger is **beyond syllabus**; the statement only asks how air is supplied); this increases the surface area for gas exchange so oxygen dissolves in the culture. Anaerobic processes (ethanol, bread dough) are **sealed and not aerated** |
 | **pH** | A **pH probe** monitors continuously and, when the pH drifts from the optimum, the controller **automatically adds acid or alkali** (e.g. HCl / NaOH) |
 | **Nutrient supply** | The medium is made up at the start and **fresh culture medium is added periodically** during the fermentation (more sugar and nitrogen source) to keep growth and product synthesis going |
 | **Waste products** | Waste-containing medium or product is **run off periodically** so that waste does not inhibit growth; after a certain time the whole vessel is **harvested** — this is **batch culture (Beyond syllabus)** — then cleaned, sterilised and re-inoculated for the next batch |
@@ -159,9 +166,14 @@ Using **bacterial production of a human protein** as an example:
 | **(a) Isolation of the human gene** | Use **restriction enzymes** to cut the DNA containing the human target gene, forming **sticky ends** |
 | **(b) Cutting of bacterial plasmid DNA** | Use the **same restriction enzymes** to cut the bacterial plasmid DNA, forming **complementary sticky ends** |
 | **(c) Insertion of human DNA** | Use **DNA ligase** to join the human DNA into the bacterial plasmid DNA, forming a **recombinant plasmid** |
-| **(d) Insertion of recombinant plasmids into bacteria** | The recombinant plasmid is introduced into bacterial cells (specific details are not required) |
+| **(d) Insertion of recombinant plasmids into bacteria** | The recombinant plasmid is introduced into bacterial cells (**specific details are not required**; in practice this is often done by treating the bacteria with CaCl₂ to make the wall more permeable, followed by a brief heat shock – beyond syllabus) |
 | **(e) Multiplication of bacteria** | Bacteria containing the recombinant plasmid multiply by **binary fission**, producing many copies of the plasmid |
 | **(f) Expression of the human gene** | Bacteria express the human gene and **produce the human protein** (e.g. insulin) |
+
+**Two "why" points you must be able to explain (Paper 4 asks exactly these)**:
+
+1. **Why the *same* restriction enzyme must be used**: a restriction enzyme recognises one specific base sequence and cuts it in a fixed way. Cutting both the human DNA and the plasmid with the same enzyme therefore produces **sticky ends with the same base sequence** – the two ends are **complementary** and pair by **hydrogen bonds**. With two different enzymes the overhangs would not match and could not be joined.
+2. **What DNA ligase actually joins**: hydrogen bonds only hold the two fragments together temporarily; ligase makes the join permanent by forming **phosphodiester bonds** between adjacent nucleotides, so the sugar–phosphate backbones become one continuous strand.
 
 **Process Summary:**
 
@@ -174,7 +186,9 @@ Joined by DNA ligase → recombinant plasmid
 Inserted into bacteria → bacteria multiply → human protein produced
 ```
 
-#### 21.3.3.1 🔹 Why GM crops are bred for several generations first
+#### 21.3.3.1 🔹 (Cross-topic synthesis · an application of 17.4) Why GM crops are bred for several generations first
+
+> **Scope note**: the 21.3 statements do not list "breeding for several generations" – Supplement 3 is `limited to` the (a)–(f) process of making a human protein in bacteria, and Supplement 4 covers only advantages and disadvantages. This section links **17.4 monohybrid inheritance** (homozygous/heterozygous, segregation on selfing) to the **GM crops of 21.3.2**; it is cross-topic reasoning, not 21.3 content, so answer it in 17.4 terminology.
 
 - In the first generation (T₀) the inserted gene is usually only **heterozygous**, so several generations of selfing/crossing and selection are needed to obtain a **homozygous** line, in which the gene is **inherited stably** and no longer segregates in later offspring.
 - The inserted gene lands at a **random position** in the chromosomes, so **expression differs greatly** between lines — some lines hardly express it, or it becomes **silenced (gene silencing) (Beyond syllabus)**; breeding over several generations with testing **removes these non-expressing lines**.
@@ -244,8 +258,9 @@ Biotechnology and Genetic Modification
 ### Appendix B.1 Biotechnology 生物技术
 *   **Definition**: the use of living organisms to produce products that are useful to humans.
 *   **Advantages of bacteria in biotechnology**:
-    *   **Keywords**: rapid reproduction rate, produce complex molecules, contain plasmids (Supplement), same genetic code, few ethical concerns.
-    *   **Answer points**: they reproduce rapidly, so large quantities of product can be made; they can make complex molecules (e.g. antibiotics); they contain plasmids, which makes genetic modification easier; the genetic code is universal, so inserted genes can be expressed; there are few ethical concerns.
+    *   **Keywords**: rapid reproduction rate, produce complex molecules, contain plasmids (Supplement), few ethical concerns.
+    *   **Answer points**: they reproduce rapidly, so large quantities of product can be made; they can make complex molecules (e.g. antibiotics); they contain plasmids, which makes genetic modification easier; there are few ethical concerns.
+    *   **(Beyond syllabus – mechanism only) A universal genetic code**: bacteria can express an inserted human gene because the genetic code is shared across organisms. This is **not** in the 21.1 Supplement 2 list (`limited to` (a) few ethical concerns and (b) plasmids), so **do not learn it as an official keyword**; its use is to explain 21.3.3(f) "expression in bacteria of the human gene".
 *   **Bread-making**:
     *   **Keywords**: Yeast (Saccharomyces cerevisiae), anaerobic respiration, carbon dioxide (CO₂).
     *   **Answer points**: under anaerobic conditions yeast respires anaerobically using sugar, producing carbon dioxide gas, which makes the dough rise.
@@ -253,30 +268,33 @@ Biotechnology and Genetic Modification
     *   **Keywords**: Pectinase, break down pectin, cell walls, clear juice.
     *   **Answer points**: pectinase breaks down pectin (a component of plant cell walls), so the cell walls break down; this releases more juice and produces clearer juice.
 *   **Biofuels**:
-    *   **Keywords**: Yeast, anaerobic respiration, glucose → ethanol + carbon dioxide (+ energy).
+    *   **Keywords**: Yeast, anaerobic respiration, glucose → ethanol + carbon dioxide (+ energy). The official wording in 12.3 uses "alcohol".
     *   **Answer points**: yeast respires anaerobically, breaking glucose down into ethanol and carbon dioxide; the ethanol can be used as a biofuel.
 *   **Biological washing powders**:
     *   **Keywords**: Enzymes (protease, lipase), break down stains, lower temperatures; investigation: same cloth, same stain, vary temperature (20/40/60 ℃) or enzyme vs non-enzyme powder, compare cleanliness.
     *   **Answer points**: proteases and lipases break down protein and fat stains and work effectively at lower temperatures, saving energy and protecting fabrics.
-    *   **Investigation points** (21.2 Core 4): identical cloth squares + the same amount of the same stain → change the temperature (20/40/60 ℃) or swap the enzyme powder for a non-enzyme powder → keep everything else the same (water volume, concentration, time, agitation, cloth) → compare cleanliness by remaining stain area or a grey-scale score; **above about 40–50 ℃ the enzymes denature**, so the 60 ℃ set is actually worse.
+    *   **Investigation points** (21.2 Core 4): identical cloth squares + the same amount of the same stain → change the temperature (20/40/60 ℃) or swap the enzyme powder for a non-enzyme powder → keep everything else the same (water volume, concentration, time, agitation, cloth) → compare cleanliness by remaining stain area or a grey-scale score; **above about 45 ℃ the enzymes denature**, so the 60 ℃ set is actually worse.
 *   **Lactose intolerance**:
     *   **Keywords**: Lactase, break down lactose, glucose and galactose.
     *   **Answer points**: lactase breaks down the lactose in milk into glucose and galactose and is used to produce lactose-free milk.
 
 ### Appendix B.2 Genetic Modification 基因改造
 *   **Definition**: changing the genetic material of an organism by removing, changing or inserting specific genes.
-*   **Steps**:
-    1.  **Isolation**: **restriction enzymes** cut the target gene out of the donor DNA and cut open the bacterial **plasmid**, producing **sticky ends**.
-    2.  **Ligation**: **DNA ligase** joins the target gene to the plasmid, forming a **recombinant plasmid**.
-    3.  **Transformation**: the recombinant plasmid is inserted into a recipient cell (e.g. a bacterium).
-    4.  **Expression**: the recipient cell (bacterium) multiplies and expresses the target gene, producing the required product.
+*   **Steps** (these are the six steps (a)–(f) of 21.3.3 – do not compress them into four):
+    1.  **(a) Isolation of the human gene**: **restriction enzymes** cut the target gene out of the donor DNA, producing **sticky ends**.
+    2.  **(b) Cutting the plasmid**: the **same (identical) restriction enzyme** cuts open the bacterial **plasmid**, producing **complementary sticky ends**.
+    3.  **(c) Ligation**: **DNA ligase** forms **phosphodiester bonds**, joining the gene to the plasmid backbone to form a **recombinant plasmid**.
+    4.  **(d) Transformation**: the recombinant plasmid is inserted into a recipient cell (e.g. a bacterium).
+    5.  **(e) Multiplication**: bacteria containing the recombinant plasmid multiply by **binary fission**, and the plasmid is copied with them.
+    6.  **(f) Expression**: the recipient cell expresses the target gene and produces the required product (e.g. human insulin).
 *   **Key concepts**: vector (plasmid), restriction enzyme, DNA ligase, sticky ends, recombinant DNA.
 *   **Applications of GM crops**:
     *   **Keywords**: herbicide resistance, pest resistance (e.g. Bt toxin), increased yield, improved nutritional qualities (e.g. Golden Rice).
     *   **Answer points**: resistance to herbicides, resistance to pests, increased yield, improved nutritional quality (e.g. Golden Rice contains more vitamin A).
 *   **Advantages of bacteria in genetic engineering**:
-    *   **Keywords**: contain plasmids, rapid reproduction, same genetic code.
-    *   **Answer points**: they contain plasmids (ideal vectors), reproduce rapidly, have a universal genetic code (so foreign genes can be expressed), and raise few ethical concerns.
+    *   **Keywords**: contain plasmids, rapid reproduction.
+    *   **Answer points**: they contain plasmids (ideal vectors), reproduce rapidly, and raise few ethical concerns.
+    *   **(Beyond syllabus – mechanism only) A universal genetic code**: as above – bacteria can "read" a human gene because the genetic code is shared; not an official keyword, only an explanation.
 
 ### Appendix B.3 Industrial Fermenter 工业发酵罐
 *   **Conditions controlled and the reasons for controlling them**:
@@ -297,16 +315,23 @@ Biotechnology and Genetic Modification
 
 ---
 
-## Appendix C Glossaries
+## Appendix C Glossary
 
-> **Core definition**: biotechnology 生物技术 — The use of living organisms to produce products that are useful to humans.
+> **Common definition (not a syllabus statement)**: biotechnology 生物技术 — The use of living organisms to produce products that are useful to humans.
+> Topic 21 contains no statement defining biotechnology (21.1 Core 1 only says bacteria are useful); this definition is for understanding only.
 *   **Genetic modification (GM)** 基因改造: Changing the genetic material of an organism by removing, changing or inserting individual genes.
-*   **Transgenic organism** 转基因生物: An organism that contains DNA from another organism.
+*   **Transgenic organism** 转基因生物 (term supplement – not a syllabus word): An organism that contains DNA from another organism.
 *   **Recombinant DNA** 重组DNA: DNA that contains genetic material from different sources.
 *   **Plasmid** 质粒: A small, circular piece of extra-chromosomal DNA found in bacteria.
 *   **Restriction enzyme** 限制性内切酶: An enzyme that cuts DNA at specific sequences, often leaving sticky ends.
 *   **DNA ligase** DNA连接酶: An enzyme that joins two pieces of DNA together.
-*   **Vector** 载体: A vehicle (e.g. a plasmid) used to transfer foreign genetic material into another organism.
+*   **Vector** 载体 (term supplement – not a syllabus word): A vehicle (e.g. a plasmid) used to transfer foreign genetic material into another organism.
+*   **Sticky end** 黏性末端: A short single-stranded overhang produced when a restriction enzyme cuts DNA; two sticky ends made by the *same* enzyme are complementary and pair by hydrogen bonds.
+*   **Recombinant plasmid** 重组质粒: A plasmid into which foreign DNA has been inserted.
+*   **Mycoprotein** 菌蛋白: Protein from fungal cells used as a high-protein food (e.g. Quorn).
+*   **Biofuel** 生物燃料: Fuel made from biological material (e.g. ethanol from yeast fermentation).
+*   **Pectin** 果胶: A polysaccharide in the middle lamella of plant cell walls; it makes fruit juice cloudy and traps juice in the tissue.
+*   **Lactose** 乳糖: The disaccharide sugar in milk, hydrolysed by lactase to glucose and galactose.
 *   **Fermenter** 发酵罐: A vessel used to grow microorganisms on a large scale under controlled conditions.
 *   **Pectinase** 果胶酶: An enzyme that breaks down pectin, used in fruit juice production to release more juice and make it clearer.
 *   **Lactase** 乳糖酶: An enzyme that breaks down lactose into glucose and galactose, used to produce lactose-free milk.
