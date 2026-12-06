@@ -23,7 +23,7 @@
 | **Cell membrane** | controls movement of substances in/out; partially permeable | ✅ | (Beyond syllabus) ~7–8 nm thick; phospholipid bilayer + proteins |
 | **Nucleus** | contains DNA, controls cell activities | ✅ | (Beyond syllabus) nuclear pores allow mRNA to pass |
 | **Cytoplasm** | site of chemical reactions; contains organelles | ✅ | (Beyond syllabus) many metabolic reactions occur here (e.g. glycolysis) |
-| **Mitochondria** | site of **aerobic respiration**, produces ATP | ✅ | (Beyond syllabus) double membrane; inner membrane folded into cristae |
+| **Mitochondria** | site of **aerobic respiration**: nutrients are oxidised completely and the **energy released is used to make ATP** | ✅ | (Beyond syllabus) double membrane; inner membrane folded into cristae |
 | **Ribosomes** | site of **protein synthesis** | ✅ | (Beyond syllabus) made of rRNA + protein; free or attached to RER |
 | **Cell wall** | provides structural support; made of **cellulose** | ❌ (plant only) | fully permeable: cellulose fibres are woven into a mesh whose pores are far larger than water molecules and solute ions, and it contains no phospholipid bilayer, so it offers **no selective barrier** – water and solutes pass freely. Plant cell wall = cellulose; bacterial cell wall different |
 | **Chloroplasts** | site of **photosynthesis**; contain chlorophyll | ❌ (**only green parts**) | **Not all plant cells have them** (e.g. root cells, epidermal cells usually lack chloroplasts) |
@@ -55,6 +55,10 @@
 
 ---
 
+> **What ATP is and where it comes from (a clarification, not extra beyond-syllabus content)**: a cell cannot use the energy released by respiration directly. That energy is first used to join **ADP and a phosphate** into **ATP (adenosine triphosphate)** – and this happens in the mitochondria. Where energy is needed (active transport, muscle contraction, protein synthesis, cell division), ATP breaks back down into ADP + phosphate and releases the energy.
+> So ATP is best thought of as the cell's **"energy currency"**: respiration "earns" it and cell processes "spend" it.
+> **How to answer**: for "where does the energy come from", writing **energy** or **ATP** is equally acceptable (choose one – do not write "ATP energy").
+
 ### 2.1.2 Bacterial cell
 
 Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryotes (animals, plants, fungi).
@@ -67,7 +71,6 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 | **Ribosomes** | protein synthesis | smaller than eukaryotes (Beyond syllabus: 70S vs 80S) |
 | **Circular DNA** | main genetic information | **free in cytoplasm** – no nuclear membrane |
 | **Plasmid** | carries extra genes (e.g. antibiotic resistance); **used in genetic engineering** | small circular DNA, can replicate and transfer between bacteria |
-| **Flagellum** | movement (some bacteria) | structure different from eukaryotic flagella |
 
 **no nucleus, no membrane-bound organelles** is a core feature of bacteria, and exams often test this distinction between bacteria and eukaryotic (animal/plant) cells.
 
@@ -75,7 +78,7 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 1. **An outer frame, but the cell is small and regular in shape**: usually rod‑shaped (bacillus), spherical (coccus) or spiral; clearly smaller than the surrounding cells (typically 0.5–5 µm – see the table below).
 2. **No nucleus visible**: there is no circular structure with a clear boundary; the genetic material is a **tangle of circular DNA with no membrane** (sometimes drawn as a coiled thread – the nucleoid region), plus **small loops** free in the cytoplasm = **plasmids**.
 3. **Both cell wall and cell membrane are drawn at the outer surface**: the frame is the wall and the membrane lies just inside it; there are **no chloroplasts, no mitochondria and no large vacuole**, and the cytoplasm contains only small dots (ribosomes).
-4. **A flagellum may be present**: a single long thread from one end = a structure for movement; having a flagellum does **not** make it an animal cell.
+4. **A flagellum may be present** (**Beyond syllabus** – not one of the six items in the 2.1 Core 2 `limited to` list; if it appears in a diagram treat it only as an identification aid, never as part of a "structures of a bacterium" answer): a single long thread from one end = a structure for movement; having a flagellum does **not** make it an animal cell.
 
 > **One‑look exclusions**: if a membrane‑bound nucleus is visible it is **not** a bacterium; if chloroplasts or a large vacuole are visible it is **not** a bacterium either.
 
@@ -252,7 +255,7 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 - [ ] Describe adaptations of: root hair cell, red blood cell, sperm cell, **egg cell**, neurone, palisade mesophyll, sieve tube, xylem vessel, **ciliated epithelial cell**.
 - [ ] Describe bacterial cell structure and compare it with eukaryotic cells.
 - [ ] State that **new cells are produced by division of existing cells**, with examples (root tip growth, wound healing, red blood cell replacement).
-- [ ] Define differentiation and give examples.
+- [ ] Explain how a cell becomes **specialised**, with one animal and one plant example (*differentiation is a textbook term; the syllabus does not use it*).
 - [ ] Arrange levels of organisation (cell → tissue → organ → system → organism).
 - [ ] Give examples for each level.
 - [ ] Calculate magnification and actual size using a ruler and/or scale bar.

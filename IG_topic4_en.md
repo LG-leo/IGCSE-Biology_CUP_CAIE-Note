@@ -30,10 +30,12 @@
 | **Carbohydrates** | C, H, O | H:O = 2:1 (general formula Cₙ(H₂O)ₙ) |
 | **Fats (lipids)** | C, H, O | Higher H:O ratio than carbohydrates |
 | **Proteins** | C, H, O, N, sometimes S | S found in sulfur‑containing amino acids (e.g. cysteine, methionine) |
-| **Vitamin C** | C, H, O | Ascorbic acid |
-| **DNA** | C, H, O, N, P | Phosphate group contains P; deoxyribose contains C,H,O; bases contain N |
+| **Vitamin C (Beyond syllabus)** | C, H, O | Ascorbic acid |
+| **DNA (Beyond syllabus)** | C, H, O, N, P | Phosphate group contains P; deoxyribose contains C,H,O; bases contain N |
 
 > **Note**: water (H₂O) is not one of the large molecules required by 4.1 – official 4.1 Core 1 lists only carbohydrates, fats and proteins. The properties and roles of water are in **Topic 3 → 3.2.1**.
+>
+> **Also beyond syllabus**: the elemental composition of **vitamin C** and **DNA** is **not** part of 4.1 Core 1 either (Core 1 lists only carbohydrates, fats and proteins; DNA is covered in Topic 17.1). These two rows are kept so that the table does not misleadingly omit nucleic acids – **you do not need to learn them**.
 
 ### 4.1.2 Food Tests (Common Chemical Tests)
 
@@ -290,7 +292,7 @@ The five points below explain where the colour comes from, to help you remember 
 
 ## Appendix B Syllabus Checklist
 
-- [ ] State the chemical elements present in carbohydrates, fats, proteins and DNA.
+- [ ] State the chemical elements present in **carbohydrates, fats and proteins** (4.1 Core 1 covers only these three; the C,H,O,N,P of DNA and the composition of vitamin C are beyond syllabus and need not be memorised).
 - [ ] Describe and explain the four main food tests (iodine, Benedict’s, Biuret, ethanol emulsion) – reagents, procedure, positive results.
 - [ ] Distinguish between reducing and non‑reducing sugars; explain why sucrose does not react directly with Benedict’s solution.
 - [ ] Define monosaccharides, disaccharides and polysaccharides; give at least one example of each.

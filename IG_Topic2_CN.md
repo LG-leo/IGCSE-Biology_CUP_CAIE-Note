@@ -21,7 +21,7 @@
 | **细胞膜 (Cell membrane)** | controls movement of substances in and out of cell; partially permeable | ✅ | （超纲拓展）厚度约 7–8 nm；磷脂双分子层 + 蛋白质 |
 | **细胞核 (Nucleus)** | contains DNA, controls cell activities | ✅ | （超纲拓展）核膜上有核孔，允许 mRNA 等分子通过 |
 | **细胞质 (Cytoplasm)** | site of chemical reactions; contains organelles | ✅ | （超纲拓展）糖酵解等具体代谢途径在此进行 |
-| **线粒体 (Mitochondria)** | site of **aerobic respiration**, produces ATP | ✅ | （超纲拓展）双层膜，内膜折叠形成嵴 (cristae) |
+| **线粒体 (Mitochondria)** | site of **aerobic respiration**：把营养物质彻底氧化分解，**释放的能量用来合成 ATP** | ✅ | （超纲拓展）双层膜，内膜折叠形成嵴 (cristae) |
 | **核糖体 (Ribosomes)** | site of **protein synthesis** | ✅ | （超纲拓展）由 rRNA 和蛋白质组成，游离或附着在粗面内质网上 |
 | **细胞壁 (Cell wall)** | provides structural support; made of **cellulose** | ❌ (植物特有) | 全透性（不控制进出）：纤维素纤维交织成网，网孔远大于水分子与溶质离子，且不含磷脂双层，因此**没有可选择的屏障**——水和溶质自由穿过。植物细胞特有，细菌细胞壁成分不同 |
 | **叶绿体 (Chloroplasts)** | site of **photosynthesis**; contains chlorophyll | ❌ (仅绿色部位) | **并非所有植物细胞都有**（如根细胞、表皮细胞通常无叶绿体） |
@@ -53,6 +53,10 @@
 
 ---
 
+> **ATP 是什么、怎么来的（补充说明，不是超纲加料）**：细胞不能直接使用呼吸作用释放出来的能量，而是先把它用来把 **ADP 和一个磷酸** 结合成 **ATP（三磷酸腺苷）**——这一步就在线粒体里进行。ATP 到了需要耗能的地方（主动运输、肌肉收缩、蛋白质合成、细胞分裂等）再分解回 ADP + 磷酸，把能量放出来。
+> 所以 ATP 可以理解成细胞里的**"能量货币"**：呼吸作用"挣钱"（合成 ATP），各项生命活动"花钱"（分解 ATP）。
+> **答题口径**：问"能量从哪来"写 **energy** 或 **ATP** 都可以，两者在评分中一样接受（只能二选一，不要写成"ATP 能量"这种混搭）。
+
 ### 2.1.2 细菌细胞 (Bacterial cell)
 
 细菌属于 **Prokaryotae** 界，其结构区别于真核生物（动植物、真菌）。
@@ -65,7 +69,6 @@
 | **核糖体 (Ribosomes)** | 蛋白质合成 | 比真核细胞小（超纲拓展：70S vs 80S） |
 | **环状DNA (Circular DNA)** | 携带主要遗传信息 | **游离在细胞质中**，无核膜包被 |
 | **质粒 (Plasmid)** | 携带额外基因（如抗生素抗性）；**常用于基因工程载体** | 小环状DNA，可复制并可在细菌间转移 |
-| **鞭毛 (Flagellum)** | 运动（某些细菌） | 结构不同于真核细胞鞭毛 |
 
 **no nucleus, no membrane-bound organelles** 是细菌的核心特征， 考试常以此为基础考察细菌和真核（动物/植物）细胞的区别。
 
@@ -73,7 +76,7 @@
 1. **有外框但整体很小、形状规则**：多为杆状 (rod/bacillus)、球状 (coccus) 或螺旋状；尺寸比周围细胞小一大截（典型 0.5–5 µm，见下表）。
 2. **看不见核**：图上找不到有明确边界的圆形细胞核；遗传物质是**一团无膜的环状 DNA**（有时画成缠绕的线团，称 nucleoid 区），另有**小环**游离在细胞质中=**质粒**。
 3. **细胞壁与细胞膜都画在最外层**：外框是细胞壁，紧贴其内是细胞膜；**没有叶绿体、没有线粒体、没有大液泡**，细胞质里只有小点（核糖体）。
-4. **可能有鞭毛 (flagellum)**：从一端伸出的单根长线=运动结构；有鞭毛不等于它是动物细胞。
+4. **可能有鞭毛 (flagellum)**（**超纲拓展**——不在 2.1 Core 2 的 `limited to` 六项清单内，图上出现时只作识别辅助，不要写进"细菌结构"的答案）：从一端伸出的单根长线=运动结构；有鞭毛不等于它是动物细胞。
 
 > **一票否定的判据**：只要图上有**核膜包被的细胞核**，就不是细菌；只要有**叶绿体或大液泡**，也不是细菌。
 
@@ -140,11 +143,12 @@
 
 #### 2.1.5.1 分化 (Differentiation)
 
-- **定义**：the process by which a cell becomes specialised to perform a specific function.
-- **干细胞 (Stem cell)**：an undifferentiated cell that can divide to produce more stem cells or differentiate into specialised cell types.
+- **核心是"变得专门化"**：细胞变成具有**特定功能**的特化细胞（specialised cell）——这是条文 2.1 Core 6 的原话（"specialised cells have specific functions"）。
+- **教材用的术语**：这个过程常被称为**分化 (differentiation)**。注意考纲**没有用这个词**，答题时写 "cells become **specialised**" 最稳；写 differentiation 也不算错，但别把它当官方术语背。
+- **干细胞 (Stem cell)**（教材术语）：一种未特化的细胞，能分裂产生更多干细胞，或变成特化细胞类型。
 - （*分化机制涉及特定基因表达变化，属 Topic 17 遗传学内容，本处不展开*）
 - **动物干细胞实例**：骨髓中的造血干细胞可分化为红细胞、白细胞等。
-- **植物干细胞实例**：分生组织 (meristem) 持续分裂分化产生新细胞。
+- **植物干细胞实例（超纲拓展）**：分生组织 (meristem) 持续分裂产生新细胞——`meristem` 一词不在 0610 任何条文内，举"根尖分生区不断分裂使根伸长"即可。
 
 #### 2.1.5.2 组织层次 (Levels of organisation)
 
@@ -247,10 +251,11 @@
 - [ ] 能**识别**（在图上指出并说出名称）动植物细胞的主要细胞器（细胞膜、细胞核、细胞质、线粒体、核糖体；植物加细胞壁、叶绿体、大液泡）——注意叶绿体仅绿色部位。**绘制细胞图不在 2.1 条文内**（条文动词是 identify in diagrams and images，不是 draw）
 - [ ] 能说出各细胞器的功能（线粒体、叶绿体、核糖体、细胞膜等）
 - [ ] 能列出动植物细胞的主要差异（至少3点）
-- [ ] 能描述根毛细胞、红细胞、精子、**卵细胞**、神经元、栅栏叶肉细胞、筛管、导管、**纤毛上皮细胞**等的适应性特征
+- [ ] 能描述**根毛细胞、红细胞、纤毛上皮细胞**的适应性特征（这三类在 2.1 Core 6 的 (a)–(f) 清单内）
+- [ ] *（跨主题参考，不属 2.1）* 精子见 Topic 16、卵细胞见 Topic 16、神经元见 Topic 14、栅栏叶肉细胞见 Topic 6；**筛管与导管不在 2.1 Core 6 清单内**，其结构在 Topic 8 讲
 - [ ] 能描述细菌细胞的结构，并与真核细胞对比
 - [ ] 能说明**新细胞由已有细胞分裂产生**，并举出例子（根尖生长、伤口愈合、红细胞更新）
-- [ ] 能定义分化，并给出例子
+- [ ] 能说明"细胞如何变得**专门化** (specialised)"，并给出动物/植物各一例（*differentiation 是教材术语，考纲未用此词*）
 - [ ] 能排列组织层次（细胞 → 组织 → 器官 → 系统 → 生物体）
 - [ ] 能给出每个层次的具体例子
 - [ ] 能计算放大倍数和实际尺寸，会使用标尺

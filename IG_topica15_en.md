@@ -18,18 +18,8 @@
 
 A **drug** is any substance taken into the body that **modifies or affects chemical reactions** in the body.
 
-Drugs can be:
-- **Medicinal** – used to treat, prevent or diagnose diseases (e.g. antibiotics, painkillers)
-- **Recreational** – taken for enjoyment or leisure rather than for medical reasons (e.g. alcohol, nicotine, caffeine)
-- **Performance‑enhancing** – used to improve physical abilities (e.g. anabolic steroids)
-
-| Category | Purpose | Examples given above | What they have in common (why all are drugs) |
-| :--- | :--- | :--- | :--- |
-| **Medicinal** | treat, prevent or diagnose disease | antibiotics, painkillers | all are substances **taken into the body** that **modify chemical reactions inside it** |
-| **Recreational** | pleasure/leisure, not medical | alcohol, nicotine, caffeine | as above – "having a medical use" is **not** part of the definition |
-| **Performance‑enhancing** | improve physical ability | anabolic steroids | as above |
-
-> This table has one purpose: **do not use legality or medical usefulness as the definition of a drug**. The definition has just two parts – taken into the body, and modifying or affecting the chemical reactions in it.
+Drugs are commonly split into medicinal, recreational and performance-enhancing groups (**an illustrative classification, not in the statements – see Appendix E**).
+The classification is not the exam point; the exam point is **how to use the definition**: any substance that is *taken into the body* and *modifies or affects chemical reactions* is a drug, and "legal or not / medical use or not" is **not** the test.
 
 **What each part of the definition is there to rule out (learn it through this logic and the sentence will not come out mangled)**:
 
@@ -75,11 +65,11 @@ Whether an antibiotic works depends on the **type of pathogen**, not on the symp
 - Resistance occurs because of **genetic variation** within a population of bacteria. A few bacteria may already possess random **mutations** that make them less susceptible to a particular antibiotic.
 
 **How antibiotic resistance develops:**
-1. When a population of bacteria is exposed to an antibiotic, the **susceptible** (non‑resistant) bacteria die.
-2. However, any bacteria that happen to have a mutation conferring resistance **survive** and reproduce.
-3. These resistant bacteria pass on the resistance allele to their offspring (by binary fission).
-4. Over time, the population of bacteria becomes dominated by the **antibiotic‑resistant strain**.
-5. This is a classic example of **natural selection** – the antibiotic acts as the **selective agent**, giving a survival advantage to resistant bacteria.
+1. **The variation already exists**: a few individuals in the population already carry random mutations that make them **insensitive** to the antibiotic (antibiotics do not "create" resistance).
+2. **The antibiotic is the selecting agent**: sensitive individuals are killed or inhibited, the **insensitive ones survive** and reproduce (passing the resistance allele to their offspring by binary fission).
+3. **The population changes**: the **proportion** of resistant individuals rises generation by generation, until the population is dominated by resistant strains.
+
+> This is the classic example of **natural selection**, with the antibiotic as the selecting agent. The full five-step chain (variation exists / many offspring / struggle for existence / differential survival and reproduction / change in allele frequency) has its own section in **Topic 18 → 18.3.3**, which is the single complete version; this section keeps only the antibiotic-resistance application rather than maintaining a second copy.
 
 **Consequences of antibiotic resistance:**
 - Antibiotics that were once effective against certain bacteria become **less effective or completely ineffective**.
@@ -103,10 +93,10 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 
 **Ways to limit development of antibiotic resistance:**
 1. **Only take antibiotics when prescribed** by a doctor for a bacterial infection. Do not take antibiotics for viral infections (e.g. colds, flu).
-2. **Complete the full course of antibiotics** – even if symptoms improve, **stopping early leaves bacteria alive** (the individuals that are **relatively less sensitive to the drug are the ones most likely to survive**); they keep multiplying → the infection **returns**, and in the returning population the **proportion of resistant individuals is higher**, so the same dose works even less well. Note: do **not** write "to make sure all the bacteria are killed" – the bacteria in the body are never all killed (the normal flora alone would rule that out), and that wording cannot explain why resistance rises.
-3. **Avoid using antibiotics in agriculture** as growth promoters for livestock. In intensive farming they are also used to **treat and prevent** bacterial disease, and this is a **key route by which resistance spreads** (resistant bacteria from animals reach humans through food, the environment or direct contact). This practice has historically contributed to the rise of resistant bacteria that can spread to humans.
-4. **Good hygiene and infection control** in hospitals and the community to reduce the spread of resistant strains.
-5. **Research and development** of new antibiotics and alternative treatments.
+2. **Take the full prescribed course** (**Beyond syllabus | mark scheme not yet verified**: 15.1 contains no such statement, but past mark schemes commonly use it, so it is kept with the wording below) – if you stop as soon as symptoms improve, bacteria are still alive (the **individuals relatively less sensitive to the drug are the ones most likely to survive**); they keep multiplying → the infection **returns**, and in the returning population the **proportion of resistant individuals is higher**. Two cautions: ① do **not** write "to make sure all the bacteria are killed" – the bacteria in the body are never all killed (the normal flora alone rules that out) and it cannot explain why resistance rises; ② phrase it as "**take the full prescribed course**", not "you must finish every tablet".
+3. **Cut unnecessary use in other settings**: growth promotion in agriculture, cross-infection in hospitals and the community, and the pipeline of new drugs – these three are illustrative only; details are in **Appendix E** (beyond syllabus).
+
+> For marks, the first two points (use only when essential / take the full prescribed course) are the backbone; the last three are worth half a sentence each – do not spend your answer on them.
 
 **Example — MRSA:**
 - MRSA is a strain of the bacterium *Staphylococcus aureus* that has become resistant to multiple antibiotics, including methicillin and often others.
@@ -145,7 +135,7 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 | Thinking resistance is caused by the antibiotic | Resistance is caused by **random mutations** that already exist in the bacterial population. The antibiotic simply selects for bacteria that have these mutations |
 | Saying "a bacterium becomes immune to an antibiotic" | Use the term **resistant**, not "immune". Immunity is a specific term used for the vertebrate immune system |
 | Writing "antibiotics work on the common cold" | The common cold is caused by a **virus**, so antibiotics are **ineffective** and should not be used |
-| Stopping a course of antibiotics early "to save them for next time" | This is dangerous – complete the full course. **There is only one mechanism**: with symptoms improved, bacteria are still alive, and the **individuals that are relatively less sensitive to the drug are the ones most likely to survive and keep multiplying**, so the infection returns with a **higher proportion of resistant individuals** |
+| Stopping a course of antibiotics early "to save them for next time" | This is dangerous – take the full **prescribed** course (**Beyond syllabus – mark scheme not yet verified**). **There is only one mechanism**: with symptoms improved, bacteria are still alive, and the **individuals that are relatively less sensitive to the drug are the ones most likely to survive and keep multiplying**, so the infection returns with a **higher proportion of resistant individuals** |
 | Confusing MRSA with a virus | MRSA is a **bacterium**, not a virus. It is a strain of *Staphylococcus aureus* that is resistant to methicillin and other antibiotics |
 | Not giving a reason for limiting antibiotic use | The key argument: reducing unnecessary use **reduces selection pressure**, so resistant strains are less likely to develop and spread |
 
@@ -160,3 +150,31 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 ---
 
 > Written against the CAIE 0610 (2026–2028) syllabus section by section; content outside the syllabus is labelled *(Beyond syllabus)*.
+
+## Appendix E Beyond syllabus: examples not in the statements
+
+> Everything here lies outside the 15.1 statements. Its only job is to give concrete settings for "use antibiotics only when essential"; **you do not need to learn it**. Omitting it costs no marks, and including it earns none.
+
+**(a) Splitting drugs by purpose**
+
+| Category | Purpose | Typical examples |
+| :--- | :--- | :--- |
+| **Medicinal** | treat, prevent or diagnose disease | antibiotics, painkillers |
+| **Recreational** | pleasure/leisure, not medical | alcohol, nicotine, caffeine |
+| **Performance-enhancing** | improve physical ability | anabolic steroids |
+
+What they share: all are substances **taken into the body** that **modify or affect chemical reactions** – which is why they are all drugs, and why "legal or not / medical use or not" cannot be the test.
+
+**(b) Antibiotics in agriculture**
+
+- **Growth promotion**: low doses added to feed over long periods were historically used to speed up weight gain in livestock.
+- **Treatment and prevention**: used to control bacterial disease under intensive farming.
+- **Why it matters for resistance**: resistant bacteria from animals can reach humans through **food, the environment or direct contact** – an additional route of spread beyond the "unnecessary human use" in the statement.
+
+**(c) Infection control in hospitals and the community**
+
+Resistant strains such as MRSA spread by **contact**: hands, equipment, wounds and invasive devices. Hand-washing, sterilising equipment, isolating infected patients and prudent prescribing work together by **breaking the chain of transmission** – they do not kill the resistant bacteria inside a patient.
+
+**(d) Developing new antibiotics**
+
+Resistance makes old drugs fail, so new ones are needed. Development is slow and expensive, while using fewer antibiotics extends the useful life of existing drugs – which is why "only when essential" also makes economic sense.
