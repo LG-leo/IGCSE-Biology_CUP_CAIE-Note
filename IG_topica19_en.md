@@ -81,10 +81,12 @@ Reasons for energy loss between trophic levels:
 
 | Reason for Energy Loss | Explanation |
 |------------------------|-------------|
-| **Respiration** | Organisms convert chemical energy into heat energy through respiration, which is released into the environment |
-| **Not digested/absorbed** | Some food is egested as faeces, not absorbed by the organism |
-| **Movement and growth** | Energy is used for life processes such as movement and maintaining body temperature |
-| **Not eaten** | Some organisms die before being eaten by the next trophic level |
+| **Respiration, including movement and maintaining body temperature** | Respiration breaks down organic compounds; only part of the released chemical energy is used for **muscle movement and maintaining body temperature**, and the rest is lost to the environment as **heat** |
+| **Energy in excretory waste (urine)** | Urea and other nitrogenous waste formed by deamination still contain energy and leave the body in urine, so this energy is **not** passed to the next trophic level |
+| **Not digested/absorbed (faeces)** | Some food is not absorbed and is egested as faeces, so its energy is never assimilated |
+| **Not eaten** | Some organisms die before being eaten by the next trophic level; their energy passes to decomposers |
+
+> ⚠️ **"Growth" is not a reason for energy loss**: energy used for growth becomes biomass, and it **can still be passed on** if the organism is eaten by the next trophic level — so growth is not a loss.
 
 #### 19.2.5.2 Why do food chains usually have fewer than five trophic levels?
 
@@ -116,20 +118,27 @@ The carbon cycle describes the flow of carbon between living organisms and the n
 | **Formation of fossil fuels** | Organic matter → Fossil fuels | Ancient organisms buried under anaerobic conditions over millions of years form coal, oil, and natural gas |
 | **Combustion** | Fossil fuels → Atmospheric CO₂ | Burning fossil fuels releases CO₂ |
 
-**Carbon Cycle (Text Diagram):**
+**Carbon cycle (arrow form – every arrow carries its own direction, so nothing depends on column alignment):**
 
 ```
-    Atmospheric CO₂
-        ↑      ↓
-    Respiration  Photosynthesis
-        ↑      ↓
-      Organisms (organic compounds)
-        ↑      ↓
-    Feeding → Death → Decomposition
-        ↑
-    Fossil fuels → Combustion
+ATMOSPHERE (CO2)
+  (1) photosynthesis:  atmospheric CO2     -->  organic matter (organisms)   [the only entry point into the biosphere]
+  (2) respiration:     organic matter      -->  atmospheric CO2             [releasing energy from organic molecules]
+  (3) decomposition:   dead bodies/faeces  -->  decomposers  -->  atmospheric CO2
+  (4) combustion:      fossil fuels        -->  atmospheric CO2             [fossil fuels formed from buried remains]
+  (5) feeding:         organism A          -->  organism B                  [carbon passes along the food chain, never to the air]
+  (6) death/egestion:  organisms           -->  dead bodies, faeces         [feeds the decomposer branch]
+  (7) burial:          dead bodies         -->  fossil fuels                [anaerobic, over millions of years]
 ```
 
+**How to read it:**
+
+1. **Photosynthesis**: atmospheric CO2 --> organic matter - the **only entry point** of carbon into the biosphere.
+2. **Respiration / decomposition / combustion**: three **separate** routes that each return CO2 to the atmosphere; do not merge them into one arrow when answering.
+3. **Feeding**: carbon passes **between organisms** only and never goes straight back to the air, so it is not an arrow into or out of the atmosphere.
+4. **Decomposition**: dead bodies/faeces --> decomposers --> atmospheric CO2; the decomposers' own respiration belongs to the "respiration" class.
+5. **Fossil fuels**: formed from remains buried under anaerobic conditions over millions of years; carbon only returns to the atmosphere on combustion.
+6. In an exam you are given a **cycle diagram**: first count the arrows entering and leaving the atmosphere, then match each one against the table above (process -> from -> to). Do not guess from the drawing's layout.
 ### 19.3.2 🔹 Nitrogen Cycle — Supplement
 
 The nitrogen cycle describes the transformation of nitrogen in the environment. Key processes include:
@@ -145,6 +154,8 @@ The nitrogen cycle describes the transformation of nitrogen in the environment. 
 | **Feeding and digestion** | Animals obtain proteins by eating plants; proteins are digested and used to make their own proteins | — |
 | **Deamination** | Animals break down excess amino acids → produces nitrogenous waste (e.g. urea) | — |
 | **Denitrification** | Nitrates (NO₃⁻) → nitrogen gas (N₂) released back into the atmosphere | Denitrifying bacteria |
+
+> **Order hint**: **nitrogen fixation** is the **entry** of N₂ into living organisms and is **parallel** to **nitrification** (ammonium ions → nitrate) — it is not a later step. The urea from **deamination** returns to the decomposers, and only then is the cycle closed.
 
 **Summary of Microorganisms' Roles in the Nitrogen Cycle:**
 
@@ -234,7 +245,7 @@ Organisms and Their Environment
 │   └── Low energy transfer efficiency (~10%), food chains usually ≤ 5 levels
 ├── 19.3 Nutrient Cycles
 │   ├── Carbon cycle: photosynthesis, respiration, feeding, decomposition, fossil fuels, combustion
-│   └── Nitrogen cycle: decomposition → nitrification → nitrogen fixation → absorption → deamination → denitrification
+│   └── Nitrogen cycle: entry (nitrogen fixation: bacteria / lightning) → ammonium ion pool (decomposition) ⇄ nitrate (nitrification ↑ / denitrification ↓) → absorption of nitrate by plants → amino acids / proteins → feeding → deamination to urea (back to decomposition)
 └── 19.4 Populations
     ├── Population / Community / Ecosystem
     ├── Affecting factors: food, competition, predation, disease
@@ -247,7 +258,7 @@ Organisms and Their Environment
 
 | Trap | Correct understanding | Typical wrong-option features |
 | :--- | :--- | :--- |
-| **Confusing population and community** | Population = individuals of one species; community = all the populations of different species. | Options that describe “all the animals in a forest” as a population (it is a community). |
+| **Confusing population and community** | Population = the individuals of **one** species in an area at the same time; community = **all** the populations of different species (plants, animals and microorganisms). | Options that describe “all the animals in a forest” as a population — it contains several species, so it is **not a population**; and it is **not a community** either, because a community must also include plants and microorganisms. |
 | **Confusing a food chain and a food web** | A food chain is a linear pathway; a food web is several interconnected chains. | Options that describe a food web as “a single pathway of energy flow”. |
 | **Confusing a pyramid of numbers and a pyramid of biomass** | A pyramid of numbers can be inverted (e.g. oak tree → insects); a pyramid of biomass is usually a normal pyramid. | Options that state “pyramid of numbers is always pyramid-shaped”. |
 | **Confusing nitrification, nitrogen fixation and denitrification** | Nitrification: NH₄⁺ → NO₃⁻; nitrogen fixation: N₂ → NH₃; denitrification: NO₃⁻ → N₂. | Options that state “denitrification converts N₂ to NO₃⁻”. |

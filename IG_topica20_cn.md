@@ -37,7 +37,7 @@
 | 题型 | 真题关键词 | 答题模板 (按评分标准) |
 | :--- | :--- | :--- |
 | **森林砍伐的影响** | Explain the undesirable effects of deforestation. | **Reduced biodiversity**: loss of habitats for many species, leading to extinction. **Loss of soil**: tree roots hold soil together; without them, soil is easily eroded by rain and wind. **Flooding**: less water absorbed by trees and soil, increased surface runoff leads to flooding. **Increase in atmospheric CO₂**: fewer trees for photosynthesis and burning/rotting trees release CO₂. |
-| **富营养化过程 (6分题)** | Explain the process of eutrophication. | 1. Excess nitrates/phosphates from fertiliser/sewage enter water. 2. Algae and aquatic plants grow rapidly (algal bloom). 3. Algae block sunlight → submerged plants die. 4. Dead matter decomposed by bacteria (decomposers). 5. Bacteria increase → aerobic respiration uses up oxygen. 6. Dissolved oxygen decreases → fish and other organisms die. |
+| **富营养化过程 (6 分题；7 步编号)** | Explain the process of eutrophication. | **7 步，编号与正文 20.3.2 完全一致：** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 3. Algae block light → underwater plants die *(Beyond syllabus)*. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. |
 | **温室效应增强** | Explain the enhanced greenhouse effect and how it leads to climate change. | Human activities (burning fossil fuels, deforestation, agriculture) release greenhouse gases (CO₂, methane). These gases trap infrared (thermal) radiation in the atmosphere. This causes the enhanced greenhouse effect, leading to global warming and climate change (rising sea levels, extreme weather). |
 | **可持续森林管理** | Describe how forests can be conserved sustainably. | **Education**: teaching the importance of forests and sustainable use. **Protected areas**: establishing national parks and reserves. **Quotas**: limiting the amount of timber harvested. **Replanting**: planting new trees to replace those cut down. |
 | **可持续渔业管理** | Describe how fish stocks can be conserved sustainably. | **Education**: educating fishermen about sustainable practices. **Closed seasons**: banning fishing during breeding seasons. **Protected areas**: creating marine protected areas. **Controlled net types and mesh size**: using nets that allow small/young fish to escape. **Quotas**: setting limits on total catch. **Monitoring**: regularly assessing fish populations. |
@@ -154,18 +154,21 @@
 
 ### 20.3.2 🔹 富营养化 (Eutrophication) — 补充
 
-富营养化是过量养分（硝酸盐、磷酸盐）对水生生态系统造成严重破坏的过程。步骤如下：
+富营养化是过量养分（硝酸盐、磷酸盐）对水生生态系统造成严重破坏的过程。步骤如下（**全套 7 步，正文 / 附录 B / 附录 G 统一使用这一套编号**）：
 
 | 步骤 | 发生什么 |
 |------|---------|
-| 1 | **硝酸盐和其他离子的可用性增加** — 肥料（或污水）流入河流/湖泊 |
-| 2 | **生产者（藻类）大量生长** — 藻类和浮游植物迅速繁殖（藻华） |
-| 3 | **死亡后分解增加** — 藻类死亡后，分解者（细菌）分解它们 |
-| 4 | **分解者的有氧呼吸增加** — 分解者消耗大量溶解氧 |
-| 5 | **溶解氧减少** — 水中的氧气水平急剧下降 |
-| 6 | **需要溶解氧的生物死亡** — 鱼类和其他水生动物窒息死亡 |
+| 1 | **含硝酸盐 / 磷酸盐的肥料随雨水淋洗进入水体** — 肥料（或未经处理的污水）被雨水冲入河流 / 湖泊，硝酸盐、磷酸盐等离子的可用性增加 |
+| 2 | **藻类大量繁殖（藻华）** — 藻类和浮游植物迅速增殖，覆盖水面 |
+| 3 | **藻类覆盖水面遮光 → 水下植物死亡** — 水面被藻类遮住，水下（沉水）植物得不到光，光合作用停止而死亡（**超纲拓展**） |
+| 4 | **分解者大量繁殖并分解死亡的有机体** — 藻类与水下植物死亡后，细菌、真菌等分解者以它们为食并大量增殖 |
+| 5 | **分解者进行有氧呼吸，消耗溶解氧** — 分解过程消耗水中大量溶解氧 |
+| 6 | **溶解氧下降** — 水中氧气水平急剧下降 |
+| 7 | **需要溶解氧的生物死亡** — 鱼类和其他水生需氧生物窒息死亡 |
 
-> **总结**：过量养分 → 藻华 → 藻类死亡 → 分解者大量繁殖 → 氧气耗尽 → 鱼类死亡
+> **一句话链**：肥料淋洗入水 → 藻华 → 遮光、水下植物死亡 → 分解者繁殖 → 有氧呼吸耗氧 → 溶解氧下降 → 鱼类死亡
+
+> ⚠️ **考纲口径**：`syllabus_whole.md` 20.3 Supplement 4 的必答要点是 6 条 —— ①硝酸盐和其他离子可用性增加 ②生产者生长增加 ③生产者死亡后分解增加 ④分解者有氧呼吸增加 ⑤溶解氧减少 ⑥需要溶解氧的生物死亡。上表第 ③ 步（遮光）是教材常见补充，已标**超纲拓展**；答题时 6 条必写，③ 可写可不写。但**编号一律按上表的 7 步**，与附录 B 保持一致。
 
 ### 20.3.3 🔹 不可生物降解塑料 (Non-biodegradable Plastics)
 
@@ -180,10 +183,16 @@
 | **二氧化碳 (CO₂)** | 燃烧化石燃料（煤、石油、天然气）、森林砍伐、工业过程 | **增强温室效应** → 全球变暖 → **气候变化** |
 | **甲烷 (CH₄)** | 养牛（消化过程）、水稻田、垃圾填埋场、天然气泄漏 | **增强温室效应**（甲烷是比 CO₂ 更强的温室气体） |
 
-**增强温室效应与气候变化：**
+**温室效应的机制（先有"自然"，才谈"增强"）：**
 
-- 温室气体（CO₂、CH₄）将热量困在地球大气层中。
-- 人类活动 **增加了这些气体的浓度** → **增强温室效应** → 全球气温上升 → **气候变化**（极端天气、海平面上升、栖息地丧失）。
+1. **太阳辐射**（短波辐射）穿过大气层到达地表 → **地表吸收并升温**。
+2. 升温的地表向外放出**长波（红外）辐射**。
+3. 大气中的 **CO₂、CH₄ 等温室气体吸收**这部分红外辐射，并向**各个方向再辐射**（其中一部分射回地表）→ **大气和地表温度进一步升高**。
+
+**自然温室效应 vs 增强温室效应：**
+
+- **自然温室效应 (natural greenhouse effect)**：上面 3 步是**自然过程**。没有它，地球平均气温会低得多，生命难以维持；它**不是**人类造成的。
+- **增强温室效应 (enhanced greenhouse effect)**：人类活动（燃烧化石燃料、森林砍伐、农业）**增加**了 CO₂ 和 CH₄ 的浓度 → 第 3 步吸收并再辐射的红外辐射**更多** → 大气升温**超出自然水平** → 全球变暖 → **气候变化**（极端天气、海平面上升、栖息地丧失）。
 
 ---
 
@@ -321,5 +330,5 @@
 1. **Paper 2 (选择题)**：重点复习正文各 `N.x` 小节中的**加粗定义与关键词**及**附录 C 常见考试陷阱**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。
 2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
-4. **实验重点**：Topic 20 常结合富营养化过程 (eutrophication) 的排序题出题。熟悉8步过程的顺序和因果关系。
+4. **实验重点**：Topic 20 常结合富营养化过程 (eutrophication) 的排序题出题。按**正文 20.3.2 的 7 步编号**（与附录 B 同一套）背熟顺序与因果关系：① 肥料淋洗入水 → ② 藻华 → ③ 遮光、水下植物死亡 → ④ 分解者繁殖 → ⑤ 有氧呼吸耗氧 → ⑥ 溶解氧下降 → ⑦ 鱼类等需氧生物死亡。
 5. **跨 Topic 联系**：Topic 20 常与 **Topic 19 (Organisms and their environment)**（碳循环、氮循环、食物网）结合出题。

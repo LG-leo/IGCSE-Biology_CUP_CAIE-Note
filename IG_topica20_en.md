@@ -31,7 +31,7 @@
 | Question type | Question keyword | Answer template (according to the mark scheme) |
 | :--- | :--- | :--- |
 | **Effects of deforestation** | Explain the undesirable effects of deforestation. | **Reduced biodiversity**: loss of habitats for many species, leading to extinction. **Loss of soil**: tree roots hold soil together; without them, soil is easily eroded by rain and wind. **Flooding**: less water absorbed by trees and soil, increased surface runoff leads to flooding. **Increase in atmospheric CO₂**: fewer trees for photosynthesis and burning/rotting trees release CO₂. |
-| **The process of eutrophication (6-mark question)** | Explain the process of eutrophication. | 1. Excess nitrates/phosphates from fertiliser/sewage enter water. 2. Algae and aquatic plants grow rapidly (algal bloom). 3. Algae block sunlight → submerged plants die. 4. Dead matter decomposed by bacteria (decomposers). 5. Bacteria increase → aerobic respiration uses up oxygen. 6. Dissolved oxygen decreases → fish and other organisms die. |
+| **The process of eutrophication (6-mark question; 7-step numbering)** | Explain the process of eutrophication. | **7 steps, numbered exactly as in §20.3.2:** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 3. Algae block light → underwater plants die *(Beyond syllabus)*. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. |
 | **Enhanced greenhouse effect** | Explain the enhanced greenhouse effect and how it leads to climate change. | Human activities (burning fossil fuels, deforestation, agriculture) release greenhouse gases (CO₂, methane). These gases trap infrared (thermal) radiation in the atmosphere. This causes the enhanced greenhouse effect, leading to global warming and climate change (rising sea levels, extreme weather). |
 | **Sustainable forest management** | Describe how forests can be conserved sustainably. | **Education**: teaching the importance of forests and sustainable use. **Protected areas**: establishing national parks and reserves. **Quotas**: limiting the amount of timber harvested. **Replanting**: planting new trees to replace those cut down. |
 | **Sustainable management of fish stocks** | Describe how fish stocks can be conserved sustainably. | **Education**: educating fishermen about sustainable practices. **Closed seasons**: banning fishing during breeding seasons. **Protected areas**: creating marine protected areas. **Controlled net types and mesh size**: using nets that allow small/young fish to escape. **Quotas**: setting limits on total catch. **Monitoring**: regularly assessing fish populations. |
@@ -136,18 +136,21 @@
 
 ### 20.3.2 🔹 Eutrophication (富营养化) — Supplement
 
-Eutrophication is the process by which excess nutrients (nitrates, phosphates) cause severe damage to aquatic ecosystems. The steps are:
+Eutrophication is the process by which excess nutrients (nitrates, phosphates) cause severe damage to aquatic ecosystems. The steps are (**the full 7-step chain; the same numbering is used here and in Appendix B**):
 
 | Step | What Happens |
 |------|-------------|
-| 1 | **Increased availability of nitrate and other ions** — fertilisers (or sewage) wash into rivers/lakes |
-| 2 | **Increased growth of producers** — algae and aquatic plants grow rapidly (algal bloom) |
-| 3 | **Increased decomposition after death** — when the algae die, decomposers (bacteria) break them down |
-| 4 | **Increased aerobic respiration by decomposers** — decomposers use up large amounts of dissolved oxygen |
-| 5 | **Reduction in dissolved oxygen** — oxygen levels in the water drop dramatically |
-| 6 | **Death of organisms requiring dissolved oxygen** — fish and other aquatic animals suffocate and die |
+| 1 | **Nitrate- and phosphate-containing fertiliser is washed into the water by rain** — fertiliser (or untreated sewage) is carried into rivers/lakes, so the availability of nitrate and other ions increases |
+| 2 | **Algae grow rapidly (algal bloom)** — algae and phytoplankton multiply quickly and cover the water surface |
+| 3 | **Algae cover the surface and block light → underwater plants die** — submerged plants receive no light, so photosynthesis stops and they die (**Beyond syllabus**) |
+| 4 | **Decomposers multiply and break down the dead organic matter** — bacteria and fungi feed on the dead algae and plants and increase in number |
+| 5 | **Decomposers respire aerobically, using up dissolved oxygen** — decomposition consumes large amounts of dissolved oxygen |
+| 6 | **Dissolved oxygen decreases** — oxygen levels in the water drop dramatically |
+| 7 | **Organisms that require dissolved oxygen die** — fish and other aerobic aquatic organisms suffocate and die |
 
-> **Summary**: Excess nutrients → algal bloom → algae die → decomposers multiply → oxygen depleted → fish die
+> **One-line chain**: fertiliser washed in → algal bloom → light blocked, underwater plants die → decomposers multiply → aerobic respiration uses up oxygen → dissolved oxygen falls → fish die
+
+> ⚠️ **Syllabus scope**: the required points in `syllabus_whole.md` 20.3 Supplement 4 are the **6** items — (i) increased availability of nitrate and other ions, (ii) increased growth of producers, (iii) increased decomposition after death of producers, (iv) increased aerobic respiration by decomposers, (v) reduction in dissolved oxygen, (vi) death of organisms requiring dissolved oxygen. Step 3 (shading) in the table above is a common textbook addition and is marked **(Beyond syllabus)**; the 6 items must always be written, step 3 is optional. **But always use the 7-step numbering above**, so that it matches Appendix B.
 
 ### 20.3.3 🔹 Non-biodegradable Plastics
 
@@ -162,10 +165,16 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | **Carbon dioxide (CO₂)** | Burning fossil fuels (coal, oil, gas), deforestation, industrial processes | **Enhanced greenhouse effect** → global warming → **climate change** |
 | **Methane (CH₄)** | Cattle farming (digestive processes), rice paddies, landfill sites, natural gas leaks | **Enhanced greenhouse effect** (methane is a more potent greenhouse gas than CO₂) |
 
-**The Enhanced Greenhouse Effect & Climate Change:**
+**Mechanism of the greenhouse effect (the natural effect comes first, then the "enhanced" one):**
 
-- Greenhouse gases (CO₂, CH₄) trap heat in the Earth's atmosphere.
-- Human activities have **increased the concentration** of these gases → **enhanced greenhouse effect** → global temperatures rise → **climate change** (extreme weather, rising sea levels, habitat loss).
+1. **Solar radiation** (short-wavelength) passes through the atmosphere and reaches the Earth's surface → **the surface absorbs it and warms up**.
+2. The warmed surface emits **long-wavelength (infrared) radiation**.
+3. **Greenhouse gases such as CO₂ and CH₄ absorb** this infrared radiation and **re-radiate it in all directions** (partly back towards the surface) → **the atmosphere and the surface become warmer still**.
+
+**Natural greenhouse effect vs enhanced greenhouse effect:**
+
+- **Natural greenhouse effect**: steps 1-3 above are a **natural** process. Without it the Earth's average temperature would be far lower and life would be difficult to sustain; it is **not** caused by humans.
+- **Enhanced greenhouse effect**: human activities (burning fossil fuels, deforestation, agriculture) have **increased the concentration** of CO₂ and CH₄ → more infrared radiation is absorbed and re-radiated in step 3 → the atmosphere warms **beyond the natural level** → global warming → **climate change** (extreme weather, rising sea levels, habitat loss).
 
 ---
 
