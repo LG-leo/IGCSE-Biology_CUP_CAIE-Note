@@ -9,6 +9,7 @@ on:
       - 'syllabus_CAIE_26~28.md'
       - 'web/**'
       - 'tools/build_site.mjs'
+      - 'tools/check_site.mjs'
       - 'tools/vendor/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
