@@ -74,6 +74,28 @@ Syllabus 3.1 Core 5 requires you to “investigate the factors that influence di
 
 **Expected conclusion**: the smaller the cube → the larger the surface area : volume ratio and the shorter the distance from the centre to the surface → the larger the proportion of the block penetrated in a given time, and the shorter the time needed for the whole block to change colour. So the rate of diffusion rises as the **distance falls** and the **surface area : volume ratio rises** – exactly the *surface area* and *distance* factors of 3.1 Core 5.
 
+#### 3.1.4.1 The other two factors: temperature and concentration gradient
+
+3.1 Core 5 lists **four** factors (surface area, temperature, concentration gradient, distance). The agar-block experiment above covers only **surface area** and **distance** – and covers them **coupled**: making the block bigger lengthens the distance *and* lowers the surface area : volume ratio at the same time, so the two cannot be separated. The remaining two factors each need their own design.
+
+**(a) Temperature**
+
+- Cut agar blocks of the **same size** (e.g. all 1 cm cubes, 3 per temperature) and put them into water baths at **20 ℃ / 40 ℃ / 60 ℃**; dye type and concentration, soaking time and blotting method are all identical.
+- Dependent variable: depth of dye penetration (mm) or time for the whole block to change colour (s).
+- Expected: higher temperature → greater **average kinetic energy** of the molecules and ions → larger distance covered by random movement per unit time → deeper penetration and faster colour change.
+- Common error: bring the dye solution to the **same temperature** as the bath before adding the blocks, otherwise the first 1–2 min are not at the set temperature; check that the agar has not softened at 60 ℃.
+
+**(b) Concentration gradient**
+
+- Cut agar blocks of the **same size** and put them into dye solutions of different concentration at the **same temperature** (e.g. **0.1 / 0.5 / 1.0 mol/dm³**, or 0.5% / 1% / 2%), for the same time.
+- Dependent variable as above.
+- Expected: the higher the outside concentration → the **steeper the concentration difference (gradient)** → the more particles enter per unit time → deeper penetration.
+- Common error: this factor changes the **gradient**, not "how well dye diffuses"; the rate depends on the difference, not on the absolute value.
+
+**(c) How to separate surface area from distance (a marking point)**
+
+- To show that **distance** rather than surface area is doing the work, use the **same volume in different shapes**: make a 1 × 1 × 4 cm rod and a 2 × 2 × 1 cm slab from the same volume. Their surface areas are similar but their thinnest dimensions differ, so a difference in the results shows that the two factors act independently.
+
 **Link to organisms**: alveoli, villi, gill filaments and root hairs are all “thin (short distance) + large surface area” structures that keep the rate of exchange high enough; a large organism cannot rely on diffusion alone and needs a transport system (see Topic 9).
 
 **Safety and errors**: cutting agar with a blade → use a cutting board, keep the edge pointing away, keep fingers behind the blade; dye stains skin and clothing → wear goggles and, if required, gloves; the blotting force and time must be the same for all groups; uneven cut faces and subjective colour boundaries cause reading errors, which is why 3 cubes per size are averaged.

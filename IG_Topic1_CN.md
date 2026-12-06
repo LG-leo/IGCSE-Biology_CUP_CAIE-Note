@@ -69,7 +69,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
   - "a branching diagram used to show evolutionary relationships" → 这是 **phylogenetic tree**，不是 **dichotomous key**。这是 Paper 2 选择题高频混淆点。
 - **会造也会用**：完整走通的键、造键五步、补全残缺键的练习见 **1.2.5**（官方 Core 1.2.4 要求 construct **与** use 两种能力）。
 
-### 1.2.4 分类与进化关系
+### 1.2.4 分类与进化关系（Supplement）
 
 - **分类是现代分类学的核心原则**：classification aims to show **how closely related organisms are through evolution**。
 - **DNA 碱基序列**：亲缘关系越近，碱基序列相似度越高。
@@ -121,7 +121,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ## 1.3 生物的主要类群 (Features of organisms)
 
-### 1.3.1 五界系统 (Five Kingdoms)
+### 1.3.1 五界系统 (Five Kingdoms)（Supplement）
 
 | 界 | 主要特征 | 例子 |
 |:---|:---|:---|
@@ -137,14 +137,14 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 - "Which kingdom has members that are prokaryotic?" → **Prokaryotae**。
 - 有机体可以属于多个界？**No**，每个物种只能属于一个界。
 
-### 1.3.2 病毒 (Viruses)
+### 1.3.2 病毒 (Viruses)（Supplement）
 
 - **为什么不是生物**：**not considered living**; 没有细胞结构，只有 **protein coat** 和 **genetic material (DNA or RNA)**; **reproduce only inside living host cells**。
 - **不属于任何界**：acellular (非细胞形态), 不能独立代谢。
 - **考题示例**："Which row correctly describes a virus?" Paper 2 干扰项可能包括 "has a nucleus", "can reproduce outside a host", "is prokaryotic"。
 - **Paper 4 答题模板**：必须写出两个关键词：**"protein coat"** 和 **"reproduce only inside living host cells"**。只写一个不完整。
 
-### 1.3.3 植物类群 (Plant Groups) – 详细版
+### 1.3.3 植物类群 (Plant Groups) – 详细版（Supplement）
 
 #### 1.3.3.1 蕨类 (Ferns / Pteridophytes)
 

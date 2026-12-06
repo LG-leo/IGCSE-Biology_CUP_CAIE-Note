@@ -94,6 +94,15 @@ Changes during inspiration (inhalation) and expiration (exhalation):
 | **Inhalation** | contracts → flattens | contract | lift up and out | **increases** | **decreases (below atmospheric)** | **in** |
 | **Exhalation** | relaxes → domes up | relax | move down | **decreases** | **increases (above atmospheric)** | **out** |
 
+
+**How "volume increases" becomes "pressure falls" (this is where the Supplement 8 explain marks are)**:
+
+1. **How the volume increases**: the diaphragm contracts and flattens → the **vertical** diameter of the thorax increases; the external intercostal muscles contract and rotate the ribs **up and outwards** about the vertebral column → the **front-to-back and side-to-side** diameters increase. All three diameters increase → thoracic volume increases → the lungs are stretched passively.
+2. **How the pressure falls**: the **amount** of gas in the lungs has not yet changed (no air has entered), but the **space** holding it has become larger → the number of molecules per unit volume (gas density) falls → **the pressure inside the lungs is lower than atmospheric pressure** → air moves **in** down the pressure gradient until the two pressures are equal.
+3. Expiration is the same logic in reverse: volume decreases → density rises → intrapulmonary pressure is **above** atmospheric → air is pushed out.
+
+> In the "intrapulmonary pressure" column, the comparison is always with **atmospheric pressure** ("below/above atmospheric" scores; "smaller/larger" on its own does not).
+
 > **Forced exhalation (Supplement)**: internal intercostal muscles contract, pulling ribs down further, reducing thoracic volume more → faster, harder exhalation.
 
 ---

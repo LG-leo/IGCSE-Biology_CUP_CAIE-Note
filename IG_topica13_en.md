@@ -78,11 +78,10 @@ The urinary system filters blood and produces and excretes urine.
 
 ---
 
-> **Recognising cortex, medulla and renal pelvis in a longitudinal section of a kidney (13.1 Supplement identify statement: check shade first, then look for striping)**
+> **Recognising the cortex and medulla in a longitudinal section of a kidney (13.1 Supplement 4: `limited to` the cortex and medulla – check shade first, then look for striping)**
 >
 > - **Recognising the cortex**: ① position – the **outermost layer** of the kidney, just under the capsule. ② shape/colour – a **darker, evenly granular** region. ③ neighbours – the capsule outside, and a **bow-shaped (arched) boundary** with the medulla inside. ④ most easily confused with the medulla: the cortex is **granular (fine dots) with no stripes**, whereas the medulla is striped. The graininess comes from the **glomeruli inside Bowman's capsules**.
 > - **Recognising the medulla**: ① position – the **inner layer**, deep to the cortex. ② shape/colour – lighter, made of **radially parallel stripes** (like the teeth of a comb or rays of light). ③ neighbours – the points of the stripes face the renal pelvis on the hilum side. ④ most easily confused with the cortex (see above): **the striped region is always the medulla**, and the stripes are **loops of Henle and collecting ducts running parallel**.
-> - **Recognising the renal pelvis**: ① position – **central and medial**, next to the hilum. ② shape – a **funnel-shaped cavity** (a pale space) that collects urine from the medulla. ③ neighbours – collecting ducts open into it upstream; **downstream it continues directly as the ureter**. ④ most easily confused with the gall bladder/bladder (all are cavities): the renal pelvis is **inside the kidney** and is **continuous with the ureter**.
 
 ### 13.1.6 Basic Structure and Function of the Kidney
 
@@ -213,6 +212,13 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 ### 13.1.9 Importance of Excretion (high‑frequency exam topic) (Supplement)
 
 - **Removal of toxic metabolic waste**: accumulation of urea, CO₂ etc. disrupts normal cell function.
+
+  **Why urea is toxic (13.1 statement 9: `limited to` the toxicity of urea – this is the explain point you must be able to write)**
+
+  - **Where it comes from**: the liver **deaminates** excess amino acids → **urea** is produced. Amino acids cannot be stored, so the excess must be dealt with and urea is **produced continuously**.
+  - **Why it is harmful**: urea is a nitrogen-containing waste. It dissolves in the blood, **enters cells** and **interferes with enzyme-controlled metabolism**, and affects the normal functioning of cell membranes. The higher the concentration, the greater the interference.
+  - **Why it must be excreted**: urea is **not reused** by the body, so if the kidney does not remove it, it **accumulates** in the blood → metabolism in cells throughout the body is inhibited.
+  - **Answer chain (A → process → because → result)**: `urea is made in the liver by deamination → carried in the blood to the kidney → because urea is toxic and interferes with enzyme-controlled reactions → therefore the kidney must excrete it in urine, otherwise it accumulates in the blood and inhibits metabolism in all cells.`
 - **Maintaining homeostasis**: regulates body water, salt and pH balance.
 - **Preventing osmotic imbalance**: excretion of excess water and ions maintains normal cell osmotic pressure.
 - **Removing CO₂**: maintains blood pH stability (CO₂ dissolves to form carbonic acid, affecting pH).

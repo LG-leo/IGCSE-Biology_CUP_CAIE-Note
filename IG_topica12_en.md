@@ -217,7 +217,7 @@ When exercise stops, the following three processes occur simultaneously until th
 3. **The liver carries out aerobic respiration of lactic acid**
    - In liver cells, lactic acid is oxidised using oxygen.
    - Some of the lactic acid is completely broken down to **carbon dioxide and water**, releasing energy (some of which is used by the liver, the rest is given off as heat).
-   - The remaining lactic acid is **converted back into glucose** (or stored as glycogen) through a series of energy‑requiring enzyme reactions. This glucose can then be transported back to the muscles to replenish their energy reserves.
+   - **Scope note**: in the 0610 syllabus (12.3 Supplement 7 is `limited to` (a)(b)(c)), this step only needs to reach "**lactic acid is respired aerobically in the liver**"; converting lactic acid back into glucose/glycogen is beyond the syllabus and is not required.
 
 This is why, after a sprint, even though you have stopped running, your heart rate and breathing remain rapid for some time — the body is actively repaying this “oxygen debt”. Only when the lactic acid has been cleared from the blood and all tissues have returned to their resting state can heart rate and breathing return to normal.
 

@@ -327,7 +327,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 - During sexual intercourse, millions of sperm are deposited in the vagina. They swim through the cervix, into the uterus, and up into the oviducts.
 - Only one sperm cell successfully penetrates the egg cell membrane. Once it enters, the egg's surface changes (the jelly coat hardens) so no more sperm can enter .
 - The sperm nucleus fuses with the egg nucleus, forming a **zygote**.
-- The zygote is **diploid** – it contains a full set of chromosomes (46 in humans), half from the mother and half from the father.
+- The zygote is **diploid** – it contains **two sets** of chromosomes (**2n = 46** in humans), **one set from the mother and one set from the father**.
 
 ### 16.4.4 Adaptive features of gametes
 
@@ -456,7 +456,10 @@ The four hormones interact in a tightly regulated sequence:
 3. Oestrogen rises to a peak → triggers a **surge in LH** → **ovulation** (day 14).
 4. The ruptured follicle becomes the **corpus luteum** and secretes **progesterone** → maintains the uterine lining .
 5. If pregnancy occurs, the corpus luteum continues to produce progesterone until the placenta takes over.
-6. If no pregnancy, corpus luteum degenerates → progesterone falls → **menstruation**.
+6. If no pregnancy, the corpus luteum degenerates → progesterone **and oestrogen fall** → the uterine lining is no longer maintained → **menstruation**.
+7. **Why the cycle restarts**: oestrogen and progesterone fall to their lowest level together → their **negative feedback on the pituitary is lifted** → **FSH is secreted again** → a new batch of follicles starts to develop → day 1 of the next cycle.
+
+> This step – "levels fall → negative feedback lifted → FSH rises again" – is where the causal loop **closes**. Without it you cannot explain why FSH rises on day 1.
 
 ---
 

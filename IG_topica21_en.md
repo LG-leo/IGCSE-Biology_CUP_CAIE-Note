@@ -83,9 +83,17 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 
 ### 21.2.5 🔹 Use of Lactase to Produce Lactose-free Milk (Supplement)
 
-- **Lactase** breaks down lactose (the sugar in milk) into **glucose** and **galactose**.
-- Used to produce **lactose-free milk** for people who are **lactose intolerant**.
-- Method (Beyond syllabus): lactase is immobilised on alginate beads; as milk flows over the beads, the lactose is broken down.
+- **Lactase** hydrolyses lactose (the sugar in milk, a **disaccharide**) into **glucose** and **galactose**, two **monosaccharides**.
+- Use: to produce **lactose-free milk** for people who are **lactose intolerant**.
+
+**The full causal chain you need for “Explain the use of lactase”** (the command word in 21.2 Supplement 5 is **Explain**, so “it breaks lactose into glucose and galactose” on its own earns no explanation marks):
+
+1. **Where the problem lies**: people who are lactose intolerant produce **too little lactase** in the epithelium of the small intestine → the lactose in milk **cannot be hydrolysed and cannot be absorbed directly** (a disaccharide must be split into monosaccharides before absorption).
+2. **What happens if it is not broken down**: lactose stays in the gut → ① it **draws water into the gut** by osmosis → diarrhoea; ② it is **fermented by bacteria in the large intestine** → gas → bloating, wind, abdominal pain.
+3. **How lactase solves it**: lactase is added to the milk during production → the lactose is **hydrolysed in advance** into glucose and galactose → these monosaccharides **can be absorbed directly by the small intestine** → by the time the milk reaches the large intestine there is no lactose left to be fermented → **the symptoms do not occur**.
+4. **Why this is the better solution**: the enzyme is added to the milk, so the lactose is already broken down by the time it is drunk – it does **not rely on the person making their own lactase**; and the **calcium and protein remain in the milk**, so the nutritional value is unchanged.
+
+- Method (Beyond syllabus): lactase is immobilised on alginate beads; as milk flows over the beads the lactose is broken down – immobilised enzymes can be **reused** and do not contaminate the product.
 
 ### 21.2.6 🔹 Fermenters — Large-scale Production (Supplement)
 
@@ -178,14 +186,27 @@ Inserted into bacteria → bacteria multiply → human protein produced
 
 Using **soya, maize, and rice** as examples:
 
-| Advantages | Disadvantages |
+The command word is **Discuss** (usually 4 marks on Paper 4), so **every point must run "assertion → mechanism → therefore the consequence"**. Writing only the left-hand half ("reduced pesticide use") normally earns 1 mark.
+
+| Advantage | Development: why it is an advantage → therefore… |
 |------------|---------------|
-| **Increased yield** — pest and herbicide resistance reduce crop losses | **Unknown long-term health effects** — safety of GM foods is still debated |
-| **Reduced pesticide use** — pest-resistant crops need fewer chemical insecticides | **Possible allergic reactions** — new genes may introduce new allergens |
-| **Improved nutritional value** — e.g. Golden Rice is rich in vitamin A | **Gene flow to wild relatives** — GM crops may hybridise with wild plants, creating "superweeds" |
-| **Increased stress tolerance (Beyond syllabus)** — can develop drought-resistant or salt-tolerant crops | **Reduced biodiversity** — large-scale planting of single GM varieties reduces genetic diversity |
-| **Lower production costs** — reduced need for pesticides and labour | **Ethical concerns** — some people believe genetic modification is "unnatural" |
-| **Addressing food shortages** — helps feed the growing global population | **Corporate control of seed supply** — farmers may become dependent on large companies for seeds |
+| **Increased yield** | Pest and herbicide resistance → less competition from insects and weeds → more photosynthetic product goes into the grain → **therefore the yield per hectare is higher** |
+| **Reduced pesticide use** | The crop is itself insect-resistant → fewer sprays → less pesticide running into water and soil → **therefore less harm to aquatic life and non-target insects, and less residue in food** |
+| **Improved nutritional value** | Genes for β-carotene synthesis are inserted → vitamin A precursors accumulate in the grain → **therefore populations living mainly on rice suffer less vitamin A deficiency (night blindness, weaker immunity)** |
+| **Increased stress tolerance (Beyond syllabus)** | Drought- or salt-tolerance genes → the crop can grow on marginal land → **therefore the area of usable farmland increases** |
+| **Lower production costs** | Less pesticide and less labour → **therefore the cost per unit of produce falls** |
+| **Addressing food shortages** | Higher yield per hectare → the same area feeds more people → **therefore pressure on food supply is reduced** |
+
+| Disadvantage | Development: why it is a disadvantage → therefore… |
+|------------|---------------|
+| **Unknown long-term health effects** | Data on populations eating GM food over many years are still limited → **therefore long-term chronic risks cannot be ruled out** (the uncertainty is itself the disadvantage) |
+| **Possible allergic reactions** | The inserted gene comes from another species → the protein it codes for may be a **new allergen** → **therefore some people may react allergically** |
+| **Gene flow to wild relatives** | Pollen spreads to wild relatives → the hybrids inherit the resistance gene → **therefore "superweeds" appear that are hard to kill with herbicide** |
+| **Reduced biodiversity** | Large areas are planted with a single variety → the genetic background in the field is uniform → **therefore a new pest or disease could destroy the whole crop at once** |
+| **Ethical concerns** | Some people regard moving genes between species as "unnatural", or object that life is being "engineered" without consent → **therefore public opposition and regulatory disputes arise** |
+| **Corporate control of seed supply** | Seed is usually patented and often sold as high-yielding seed that cannot be saved → **therefore farmers must buy seed every season and smallholders' costs rise** |
+
+**How to score full marks on a 4-mark "Discuss"**: ① give both sides (advantages only = at most half marks); ② give a **mechanism plus consequence** for each point, not a slogan; ③ finish with a **balanced judgement**, e.g. `GM crops clearly raise yield and cut pesticide use, but gene flow and seed monopolies are real risks that need regulation – so whether to grow them depends on the crop and on local management capacity.`
 
 ---
 

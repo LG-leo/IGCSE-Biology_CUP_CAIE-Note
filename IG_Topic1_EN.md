@@ -54,7 +54,7 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 - **Trap**: Do not confuse with phylogenetic tree (branching diagram for evolution) or classification (systematic arrangement by shared features).
 - **Use and construct**: a complete worked key, the five steps for building one and a gap‑fill exercise are in **1.2.5** (Core 1.2.4 requires you to *construct* a key as well as *use* one).
 
-### 1.2.4 DNA & Evolutionary Relationships
+### 1.2.4 DNA & Evolutionary Relationships (Supplement)
 - Classification aims to show **how closely related organisms are through evolution**.
 - DNA base sequences: more similar → more recent common ancestor → closer relationship.
 - Modern classification uses **DNA sequences** and **protein amino acid sequences** in addition to morphology/anatomy.
@@ -103,7 +103,7 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 
 ## 1.3 Features of organisms
 
-### 1.3.1 Five Kingdoms
+### 1.3.1 Five Kingdoms (Supplement)
 
 | Kingdom | Key Features | Examples |
 |:---|:---|:---|
@@ -113,12 +113,12 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 | **Prokaryotae** | unicellular, **no true nucleus**, circular DNA | bacteria |
 | **Protoctista** | mostly unicellular, have nucleus, some autotrophic some heterotrophic | Amoeba, algae |
 
-### 1.3.2 Viruses
+### 1.3.2 Viruses (Supplement)
 - **Not considered living** – acellular, no metabolism, cannot reproduce outside a host.
 - Have a **protein coat** and **genetic material (DNA or RNA)**.
 - **Belong to no kingdom**.
 
-### 1.3.3 Plant Groups
+### 1.3.3 Plant Groups (Supplement)
 
 #### 1.3.3.1 Ferns (Pteridophytes)
 - Reproduce by **spores** (not seeds).

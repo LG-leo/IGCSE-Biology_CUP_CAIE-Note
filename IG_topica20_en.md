@@ -296,7 +296,7 @@ Human Influences on Ecosystems
 │   └── Deforestation effects: biodiversity loss, extinction, soil erosion, flooding, CO₂ increase
 ├── 20.3 Pollution
 │   ├── Water: sewage & fertiliser → eutrophication (algal bloom → O₂ depletion → fish death)
-│   ├── Plastics: non-biodegradable → ingestion, entanglement, microplastics entering the food chain (Beyond syllabus)
+│   ├── Plastics: non-biodegradable → ingestion, entanglement and death (Core); microplastics passing along the food chain (Beyond syllabus)
 │   └── Air: CO₂ & methane → enhanced greenhouse effect → climate change
 └── 20.4 Conservation
     ├── Sustainable resource = used as fast as replaced

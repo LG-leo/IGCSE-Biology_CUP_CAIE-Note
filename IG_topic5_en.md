@@ -195,17 +195,17 @@ The catalase route measures “how much O₂ is produced”; the amylase route m
     - **Gas‑volume data**: `rate = volume ÷ time`, in cm³ min⁻¹ or cm³ s⁻¹.
     - **Time data** (time for starch to disappear, time for a disc to rise): **the shorter the time, the faster the rate**, so take the **reciprocal**: `rate ∝ 1 ÷ t`.
 - **Main formula (the convention used in these notes)**: `rate = 1 ÷ t` – t is in **seconds (s)**, so the unit of the answer is **s⁻¹** (“how many per second”). This is the true rate; the larger the value, the more active the enzyme.
-- **If the paper uses the ×1000 form**: `rate = 1000 ÷ t` (t still in s; the unit is still **s⁻¹**). Multiplying by 1000 only scales the numbers into a convenient range for comparison and for plotting – it does not change which set is faster. It is the same rate **rescaled** (the number of “events per 1000 s”), not a different quantity. **Use only one form in a paper**: once you start with 1/t keep 1/t, and once you start with 1000/t keep 1000/t – never 1/t for one row and 1000/t for the next.
+- **If the paper uses the ×1000 form**: `rate = 1000 ÷ t`. **Note that this is *not* in s⁻¹.** Because `1000 ÷ t = 1000 × (1 ÷ t)`, it is the main formula's value scaled up by 1000; it reads as “how many events per 1000 s” (t = 80 s → 12.5 events per 1000 s), so its unit can only be written as **a.u. (arbitrary units)**. To express it in standard units, write `1.25 × 10⁻² s⁻¹`, or just go back to `1 ÷ t`. Multiplying by 1000 only makes the numbers convenient for comparison and plotting – it does not change which set is faster. **Use only one form in a paper**: once you start with 1/t keep 1/t, and once you start with 1000/t keep 1000/t – never 1/t for one row and 1000/t for the next.
 - **Worked examples**:
 
-| Temperature | Time for starch to disappear, t | rate = 1 ÷ t | rate = 1000 ÷ t |
+| Temperature | Time for starch to disappear, t | rate = 1 ÷ t (s⁻¹) | 1000 ÷ t (a.u.) |
 | :--- | :--- | :--- | :--- |
-| 20 °C | 80 s | 0.0125 s⁻¹ | **12.5 s⁻¹** |
-| 40 °C | 40 s | 0.025 s⁻¹ | **25 s⁻¹** |
+| 20 °C | 80 s | 0.0125 s⁻¹ | **12.5 a.u.** |
+| 40 °C | 40 s | 0.025 s⁻¹ | **25 a.u.** |
 
-> **How to read it**: the rate at 40 °C (25 s⁻¹) is **twice** the rate at 20 °C (12.5 s⁻¹) because the time needed is **halved** (40 s vs 80 s). Rate and time are **inversely proportional** – the commonest place to lose marks in this type of question.
+> **How to read it**: the rate at 40 °C (0.025 s⁻¹) is **twice** the rate at 20 °C (0.0125 s⁻¹) because the time needed is **halved** (40 s vs 80 s). Rate and time are **inversely proportional** – the commonest place to lose marks in this type of question.
 >
-> **Units**: both `1 ÷ t` and `1000 ÷ t` give **s⁻¹** (“how many per second”) and differ only by a factor of 1000; neither is cm³ min⁻¹ (that unit belongs to the gas‑volume method).
+> **Units**: `1 ÷ t` gives **s⁻¹** (how many per second); `1000 ÷ t` gives **a.u.** – its value is 1000 × the former and it must **not** be labelled s⁻¹ (nor “1000 s⁻¹”). Neither is cm³ min⁻¹ (that unit belongs to the gas‑volume method).
 
 #### 5.1.4.5 How to write a control (3 examples you can write in the exam)
 

@@ -93,6 +93,9 @@
 
 > The left ventricle has the thickest wall because it must generate high pressure to pump blood to the whole body. The right ventricle has a thinner wall because it only pumps blood to the nearby lungs.
 >
+> **Why the septum matters (Supplement 9: explain the importance of the septum)**: if the two ventricles were connected, the **oxygenated** blood returning from the lungs would mix with the **deoxygenated** blood in the right ventricle → the blood sent to the body would have a **lower oxygen concentration** → the **concentration gradient** between blood and tissue would be smaller → less oxygen diffuses into the cells → **less energy from aerobic respiration**. The septum therefore keeps the pulmonary pump and the systemic pump as two separate chambers, so that the systemic circulation receives fully oxygenated blood.
+>
+>
 > **Atrial wall vs ventricular wall (Supplement 8(b))**: the walls of the atria are the **thinnest** of all the heart chambers, because the atria only have to push blood into the **adjacent** ventricles – a short distance with little resistance, so no large pressure is needed. The ventricles, by contrast, must pump blood to the lungs (pulmonary circulation) or to the whole body (systemic circulation) – a long distance against high resistance – so their walls are much thicker.
 
 > **Recognising the parts of the heart in a longitudinal/front view (9.2 identify statement: use wall thickness to fix left and right, then name the valves)**
