@@ -24,11 +24,14 @@
 | **伴胞 / Companion cells** | 无 / None（导管分子为死细胞） | IGCSE 不要求 / Not required at IGCSE |
 
 **木质部结构 → 功能（考纲 8.1 Supplement 3）**：不只写出特征，还要说清它“有什么用”：
-- **细胞壁加厚并含木质素 (lignin)** → 木质素坚固且防水：既能让管壁**抵抗蒸腾拉力产生的张力**而不塌陷，又能防止水分从侧壁渗漏。
+- **细胞壁加厚并含木质素 (lignin)** → 木质素坚固且防水：① 让管壁**抵抗蒸腾拉力产生的张力**而不塌陷；② 防止水从侧壁渗漏，使水只能沿管腔向上走。
+  - **那叶肉细胞怎么从木质部取水？** 管壁上留有未木质化的薄区——**纹孔 (pits)**。水从纹孔出管、进入叶肉细胞，所以「木质素防水」与「叶肉从木质部吸水」并不矛盾：木质素封的是侧壁，纹孔是留好的出口。
 - **没有细胞内容物（无细胞质、无细胞核）** → 管腔中空，水流动时**没有阻力**。
 - **细胞端壁消失、首尾相接** → 许多细胞连成**一根长而连续的空心管**，水从根到叶一路无阻。
 
 ### 8.1.2 横切面位置 (Position in cross-sections)
+
+官方 8.1.2 的限定语是「**non-woody dicotyledonous plants**」（**非木质（草本）双子叶植物**）。下表只适用于这类植物的**根、茎、叶**横切面——木本植物茎会因次生生长改变排列，不在本条要求内。答题时若要写前提，就照抄这个限定语。
 
 | Organ / 器官 | Xylem position / 木质部位置 | Phloem position / 韧皮部位置 |
 |:---|:---|:---|
@@ -41,6 +44,8 @@
 ## 8.2 水分吸收 (Water uptake)
 
 ### 8.2.1 根毛细胞的适应特征 (Root hair cell adaptations)
+
+**根毛细胞的功能（Core 8.2.1 明文要求 "state their functions"）**：① **吸收水和矿质离子**（矿质离子靠主动运输）；② 根毛极大地**扩大了根的表面积**，使吸收更快。它不进行光合作用、也不运输水分。
 
 | Adaptation / 适应特征 | Function / 功能 |
 |:---|:---|
@@ -60,11 +65,16 @@
 
 ### 8.2.4 染色实验 (Dye experiment)
 
-**Method / 方法**: Place leafy shoot in water with **eosin** or food colouring / 将带叶枝条放入加有**曙红**或食用色素的水中
-
-**Result / 结果**: Colour appears in **xylem** of veins only / 颜色只出现在叶脉的**木质部**中
-
-**Conclusion / 结论**: Water travels through **xylem** / 水通过**木质部**运输
+| 环节 / Stage | 具体做法 / What to do |
+|:---|:---|
+| **材料 / Material** | 带叶枝条 + **曙红 (eosin)** 或食用色素的水溶液 |
+| **步骤 / Procedure** | 枝条下端**在水下斜剪**（防止空气进入导管），插入染液，放在光下 **数小时**——光照使气孔张开、蒸腾加快，吸水与染色都更快 |
+| **切片与镜检 / Sectioning** | 取出枝条，用刀片做**茎的横切**；需要时再切**叶柄／叶脉**。装片后在低倍镜下找**被染成红色**的组织：它位于**维管束内侧 = 木质部**（叶脉里同样在靠上侧） |
+| **结果 / Result** | 只有**木质部（导管）**被染色；韧皮部、皮层、髓均不着色 |
+| **对照 / Control** | 同种、大小相近的枝条插在**清水**（不含染料）中，同样时间后切片 → 不见红色，证明颜色来自染料而不是植物本身的色素 |
+| **重复 / Repeats** | 至少 **3 根枝条**，每根观察**多个切片**；三根都只在木质部见色才下结论 |
+| **结论 / Conclusion** | 水经**木质部**从茎运到叶；木质部是根—茎—叶连通的管道 |
+| **误差点 / Errors** | ① 在空气中剪枝 → 气泡堵住导管，染色上不去（必须**水下剪**）② 染色时间太短 → 颜色太浅 ③ 切片太厚 → 多层细胞重叠，看不出哪一层被染 |
 
 ---
 
@@ -72,6 +82,10 @@
 
 ### 8.3.1 定义 (Definition)
 **Transpiration**: loss of water vapour from leaves, mainly through stomata. / **蒸腾作用**：水蒸气从叶片散失，主要通过气孔。
+
+官方 8.3.2 把这句定义拆成**两步**，缺一步就少一个得分点：
+1. 水从**叶肉细胞的表面蒸发**，进入**气室 (air spaces)**；
+2. 水蒸气再**经气孔扩散**出叶（以水蒸气的形式进入大气）。
 
 ### 8.3.2 水分子路径 (Pathway of water)
 ```
@@ -84,10 +98,12 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 | Step / 步骤 | Explanation / 解释 |
 |:---|:---|
 | 1 | Water evaporates from the **surfaces of the mesophyll cells** into the air spaces / 水从**叶肉细胞的表面**蒸发进入气室 |
-| 2 | Mesophyll cells lose water → absorb water from xylem / 叶肉细胞失水→从木质部吸水 |
-| 3 | Water column in xylem under tension / 木质部中的水柱受张力 |
-| 4 | **Cohesion** (water molecules stick together) keeps column continuous / **内聚力**保持水柱连续 |
-| 5 | Tension pulls water up from roots → **transpiration stream** / 张力将水从根部向上拉→**蒸腾流** |
+| 2 | Mesophyll cells lose water → water potential falls → they draw water from the end of the xylem / 叶肉细胞失水→水势下降→从木质部末端吸水 |
+| 3 | **张力是怎么产生的**：水柱顶端的水分子被蒸发「拉走」 → 木质部内形成**负压（张力 tension）**，这就是水柱被向上拉的直接原因 / the top of the water column is pulled upward, creating a **negative pressure (tension)** inside the xylem |
+| 4 | **Cohesion**（水分子彼此吸引）keeps the column continuous and unbroken, so tension is transmitted along it / **内聚力**使水柱连续不断裂，张力得以沿水柱向下传递 |
+| 5 | Tension is transmitted all the way down to the roots / 张力一直传到根部 |
+| 6 | Root hair cells absorb water by osmosis into the xylem, replacing what was lost / 根毛细胞**渗透吸水**进入木质部，补充失去的水 |
+| 7 | Result: continuous upward movement = **transpiration stream** / 结果：水沿木质部持续向上 = **蒸腾流** |
 
 > **Key word: Cohesion** = water molecules attracting each other / 水分子之间的吸引力
 
@@ -98,7 +114,7 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 | Factor / 因素 | Increase → Effect / 增加→效果 | Reason / 原因 |
 |:---|:---|:---|
 | **Light / 光照** | ↑ Rate increases / 速率上升 | Stomata open for photosynthesis / 气孔为光合作用打开 |
-| **Temperature / 温度** | ↑ Rate increases / 速率上升 | More kinetic energy → faster evaporation / 动能增加→蒸发加快 |
+| **Temperature / 温度** | ↑ Rate increases / 速率上升 | 水分子**动能增加 → 蒸发加快** → 气室中水蒸气增多 → 叶内与空气之间的水蒸气**浓度梯度更陡** → 经气孔扩散更快 / more kinetic energy → faster evaporation → more vapour in the air spaces → steeper water-vapour concentration gradient → faster diffusion out |
 | **Humidity / 湿度** | ↑ Rate decreases / 速率下降 | Smaller concentration gradient of water vapour / 水蒸气浓度梯度减小 |
 | **Wind / 风** | ↑ Rate increases / 速率上升 | Removes water vapour near leaf → steep gradient maintained / 带走叶片附近水蒸气→梯度维持 |
 
@@ -130,6 +146,7 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 ```
 rate of water uptake = distance moved by air bubble (mm) ÷ time taken (s)
 吸水速率（≈ 蒸腾速率）  = 气泡移动距离 (mm) ÷ 所用时间 (s)
+若读的是吸入水的体积：rate = volume taken up (mm³ 或 cm³) ÷ time (s)
 ```
 
 **算例**：气泡在 **300 s** 内移动 **135 mm** →
@@ -146,6 +163,12 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 > 1. **单位不能省**：只写 0.45 不给分，必须写 **mm s⁻¹**（或 mm min⁻¹）。
 > 2. **读数时间要一致**：比较不同组时每组都用同样长的时间段（如都是 300 s），否则速率无法直接比较。
 > 3. 官方 8.3 Core 3 是 *investigate **and describe** the effects*：描述必须落到**速率**——"the rate increased from 0.30 to 0.70 mm s⁻¹"，不要只写"气泡动得更快了"。
+
+**描述趋势的三句式（照着填，三句各占一个得分点）**
+1. **总体方向**：As … increases, the rate of transpiration **increases / decreases**. （先给方向）
+2. **取数并带单位**：It rises **from 0.30 mm s⁻¹ to 0.70 mm s⁻¹** when the fan setting goes from 0 to 2. （必须引数据 + 单位）
+3. **机制**：This is because … , so …（把原因链接到第 1 句的结论上）
+> 若曲线出现**平台**，第 3 句改为：Above … the rate **levels off** because … is no longer limiting（例如叶被吹冷、或失水过快使气孔关闭）。
 
 #### 8.3.5.4 变量表、重复与气泡重置 (Variables, repeats, resetting the bubble)
 
@@ -177,9 +200,26 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 | **控温 / Controlling temperature** | 全部组在**同一房间、同一位置、同一时段**完成；每组记录温度计读数，要求各组温差 ≤ 1 ℃，否则等室温回到原值再测 |
 | **控湿 / Controlling humidity** | 同一房间同一位置，用湿度计记录相对湿度 (RH)，要求组间差 ≤ 5%；若房间湿度漂移，把**整套装置连同风扇**放进同一个大塑料箱，箱内放湿毛巾／硅胶把 RH 稳定在相近值 |
 | **读数 / Reading** | 每组开始前把气泡重置到 0 刻度；计时 **300 s**，读气泡移动距离 (mm)；每组**重复 3 次**取平均 |
-| **计算 / Calculate** | rate = 距离 ÷ 时间（见 8.3.5.3），把档位 0/1/2/3 四组的速率并列成表 |
-| **预期结果 / Expected** | 档位升高 → 速率升高。示例：0.30 → 0.45 → 0.62 → 0.70 mm s⁻¹ |
+| **计算 / Calculate** | rate = 距离 ÷ 时间（见 8.3.5.3），把各档位（含对照组 0）的速率并列成表 |
+| **预期结果 / Expected** | 档位升高 → 速率升高。示例（与 8.3.5.3 的数据表用同一套数据：300 s 内分别移动 90 / 135 / 210 mm）：档位 0 = **0.30**、档位 1 = **0.45**、档位 2 = **0.70 mm s⁻¹**；再加一档时速率仍更高，但**增幅变小**（原因见下方注） |
 | **结论 / Conclusion** | 在温度、湿度、光照、枝条都相同的条件下，**风速增大 → 蒸腾速率增大**：风把叶表面附近的水蒸气吹走，维持陡的水蒸气浓度梯度，水蒸气扩散更快 |
+
+#### 8.3.5.6 完整实验设计：温度对蒸腾速率的影响（8.3 Core 3 点名的第二个变量）(Full investigation: temperature)
+
+**问题 / Question**：温度升高时，蒸腾速率如何变化？
+
+**假设 / Hypothesis**：温度越高，单位时间内气泡移动的距离越大——水分子动能更大，蒸发更快，气室内水蒸气更多，叶内外浓度梯度更陡，扩散出叶更快。
+
+| 环节 / Stage | 具体做法 / What to do |
+|:---|:---|
+| **装置 / Apparatus** | 蒸腾计 + 同一株植物的带叶枝条（新剪、叶面积相近）＋**水浴或恒温箱**＋温度计＋湿度计＋秒表＋凡士林 |
+| **如何改变温度 / Varying temperature** | 把整套装置（含枝条与毛细管）放进 **15 / 20 / 25 / 30 °C** 的水浴（或恒温箱），每档**先平衡 5 min** 再计时；温度用温度计在枝条附近实测并记录 |
+| **控制变量 / Controls** | **风速固定**（风扇关闭或固定同一档位、同一距离）、**湿度固定**（同一房间/同一密闭箱）、**光照固定**（同一灯、同一距离）、同一枝条、同一读数时长（300 s） |
+| **读数 / Reading** | 每档开始前把气泡重置到 0 刻度，计时 **300 s**，读气泡移动距离 (mm)；每档**重复 3 次**取平均 |
+| **计算 / Calculate** | rate = 距离 ÷ 时间（8.3.5.3），四档并列成表 |
+| **预期结果 / Expected（示例）** | 300 s 内分别移动 66 / 90 / 135 / 198 mm → **0.22 / 0.30 / 0.45 / 0.66 mm s⁻¹**：温度升高 → 速率升高 |
+| **结论 / Conclusion** | 在风速、湿度、光照、枝条都相同的条件下，**温度升高 → 蒸腾速率增大**：水分子动能增加 → 蒸发加快 → 气室水蒸气增多 → 浓度梯度更陡 → 经气孔扩散更快 |
+| **注意 / Caution** | 温度同时会改变**酶的活性与气孔开度**；温度过高（如 > 35 °C）叶片可能失水过快而**关闭气孔**，速率反而下降——曲线因此可能先升后降 |
 
 > **安全与减少误差**：风扇不要长时间正对人吹；剪口锋利、水下剪枝时注意手；读数时**视线与液面齐平**（避免视差 parallax）；各组读数时长必须相同。
 >
@@ -192,6 +232,7 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 - **Cause**: water loss > water uptake / **原因**：失水>吸水
 - **Effect**: cells lose turgor pressure → leaf droops / **效果**：细胞失去膨压→叶片下垂
 - **Cellular change**: 细胞失水 → **膨压丧失 (loss of turgor pressure)** → 细胞变松弛 (flaccid) → 叶片下垂。失水更严重时才会发生**质壁分离 (plasmolysis)**（原生质体脱离细胞壁） / cells lose turgor → become **flaccid**; **plasmolysis** only after more severe water loss
+- **为什么失去膨压就会下垂（补中间一环）**：正常时细胞吸水膨胀，**膨压把原生质体向外压、同时也把细胞壁撑紧**，整片叶因此挺立；失水后膨压下降 → **细胞壁不再被向外撑** → 细胞变软、组织失去支撑 → 叶柄和叶片支撑不住自重而下垂。
 - **Consequence**: 气孔可能关闭 → 进一步减少失水，但也降低光合速率 / stomata may close → less water loss but less photosynthesis
 
 ---
@@ -206,7 +247,9 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 | **气孔的数目 / number of stomata** | 每个气孔都是水蒸气逸出的通道。单位叶面积上**气孔越多，水蒸气扩散出去越快**；气孔少的叶片失水较慢。 |
 | **气孔的大小（开度）/ size (aperture) of stomata** | 气孔开度越大，对扩散的**阻力越小，失水越快**；保卫细胞关闭气孔时开度为零，失水几乎停止。 |
 
-> **答题用语（对应官方 8.3 第 4 条 Supplement）**：失水速率与“**叶肉细胞之间互相连通的气室所提供的巨大内部表面积**”以及“**气孔的大小和数目**”有关。
+> **答题用语（对应官方 8.3 第 4 条 Supplement）**：失水速率与「**叶肉细胞之间互相连通的气室所提供的巨大内部表面积**」以及「**气孔的大小和数目**」有关。
+
+> **（超纲拓展）气孔开闭的机理链**：保卫细胞主动吸收 **K⁺**（及 Cl⁻、苹果酸根）→ 细胞内**溶质浓度升高 → 水势下降** → 水由周围表皮细胞**渗透**进入保卫细胞 → **膨压升高** → 内侧壁厚、外侧壁薄使保卫细胞向外弯曲 → **气孔张开**；K⁺ 被泵出 → 溶质浓度下降 → 水渗出 → 膨压下降 → **气孔关闭**。IGCSE 只要求知道结果（光下张开、缺水时关闭），但这条链能解释「为什么缺水时气孔会关」。
 
 ---
 
@@ -226,6 +269,8 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 
 ### 8.4.3 源库角色转换 (Source-sink change)
 
+**一般原理（8.4 S3 考的是 "Explain why"，不要只背例子）**：一个器官是源还是库，取决于它**当前是向外输出、还是向内输入**蔗糖/氨基酸，而这由它**所处的发育阶段**决定：正在生长、正在把糖储存起来 → **输入（库）**；正在萌发、正在把储存物分解外运、或正在光合制造糖 → **输出（源）**。所以同一器官在不同时间可以换角色。
+
 同一个器官在不同时期可以改变角色：
 - **马铃薯块茎**：夏季是**库**（接收叶片运来的蔗糖并储存）；春季发芽时变成**源**（淀粉分解为蔗糖，供给新芽）。
 - **叶片**：白天进行光合作用时是**源**；夜间不能光合作用时可能变成**库**（从别处获得糖分）。
@@ -235,6 +280,19 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 - Phloem transports **sucrose** (not glucose/starch) and **amino acids** / 韧皮部运输**蔗糖**（不是葡萄糖/淀粉）和**氨基酸**
 - This requires **energy (ATP)** — phloem cells are **living** / 这需要**能量(ATP)**——韧皮部细胞是**活的**
 - Movement is **bidirectional** — depends on source-sink positions / 移动是**双向的**——取决于源库位置
+
+### 8.4.5 蒸腾 vs 韧皮部运输 对比 (Transpiration vs translocation)
+
+| 比较项 / Feature | 蒸腾（水分上升）/ Transpiration | 韧皮部运输 / Translocation |
+|:---|:---|:---|
+| **运输物质 / Substances** | 水和矿质离子 (water, mineral ions) | 蔗糖和氨基酸 (sucrose, amino acids) |
+| **管道 / Tissue** | 木质部 (xylem) | 韧皮部 (phloem) |
+| **方向 / Direction** | 只向上（根 → 叶） | 双向（源 → 库） |
+| **细胞状态 / Cells** | 死细胞、中空管 | 活细胞 |
+| **能量 / Energy** | **不需要 ATP**：动力是**太阳提供的蒸发**（蒸腾拉力） | **需要 ATP**（活细胞主动装载） |
+| **动力来源 / Driving force** | 叶面蒸发 → 张力 → 内聚力拉动水柱 | 源端装入、库端卸出造成的压力差 |
+| **水势关系 / Water potential** | 沿水势梯度**下降**方向（土壤 → 叶 → 空气） | 与单纯的水势梯度无关，方向由源库位置定 |
+| **一句话 / One line** | 「水被动上升」 | 「糖主动分配」 |
 
 ---
 
@@ -250,6 +308,7 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 | 萎蔫时膨压升高 | 萎蔫时膨压 **下降**，细胞变得松弛 (flaccid) | 8.3.6 |
 | 蒸腾作用只在白天发生 | 白天最强，夜间仍有少量经角质层发生 | 8.3 |
 | 植物通过渗透作用吸收矿物质 | 矿物质通过 **主动运输** 吸收（需要 ATP） | 8.2 |
+| 木质素把导管封死，水无法离开 | 水经管壁上的**纹孔 (pits)**（未木质化的薄区）进入叶肉；木质素只负责防止侧壁渗漏 | 8.1 |
 
 ---
 
@@ -272,6 +331,9 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 | 蒸腾计操作（水下剪枝、密封、读气泡）与“测的是吸水速率” / Potometer procedure and what it measures | **Core**（8.3 C3 的探究装置） |
 | 速率换算（rate = 距离 ÷ 时间）、变量表（自变量／因变量／控制变量）、重复 3 次取平均、气泡重置 / Rate calculation, variables, repeats, resetting the bubble | **Core**（8.3 C3 的 Investigate 半边） |
 | 完整设计：风速对蒸腾速率的影响（风扇档位/距离量化、控温控湿、预期趋势与结论） / Full design: effect of wind speed | **Core**（8.3 C3） |
+| 完整设计：温度对蒸腾速率的影响（水浴控温、固定风速与湿度、预期趋势） / Full design: effect of temperature | **Core**（8.3 C3 点名的第二个变量） |
+| 染色实验的切片、对照与重复（哪一组织被染、清水对照、3 根枝条） / Dye experiment: which tissue is stained, control, repeats | **Core**（8.2 C4） |
+| 蒸腾 vs 韧皮部运输对比（物质、管道、方向、能量） / Transpiration vs translocation | **Supplement**（8.3/8.4 综合） |
 | 萎蔫（失水 > 吸水 → 失去膨压 → 细胞松弛 flaccid → 叶片下垂） / Wilting | **Supplement**（8.3 S7） |
 | 源与库的定义 + 例子 / Source vs sink definitions + examples | **Supplement**（8.4 S2） |
 | 韧皮部运输蔗糖 + 氨基酸 = translocation / Translocation | **Supplement**（8.4 S1） |

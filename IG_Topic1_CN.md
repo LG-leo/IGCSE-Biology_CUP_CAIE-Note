@@ -40,15 +40,37 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 - **测量干质量的方法**：将样本在烤箱中烘干至恒重，再用天平称量。缺点是会杀死样本，因此通常只用于批量取样。
 - 考试陷阱：如果选项中用 "increase in mass" 而不提 "dry" 或 "permanent"，大概率是错误选项；Paper 2 常在此设陷阱。
 
+### 1.1.4 命令词决定作答深度 (Command words)
+
+条文用的动词就是阅卷的尺子：同一知识点，动词不同，答案的深度与长度就不同。Topic 1 出现的五个动词：
+
+| 命令词 | 要求做到 | Topic 1 的例子 | 不够的写法 |
+|:---|:---|:---|:---|
+| **State** | 给出结论或术语，一句话即可，不要求理由 | "State the features of viruses" → protein coat + genetic material | 写一整段复制机制（多写不额外给分） |
+| **Describe** | 按顺序说明**是什么、由哪些部分组成**，讲"怎么样"，不要求讲"为什么" | "Describe the characteristics of living organisms" → 逐条给出 7 项过程及其定义 | 只列 7 个名词、不给定义 |
+| **Explain** | 给出**因果链**（因为…所以…），必须回答 "why" | "Explain that classification systems aim to reflect evolutionary relationships" → 共同祖先越近 → DNA 碱基序列越相似 → 分组反映进化关系 | 只写 "because they are related" |
+| **Identify** | 从给出的图或表中**指出并说出名称**，不要求描述 | 给出动物图 → "4 对足、2 个体区 → arachnid（蛛形纲）" | 整段分类学讲解 |
+| **Classify** | 用**已给出的特征**把生物归入类群，并写明用的是哪条特征 | 给出一只生物 → "昆虫：3 对足、体分头胸腹" | 只写 "它是昆虫" 而不给判据 |
+
+> **同一考点的三种问法**：state 只要关键词；describe 要逐项展开；explain 要因果链。看到 explain 却只写关键词，是 Paper 4 最常见的丢分方式。
+
 ---
 
 ## 1.2 分类系统的概念与应用 (Concept and uses of classification systems)
+
+**Core 1.2.1 原句**：organisms can be classified into groups by **the features that they share**——生物按它们**共有的特征**归入类群。这是分类的起点：先找共同特征（"都有羽毛""细胞壁含纤维素""都有脊柱"），再据此归组；1.3 的界、门、纲就是在这类共有特征上层层细分出来的。
+> **与 1.2.3 的干扰项区分**：**classification** 是"按共有特征把生物归组的系统性安排"（归组），**dichotomous key** 是"用来鉴定的一串配对陈述"（鉴定）。两者都讲特征，但一个输出类群、一个输出名字。
 
 ### 1.2.1 物种 (Species)
 
 | 定义 | 关键词 | 例子 | 考试陷阱 |
 |:---|:---|:---|:---|
 | a group of organisms that can **reproduce** to produce **fertile offspring** | reproduce, fertile offspring | horse + donkey → mule (**infertile**) → 不同物种 | 马和驴不是同一物种；骡子 **infertile** 是关键判定依据 |
+
+- **定义适用的边界**：条文写的是 "can reproduce to produce fertile offspring"，因此这条定义**以有性生殖为前提**——判据是"能否交配并产生**可育**后代"，不是"长得像不像"。
+  - **只进行无性生殖的生物**（细菌、许多原生生物、靠营养繁殖的植物）**无法用这条定义判定**：它们不通过交配产生后代，只能靠 DNA 碱基序列、形态等其它证据分组。
+  - **细菌**没有有性生殖，也就没有"能否产生可育后代"这个可测的判据，所以不要把物种定义硬套到细菌头上。
+  - 考试里若题干给的是"两个种群交配后能/不能产生可育后代"，直接套定义；若给的是细菌或明确的无性繁殖生物，就改用"共有特征/DNA 序列"作依据，不要硬套。
 
 ### 1.2.2 双名法 (Binomial Naming)
 
@@ -88,10 +110,11 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | 步 | 陈述 (a) | 若选 (a) | 陈述 (b) | 若选 (b) |
 |:---|:---|:---|:---|:---|
 | **1** | 有翅 (wings present) | → **butterfly** | 无翅 (wings absent) | → 转到第 2 步 |
-| **2** | 有 4 对足，身体分为头胸部与腹部 | → **spider** | 足多于 4 对 | → 转到第 3 步 |
-| **3** | 每个体节 1 对足，身体长而扁，1 对长触角 | → **centipede** | 5 对足（10 条）、**2 对**触角、有硬头胸甲 (carapace) | → **crab** |
+| **2** | 有 4 对足 | → **spider** | 不是 4 对足（多于或少于 4 对） | → 转到第 3 步 |
+| **3** | 每个体节 1 对足，身体长而扁，1 对长触角 | → **centipede** | 足多于 4 对（典型 5 对＝10 条）、**2 对**触角、有硬头胸甲 (carapace) | → **crab** |
 
-**验证这把键**：4 种生物需要 3 个分岔步（n 种生物至少 n − 1 步）；4 个名字各出现**一次**，每条路径**互不重叠**，每一步的两个陈述**互斥且穷尽**（"有翅 / 无翅"已经把所有情况说完，不会出现无法鉴定的生物）。
+**验证这把键**：4 种生物需要 3 个分岔步（n 种生物至少 n − 1 步）；4 个名字各出现**一次**，每条路径**互不重叠**，每一步的两个陈述**互斥且穷尽**（"有翅 / 无翅"、"4 对足 / 不是 4 对足"都已经把所有情况说完，不会出现两头都落不进、卡在中间无法鉴定的生物）。
+> **为什么第 2 步不能再写体区**：若 (a) 写成"4 对足**且**体分头胸部与腹部"，(b) 写成"足多于 4 对"，那么一只"4 对足但体区不分"的生物两头都不符合，键就断了。"体分头胸部与腹部"是蛛形纲的**描述性特征**，可以写进答案，但不能塞进二分的判据里——判据只能是一个"是/不是"能回答完的属性。
 
 #### 1.2.5.2 造键五步 (Construct)
 
@@ -113,7 +136,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 **答案**：
 - **① 无触角 (no antennae)**：第 2 步的 (b) 写的是"有触角"，(a) 必须与它互斥才合格；蛛形纲正是一个"无触角"的可观察判据。
-- **② 5 对足（10 条）、2 对触角、有硬头胸甲 (carapace)**：第 3 步只剩 crab 与 centipede，(a) 已用"每个体节 1 对足"，(b) 就必须用甲壳纲独有的可观察特征把蟹认出来。
+- **② 足多于 4 对（典型 5 对＝10 条）、2 对触角、有硬头胸甲 (carapace)**：第 3 步只剩 crab 与 centipede，(a) 已用"每个体节 1 对足"，(b) 就必须用甲壳纲独有的可观察特征把蟹认出来。
 
 **填完必须做什么**：回头验证——4 个名字各出现一次、每条路径互不重叠、每一步两个陈述互斥且穷尽。缺了这一步验证，填空就算"补完"也不算合格。
 
@@ -121,15 +144,24 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ## 1.3 生物的主要类群 (Features of organisms)
 
+> **编号对照**：本节 H3 编号是本文内部编号，与考纲条文号**不完全等同**，对回考纲时按下表：1.3.1 五界＝条文 **1.3.4**；1.3.2 病毒＝条文 **1.3.7**；1.3.3 植物类群＝条文 **1.3.5**；1.3.4 脊椎动物与 1.3.5 节肢动物合起来＝条文 **1.3.2**；1.3.6 分类实操＝条文 **1.3.3 与 1.3.6** 两条 Classify 条文；条文 1.3.1（动物与植物入界）的判据见 1.3.1 表中 Animalia / Plantae 两行。
+
 ### 1.3.1 五界系统 (Five Kingdoms)（Supplement）
 
-| 界 | 主要特征 | 例子 |
-|:---|:---|:---|
-| **Animalia** | multicellular, **heterotrophic**, no cell wall, mostly move | human, insect, fish |
-| **Plantae** | multicellular, **autotrophic** (photosynthesis), cell wall (**cellulose**) | moss, fern, flowering plant |
-| **Fungi** | multicellular (except yeast), cell wall (**chitin**), **saprotrophic** | mushroom, mould, yeast |
-| **Prokaryotae** | unicellular, **no true nucleus** (circular DNA), no membrane‑bound organelles | bacteria, archaea |
-| **Protoctista** | mostly unicellular, have a nucleus, some autotrophic, some heterotrophic | Amoeba, Paramecium, algae |
+| 界 | 核膜（真核/原核） | 细胞壁成分 | 营养方式 | 其它主要特征 | 例子 |
+|:---|:---|:---|:---|:---|:---|
+| **Animalia** | 有（真核） | **无细胞壁** | **heterotrophic**（摄食、胞内消化） | multicellular, mostly move | human, insect, fish |
+| **Plantae** | 有（真核） | **cellulose** | **autotrophic**（photosynthesis） | multicellular | moss, fern, flowering plant |
+| **Fungi** | 有（真核） | **chitin** | **saprotrophic**（分泌酶、胞外消化后吸收） | multicellular (except yeast) | mushroom, mould, yeast |
+| **Prokaryotae** | **无核膜**（circular DNA 游离，no membrane‑bound organelles） | 有（不是纤维素/几丁质；肽聚糖，超纲拓展） | 自养或异养都有 | unicellular | bacteria, archaea |
+| **Protoctista** | 有（真核） | 有的有、有的无 | 有的自养、有的异养 | mostly unicellular | Amoeba, Paramecium, algae |
+
+**三条分界轴（把任何生物放进某一界，依次问三句）**：
+1. **有核膜吗？** 无 → **Prokaryotae**；有 → 继续。
+2. **有细胞壁吗？成分是什么？** 无 → 多半是 **Animalia**（或单细胞、有核 → Protoctista）；**cellulose** → **Plantae**；**chitin** → **Fungi**。
+3. **营养方式？** 光合自养 → Plantae；胞外消化后吸收（saprotrophic）→ Fungi；摄食（heterotrophic）→ Animalia；单细胞、可自养也可异养 → Protoctista。
+
+> 这三条轴就是条文 1.3.4 要的 "main features used to place all organisms into one of the five kingdoms"：考试给一个陌生生物（如"单细胞、有核膜、有细胞壁、无叶绿体"），就按①②③ 逐句排除。
 
 **重要辨析（Paper 2 高频陷阱）**：
 - 题目问 "Which feature is common to all members of the animal kingdom?" 高分答案是 **"heterotrophic"**（没有细胞壁、能够运动等并非所有动物共有，但所有动物都是异养的）。
@@ -144,6 +176,20 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 - **考题示例**："Which row correctly describes a virus?" Paper 2 干扰项可能包括 "has a nucleus", "can reproduce outside a host", "is prokaryotic"。
 - **Paper 4 答题模板**：必须写出两个关键词：**"protein coat"** 和 **"reproduce only inside living host cells"**。只写一个不完整。
 
+**Worked example：用 1.1 的七项逐条核对"病毒算不算生物"**（理由全部来自 1.1 的定义，不需要额外知识）
+
+| 1.1 的七项 | 病毒独立生活时是否符合 | 判据 |
+|:---|:---|:---|
+| Movement | ✗ | 自身没有运动结构，只能随宿主细胞或体液被动转移 |
+| Respiration | ✗ | 没有细胞，不存在 "break down nutrient molecules 释放能量" 的反应 |
+| Sensitivity | ✗ | 在宿主之外不检测、也不响应环境变化 |
+| Growth | ✗ | 不靠自身代谢永久增大；新颗粒是在宿主细胞内**组装**出来的 |
+| Reproduction | ✗ | 只能在**活宿主细胞内**复制，离开宿主不繁殖 |
+| Excretion | ✗ | 没有代谢，也就没有代谢废物需要移除 |
+| Nutrition | ✗ | 不摄食、不自己合成有机物，原料全部取自宿主 |
+
+> **怎么写成答案**：先说七项**一项都不能独立完成**（其中 reproduction 必须借宿主），所以按 1.1 的定义它**不是生物**；再补一句它只有 **protein coat + genetic material**、无细胞结构，因此**不属于任何界**。这样写同时覆盖"为什么不是生物"和"病毒的结构"两问。
+
 ### 1.3.3 植物类群 (Plant Groups) – 详细版（Supplement）
 
 #### 1.3.3.1 蕨类 (Ferns / Pteridophytes)
@@ -153,7 +199,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 - **结构**：有 **true roots, stems and leaves** (fronds)；有维管组织 (xylem and phloem)。
 - **生长环境**：通常生长在潮湿、阴凉的地方。
 - **生活史**：具有世代交替 (alternation of generations)，孢子体 (diploid) 和配子体 (haploid) 交替。
-- **子叶数量 (cotyledons)**：**0** (ferns do not have cotyledons; they reproduce via spores and have a free-living gametophyte stage)。
+- **子叶数量 (cotyledons)**：**0**。推理链：**子叶 = 种子内胚的第一片叶**（cotyledon 是"seed leaf"）→ 子叶只存在于**种子**里 → 蕨类**不产生种子**（靠孢子繁殖，配子体自由生活）→ 因此蕨类**没有子叶**。这个 "0" 是推出来的结论，不是要背的特例。
 - **叶脉类型 (leaf venation)**：通常为 **pinnate** (羽状) 或 dichotomous (二叉分叉)。
 - **维管束排列**：有真正的 xylem 和 phloem；维管束形成 **loose ring**，但不如双子叶植物清晰。
 
@@ -165,7 +211,6 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 #### 1.3.3.2 开花植物 (Flowering Plants / Angiosperms)
 
 - **繁殖方式**：通过 **flowers → seeds** (种子)。
-- **软材 vs 硬材 (softwood vs hardwood)**：考纲不要求区分该术语（此处“软材”指针叶材 softwood，与“木栓 cork”不是一回事），但知道某些双子叶植物可形成木本茎有助于理解次生生长的概念。（超纲拓展）
 - **两大类**：**Monocotyledons (Monocots)** 和 **Dicotyledons (Dicots)**。
 
 #### 1.3.3.3 Monocots and Dicots – Comparison Table
@@ -236,7 +281,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | **Myriapods** (多足类) | Long, **segmented body** (each segment with 1‑2 pairs of legs) | 对数不固定（蜈蚣每个体节 1 对、马陆每个体节 2 对）；判据是**每个体节都有足**，不必记数字 | 1 pair | Numerous legs, slow movement (millipedes, herbivorous; centipedes, carnivorous with venomous claws) | centipede, millipede |
 | **Insects** (昆虫) | Three distinct body regions: **head, thorax, abdomen** | **3 pairs (6 legs)**, attached to thorax | 1 pair | Usually **2 pairs of wings** (attached to thorax); body covered by exoskeleton; many undergo metamorphosis | beetle, bee, butterfly |
 | **Arachnids** (蛛形纲) | Two body regions: **cephalothorax and abdomen** | **4 pairs (8 legs)** | **None** | No wings; simple eyes; many produce silk or venom；chelicerae (mouthparts) for feeding | spider, scorpion, tick |
-| **Crustaceans** (甲壳纲) | Often two main body parts (cephalothorax + abdomen) | **通常 5 对（10 条）**（至少多于 4 对）；首对可特化成螯 (claws) | **2 pairs** | Primarily **aquatic** (water‑living); have **gills**; often covered by hard **carapace** | crab, lobster, shrimp |
+| **Crustaceans** (甲壳纲) | Often two main body parts (cephalothorax + abdomen) | **多于 4 对足**，典型 **5 对（10 条腿）**；对数不必记死，判据是"多于 4 对"；首对可特化成螯 (claws) | **2 pairs** | Primarily **aquatic** (water‑living); have **gills**; often covered by hard **carapace** | crab, lobster, shrimp |
 
 #### 1.3.5.2 ⚠️ 节肢动物高频考点与陷阱（Paper 2 选择题）
 
@@ -248,6 +293,21 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | "All arthropods have an exoskeleton." | ✅ | 所有节肢动物都有外骨骼，这是它们的共有特征 |
 | "Crustaceans always live in water." | ❌ | 大部分生活在水中，但有些（如 woodlice）生活在潮湿的陆地环境中 |
 | "Myriapods include centipedes and millipedes." | ✅ | 多足类包括蜈蚣（centipedes）和马陆（millipedes） |
+
+### 1.3.6 分类实操：把生物放进类群 (Classify)
+
+条文 **1.3.3（Core）**要求用 1.3.1 与 1.3.2 的特征分类，条文 **1.3.6（Supplement）**要求用 1.3.4 与 1.3.5 的特征分类。两条的答法相同：**先给类群名，再写判据（写出用的是哪几条特征）**。
+
+| 生物 | 归入 | 判据（必须写出） | 对应条文 |
+|:---|:---|:---|:---|
+| 蝙蝠 (bat) | 脊椎动物·哺乳类 | 有脊柱（→ 脊椎动物）；体表有毛；胎生并用乳腺分泌的乳汁喂养幼体；肺呼吸 | 1.3.3（Core） |
+| 蜘蛛 (spider) | 节肢动物·蛛形纲 | 外骨骼、分节身体、关节足（→ 节肢动物）；**4 对足**；**无触角**；体分头胸部与腹部 | 1.3.3（Core） |
+| 蝴蝶 (butterfly) | 节肢动物·昆虫纲 | **3 对足**且着生于胸部；体分头、胸、腹；2 对翅；1 对触角 | 1.3.3（Core） |
+| 酵母 (yeast) | 真菌界 | 有细胞壁（**几丁质**）；saprotrophic；单细胞但**有核膜** → 不是 Prokaryotae | 1.3.6（Supplement） |
+| 蕨 (fern) | 植物界·蕨类 | 细胞壁含纤维素、光合自养（→ 植物界）；**用孢子繁殖、无种子**；无子叶、无花 → 不是开花植物 | 1.3.6（Supplement） |
+| 玉米 (maize) | 植物界·开花植物·单子叶 | 有种子与花（→ 开花植物）；**子叶 1 片**；叶脉平行；须根系；花部为 **3 的倍数** | 1.3.6（Supplement） |
+
+> **判据优先于名字**：只写"蝙蝠是哺乳类"通常拿不到分，必须写出"体表有毛 + 胎生哺乳"这类**可观察特征**。反过来，遇到陌生生物时按 1.3.1 的三条分界轴 → 1.3.2 的足数／触角／体区 逐句排除，最后才落名字。
 
 ---
 

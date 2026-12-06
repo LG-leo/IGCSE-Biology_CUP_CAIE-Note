@@ -14,6 +14,8 @@
 
 ## 2.1 Cell structure
 
+> **Numbering map**: the H3 numbers below are internal to these notes and are **not identical** to the syllabus clause numbers. To look a point up: 2.1.1 Animal and plant cells = clauses **2.1.1** (structure), **2.1.3** (identify in diagrams) and **2.1.4** (functions); 2.1.2 Bacterial cell = clause **2.1.2**; 2.1.3 Specialised cells = clause **2.1.6**; 2.1.4 New cells from division = clause **2.1.5**; 2.1.5.1 Differentiation = not a separate clause; 2.1.5.2 Levels of organisation = clause **2.1.7**; 2.2.1 Light vs electron microscope = Beyond syllabus; 2.2.2 Magnification and measurement = clauses **2.2.1–2.2.3**.
+
 ### 2.1.1 Animal and plant cells
 
 | Organelle | Function | Present in both? | Key exam point |
@@ -23,7 +25,7 @@
 | **Cytoplasm** | site of chemical reactions; contains organelles | ✅ | (Beyond syllabus) many metabolic reactions occur here (e.g. glycolysis) |
 | **Mitochondria** | site of **aerobic respiration**, produces ATP | ✅ | (Beyond syllabus) double membrane; inner membrane folded into cristae |
 | **Ribosomes** | site of **protein synthesis** | ✅ | (Beyond syllabus) made of rRNA + protein; free or attached to RER |
-| **Cell wall** | provides structural support; made of **cellulose** | ❌ (plant only) | fully permeable; plant cell wall = cellulose; bacterial cell wall different |
+| **Cell wall** | provides structural support; made of **cellulose** | ❌ (plant only) | fully permeable: cellulose fibres are woven into a mesh whose pores are far larger than water molecules and solute ions, and it contains no phospholipid bilayer, so it offers **no selective barrier** – water and solutes pass freely. Plant cell wall = cellulose; bacterial cell wall different |
 | **Chloroplasts** | site of **photosynthesis**; contain chlorophyll | ❌ (**only green parts**) | **Not all plant cells have them** (e.g. root cells, epidermal cells usually lack chloroplasts) |
 | **Large vacuole** | stores water, salts, sugars; helps maintain turgor pressure | ❌ (plant only) | animal cells may have small vacuoles (e.g. phagocytic vesicles), but not a large central vacuole |
 
@@ -69,6 +71,14 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 
 **no nucleus, no membrane-bound organelles** is a core feature of bacteria, and exams often test this distinction between bacteria and eukaryotic (animal/plant) cells.
 
+**Recognising a bacterial cell in a diagram** (clause 2.1.3 requires you to identify plant, animal **and bacterial** cells) – the criteria differ from those for plant/animal cells; look in this order:
+1. **An outer frame, but the cell is small and regular in shape**: usually rod‑shaped (bacillus), spherical (coccus) or spiral; clearly smaller than the surrounding cells (typically 0.5–5 µm – see the table below).
+2. **No nucleus visible**: there is no circular structure with a clear boundary; the genetic material is a **tangle of circular DNA with no membrane** (sometimes drawn as a coiled thread – the nucleoid region), plus **small loops** free in the cytoplasm = **plasmids**.
+3. **Both cell wall and cell membrane are drawn at the outer surface**: the frame is the wall and the membrane lies just inside it; there are **no chloroplasts, no mitochondria and no large vacuole**, and the cytoplasm contains only small dots (ribosomes).
+4. **A flagellum may be present**: a single long thread from one end = a structure for movement; having a flagellum does **not** make it an animal cell.
+
+> **One‑look exclusions**: if a membrane‑bound nucleus is visible it is **not** a bacterium; if chloroplasts or a large vacuole are visible it is **not** a bacterium either.
+
 **Comparison: bacteria vs animal/plant cells (Paper 2 common)**
 
 | Feature | Animal / plant cells | Bacterial cells |
@@ -86,7 +96,7 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 
 #### 2.1.3.1 Animal cells
 
-| Cell type | Adaptations | Function | Link to Topic 1 |
+| Cell type | Adaptations | Function | Cross-topic link |
 |:---|:---|:---|:---|
 | **Red blood cell** | biconcave disc (↑ SA:vol), no nucleus (more space for haemoglobin), contains haemoglobin | transport oxygen | Topic 9 (circulation) |
 | **Sperm cell** | flagellum (tail) for movement; midpiece with many mitochondria (energy); acrosome (enzymes to penetrate egg) | fertilisation | Topic 16 (reproduction) |
@@ -98,7 +108,7 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 
 #### 2.1.3.2 Plant cells
 
-| Cell type | Adaptations | Function | Link to Topic 1 |
+| Cell type | Adaptations | Function | Cross-topic link |
 |:---|:---|:---|:---|
 | **Root hair cell** | long projection (↑ SA), many mitochondria (energy for active transport) | absorb water and mineral ions from soil | Topic 8 (plant transport) |
 | **Palisade mesophyll** | many chloroplasts (near upper surface), cylindrical, tightly packed | photosynthesis (capture maximum light) | Topic 6 (plant nutrition) |
@@ -108,6 +118,12 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 | **Xylem vessel** | dead, hollow, no end walls, lignin‑thickened walls | transport water and minerals (xylem); support | Topic 8 |
 
 > **⚠️ Trap**: Root hair cells have **no chloroplasts** (they are underground), but they have **many mitochondria** because active transport of ions requires a lot of energy.
+>
+> **Turning "structure → function" into a causal chain** (saying "large surface area, many mitochondria" is the conclusion, not the explanation):
+> - **Root hair cell**: the long projection → **large surface area : volume ratio** → more membrane available for water molecules and mineral ions to cross per unit time → faster uptake of water and ions; and **many mitochondria → more ATP from respiration** → active transport (against the concentration gradient) can continue → ions are still absorbed even when the soil concentration is lower than inside the cell. Lose either half and the chain breaks.
+> - **Red blood cell**: biconcave disc → large surface area : volume ratio and a **short diffusion distance to the centre** → haemoglobin becomes saturated with O₂ faster; **no nucleus** → the whole cell interior is available for haemoglobin → each cell carries more O₂.
+>
+> **The two missing links between "uneven wall thickness" and "stoma opens/closes"** for guard cells: uneven thickness alone cannot open a stoma. ① Water enters (or leaves) → **turgor pressure rises (or falls)**; ② at high turgor the **thick wall facing the pore stretches less while the thin outer wall stretches more** → the cell **bends outwards** (and straightens again when turgor falls) → the pore between the pair **opens (or closes)**.
 
 ---
 
@@ -165,24 +181,45 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 
 ### 2.2.2 Using a microscope and calculations
 
-- **Total magnification** = eyepiece magnification × objective magnification.
-- **Formulae**:
-  - `Magnification = observed (image) size ÷ actual size` (units must be the same)
-  - `actual size = observed size ÷ magnification`
-- **Using a scale bar**: If the image has a scale bar (e.g. “10 µm”), measure the bar length with a ruler and use proportions to calculate actual size – no need to know magnification. Formula: `actual length = (measured length of specimen ÷ measured length of bar) × bar value`; all three lengths must be measured in the same unit.
-- **Which unit must the answer be in?** The official Core 2 statement asks for the answer **in millimetres**; µm belongs to Supplement 3 (unit conversion) – convert only when the question asks for µm.
-- **Worked examples**: (i) Core version – measured image length 35 mm, magnification ×100 → actual = 35 ÷ 100 = **0.35 mm**; (ii) Supplement version – the question asks for µm → 0.35 mm × 1000 = **350 µm**. Same value, different unit; the wrong unit is a factor-of-1000 error.
-- **Converting mm ↔ µm (explicitly required by the Supplement)**:
+- **Total magnification = eyepiece magnification × objective magnification**. Why multiply: the two lenses act **in series** – the eyepiece first magnifies the specimen m₁ times, and the objective then magnifies that *already magnified* image m₂ times, so the total is m₁ × m₂. Magnification is a **ratio with no unit** (image length ÷ object length), so "×400" is never followed by a unit.
+- **The formula and its three quantities**:
+  - `magnification = image size ÷ actual size`
+  - `actual size = image size ÷ magnification`
+  - `image size = actual size × magnification`
+  - Symbols and units: **image size** is the length you measure on the drawing/photograph (ruler, in mm); **actual size** is the real length of the specimen (it must be in the *same* unit as the image size before you divide); **magnification** has **no unit**.
+- **Converting mm ↔ µm (explicitly required by the Supplement, clause 3)**:
   - **1 mm = 1000 µm**
   - **mm → µm: × 1000**; **µm → mm: ÷ 1000**
-  - Example: a cell measures **0.35 mm** → actual length = 0.35 × 1000 = **350 µm**
-  - Trap: both numbers in the formula must use the same unit. If the image size is in mm but the answer must be in µm, convert first – otherwise the answer is out by a factor of 1000.
+  - Pure conversion example: **0.07 mm = 0.07 × 1000 = 70 µm**.
+  - Trap: the image size and the actual size put into the formula must be in the **same unit**. If the image is measured in mm and the answer is asked in µm, either finish the calculation in mm and convert once at the end, or convert before dividing – both give the same result; mixing them is out by a factor of 1000.
+- **When the image has a scale bar**: the value printed on the bar (e.g. "10 µm") **is already a real length** – never convert it a second time.
+  - `magnification = measured length of the bar on the image ÷ value printed on the bar` (both lengths are measured **on the same image**, so they share the same unit, normally mm).
+  - Then use the main formula: `actual size = image size ÷ magnification`.
+  - Example: the bar measures 20 mm and is labelled **10 µm** → magnification = 20 mm ÷ 0.01 mm = **×2000**; a cell measuring 12 mm on the same image → actual size = 12 ÷ 2000 = **0.006 mm = 6 µm**.
+  - Trap: never divide the printed bar value by the image size of the specimen. The bar value is a **real length**; an image size is a **measured length on the paper** – they are different kinds of quantity.
+- **Two standard worked examples (one for actual size, one for magnification)**:
+  - **Actual size**: image length **35 mm**, magnification **×500** → actual size = 35 ÷ 500 = **0.07 mm**; if the question asks for µm, 0.07 × 1000 = **70 µm** (this agrees with the 10–100 µm range for animal/plant cells, which is a useful sanity check).
+  - **Magnification**: image length **35 mm**, real length of the same cell **0.07 mm** → magnification = 35 ÷ 0.07 = **×500** (no unit).
+  - Sanity check: an answer that is out by a factor of 1000 (e.g. "the cell is 350 µm") almost always means mm/µm were not converted, or the magnification was multiplied instead of divided.
+- **mm or µm?** The official Core 2 wording asks for the calculation **using millimetres**, so the measurements given and the default answer are in mm; convert with Supplement 3 (mm → µm ×1000) **only when the question asks for µm**. Do not give both answers, and do not mix the two units in one line of working.
 - **Calibrating an eyepiece graticule (Beyond syllabus)**:
   1. Place a stage micrometer (known division length) on the stage.
   2. Align the two scales and calculate how many µm each eyepiece division corresponds to.
   3. Remove the stage micrometer, use the eyepiece graticule to measure the specimen, then multiply by the calibration factor.
 
-**Exam tip**: Always show the formula and working when calculating magnification or actual size. Give final answer in micrometres (µm) if appropriate.
+**Order‑of‑magnitude table (Beyond syllabus – use it to check your answer is sensible)**:
+
+| Structure | Typical size | In µm |
+|:---|:---|:---|
+| Animal / plant cell | 10–100 µm | 10–100 µm |
+| Bacterial cell | 0.5–5 µm | 0.5–5 µm |
+| Chloroplast | 2–10 µm long | 2–10 µm |
+| Mitochondrion | 0.5–2 µm long (about 1 µm) | 0.5–2 µm |
+| Ribosome | about 20 nm | about 0.02 µm |
+
+> How to use it: compare your answer with the table. An answer such as "the cell is 350 µm" is almost ten times the upper limit for animal/plant cells, so the conversion or the magnification is wrong – cells that size do not exist in this context.
+
+**Paper 6 drawing rules (not one clause can be dropped)**: use a **sharp pencil**; **label both axes with the quantity and its unit** (e.g. "sucrose concentration / mol dm⁻³", "mean % change in mass"); choose **scales** that make the data fill the graph paper; **plot the points accurately** (fine cross or small dot); join them with a **smooth line of best fit**, not a series of straight lines forced through every point.
 
 ---
 
@@ -200,6 +237,10 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 | Plants store energy as glycogen | Plants store **starch**; animals store **glycogen** | 2.1 |
 | Sieve tube elements have a nucleus | Mature sieve tube elements have no nucleus – they are supported by companion cells | 2.1.5 |
 | Electron microscopes can observe living cells | Electron microscopes require fixed, dehydrated specimens – **cannot observe living cells** | 2.2 |
+| mm and µm can be mixed in one formula | **1 mm = 1000 µm**; image size and actual size must be in the same unit, otherwise the answer is out by 1000 | 2.2 |
+| Total magnification = objective + eyepiece | The lenses act in series, so the magnifications are **multiplied** (eyepiece × objective); magnification has no unit | 2.2 |
+| The "10 µm" on a scale bar must be converted again | The printed bar value **is a real length**: magnification = measured bar length ÷ printed value; it must never be divided by an image size of the specimen | 2.2 |
+| Leaving out units, or calculating in mm and writing µm | Write the unit at every step; Core 2 works in **mm** by default and you convert ×1000 only when the question asks for µm | 2.2 |
 
 ---
 

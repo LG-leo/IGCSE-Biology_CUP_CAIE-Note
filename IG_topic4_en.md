@@ -10,6 +10,19 @@
 ---
 
 ## 4.1 Biological molecules
+
+> **Numbering map**: the H3 numbers below are internal to these notes and are **not identical** to the syllabus clause numbers. To look a point up in the syllabus: 4.1.1 Elemental composition = clause **4.1.1**; 4.1.2 Food Tests (together with the DCPIP test in 4.1.6) = clause **4.1.3**; 4.1.3 Carbohydrates + 4.1.4 Fats + 4.1.5 Proteins together = clause **4.1.2**; 4.1.7 DNA = clause **4.1.4** (Supplement).
+
+**Core 4.1.2 in one sentence**: **large molecules are made from smaller molecules**. The three examples the syllabus limits itself to are three "small molecule → large molecule" routes:
+
+| Large molecule | Made from which smaller molecules | Section in these notes |
+|:---|:---|:---|
+| **starch / glycogen / cellulose** | **glucose** | 4.1.3 |
+| **proteins** | **amino acids** | 4.1.5 |
+| **fats and oils** | **fatty acids and glycerol** | 4.1.4 |
+
+> **Answer in this order**: write the general statement ("large molecules are made from smaller molecules") first, then give the examples group by group. Examples without the general statement miss a mark.
+
 ### 4.1.1 Elemental composition of biological molecules
 
 | Molecule type | Elements present | Notes |
@@ -23,6 +36,18 @@
 > **Note**: water (H₂O) is not one of the large molecules required by 4.1 – official 4.1 Core 1 lists only carbohydrates, fats and proteins. The properties and roles of water are in **Topic 3 → 3.2.1**.
 
 ### 4.1.2 Food Tests (Common Chemical Tests)
+
+**Quick reference for the five tests (be able to recall this at a glance)**:
+
+| Test | Reagent | Positive result | Negative result |
+|:---|:---|:---|:---|
+| Starch | iodine solution | yellow‑brown → **blue‑black** | stays yellow‑brown |
+| Reducing sugar | Benedict's solution (boiling water bath) | blue → green/yellow/orange → **brick‑red precipitate** | stays blue |
+| Protein | biuret (NaOH + dilute CuSO₄) | blue → **violet** | stays blue |
+| Fat / oil | ethanol + water | **milky‑white emulsion** | stays clear |
+| Vitamin C | DCPIP (blue) | blue → **colourless** | still blue after many drops |
+
+> This table gives the results only; **why** the colour appears is explained in 4.1.2.7.
 
 #### 4.1.2.1 Starch test
 
@@ -47,30 +72,30 @@
 | **Note** | Non‑reducing sugars (e.g. sucrose) must be hydrolysed first |
 | **Marking point** | “Equal volume of sample + equal volume of Benedict's” is worth **a separate mark** – omitting “equal” loses it |
 
-* **Reducing sugars**: the **monosaccharides** (glucose, fructose, galactose) and the disaccharides **maltose** and **lactose** have free **aldehyde or ketone groups**, so they reduce Cu²⁺ in Benedict's solution to Cu⁺ and form a precipitate – these are the reducing sugars.
+* **Reducing sugars**: the **monosaccharides** (glucose, fructose, galactose) and the disaccharides **maltose** and **lactose** have free **aldehyde or ketone groups**, so they reduce Cu²⁺ in Benedict's solution to **Cu⁺**, and Cu⁺ then forms an **insoluble red copper(I) oxide (Cu₂O) precipitate** – that is the "brick‑red precipitate" you see (the formula and equation are Beyond syllabus; what you need is that **the red precipitate is Cu₂O**, not "the sugar turning red") – these are the reducing sugars.
 
 * **Non-reducing sugars**: **sucrose** has no free aldehyde or ketone group and does not react with Benedict's solution directly; it must first be hydrolysed with dilute acid into **glucose + fructose** (both reducing sugars) and neutralised before it gives a positive result. (Note: sucrase also hydrolyses sucrose to glucose + fructose, and lactase hydrolyses lactose to glucose + galactose – neither is “broken down into glucose” only.)
 
 * Common mistake: forgetting to hydrolyse sucrose before testing, leading to a false negative.
 
-* **⭐ Extension knowledge**: Benedict's test can also be used to detect other reducing sugars (glucose, fructose, maltose, lactose).
 * For non-reducing sugars, the hydrolysis step typically involves boiling with dilute acid (e.g. HCl) to break the glycosidic bond, then neutralising with alkali (e.g. NaOH) before performing the Benedict's test again.
-*  Example procedure for testing sucrose:
-*  1. Boil the sample with dilute HCl for 5 minutes to hydrolyse sucrose into glucose and fructose.
-*  2. Neutralise the acid with NaOH until the solution is alkaline.
-*  3. Perform the Benedict's test as usual. A positive result (brick-red precipitate) indicates the presence of reducing sugars, confirming that sucrose was present and has been hydrolysed.
-*   **⭐ Exam tip**: If a question asks why sucrose does not give a positive Benedict's test, the answer is because it is a non-reducing sugar and does not have free aldehyde or ketone groups to reduce the Cu²⁺ ions.
-*   **⭐ Common exam trap**: Some students mistakenly think that all sugars will give a positive Benedict's test. Remember, only reducing sugars do, and non-reducing sugars require hydrolysis first.
+* Example procedure for testing sucrose:
+  1. Boil the sample with dilute HCl for 5 minutes to hydrolyse sucrose into glucose and fructose.
+  2. Neutralise the acid with NaOH until the solution is alkaline. **Why the alkali is essential**: Cu²⁺ can only be reduced to Cu₂O in **alkaline** conditions, so if the acid is not neutralised a sample that does contain reducing sugars still gives a false negative (stays blue).
+  3. Perform the Benedict's test as usual. A positive result (brick-red precipitate) indicates the presence of reducing sugars, confirming that sucrose was present and has been hydrolysed.
+* **⭐ Exam tip**: If a question asks why sucrose does not give a positive Benedict's test, the answer is because it is a non-reducing sugar and does not have free aldehyde or ketone groups to reduce the Cu²⁺ ions.
+* **⭐ Common exam trap**: Some students mistakenly think that all sugars will give a positive Benedict's test. Remember, only reducing sugars do, and non-reducing sugars require hydrolysis first.
 
 
 #### 4.1.2.3 Protein test (Biuret test)
 
 | Item | Details |
 |:---|:---|
-| **Reagent** | Biuret reagent |
+| **Reagent** | Biuret reagent = **NaOH solution (to make it alkaline) + dilute CuSO₄ solution (the Cu²⁺)**. A commercial "Biuret reagent" is the two already mixed; with school chemicals you "add NaOH first, then a few drops of CuSO₄". **The two descriptions are two versions of the same reagent, not two different methods** |
+| **Procedure** | 1. Put about 2 cm³ of sample in a test‑tube (grind a solid sample and make a suspension in a little water). 2. Add about 2 cm³ of NaOH solution and shake (**use excess, so the mixture is alkaline**). 3. Add **2–3 drops** of dilute CuSO₄ solution and shake. 4. Leave for 1–2 min and observe the colour (**no heating**) |
 | **Positive result** | Blue → **violet (purple)** |
 | **Negative result** | Remains blue |
-| **Note** | Alkaline conditions needed: add NaOH first, then a few drops of dilute CuSO₄ |
+| **Note** | The colour only appears in **alkaline** conditions – if the acid is not neutralised it will not turn violet; only a few drops of CuSO₄ are needed, because excess turns the violet back to blue |
 
 #### 4.1.2.4 Fat test (ethanol emulsion test)
 
@@ -80,6 +105,7 @@
 | **Procedure** | 1. Add about 2 cm³ ethanol to sample, shake well. 2. Add equal volume of water, shake again. |
 | **Positive result** | **Milky‑white emulsion** |
 | **Negative result** | Clear solution |
+| **Principle** | Fat **dissolves in ethanol but not in water**: when water is added to the ethanolic extract, the fat comes out as **tiny oil droplets** suspended in the water, and these droplets scatter light so the liquid looks **milky‑white** (an emulsion). The colour is not produced by a chemical reaction – it is caused by suspended droplets |
 | **Note** | For solid samples, grind first before adding ethanol. |
 
 #### 4.1.2.5 Vitamin C test (DCPIP test)
@@ -90,7 +116,7 @@
 | **Principle** | Vitamin C reduces DCPIP (turns it colourless) |
 | **Procedure** | 1. Add a fixed volume of DCPIP. 2. Add sample drop by drop, shaking after each drop. 3. Record number of drops needed to decolourise DCPIP. |
 | **Positive result** | Blue → colourless |
-| **Negative result** | **No decolourisation**: still blue after more than 20 drops (no vitamin C in the sample) |
+| **Negative result** | No decolourisation after many drops → the sample contains little or no vitamin C. **20 drops** is used in practice as the "stop adding" **limit**, but it is not a chemical cut‑off: the real criterion is the **number of drops relative to the standard/control** (semi‑quantitative), so do not decide on "more than 20 drops" alone |
 | **Control** | (i) Negative control: use an **equal volume of distilled water** instead of the sample → no decolourisation; (ii) standard control: run the same test with a **vitamin C solution of known concentration** and compare the number of drops |
 | **Repeats and precision** | Repeat each test **3 times and take the mean number of drops** (reduces random error); use the **same syringe/pipette** so that each drop has the same volume, and keep the starting volume of DCPIP fixed |
 | **Semi‑quantitative use** | Fewer drops needed → higher vitamin C concentration (compare with standard) |
@@ -128,6 +154,16 @@ Food tests are a core area of Paper 5 / Paper 6. Syllabus 4.1 Core 3 only requir
 | Ethanol emulsion (fat) | Presence of lipid | Whether a milky‑white emulsion forms | Ethanol : water volume ratio, shaking time |
 | DCPIP (vitamin C) | Concentration of vitamin C | Number of drops needed to decolourise | Starting volume of DCPIP, drop size (same syringe), shaking |
 
+#### 4.1.2.7 Why each test gives its colour (Beyond syllabus)
+
+The five points below explain where the colour comes from, to help you remember the results and diagnose mistakes; **0610 only asks for the reagent, the procedure and the result** – do not write this chemistry as a marking point.
+
+- **Iodine + starch**: iodine molecules slip inside the coiled starch helix and form a **blue‑black** complex. Glucose, sucrose and cellulose have no helix that can trap iodine, so they do not turn blue‑black (cellulose does not give blue‑black with iodine either).
+- **Benedict's + reducing sugar**: the sugar reduces blue Cu²⁺ to Cu⁺, which forms an **insoluble red Cu₂O precipitate**. Blue → green → yellow → orange → brick‑red is simply "more and more precipitate", which is why brick‑red is the strongest positive.
+- **Biuret + protein**: in alkaline conditions Cu²⁺ forms a **violet complex with peptide bonds**; the more peptide bonds, the deeper the violet, which is why a protein solution gives a stronger colour than a solution of single amino acids.
+- **Ethanol emulsion + fat**: fat dissolves in ethanol but not in water, so adding water throws it out as **tiny droplets**. The milky look is **light scattered by the droplets**, not a chemical reaction.
+- **DCPIP + vitamin C**: DCPIP is reduced (blue → colourless). The amount of vitamin C is inversely related to the number of drops needed, which is what makes the test **semi‑quantitative**.
+
 ---
 
 ### 4.1.3 Carbohydrates
@@ -137,9 +173,9 @@ Food tests are a core area of Paper 5 / Paper 6. Syllabus 4.1 Core 3 only requir
 | Type | Examples | Features | Exam points |
 |:---|:---|:---|:---|
 | **Monosaccharides** | glucose, fructose, galactose | simple sugars, reducing sugars, soluble | used in respiration; building blocks for di‑ and polysaccharides |
-| **Disaccharides** | maltose (glucose + glucose) | product of starch digestion by amylase | |
-| | sucrose (glucose + fructose) | table sugar; transported in plant phloem | |
-| | lactose (glucose + galactose) | sugar in mammalian milk | |
+| **Disaccharides** | maltose (glucose + glucose) | product of starch digestion by amylase | "give a disaccharide" → any one of these three |
+| | sucrose (glucose + fructose) | table sugar; the form in which sugar is transported in phloem | non‑reducing, so it must be hydrolysed before the Benedict's test (4.1.2.2) |
+| | lactose (glucose + galactose) | sugar in mammalian milk | hydrolysed by lactase (Topic 5 → 5.1.2) |
 | **Polysaccharides** | starch | glucose polymer (plants) | turns iodine blue‑black; plant energy store |
 | | glycogen | glucose polymer (animals) | animal energy store; highly branched |
 | | cellulose | glucose polymer (Beyond syllabus: β‑1,4 links) | **main component of plant cell walls**; humans cannot digest it (no cellulase) |
@@ -152,19 +188,28 @@ Food tests are a core area of Paper 5 / Paper 6. Syllabus 4.1 Core 3 only requir
 #### 4.1.3.2 Related equations and roles
 
 - Glucose test: reducing sugar + Benedict’s → brick‑red precipitate.
-- Starch digestion: starch –(amylase)→ maltose –(maltase)→ glucose.
+- Starch digestion: starch –(amylase)→ maltose –(maltase)→ glucose. The enzyme names used in this section (**amylase / maltase / sucrase / lactase / cellulase**) are only labels for "which enzyme breaks which substrate": their substrates, products and optimum pH are in **Topic 5 → 5.1.2** (the official syllabus names the digestive enzymes under clause 7.4, and Topic 5 explains this), so no second enzyme table is repeated here.
 - Cellulose as dietary fibre: promotes peristalsis, prevents constipation.
+
+**"Building up" and "breaking down" are opposite routes** (the words condensation / hydrolysis are themselves Beyond syllabus, but the difference between the two routes is not):
+
+| Direction | Role of water | Change in bonds | Examples |
+|:---|:---|:---|:---|
+| **Building up (condensation)** | **one water molecule is released** | new bonds (glycosidic / peptide) are **formed** between small molecules | glucose → starch, glycogen, cellulose; amino acids → protein; fatty acids + glycerol → fat |
+| **Breaking down (hydrolysis)** | **one water molecule is used up** | bonds are **broken** by the added water | starch → maltose → glucose (amylase, maltase); protein → amino acids (protease); fat → fatty acids + glycerol (lipase) |
+
+> Why digestion must be hydrolysis: polysaccharides, proteins and fats are large molecules that cannot cross a cell membrane, so water must be added to break the bonds and release small molecules that can be absorbed.
 
 ---
 
 ### 4.1.4 Fats (Lipids)
 
-- **Composition**: 1 glycerol + 3 fatty acids → triglyceride.
+- **Composition**: 1 glycerol + 3 fatty acids → triglyceride. The same triglyceride is called a **fat** when it is solid at room temperature (animal fats) and an **oil** when it is liquid (vegetable oils) – which is why the syllabus wording is "**fats and oils** from fatty acids and glycerol".
 - **Saturated vs unsaturated** (Beyond syllabus):
   - Saturated: no C=C double bonds, solid at room temperature (animal fats).
   - Unsaturated: contain C=C double bonds, liquid at room temperature (vegetable oils).
 - **Functions**:
-  - Energy store (more than twice the energy per gram compared to carbohydrates)
+  - Energy store (**compared per unit mass, in kJ g⁻¹**, fat releases **more than twice** the energy of carbohydrate: about **37–39 kJ g⁻¹** against about **16–17 kJ g⁻¹** – Beyond syllabus numbers, given only to make sense of "high energy density"; in an exam "releases more energy per gram" is enough)
   - Insulation (subcutaneous fat, whale blubber)
   - Protection of internal organs (cushioning)
   - Component of cell membranes (phospholipids)
@@ -205,7 +250,7 @@ Food tests are a core area of Paper 5 / Paper 6. Syllabus 4.1 Core 3 only requir
 
 - **Full name**: Deoxyribonucleic acid.
 - **Double helix** (Watson & Crick):
-  - Two antiparallel strands held together by hydrogen bonds between bases: **A = T**, **G ≡ C** (only the pairing rules are required; the number of hydrogen bonds – two for A=T, three for G≡C – is **Beyond syllabus**).
+  - The four clauses of 4.1.4, in order: (a) **two strands coiled together** to form a **double helix**; (b) **each strand contains chemicals called bases**, attached to the sugar–phosphate backbone and pointing inwards; (c) the two strands are held together by **bonds between pairs of bases** (hydrogen bonds); (d) the bases always pair the same way – **A with T**, **C with G** (only the pairing rules are required; the number of hydrogen bonds – two for A=T, three for G≡C – is **Beyond syllabus**).
   - In RNA, T is replaced by U, which pairs with A.
   - Sugar‑phosphate backbone on the outside, bases inside.
 - **Function**: carries genetic information, controls protein synthesis (via transcription and translation).
@@ -213,8 +258,17 @@ Food tests are a core area of Paper 5 / Paper 6. Syllabus 4.1 Core 3 only requir
 #### 4.1.7.2 Link to protein synthesis (brief)
 
 - DNA transcribed into mRNA; mRNA translated into polypeptide chain.
-- Every three bases (codon) codes for one amino acid.
+- Every three bases (codon) codes for one amino acid (**Beyond syllabus**: 0610 only requires base pairing A–T and G–C, not codons; it is here to close the link from "base sequence" to "amino acid sequence", so do not treat a codon table as examinable).
 - (Detailed mechanism belongs to Topic 17 – Inheritance.)
+
+**Command words and the depth they demand (the four verbs used in Topic 4)**
+
+| Command word | What it demands | Topic 4 example | Not enough |
+|:---|:---|:---|:---|
+| **List** | Item by item, no explanation | "List the chemical elements that make up carbohydrates" → C, H, O | A written paragraph |
+| **State** | One‑sentence conclusion | "State that large molecules are made from smaller molecules" → then the three examples | Examples only, with no general statement |
+| **Describe** | The steps, in order – "how" | "Describe the use of the biuret test" → reagent → procedure (alkali + a few drops of CuSO₄) → positive colour | "it turns violet" |
+| **Explain** | A causal chain | Why sucrose does not give a brick‑red precipitate → no free aldehyde/ketone group → cannot reduce Cu²⁺ → must be hydrolysed first | "because it is a non‑reducing sugar" |
 
 ---
 

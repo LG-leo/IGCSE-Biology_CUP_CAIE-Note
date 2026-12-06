@@ -87,8 +87,8 @@ The urinary system filters blood and produces and excretes urine.
 
 #### 13.1.6.1 Two Main Functions of the Kidney
 
-1.  Regulate water content of the blood (essential for maintaining blood pressure).
-2.  Remove toxic metabolic products (e.g., urea) and excess substances (e.g., salts).
+1. **Regulating the water content of the blood** – blood volume is essentially set by the water in the plasma: more water means a larger blood volume and higher blood pressure. The kidney adjusts water reabsorption to bring volume and osmotic pressure back to the set point, which is why it **matters for blood pressure**.
+2. **Excreting toxic metabolic waste (e.g. urea) and excess substances (e.g. salts)** – urea and excess ions are **never reused**; left in the blood they simply accumulate until they interfere with enzyme-controlled reactions and upset osmotic balance, so they must leave in the urine (see 13.1.9).
 
 #### 13.1.6.2 Nephron (Supplement)
 
@@ -134,7 +134,9 @@ In selective reabsorption, **all glucose**, **most water** and **some ions** are
   - **Site of reabsorption**: **proximal convoluted tubule (PCT)** only.
   - **Mechanism**: **active transport** – requires energy (ATP) and **carrier proteins**.
   - **Adaptations**: PCT epithelial cells have **microvilli** (increase surface area) and **many mitochondria** (provide ATP for active transport).
-  - **Outcome**: Glucose is **completely reabsorbed** in a healthy person.
+  - **Why it is worth spending ATP to take it all back**: glucose is the cell's most direct fuel, so filtering it away wastes it; and glucose left in the tubule **raises the osmotic pressure of the filtrate**, dragging water out into the urine with it (osmotic diuresis) – losing fuel and water at the same time.
+  - **Why the concentration can fall to zero**: active transport works **against a concentration gradient** – as long as there is glucose in the lumen and **carrier proteins** in the epithelial membrane are still working, glucose keeps being moved into the cells (and then into the surrounding capillaries), down to virtually none left in the filtrate. Diffusion alone would stop once the concentrations were equal, so it **could never reach zero**. "Complete reabsorption" therefore rests on **carrier proteins + ATP**, not on "the body needs it".
+  - **Outcome**: Glucose is **completely reabsorbed** in a healthy person; glucose in the urine therefore means one of two things – **blood glucose too high for the carriers**, or **damage to the proximal tubule**.
 - **Water**:
   - **Sites of reabsorption**: **proximal convoluted tubule (most of it)**, loop of Henle and collecting duct.
   - **Mechanism**: **osmosis**.
@@ -142,6 +144,16 @@ In selective reabsorption, **all glucose**, **most water** and **some ions** are
 - **Salts (ions)**:
   - **Sites of reabsorption**: various parts of the nephron (including loop of Henle and collecting duct).
   - **Mechanism**: diffusion or active transport.
+
+- **Comparing "plenty of water" with "little water" (Beyond syllabus – to explain why urine volume changes)**:
+
+| Situation | Plasma osmotic pressure | ADH secretion | Permeability of collecting duct to water | Water reabsorbed | Urine volume | Urine concentration |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Heavy sweating / little to drink** | raised (blood more "concentrated") | **increased** | **increased** | **more** | **less** | **concentrated (dark)** |
+| **Drinking a lot of water** | lowered (blood more dilute) | **decreased** | **decreased** | **less** | **more** | **dilute (pale)** |
+
+> The syllabus (13.1 Supplement 5) only asks for the level "water is reabsorbed" – **neither ADH nor this table is required**; they are here so that "why does urine volume change?" makes sense. Do not present them as required 13.1 points.
+
 
 #### 13.1.7.3 Step 3: Urine Formation
 
@@ -157,24 +169,27 @@ In selective reabsorption, **all glucose**, **most water** and **some ions** are
 | **Selective reabsorption** | Renal tubules (especially PCT) | Reabsorb useful molecules (e.g., glucose) and most water back into blood | active transport, osmosis, etc. |
 | **Urine formation** | **Along the whole tubule** (the filtrate gradually becomes urine as it passes each region; it is finally **finalised/concentrated in the collecting duct**, then drains into the renal pelvis) | Excrete waste (urea, excess substances), regulate water balance | filtrate composition changes with reabsorption in each region; ADH further concentrates the urine in the collecting duct (**ADH is beyond syllabus**) |
 
-#### 13.1.7.5 Composition of Blood, Filtrate and Urine (common Paper 4 question)
+#### 13.1.7.5 Composition of Blood Plasma, Filtrate and Urine (common Paper 4 question)
 
-> How to read the table: the "blood" column is blood in the **renal artery**, i.e. before filtration; "filtrate" is the fluid just formed inside the **capsular space** of Bowman’s capsule; "urine" is the final urine leaving the body.
+> How to read the table (state the basis explicitly): the left-hand column is **blood plasma** in the **renal artery**, i.e. before filtration; "filtrate" is the fluid just formed inside the **capsular space** of Bowman’s capsule; "urine" is the final urine leaving the body.
+>
+> **Why plasma rather than whole blood**: the question asked in the exam is "compare **blood plasma**, filtrate and urine". If you compare whole blood instead, writing "blood cells: absent" for the filtrate and urine suggests that **ultrafiltration held the cells back** – but plasma contains no cells in the first place, so that row cannot exist in a plasma comparison. Keep the two ideas apart.
 
-| Component | Blood (renal artery) | Filtrate (in Bowman’s capsule) | Urine |
+| Component | Blood plasma (renal artery, before filtration) | Filtrate (in Bowman’s capsule) | Urine |
 | :--- | :--- | :--- | :--- |
-| **Blood cells** | present | **absent** (too large to be filtered out) | absent |
-| **Proteins (large molecules)** | present | **absent** (molecules too large to be filtered out) | absent |
+| **Proteins (large molecules)** | present (plasma proteins) | **absent** (molecules too large to be filtered out) | absent |
 | **Glucose** | present | present | **absent** (**all** of it is reabsorbed in the PCT) |
 | **Urea** | present | present | **concentration much higher** (urea is **not** reabsorbed, while water is, so it becomes concentrated) |
 | **Mineral salts / ions** | present | present | variable (reabsorbed according to need; the excess is left behind) |
 | **Water** | present | large amount | small amount (most of it is reabsorbed) |
 
+> **If the question says whole blood instead**: blood cells are **also** absent from the filtrate and the urine, for the same reason – **they are too large to pass through the glomerular capillary wall and the wall of Bowman’s capsule**. Check whether the question says **blood plasma** or **whole blood** before deciding whether to mention blood cells.
+
 Three conclusions (marked point by point in Paper 4):
 
-1. **Proteins never appear in the filtrate** because protein molecules are too large to pass through the glomerular capillary wall and the wall of Bowman’s capsule (blood cells are held back for the same reason).
+1. **Proteins never appear in the filtrate** because protein molecules are too large to pass through the glomerular capillary wall and the wall of Bowman’s capsule; on a **whole-blood** basis the blood cells are held back for the same reason (being even larger).
 2. **Healthy urine contains no glucose** because the PCT reabsorbs **all** of the glucose in the filtrate back into the blood by active transport; so **glucose in the urine (a positive urine test for glucose) indicates a blood glucose concentration that is too high, as in diabetes**.
-3. **Urea is not reabsorbed**, whereas most of the water is, so the **concentration of urea in urine is far higher than in blood** (the filtrate is concentrated and the urea is "left behind").
+3. **Urea is not reabsorbed**, whereas most of the water is, so the **concentration of urea in urine is far higher than in plasma** (the filtrate is concentrated and the urea is "left behind").
 
 > Only the level "reabsorbed by active transport / by osmosis" is required: Supplement 5(c) states explicitly that *details of these processes are not required*.
 
@@ -237,6 +252,16 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 | Glucose is reabsorbed in the collecting duct | Glucose is reabsorbed only in the **proximal convoluted tubule** by active transport | 13.1.7 |
 | All water is reabsorbed in the proximal tubule | Most water is reabsorbed in PCT and loop of Henle; final regulation occurs in collecting duct (ADH is Beyond syllabus) | 13.1.7 |
 | Kidney only excretes urea | Kidney also excretes excess water, excess ions and regulates blood pH | 13.1/13.1.7 |
+
+### Command words — how deep each syllabus verb wants you to go
+
+| Command word (as used in 13.1) | What it asks for | Where it lands in this topic | Typical mark loser |
+| :--- | :--- | :--- | :--- |
+| **State** | one fact, no explanation | CO₂ excreted via the lungs; kidneys excrete urea, excess water and ions; urea is formed in the liver | turning a "state" into an essay and still omitting the fact |
+| **Describe** | the **sequence**/structure, with the keywords | nephron structure; the three steps of urine formation; the steps of deamination | "urine is formed" with no ultrafiltration → reabsorption → urine |
+| **Outline** | the skeleton of points only | the nephron and its blood vessels; (a)(b)(c) of urine formation | writing an outline as an unbroken paragraph |
+| **Explain** | **cause → consequence**, every link stated | why urea must be excreted (toxicity); why protein is absent from the filtrate | "urea is toxic" with no account of how it harms cells |
+| **Identify (in diagrams)** | point to it and give the **name** | kidney, ureter, bladder, urethra; cortex and medulla | confusing ureter/urethra; judging cortex/medulla by shade alone, ignoring the striping |
 
 ---
 

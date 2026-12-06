@@ -19,6 +19,8 @@ Topic 3 consists of three core sections, mapped to the syllabus as follows:
 
 ## 3.1 Diffusion
 
+> **Numbering map**: the H3 numbers below are internal to these notes and are **not identical** to the syllabus clause numbers. To look a point up: 3.1.1 Definition = clauses **3.1.1** (definition), **3.1.2** (kinetic energy) and **3.1.3** (diffusion through the cell membrane); 3.1.2 Factors = clause **3.1.5**; 3.1.3 Importance = clause **3.1.4**; 3.1.4 Experiment = clause **3.1.5** (investigate); 3.2.1 Water as a solvent = clause **3.2.1**; 3.2.2 Definition and conditions = clauses **3.2.2 / 3.2.7**; 3.2.3 Experiments = clauses **3.2.4 / 3.2.5**; 3.2.4 = clauses **3.2.6 / 3.2.8 / 3.2.9**; 3.3.1 = clauses **3.3.1 / 3.3.3**; 3.3.2 = clause **3.3.2**.
+
 ### 3.1.1 Definition and Core Concepts
 
 - **Definition**: Diffusion is the **net movement** of particles (molecules or ions) from a region of **higher concentration** to a region of **lower concentration**, i.e. **down a concentration gradient**, as a result of the **random movement** of the particles.
@@ -133,8 +135,8 @@ Syllabus 3.1 Core 5 requires you to “investigate the factors that influence di
 - **Using dialysis tubing (Visking tubing)**: This is a partially permeable membrane. When a sucrose solution is placed inside the tubing and pure water outside, water moves into the tubing by osmosis, causing the volume (and mass or liquid level) to increase.
 - **Effects on plant tissues in different solutions**:
   - **High water potential (pure water or very dilute solution)**: Water enters the cells. They swell and become **turgid** (firm). The pressure of the cell contents against the cell wall is called **turgor pressure**.
-  - **Isotonic solution (same concentration as the cell sap)**: There is no net movement of water and the cell is neither turgid nor plasmolysed; turgor pressure is not maintained and the cell becomes **flaccid**. Note: *flaccid* means that **water has been lost and turgor pressure has fallen** – being “at equilibrium” is not its definition.
-  - **Low water potential (concentrated solution)**: Water leaves the cells. The cell membrane pulls away from the cell wall – this is **plasmolysis**. The cell becomes flaccid, and the plant wilts.
+  - **Isotonic solution (same concentration as the cell sap)**: there is **no net movement** of water, so the cell keeps the volume it already had. Note: “isotonic” is **not** the definition of *flaccid* – a turgid cell does not become flaccid merely because the outside solution is isotonic.
+  - **Low water potential (concentrated solution)**: water leaves the cells → the vacuole shrinks → **turgor pressure falls and the cell is no longer firm: the cell is flaccid** (the criterion is “water lost + turgor fallen”, not “at equilibrium”). With further water loss the cell membrane pulls away from the cell wall – this is **plasmolysis** – and the plant wilts.
 
 #### 3.2.3.1 Dialysis Tubing (Visking Tubing) Experiment: Protocol and Variables Table
 
@@ -242,6 +244,7 @@ Syllabus 3.2 Core 5 requires you to “investigate and describe the effects on p
   - Plant cell sap contains solutes and therefore has a lower water potential than pure water.
   - Water enters the cells by osmosis, causing the vacuole to swell and the cytoplasm to push against the rigid **cell wall**.
   - This outward pressure is called **turgor pressure**, and the cell is described as **turgid**.
+  - **Why water does not keep entering for ever**: the stretched cell wall pushes back inwards (wall pressure); when this inward push **equals** the outward turgor pressure there is no net movement of water and the cell settles at that volume. Without this link, “turgor pressure supports the cell” stays a slogan and never explains why the cell is not burst.
 - **Structural support**: Many turgid cells packed together provide strong structural support for non‑woody (herbaceous) plants, keeping stems upright and leaves extended.
 - **Wilting**: If water is scarce, the external water potential falls. Water leaves the cells, turgor pressure drops, and the plant **wilts**.
 - **Plasmolysis**: If water loss is severe, the cell membrane detaches from the cell wall – a condition known as **plasmolysis**. Plasmolysis is usually reversible if water is supplied in time.
@@ -251,12 +254,23 @@ Syllabus 3.2 Core 5 requires you to “investigate and describe the effects on p
 - **Key difference**: Animal cells **do not have a cell wall**; their cell membrane is the only outer covering.
 - **In a solution of high water potential (e.g. pure water)**:
   - Water enters by osmosis, causing the cell to swell.
-  - Without a cell wall to resist the pressure, the cell eventually **bursts (lysis)**.
+  - The cell membrane can withstand only limited tension: once it is stretched beyond that limit it tears, and with no cell wall to resist the pressure the cell eventually **bursts (lysis)**.
   - (Beyond syllabus) This is why intravenous fluids must be **isotonic** with blood plasma (e.g. 0.9% NaCl).
 - **In a solution of low water potential (e.g. concentrated salt solution)**:
   - Water leaves the cell by osmosis.
   - The cell shrinks and shrivels (the term **crenation** is Beyond syllabus).
 - **Homeostasis**: Animal cells (including human cells) must be bathed in an **isotonic** solution to maintain their normal shape and function, with no net gain or loss of water.
+
+**The four layers in one chain: answer every osmosis question in this order**
+
+| Layer | What to write in this layer | Wording to use |
+|:---|:---|:---|
+| ① **Water potential difference** | Compare the water potential outside with that of the cell sap (the more concentrated the solution, the lower its water potential) | "the external solution has a **higher / lower** water potential than the cell sap" |
+| ② **Direction of net water movement** | Water crosses the partially permeable membrane from the higher to the lower water potential | "water moves **net into / out of** the cell through the partially permeable membrane" |
+| ③ **State of the cell** | Use the four terms turgid / turgor pressure / flaccid / plasmolysis | "turgor pressure rises → turgid; turgor pressure falls → flaccid; further water loss → plasmolysis" |
+| ④ **Macroscopic consequence** | The result at tissue or organ level | "the tissue becomes firm and supports the plant / the plant wilts; animal cells burst or shrink instead" |
+
+> Miss one layer and an *explain* question only earns part of the marks: "the cell takes up water and becomes turgid" has no ① or ②; "the outside solution is concentrated" has no ③ or ④.
 
 ---
 
@@ -266,7 +280,7 @@ Syllabus 3.2 Core 5 requires you to “investigate and describe the effects on p
 
 - **Definition**: Active transport is the movement of particles through a cell membrane from a region of **lower concentration** to a region of **higher concentration**, i.e. **against a concentration gradient**.
 - **Key features**:
-  - **Requires energy**: The energy is supplied by **ATP** produced during **respiration**.
+  - **Requires energy**: The energy is supplied by **ATP** produced during **respiration**. **Why energy is essential**: for a particle moving against its concentration gradient the net movement produced by random motion is in the opposite direction, so it will never flow net from the low‑concentration side to the high‑concentration side on its own; the carrier protein must **change shape** to move the substance across, and that step can only happen if ATP supplies energy.
   - **Requires carrier proteins**: Specific **carrier proteins** in the cell membrane bind to the molecule or ion to be transported. Using energy from ATP, the carrier protein changes shape and moves the substance across the membrane.
 
 ### 3.3.2 Importance in Living Organisms
@@ -305,3 +319,12 @@ Syllabus 3.2 Core 5 requires you to “investigate and describe the effects on p
   - When explaining wilting or turgidity, link **water potential difference → direction of osmosis → cell state (turgor/plasmolysis) → macroscopic effect**.
   - When describing active transport, always state that it requires **energy (ATP)** and **carrier proteins**.
 - **Data analysis**: In graph or table questions, first identify the dependent variable (e.g. rate of diffusion), the independent variable (e.g. temperature), and then explain the trend using the relevant theory.
+
+### Command words and the depth they demand (the four verbs used in Topic 3)
+
+| Command word | What it demands | Topic 3 example | Not enough |
+|:---|:---|:---|:---|
+| **State** | One‑sentence conclusion | "State two factors that affect the rate of diffusion" → temperature, surface area | Writing out a whole method |
+| **Describe** | Say what it is and how it happens, in order; no reasons | "Describe diffusion as…" → net movement, down a concentration gradient, as a result of random movement | "from high to low concentration" (no *net*, no *random movement*) |
+| **Investigate** | A procedure you could follow + variables table + control + repeats | dialysis tubing (3.2.3.1), potato strips (3.2.3.2), agar blocks (3.1.4) | Conclusion only, with no method |
+| **Explain** | A causal chain, layer by layer | "Explain the effects on plant cells of immersing them in solutions of different concentrations" → water potential difference → direction of net water movement → change in turgor → turgid / flaccid / plasmolysed | Describing the state without comparing water potentials |

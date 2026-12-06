@@ -35,13 +35,34 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 - **How is dry mass measured?** Dry the sample in an oven at a low temperature **until the mass is constant** (heating to constant mass), then weigh it on a balance. The method kills the sample, so it is normally used only for batch samples.
 - **Exam trap**: an option that says only "increase in mass" without "dry" or "permanent" is almost certainly wrong.
 
+### 1.1.4 Command words and the depth they demand
+
+The verb in the syllabus statement is the ruler used for marking: the same content demands a different depth and length depending on the verb. Topic 1 uses five verbs:
+
+| Command word | What it demands | Topic 1 example | Not enough |
+|:---|:---|:---|:---|
+| **State** | Give the conclusion or term in one sentence; no reason needed | "State the features of viruses" → protein coat + genetic material | A whole paragraph on replication (no extra marks) |
+| **Describe** | Say **what it is / what it is made of**, in order – the "how", not the "why" | "Describe the characteristics of living organisms" → give all seven processes with their definitions | Listing the seven names only, with no definitions |
+| **Explain** | Give a **causal chain** (because → so), answering "why" | "Explain that classification systems aim to reflect evolutionary relationships" → more recent common ancestor → more similar DNA base sequences → groups reflect evolutionary relationships | "because they are related" |
+| **Identify** | **Point out and name** from a diagram or table; description not required | Given a drawing → "4 pairs of legs, two body regions → arachnid" | A full lecture on classification |
+| **Classify** | Use the features **already given** to place an organism in a group, and state which feature you used | Given an organism → "insect: 3 pairs of legs, body in head/thorax/abdomen" | "It is an insect" with no criterion |
+
+> **One fact, three questions**: state wants key words, describe wants item-by-item coverage, explain wants a causal chain. Writing only key words when the verb is *explain* is the commonest way to lose marks on Paper 4.
+
 ---
 
 ## 1.2 Concept and uses of classification systems
 
+**Core 1.2.1 verbatim**: organisms can be classified into groups by **the features that they share**. That is the starting point of classification: find the shared features ("has feathers", "cell wall contains cellulose", "has a backbone"), then group by them. The kingdoms, phyla and classes in 1.3 are all produced by subdividing on such shared features.
+> **Keep it apart from the 1.2.3 distractors**: **classification** is "a systematic arrangement of organisms according to shared features" (it outputs groups); **dichotomous key** is "a series of paired statements used to identify" (it outputs a name). Both are about features, but one groups and the other identifies.
+
 ### 1.2.1 Species
 - **Definition**: a group of organisms that can reproduce to produce **fertile offspring**.
 - **Example**: horse + donkey → mule (infertile) → horse and donkey are different species.
+- **Where the definition stops applying**: the syllabus wording is "can reproduce to produce fertile offspring", so the criterion **presupposes sexual reproduction** – it asks whether two organisms can interbreed and give **fertile** offspring, not whether they look alike.
+  - **Organisms that reproduce only asexually** (bacteria, many protoctists, plants that spread vegetatively) **cannot be judged by this definition**: they do not produce offspring by mating, so they are grouped using other evidence such as DNA base sequences or morphology.
+  - **Bacteria** have no sexual reproduction, so there is no "fertile offspring" test to apply – do not force the species definition onto bacteria.
+  - In an exam: if the question states that two populations can / cannot produce fertile offspring, apply the definition directly; if it is about bacteria or clearly asexual organisms, use "shared features / DNA sequences" as the basis instead.
 
 ### 1.2.2 Binomial Naming
 - **Definition (official)**: an **internationally agreed** system in which the scientific name of an organism is made up of **two parts** showing the genus and the species.
@@ -70,10 +91,11 @@ Use the key below to identify **butterfly / spider / crab / centipede**. Start a
 | Step | Statement (a) | If (a) | Statement (b) | If (b) |
 |:---|:---|:---|:---|:---|
 | **1** | wings present | → **butterfly** | wings absent | → go to step 2 |
-| **2** | 4 pairs of legs; body divided into cephalothorax and abdomen | → **spider** | more than 4 pairs of legs | → go to step 3 |
-| **3** | 1 pair of legs per body segment; long, flattened body; 1 pair of long antennae | → **centipede** | 5 pairs of legs (10 in total); **2 pairs** of antennae; hard carapace | → **crab** |
+| **2** | 4 pairs of legs | → **spider** | not 4 pairs of legs (more or fewer) | → go to step 3 |
+| **3** | 1 pair of legs per body segment; long, flattened body; 1 pair of long antennae | → **centipede** | more than 4 pairs of legs (typically 5 pairs = 10 legs); **2 pairs** of antennae; hard carapace | → **crab** |
 
-**Checking the key**: 4 organisms need 3 branching steps (n organisms need at least n − 1 steps); each of the four names appears **once**; no two routes overlap; and the two statements at every step are **mutually exclusive and together exhaustive** ("wings present / wings absent" covers every possibility, so no organism can get stuck).
+**Checking the key**: 4 organisms need 3 branching steps (n organisms need at least n − 1 steps); each of the four names appears **once**; no two routes overlap; and the two statements at every step are **mutually exclusive and together exhaustive** ("wings present / wings absent" and "4 pairs of legs / not 4 pairs of legs" already cover every possibility, so no organism can fall between the two branches and get stuck).
+> **Why step 2 must not mention body regions**: if (a) were written as "4 pairs of legs **and** body divided into cephalothorax and abdomen" while (b) stayed "more than 4 pairs of legs", an organism with 4 pairs of legs but no body division would match neither statement and the key would break. "Body divided into cephalothorax and abdomen" is a good **descriptive** feature of arachnids to put in a written answer, but a dichotomous statement must be a property that a yes/no answer can settle.
 
 #### 1.2.5.2 Building a key – five steps (Construct)
 
@@ -95,7 +117,7 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 
 **Answers**:
 - **① no antennae**: (b) of step 2 says "antennae present", so (a) must be its exact opposite; "no antennae" is the observable feature that identifies arachnids.
-- **② 5 pairs of legs (10 in total), 2 pairs of antennae, hard carapace**: step 3 has only crab and centipede left, and (a) already uses "1 pair of legs per segment", so (b) must use a feature unique to crustaceans to pick out the crab.
+- **② more than 4 pairs of legs (typically 5 pairs = 10 legs), 2 pairs of antennae, hard carapace**: step 3 has only crab and centipede left, and (a) already uses "1 pair of legs per segment", so (b) must use a feature unique to crustaceans to pick out the crab.
 
 **Always finish by checking**: each of the four names appears once, the routes do not overlap, and each pair of statements is mutually exclusive and exhaustive. A filled‑in key that has not been checked is not a finished key.
 
@@ -103,26 +125,49 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 
 ## 1.3 Features of organisms
 
+> **Numbering map**: the H3 numbers below are internal to these notes and are **not identical** to the syllabus clause numbers. To look a point up in the syllabus: 1.3.1 Five Kingdoms = clause **1.3.4**; 1.3.2 Viruses = clause **1.3.7**; 1.3.3 Plant Groups = clause **1.3.5**; 1.3.4 Vertebrates + 1.3.5 Arthropods together = clause **1.3.2**; 1.3.6 Classify practice = the two Classify clauses **1.3.3 and 1.3.6**; the features for clause 1.3.1 (placing animals and plants into kingdoms) are the Animalia and Plantae rows of the 1.3.1 table.
+
 ### 1.3.1 Five Kingdoms (Supplement)
 
-| Kingdom | Key Features | Examples |
-|:---|:---|:---|
-| **Animalia** | multicellular, heterotrophic, no cell wall | human, insect |
-| **Plantae** | multicellular, autotrophic (photosynthesis), cell wall (cellulose) | moss, fern, flowering plant |
-| **Fungi** | cell wall (**chitin**), saprotrophic, multicellular (except yeast) | mushroom, yeast |
-| **Prokaryotae** | unicellular, **no true nucleus**, circular DNA | bacteria |
-| **Protoctista** | mostly unicellular, have nucleus, some autotrophic some heterotrophic | Amoeba, algae |
+| Kingdom | Nuclear membrane (eukaryote / prokaryote) | Cell wall material | Nutrition | Other key features | Examples |
+|:---|:---|:---|:---|:---|:---|
+| **Animalia** | present (eukaryote) | **none** | **heterotrophic** (ingestion, internal digestion) | multicellular, mostly move | human, insect, fish |
+| **Plantae** | present (eukaryote) | **cellulose** | **autotrophic** (photosynthesis) | multicellular | moss, fern, flowering plant |
+| **Fungi** | present (eukaryote) | **chitin** | **saprotrophic** (secretes enzymes, digests outside, then absorbs) | multicellular (except yeast) | mushroom, mould, yeast |
+| **Prokaryotae** | **absent** (circular DNA free in cytoplasm, no membrane‑bound organelles) | present (not cellulose or chitin; peptidoglycan, Beyond syllabus) | autotrophic or heterotrophic | unicellular | bacteria, archaea |
+| **Protoctista** | present (eukaryote) | present in some, absent in others | some autotrophic, some heterotrophic | mostly unicellular | Amoeba, Paramecium, algae |
+
+**The three axes** (to place any organism in a kingdom, ask three questions in order):
+1. **Is there a nuclear membrane?** No → **Prokaryotae**; yes → go on.
+2. **Is there a cell wall, and what is it made of?** None → most likely **Animalia** (or unicellular with a nucleus → Protoctista); **cellulose** → **Plantae**; **chitin** → **Fungi**.
+3. **What is the nutrition?** Photosynthetic autotroph → Plantae; saprotrophic (digests outside, then absorbs) → Fungi; heterotrophic ingestion → Animalia; unicellular and can be either → Protoctista.
+
+> These three axes are exactly the "main features used to place all organisms into one of the five kingdoms" required by clause 1.3.4: given an unfamiliar organism ("unicellular, has a nuclear membrane, has a cell wall, no chloroplasts"), work through ①→②→③ and eliminate.
 
 ### 1.3.2 Viruses (Supplement)
 - **Not considered living** – acellular, no metabolism, cannot reproduce outside a host.
 - Have a **protein coat** and **genetic material (DNA or RNA)**.
 - **Belong to no kingdom**.
 
+**Worked example: check a virus against the seven processes in 1.1** (every reason comes from the 1.1 definitions – nothing extra is needed)
+
+| The seven processes (1.1) | Can a virus do it on its own? | Why |
+|:---|:---|:---|
+| Movement | ✗ | no structures for movement; it is carried passively by host cells or body fluids |
+| Respiration | ✗ | no cells, so no "chemical reactions in cells that break down nutrient molecules and release energy" |
+| Sensitivity | ✗ | outside a host it neither detects nor responds to changes |
+| Growth | ✗ | it does not permanently increase in size and dry mass by its own metabolism; new particles are **assembled** inside a host cell |
+| Reproduction | ✗ | it can only replicate **inside a living host cell**; it does not reproduce on its own |
+| Excretion | ✗ | no metabolism, therefore no metabolic waste to remove |
+| Nutrition | ✗ | it takes in nothing and makes no organic molecules of its own; all raw material comes from the host |
+
+> **How to write the answer**: say that it cannot carry out **any** of the seven on its own (reproduction in particular needs a host), so by the 1.1 definitions it is **not living**; then add that it has only a **protein coat + genetic material** and no cell structure, so it **belongs to no kingdom**. That covers both "why it is not living" and "the structure of a virus".
+
 ### 1.3.3 Plant Groups (Supplement)
 
 #### 1.3.3.1 Ferns (Pteridophytes)
 - Reproduce by **spores** (not seeds).
-- True roots, stems, leaves; **no cotyledons**.
+- True roots, stems, leaves; **no cotyledons**. Chain of reasoning: a **cotyledon is the first leaf of the embryo inside a seed** → cotyledons exist only in **seeds** → ferns produce **no seeds** (they reproduce by spores and have a free‑living gametophyte) → so ferns have **no cotyledons**. The "0" is a conclusion, not a special case to memorise.
 - Example: *Dryopteris* (male fern).
 
 #### 1.3.3.2 Flowering Plants (Angiosperms)
@@ -187,8 +232,23 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 |:---|:---|:---|:---|:---|
 | **Insects** | 3 pairs (6) | 1 pair | head, thorax, abdomen | beetle, bee |
 | **Arachnids** | 4 pairs (8) | none | cephalothorax + abdomen | spider, scorpion |
-| **Crustaceans** | usually **5 pairs (10 legs)** – always more than 4 pairs; first pair may be claws | 2 pairs | often two main parts | crab, shrimp |
+| **Crustaceans** | **more than 4 pairs of legs**, typically **5 pairs (10 legs)**; the number need not be memorised – the criterion is "more than 4 pairs"; first pair may be claws | 2 pairs | often two main parts | crab, shrimp |
 | **Myriapods** | variable – 1 pair per segment (centipede), 2 pairs per segment (millipede); every segment has legs | 1 pair | long segmented body | centipede, millipede |
+
+### 1.3.6 Classify practice: placing organisms into groups
+
+Clause **1.3.3 (Core)** asks you to classify using the features in 1.3.1 and 1.3.2; clause **1.3.6 (Supplement)** asks you to classify using the features in 1.3.4 and 1.3.5. Both are answered the same way: **give the group name, then give the criterion (which features you used)**.
+
+| Organism | Place it in | Criterion (must be written out) | Clause |
+|:---|:---|:---|:---|
+| bat | vertebrate – mammal | has a backbone (→ vertebrate); hair on the body; gives birth to live young and feeds them milk from mammary glands; breathes with lungs | 1.3.3 (Core) |
+| spider | arthropod – arachnid | exoskeleton, segmented body, jointed legs (→ arthropod); **4 pairs of legs**; **no antennae**; body in cephalothorax + abdomen | 1.3.3 (Core) |
+| butterfly | arthropod – insect | **3 pairs of legs** attached to the thorax; body in head, thorax and abdomen; 2 pairs of wings; 1 pair of antennae | 1.3.3 (Core) |
+| yeast | kingdom Fungi | cell wall of **chitin**; saprotrophic; unicellular **but has a nuclear membrane** → not Prokaryotae | 1.3.6 (Supplement) |
+| fern | kingdom Plantae – fern | cellulose cell wall, photosynthetic autotroph (→ Plantae); **reproduces by spores, no seeds**; no cotyledons, no flowers → not a flowering plant | 1.3.6 (Supplement) |
+| maize | kingdom Plantae – flowering plant – monocotyledon | has seeds and flowers (→ flowering plant); **1 cotyledon**; parallel veins; fibrous roots; floral parts in **multiples of 3** | 1.3.6 (Supplement) |
+
+> **The criterion outranks the name**: writing only "a bat is a mammal" usually scores nothing – you must give observable features such as "hair + gives birth to live young and feeds milk". Conversely, with an unfamiliar organism, work through the three axes of 1.3.1 and then the leg number / antennae / body regions of 1.3.2, and only name the group at the end.
 
 ---
 

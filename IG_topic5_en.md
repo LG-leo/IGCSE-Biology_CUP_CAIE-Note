@@ -8,11 +8,7 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 
 | Syllabus Ref. | Core | Supplement |
 | :--- | :--- | :--- |
-| **5.1 Enzymes** | 1. Define catalyst, enzyme. | 6. Explain enzyme action: active site, enzyme‑substrate complex, substrate, product. |
-| | 2. State enzymes are proteins; speed up reactions without being used up. | 7. Explain specificity with reference to complementary shape. |
-| | 3. Explain importance for life (reaction rates). | 8. Explain temperature effects using kinetic energy, shape and fit, frequency of effective collisions, denaturation. |
-| | 4. Describe lock‑and‑key model: active site complementary to substrate; products formed. | 9. Explain pH effects using shape and fit, denaturation. |
-| | 5. Investigate and describe the effect of temperature and pH on enzyme activity, with reference to optimum temperature/pH and denaturation. | |
+| **5.1 Enzymes** | 1. Describe a catalyst.<br>2. Describe enzymes as proteins involved in **all** metabolic reactions, acting as biological catalysts.<br>3. Explain why enzymes are important for life (reaction rates).<br>4. Describe enzyme action: active site complementary to the substrate; products formed.<br>5. Investigate and describe the effect of temperature and pH, with reference to optimum and denaturation. | 6. Explain enzyme action: active site, enzyme‑substrate complex, substrate, product.<br>7. Explain specificity in terms of the complementary shape and fit.<br>8. Explain temperature effects using kinetic energy, shape and fit, frequency of effective collisions, denaturation.<br>9. Explain pH effects using shape and fit, denaturation. |
 
 ### Syllabus Requirements for "Explain" in the Supplement
 
@@ -25,7 +21,7 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 
 #### 5.1.1.1 Definitions and Core Concepts
 - **Catalyst**: A catalyst is any substance that increases the rate of a chemical reaction, while the catalyst itself remains **chemically unchanged** at the end of the reaction. It is not used up – it can be reused repeatedly.  (Syllabus Core 1)
-- **Enzyme**: An enzyme is a **protein** that acts as a **biological catalyst**, meaning it speeds up reactions inside living organisms. Every enzyme you need for IGCSE is a protein, and its function depends entirely on its three‑dimensional shape.  (Syllabus Core 2)
+- **Enzyme**: the syllabus wording is "enzymes are **proteins** that are involved in **all metabolic reactions**, where they function as **biological catalysts**". Both halves are needed: ① an enzyme is a **protein**; ② an enzyme is involved in **all metabolic reactions in cells** (not just digestion) and acts there as a biological catalyst. Every enzyme you need for IGCSE is a protein, and its function depends entirely on its three‑dimensional shape.  (Syllabus Core 2)
 - **(Beyond syllabus)** *At a higher level you may meet **ribozymes** – RNA molecules that can also catalyse reactions. This does not change the IGCSE statement: every enzyme in 0610 is a protein made of amino acids.*
 - **Why are enzymes essential for life?** Without enzymes, the vast majority of metabolic reactions in cells would happen far too slowly to sustain life. The body temperature of organisms (e.g. 37°C for humans) is too low to provide enough activation energy for uncatalyzed reactions. Enzymes **lower the activation energy** required for a reaction to occur *(Beyond syllabus – the syllabus itself only asks for “enzymes speed up reactions”)*, allowing metabolic processes – such as digestion, respiration, synthesis of new molecules, and breakdown of toxins – to proceed at rates compatible with life.  (Syllabus Core 3)
 
@@ -53,7 +49,7 @@ This section is beyond the IGCSE syllabus, but it explains *why* enzymes are so 
 - Enzymes are proteins. A protein is a long chain of amino acids that has been folded into a precise three‑dimensional shape. This shape is held together by many weak bonds (such as hydrogen bonds, ionic bonds and disulfide bridges).
 - The active site's exact shape is utterly dependent on the overall 3D shape of the protein. If this shape is altered, the active site loses its precise complementary shape, and the substrate can no longer fit. This is the fundamental reason why enzymes are so sensitive to their environment.
 
-### 5.1.2 Common Enzymes and Their Actions (moved from Topic 4)
+### 5.1.2 Common Enzymes and Their Actions
 
 > ⚠ **Alignment note**: the official syllabus names the digestive enzymes under **7.4 Chemical digestion**, not under 5.1. The authoritative table (enzyme → substrate → product → site of action → optimum pH) is therefore kept **only in Topic 7 (7.4.1 and 7.4.2)** and is not duplicated here. Section 5.1 names digestive enzymes **only when discussing optimum pH (pepsin / trypsin, see 5.1.3.2)**; **the complete digestive‑enzyme table is in Topic 7 → 7.4.1 / 7.4.2**. **Catalase** appears only in practical work (see 5.1.4.1).
 
@@ -88,6 +84,7 @@ _Temperature is the most frequently examined factor in Paper 2 and Paper 4._
     - The enzyme and substrate molecules gain more **kinetic energy**. They move faster.
     - This increases the **frequency of collisions** between enzyme and substrate molecules.
     - More of these collisions have sufficient energy to overcome the activation energy barrier, making more **effective collisions**.
+    - More effective collisions → **more enzyme‑substrate complexes formed per unit time** → more substrate converted into product per unit time → product appears faster. This is the link that must be added between "collision frequency" and "rate": collisions are not a rate; the number of complexes formed and converted per unit time is.
     - Therefore, the **rate of reaction increases** as temperature rises toward the optimum. (Syllabus Supplement 8)
 - **At the optimum temperature**:
     - The rate of reaction is at its maximum. For many human enzymes, the optimum temperature is around **37°C** (body temperature).
@@ -98,7 +95,9 @@ _Temperature is the most frequently examined factor in Paper 2 and Paper 4._
     - The enzyme's shape is permanently changed – this is called **denaturation**.
     - The active site is no longer complementary to the substrate, so the substrate cannot bind. The **rate of reaction drops sharply** to zero once the enzyme is fully denatured.
     - **Key point**: Denaturation is **irreversible**. Once an enzyme has been denatured by high temperature, cooling it back down will NOT restore its activity. (This is a very common exam trap.)
+    - **Why it is irreversible**: once the heat has broken the weak bonds holding the 3D fold, the polypeptide chain uncoils into a **random coil** (it unfolds); cooling only slows the molecules down, it **cannot make the broken bonds re‑form in their original positions**, so the chain cannot fold back the way it was – and the shape of the active site cannot be restored.
 - **Typical graph shape**: Rate of reaction rises steadily → reaches its maximum **around the optimum, where the peak is fairly rounded** (the optimum temperature is a narrow **range**, not one exact value; 37 °C is just the middle of that range for most human enzymes) → then falls steeply as denaturation occurs.
+- **Why the peak is rounded rather than a sharp point**: temperature acts **continuously** through the kinetic energy of the molecules, and the individual enzyme molecules in a sample differ slightly in their optimum temperature, so "maximum rate" happens over a small band of temperatures – the curve is nearly flat near the top instead of forming a spike.
 - **Why the two sides are not symmetrical**: on the **falling‑temperature side** the effect is **kinetic** – the molecules simply have less kinetic energy and collide less often, so the rate falls **gradually** and recovers on warming. On the **rising‑temperature side** the effect is **denaturation** – the **proportion of denatured enzyme molecules builds up rapidly** with temperature, so the curve **plummets** and eventually reaches zero. That is why the high‑temperature fall is much steeper than the low‑temperature rise.
 
 #### 5.1.3.2 Effect of pH
@@ -140,7 +139,7 @@ The syllabus requires you to **"investigate and describe the effect of changes i
 
 - **Important**: Boiled (cooked) potato is sometimes used as a control to show that denatured catalase will not produce any oxygen. This is a common P2/P4 question: "Explain why no foam was produced when cooked potato was used." The answer is that the high temperature during cooking caused the catalase enzyme to denature (the active site shape was permanently destroyed).
 
-#### 5.1.4.1 Catalase practical design and common errors (moved from Topic 4)
+#### 5.1.4.1 Catalase practical design and common errors
 
 | Enzyme | Substrate | Product(s) | Notes |
 |--------|-----------|------------|-------|
@@ -149,7 +148,7 @@ The syllabus requires you to **"investigate and describe the effect of changes i
 This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
 - Effervescence (O₂ bubbles)
 - The glowing splint test (relights → oxygen)
-- Rate measured by: **volume of gas collected (cm³ min⁻¹)** where possible (see 5.1.4.3); time for a disc to rise gives time data, which must be treated as 1/t (see 5.1.4.4); foam height is only a qualitative comparison
+- Rate measured by: **volume of gas collected (cm³ min⁻¹)** where possible (see 5.1.4.3); the **filter‑paper disc method** gives time data, which must be treated as 1/t (procedure and variables in **5.1.4.7**); foam height is only a qualitative comparison
 - Effect of pH: rate highest at optimum pH, lower at acidic or alkaline pH (denaturation)
 - Effect of temperature: rate increases up to optimum, then drops sharply (denaturation)
 - Control variables: enzyme concentration, substrate concentration, temperature (if not the variable being tested), pH (if not the variable being tested), etc.
@@ -191,10 +190,12 @@ The catalase route measures “how much O₂ is produced”; the amylase route m
 
 #### 5.1.4.4 Calculating the rate (worked examples)
 
-- **General formula**: `rate = amount changed ÷ time`. There are two kinds of data in this topic:
+- **General formula**: `rate = amount changed ÷ time`. In terms of *how you calculate*, there are only **two** kinds of data (in terms of *what you measure* there are four sources – see the table at the end of this section):
     - **Gas‑volume data**: `rate = volume ÷ time`, in cm³ min⁻¹ or cm³ s⁻¹.
     - **Time data** (time for starch to disappear, time for a disc to rise): **the shorter the time, the faster the rate**, so take the **reciprocal**: `rate ∝ 1 ÷ t`.
-- **Main formula (the convention used in these notes)**: `rate = 1 ÷ t` – t is in **seconds (s)**, so the unit of the answer is **s⁻¹** (“how many per second”). This is the true rate; the larger the value, the more active the enzyme.
+- **Converting between the two gas‑volume units**: `1 min = 60 s`, so **cm³ s⁻¹ = cm³ min⁻¹ ÷ 60** and **cm³ min⁻¹ = cm³ s⁻¹ × 60**. Example: 30 cm³ min⁻¹ = 30 ÷ 60 = **0.5 cm³ s⁻¹**. The two units describe the same quantity with a different time base; use whichever unit the question gives. (Bubble counts, 1/t and foam height **cannot** be converted to cm³ min⁻¹ – see the table at the end of this section.)
+- **Main formula (the convention used in these notes)**: `rate = 1 ÷ t` – t is in **seconds (s)**, so the unit of the answer is **s⁻¹** (“how many per second”). The larger the value, the more active the enzyme.
+- **Which rate is 1 ÷ t?** t is the whole time from mixing to the appearance of the end‑point, so 1 ÷ t is the **average rate over that whole period**, not an instantaneous rate. The **preconditions for comparing** two values of 1/t are therefore: the same end‑point criterion ("first sample not blue‑black" or "disc first reaching the surface"), the same initial substrate concentration and volume, and the same sampling interval. If those differ, two values of 1/t cannot be compared – which is exactly why the "5 min pre‑warming, same concentration, same volume" controls matter.
 - **If the paper uses the ×1000 form**: `rate = 1000 ÷ t`. **Note that this is *not* in s⁻¹.** Because `1000 ÷ t = 1000 × (1 ÷ t)`, it is the main formula's value scaled up by 1000; it reads as “how many events per 1000 s” (t = 80 s → 12.5 events per 1000 s), so its unit can only be written as **a.u. (arbitrary units)**. To express it in standard units, write `1.25 × 10⁻² s⁻¹`, or just go back to `1 ÷ t`. Multiplying by 1000 only makes the numbers convenient for comparison and plotting – it does not change which set is faster. **Use only one form in a paper**: once you start with 1/t keep 1/t, and once you start with 1000/t keep 1000/t – never 1/t for one row and 1000/t for the next.
 - **Worked examples**:
 
@@ -206,6 +207,17 @@ The catalase route measures “how much O₂ is produced”; the amylase route m
 > **How to read it**: the rate at 40 °C (0.025 s⁻¹) is **twice** the rate at 20 °C (0.0125 s⁻¹) because the time needed is **halved** (40 s vs 80 s). Rate and time are **inversely proportional** – the commonest place to lose marks in this type of question.
 >
 > **Units**: `1 ÷ t` gives **s⁻¹** (how many per second); `1000 ÷ t` gives **a.u.** – its value is 1000 × the former and it must **not** be labelled s⁻¹ (nor “1000 s⁻¹”). Neither is cm³ min⁻¹ (that unit belongs to the gas‑volume method).
+
+**One table for every rate in this topic (four data sources, four sets of units, never mixed)**:
+
+| Data source | How to calculate | Unit | Convertible to the others? |
+| :--- | :--- | :--- | :--- |
+| **Volume of O₂** collected in a gas syringe | volume ÷ time | **cm³ min⁻¹** or **cm³ s⁻¹** (÷60 / ×60) | these two are the same quantity in different units, so **yes** |
+| **Bubble count** | count ÷ time | counts min⁻¹ | **no** – the volume of one bubble is unknown and varies |
+| **End‑point time t** (starch disappearing, disc rising) | 1 ÷ t (or 1000 ÷ t) | **s⁻¹** (or a.u.) | **no** – use it only to rank sets within one experiment |
+| **Foam height** | rank only | mm (not a rate) | no – it cannot give a volume or any rate |
+
+> Exam rule: **use the unit the question gives**. Use one convention throughout a paper: if you write cm³ min⁻¹ do not switch to s⁻¹; if you start with 1/t do not switch to 1000/t.
 
 #### 5.1.4.5 How to write a control (3 examples you can write in the exam)
 
@@ -223,9 +235,31 @@ The catalase route measures “how much O₂ is produced”; the amylase route m
 | Source of error | Consequence | Improvement |
 | :--- | :--- | :--- |
 | Temperature intervals too wide (e.g. one point every 10 °C) | The peak is missed, so the optimum can only be located as a broad range | Do a rough run (10 °C intervals) first, then **narrow the interval to 1–2 °C around the peak** to locate the optimum temperature precisely |
-| Sampling interval too coarse (30 s) and end‑point judged by eye | t is over‑ or underestimated, giving a ±30 s quantisation error; colour judgement varies between people | Reduce the sampling interval to **10 s** near the peak; have the same person judge the colour in the same lighting; use a colorimeter if available |
+| Sampling interval too coarse (30 s) and end‑point judged by eye | t is over‑ or underestimated by at most **half a sampling interval**, i.e. a **±15 s quantisation error** (not ±30 s: 30 s is the interval, and the maximum error is half of it); colour judgement also varies between people | Reduce the sampling interval to **10 s** near the peak; have the same person judge the colour in the same lighting; use a colorimeter if available |
 | Water‑bath temperature drifts during the reaction (tube not in the bath, room temperature) | The actual temperature ≠ the set temperature, so the whole curve is shifted | Keep the reaction tube **immersed in the water bath** with a thermometer in it throughout; use a **large volume of water** for stability; record the temperature every 30 s |
 | Only one run per condition | Outliers cannot be identified and the conclusion is unreliable | **Repeat each condition 3 times and average**, discarding an obvious outlier and saying why |
+
+#### 5.1.4.7 The filter‑paper disc method (catalase + discs: measure the rise time t, then use 1/t)
+
+**Principle (why the disc rises)**: the disc has absorbed enzyme solution; dropped into H₂O₂, the enzyme on its surface catalyses H₂O₂ → H₂O + O₂, and the **O₂ bubbles stick to the disc** → the upthrust on it increases → the disc stops sinking and **rises to the surface**. The more active the enzyme, the more O₂ is produced per unit time, the faster the disc rises and the **smaller t** is.
+
+**Procedure**:
+1. Use a hole punch to cut discs of **identical diameter** from the same batch of filter paper (same thickness); handle them with forceps.
+2. Soak the discs for the **same time** (e.g. 5 s) in enzyme solution of the **same concentration** (e.g. potato homogenate or yeast suspension), then blot off the excess liquid **in the same standard way**.
+3. Measure a **fixed volume** of H₂O₂ of a **fixed concentration** (e.g. 20 cm³ of 2%) into a test‑tube and **equilibrate it in the water bath for 5 min** at the chosen temperature.
+4. With forceps, lay the disc **same face up** on the surface at the **same position and same depth**; it sinks – **start the stopwatch now**.
+5. Record the time t (s) for the disc to **rise back to the surface**.
+6. **Repeat each temperature / pH condition 3 times and average**, then convert with `rate = 1 ÷ t` (see 5.1.4.4).
+
+| Variable type | Details | How it is controlled or measured |
+| :--- | :--- | :--- |
+| Independent variable | Temperature (different water baths) or pH (different buffers used to make up the H₂O₂) | water bath or buffer solutions |
+| Dependent variable | Rise time **t (s)** → rate **1 ÷ t (s⁻¹)** | stopwatch; mean of 3 repeats |
+| Controlled variables | Disc diameter and batch, soaking time and enzyme concentration, volume and concentration of H₂O₂, liquid level and depth of release, stirring, forceps and which face is up | same batch of discs, same measuring cylinder, same stopwatch |
+
+**Controls**: ① discs soaked in enzyme solution that has been **boiled and cooled** → denatured enzyme → they hardly rise (or t is extremely long); ② discs soaked in **pure water** → no enzyme → they do not rise. Only both together prove that the rise is caused by O₂ from the enzyme‑catalysed reaction.
+**Common errors**: discs of different size or thickness change the upthrust and the rise time directly; releasing them from different depths means different distances to travel; bubbles already in the liquid hold the disc up and make t too short.
+**Unit convention**: this is **time data**, so use `1 ÷ t` only – it can never be written in cm³ min⁻¹.
 
 ### 5.1.5 Exam Traps and Key Distinctions
 
@@ -295,7 +329,7 @@ The catalase route measures “how much O₂ is produced”; the amylase route m
     - Safety precautions (wear goggles, hydrogen peroxide is an irritant).
 - **Expect graph‑drawing**: In Paper 4, you may be asked to plot a graph of enzyme activity vs. a given variable. Always use a sharp pencil, label axes with quantity and units, use appropriate scales, and draw a smooth curve of best fit through the points.
 
-The practical write‑ups for this topic are in 5.1.4.2 (amylase + iodine method), 5.1.4.3 (how to measure the rate), 5.1.4.4 (rate calculations), 5.1.4.5 (three controls) and 5.1.4.6 (errors and improvements).
+The practical write‑ups for this topic are in 5.1.4.2 (amylase + iodine method), 5.1.4.3 (how to measure the rate), 5.1.4.4 (rate calculations), 5.1.4.5 (three controls), 5.1.4.6 (errors and improvements) and 5.1.4.7 (filter‑paper disc method).
 
 ---
 

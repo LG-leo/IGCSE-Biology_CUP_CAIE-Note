@@ -2,7 +2,7 @@
 
 > **Important Notes**
 
-> This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 15, page 33) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**.info,. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
+> This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 15, page 33). The **four Core statements** of 15.1 (definition of a drug, antibiotics for bacterial infections, resistance reducing effectiveness, antibiotics do not affect viruses) fall in **Paper 1 (multiple choice) / Paper 3 (theory)**; the **one Supplement statement** (using antibiotics only when essential to limit resistant bacteria) is also examined in **Paper 2 / Paper 4**. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -10,7 +10,7 @@
 
 | Syllabus Ref. | Core | Supplement |
 | :--- | :--- | :--- |
-| **15.1 Drugs** | Define a drug; describe the use of antibiotics for treating bacterial infections; state that some bacteria are resistant to antibiotics, reducing their effectiveness; state that antibiotics kill bacteria but do not affect viruses. | Explain how using antibiotics only when essential can limit the development of resistant bacteria such as MRSA. |
+| **15.1 Drugs** | Describe a drug (any substance taken into the body that modifies or affects chemical reactions in the body); describe the use of antibiotics for treating bacterial infections; state that some bacteria are resistant to antibiotics, reducing their effectiveness; state that antibiotics kill bacteria but do not affect viruses. | Explain how using antibiotics only when essential can limit the development of resistant bacteria such as MRSA. |
 
 ## 15.1 Drugs
 
@@ -22,6 +22,22 @@ Drugs can be:
 - **Medicinal** – used to treat, prevent or diagnose diseases (e.g. antibiotics, painkillers)
 - **Recreational** – taken for enjoyment or leisure rather than for medical reasons (e.g. alcohol, nicotine, caffeine)
 - **Performance‑enhancing** – used to improve physical abilities (e.g. anabolic steroids)
+
+| Category | Purpose | Examples given above | What they have in common (why all are drugs) |
+| :--- | :--- | :--- | :--- |
+| **Medicinal** | treat, prevent or diagnose disease | antibiotics, painkillers | all are substances **taken into the body** that **modify chemical reactions inside it** |
+| **Recreational** | pleasure/leisure, not medical | alcohol, nicotine, caffeine | as above – "having a medical use" is **not** part of the definition |
+| **Performance‑enhancing** | improve physical ability | anabolic steroids | as above |
+
+> This table has one purpose: **do not use legality or medical usefulness as the definition of a drug**. The definition has just two parts – taken into the body, and modifying or affecting the chemical reactions in it.
+
+**What each part of the definition is there to rule out (learn it through this logic and the sentence will not come out mangled)**:
+
+| Keyword | What it rules out | Example |
+| :--- | :--- | :--- |
+| **taken into the body** | substances used **outside** the body | alcohol rubbed on the skin is not a "drug" in this sense; alcohol swallowed is |
+| **modifies or affects chemical reactions** | substances that do nothing inside the body | a bulking agent or colouring in a tablet does nothing on its own |
+| **any substance** | the idea that only tablets count | alcohol, nicotine and caffeine are all drugs |
 
 Drugs work by interfering with normal biochemical pathways in cells. Most medicinal drugs are designed to target specific processes in pathogens or diseased cells without harming healthy body cells.
 
@@ -44,11 +60,13 @@ Whether an antibiotic works depends on the **type of pathogen**, not on the symp
 
 | Aspect | Bacterial disease | Viral disease |
 | :--- | :--- | :--- |
-| **Examples** | Cholera, tuberculosis, MRSA, salmonella food poisoning | Influenza, HIV, measles, the common cold, COVID‑19 |
+| **Examples** | Cholera, tuberculosis, salmonella food poisoning | Influenza, HIV, measles, the common cold, COVID‑19 |
 | **Do antibiotics work?** | **Yes** (provided the strain is not resistant) | **No** |
 | **Why** | Antibiotics target structures unique to bacteria (cell wall) or sufficiently different from ours (70S ribosomes) | Viruses have no cell wall and no ribosomes of their own – they replicate using the host cell's machinery, so they lack any target an antibiotic could attack |
 
 > ⚠ Cholera is caused by a **bacterium** (*Vibrio cholerae*) – see **Topic 10, 10.1.9**. Do not mistake it for a virus just because it is a water‑borne infectious disease. Of the pathogens named above, only cholera (10.1.9), MRSA (15.1.4) and HIV (16.6) are named in the syllabus; the other disease names are (Beyond syllabus) examples.
+>
+> ⚠ **MRSA is not a disease and must not be entered in the "examples of disease" column**: MRSA is a **resistant strain of *Staphylococcus aureus*** (see 15.1.4 and the glossary in Appendix B); what it **causes** are infections (wound infections, septicaemia). Listing it as a disease contradicts the glossary's own definition.
 
 ### 15.1.3 Antibiotic Resistance
 
@@ -72,11 +90,20 @@ Whether an antibiotic works depends on the **type of pathogen**, not on the symp
 
 The development and spread of antibiotic resistance can be slowed by **using antibiotics only when essential**.
 
-The key principle is that every time antibiotics are used, selection pressure is applied that favours resistant bacteria. Therefore, reducing **unnecessary antibiotic use** reduces the opportunity for resistant strains to develop and spread.
+**The command word is *Explain*: "every use applies selection pressure, so use less" is an assertion with no process and no result, and it earns no explanation marks. The full chain is**:
+
+1. **Starting point**: within a bacterial population there are **already** a few individuals carrying random mutations that make them **insensitive** to the antibiotic – the resistance alleles exist **before** the drug is used (antibiotics do not "create" resistance).
+2. **Using the drug = applying selection pressure**: the antibiotic kills or inhibits the **sensitive** individuals; the **insensitive ones survive**, and because their competitors have gone, the **nutrients and space are theirs**.
+3. **Reproduction → rising proportion**: the survivors multiply by binary fission and pass the resistance allele to their offspring → the **proportion of resistant individuals** in the population rises sharply, i.e. a resistant strain has emerged.
+4. **Spread**: these resistant bacteria spread between people, inside hospitals and through the environment (e.g. **MRSA**).
+5. **How "only when essential" breaks the chain**: where antibiotics are **not essential** (viral infections, mild self-limiting infections, agricultural growth promotion) **no drug is used** → **no selection pressure** → the resistant individuals never get "the reproductive advantage of having no competitors" → resistant strains **appear and spread more slowly**.
+6. **Result (this must be stated)**: existing antibiotics stay effective for longer and treatable bacterial infections do not become untreatable.
+
+> One-sentence skeleton (state this first, then add the detail from 1–4): **resistant individuals already exist → the drug kills their competitors → they multiply → the population becomes mainly resistant; using fewer unnecessary doses denies them that advantage → resistance spreads more slowly → antibiotics remain useful for longer.**
 
 **Ways to limit development of antibiotic resistance:**
 1. **Only take antibiotics when prescribed** by a doctor for a bacterial infection. Do not take antibiotics for viral infections (e.g. colds, flu).
-2. **Complete the full course of antibiotics** – even if symptoms improve, stopping early can leave some bacteria alive, including those that may be partially resistant.
+2. **Complete the full course of antibiotics** – even if symptoms improve, **stopping early leaves bacteria alive** (the individuals that are **relatively less sensitive to the drug are the ones most likely to survive**); they keep multiplying → the infection **returns**, and in the returning population the **proportion of resistant individuals is higher**, so the same dose works even less well. Note: do **not** write "to make sure all the bacteria are killed" – the bacteria in the body are never all killed (the normal flora alone would rule that out), and that wording cannot explain why resistance rises.
 3. **Avoid using antibiotics in agriculture** as growth promoters for livestock. In intensive farming they are also used to **treat and prevent** bacterial disease, and this is a **key route by which resistance spreads** (resistant bacteria from animals reach humans through food, the environment or direct contact). This practice has historically contributed to the rise of resistant bacteria that can spread to humans.
 4. **Good hygiene and infection control** in hospitals and the community to reduce the spread of resistant strains.
 5. **Research and development** of new antibiotics and alternative treatments.
@@ -91,7 +118,7 @@ The key principle is that every time antibiotics are used, selection pressure is
 | Antibiotics kill bacteria, not viruses | Because antibiotics target structures (e.g. cell wall) that viruses do not have |
 | Resistance is caused by random mutations | Bacteria with mutations that confer resistance survive and reproduce when exposed to antibiotics |
 | Resistance is an example of natural selection | The antibiotic is the selective agent – it kills susceptible bacteria, leaving resistant ones to thrive |
-| Completing the course is essential | Stopping early leaves behind the most resistant bacteria, which can then multiply |
+| Completing the course is essential | Stopping early → bacteria are still alive (the less sensitive individuals are the ones most likely to survive) → they keep multiplying → the infection returns, with a higher proportion of resistant individuals |
 | MRSA is a well‑known resistant strain | MRSA stands for methicillin‑resistant *Staphylococcus aureus* |
 
 ---
@@ -118,9 +145,17 @@ The key principle is that every time antibiotics are used, selection pressure is
 | Thinking resistance is caused by the antibiotic | Resistance is caused by **random mutations** that already exist in the bacterial population. The antibiotic simply selects for bacteria that have these mutations |
 | Saying "a bacterium becomes immune to an antibiotic" | Use the term **resistant**, not "immune". Immunity is a specific term used for the vertebrate immune system |
 | Writing "antibiotics work on the common cold" | The common cold is caused by a **virus**, so antibiotics are **ineffective** and should not be used |
-| Stopping a course of antibiotics early "to save them for next time" | This is dangerous – always complete the full course to ensure all bacteria are killed, reducing the risk of resistance developing |
+| Stopping a course of antibiotics early "to save them for next time" | This is dangerous – complete the full course. **There is only one mechanism**: with symptoms improved, bacteria are still alive, and the **individuals that are relatively less sensitive to the drug are the ones most likely to survive and keep multiplying**, so the infection returns with a **higher proportion of resistant individuals** |
 | Confusing MRSA with a virus | MRSA is a **bacterium**, not a virus. It is a strain of *Staphylococcus aureus* that is resistant to methicillin and other antibiotics |
 | Not giving a reason for limiting antibiotic use | The key argument: reducing unnecessary use **reduces selection pressure**, so resistant strains are less likely to develop and spread |
+
+### Command words — how deep each syllabus verb wants you to go
+
+| Command word (as used in 15.1) | What it asks for | Where it lands in this topic | Typical mark loser |
+| :--- | :--- | :--- | :--- |
+| **Describe** | what it is / how it is used, with the defining keywords | a drug = a substance taken into the body that modifies or affects chemical reactions; antibiotics for **bacterial** infections | definition missing "taken into the body" or "modifies chemical reactions" |
+| **State** | one fact, no explanation | some bacteria are resistant, which reduces the effectiveness of antibiotics; antibiotics kill bacteria but do not affect viruses | turning a "state" into an essay and omitting the two facts themselves |
+| **Explain** | the full chain "selection pressure → survival → reproduction → rising proportion → spread", plus the **result** | why using antibiotics only when essential limits resistant bacteria such as MRSA | "using fewer antibiotics reduces resistance" with no mechanism and no result |
 
 ---
 

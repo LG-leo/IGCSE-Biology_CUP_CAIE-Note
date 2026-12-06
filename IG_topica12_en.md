@@ -88,7 +88,9 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 
 #### 12.1.3.1 Set-up: making it truly anaerobic, and testing the CO₂
 
-- **How to exclude oxygen** (without this you are not measuring anaerobic respiration): fill the reaction vessel with yeast suspension + glucose solution and **add a thin layer of oil** (liquid paraffin / cooking oil) on top of the liquid to seal it from the air, or stopper the vessel tightly with the delivery tube dipping only into limewater (so air cannot flow back). Without the oil layer, the air in the vessel and the dissolved oxygen make the yeast respire **aerobically as well**, so the CO₂ produced has mixed origins and the rate cannot be attributed to anaerobic respiration.
+- **How to exclude oxygen** (without this you are not measuring anaerobic respiration): fill the reaction vessel with yeast suspension + glucose solution and **add a thin layer of oil** (liquid paraffin / cooking oil) on top of the liquid to seal it from the air; flushing the air space with an oxygen-free gas (e.g. nitrogen) works too.
+- **⚠ Simply stoppering the vessel does NOT exclude oxygen**: a stopper only keeps fresh air out – the air already inside the vessel and the oxygen **dissolved in the liquid** are still there, and the yeast will respire aerobically. That is exactly the situation described in 12.1.3.4 ("net gas change ≈ 0"). To attribute the result to anaerobic respiration you must remove the oxygen from **both the liquid and the gas space** (an oil layer is the simplest way).
+- Without the oil layer, the air in the vessel and the dissolved oxygen make the yeast respire **aerobically as well**, so the CO₂ produced has mixed origins and the rate cannot be attributed to anaerobic respiration.
 - **How to test for CO₂**: bubble the gas through **limewater** (calcium hydroxide solution) → it turns **milky / cloudy** (insoluble calcium carbonate forms); or use **hydrogencarbonate indicator** → as CO₂ increases it changes from **red** to **orange** to **yellow**.
 - **A related interference to rule out**: the volume of a gas depends on its temperature (it expands when warmed), so you may only compare "bubbles or volume produced per unit time **at the same temperature**"; never treat readings taken at the same moment in different water baths as a comparison of rates.
 
@@ -104,6 +106,13 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 - **Mark-losing point: writing m instead of min.** `min` is minutes; `m` is metres – `cm³ m⁻¹` is not a rate at all in dimensional terms, and this kind of unit error scores no unit mark in Paper 4/6.
 - If the question asks for "per second", remember **1 min⁻¹ = 1/60 s⁻¹** (you must **divide** by 60, not multiply).
 
+**Worked example (get the arithmetic right before worrying about units)**: at one temperature, **12 cm³** of gas is collected by displacement of water in **30 s**.
+
+- Rate = 12 cm³ ÷ 30 s = **0.4 cm³ s⁻¹**
+- Per minute: 0.4 × 60 = **24 cm³ min⁻¹** (equivalently 12 ÷ 0.5 min = 24 cm³ min⁻¹)
+- If the question wants bubbles: **9 bubbles** counted in 30 s → 9 × 2 = **18 bubbles min⁻¹**
+- Check back: if a group reports "2 cm³ s⁻¹", then 1 min should give 120 cm³ – if the liquid level in the diagram is nowhere near that, either the unit or the reading is wrong.
+
 #### 12.1.3.4 Methodological warning: net gas change ≈ 0 under aerobic conditions
 
 - When yeast respires **aerobically** on a carbohydrate substrate, the volume of O₂ taken in is **almost equal** to the volume of CO₂ given out: `C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O` (1 glucose uses 6 O₂ and releases 6 CO₂).
@@ -111,14 +120,25 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 - Bubble counting works in 12.1.3 only because **12.1.3.1 has already excluded oxygen** – now CO₂ is released but no O₂ is used up, so the bubble count (or gas volume) is proportional to the rate of respiration.
 - To measure the rate of **aerobic** respiration you must use a **respirometer to measure O₂ uptake directly**, not the total gas volume. (Beyond syllabus: the details of a respirometer and the use of an alkali to absorb CO₂ are A-Level content; for 0610 you only need the idea "measure O₂ uptake".)
 
+#### 12.1.3.5 Methylene blue decolourisation time
+
+Bubble counting only works for the **gas-producing** anaerobic respiration of yeast. When no gas is produced (or when you want to measure how intense respiration is in another system), **methylene blue** is used as the indicator: respiration **reduces** it and it changes from **blue to colourless**.
+
+- **Principle (why it works as an indicator)**: respiration removes hydrogen from the substrate and passes it to **dehydrogenase enzymes**, which pass it on to methylene blue; the reduced dye is colourless. So **the shorter the time taken to decolourise, the more dehydrogenation per unit time, i.e. the faster the respiration** (decolourisation time is the **reciprocal** of rate). (Beyond syllabus: the name of the dehydrogenase and the chemistry of the colourless reduced dye are not required – you only need "faster decolourisation = faster respiration".)
+- **Method**: at **one fixed temperature**, take **equal volumes of the same concentration** of yeast suspension plus an equal volume of glucose solution, add **an equal volume of the same concentration** of methylene blue, mix and start the clock immediately; view against white paper or a colour chart and record the **time (s) for the blue colour to disappear completely**.
+- **Variables**: independent variable = temperature (or substrate concentration, or yeast concentration); dependent variable = decolourisation time (s) – convert to a rate by using **1/t** or **1000/t**; controlled variables = concentrations and volumes of suspension and dye, total volume, tube diameter and viewing background, and the person deciding when "colourless" has been reached.
+- **Control**: yeast that has been **boiled and cooled** (enzymes denatured) → decolourises very slowly or not at all. If the boiled tube also decolourises quickly, the dye is being reduced by something other than enzymes and the results are unusable.
+- **Common error**: plotting "decolourisation time" as if it were the rate gives an **upside-down** curve (time is shortest at the optimum temperature). Time is not a rate, so report rates as a reciprocal with the unit **s⁻¹**.
 ---
 
 ## 12.2 Aerobic respiration
 
 ### 12.2.1 Definition
 
-- **Aerobic respiration** is the form of cell respiration that takes place when **sufficient oxygen** is available. It breaks down glucose **completely**, oxidising it to simple inorganic substances (carbon dioxide and water), and **releases a large amount of energy**.
-- “Complete oxidation” means that all the carbon–carbon and carbon–hydrogen bonds in the glucose molecule have been broken and all the extractable energy has been released.
+- **Aerobic respiration** is the form of cell respiration that takes place when **sufficient oxygen** is available. It breaks down **nutrient molecules** – most commonly **glucose** – **completely**, oxidising them to simple inorganic substances (carbon dioxide and water), and **releases a large amount of energy**.
+- “Complete oxidation” means that all the carbon–carbon and carbon–hydrogen bonds in the substrate molecule have been broken and all the extractable energy has been released. "Complete" is defined against the "incomplete" breakdown of anaerobic respiration, where the carbon skeleton is left inside lactic acid or ethanol.
+
+> The definition must say **nutrient molecules** (glucose is only the typical example): the syllabus does not restrict the substrate to glucose, so "it only breaks down glucose" misses the core of the definition.
 
 ### 12.2.2 Where it occurs — the mitochondrion (Beyond syllabus)
 
@@ -131,15 +151,30 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 
 ### 12.2.3 Equation(s)
 
-- **Word equation**:
+- **Word equation** (write it exactly as the syllabus gives it – **no energy term**):
 
-  **glucose + oxygen → carbon dioxide + water (+ a large amount of energy)**
+  **glucose + oxygen → carbon dioxide + water**
+
+> **One convention for every word equation in this file**: energy *is* released, but the syllabus word equation only shows the substances – **energy is not written into the equation** (adding it counts as writing a term that should not be there in an equation question). You may add "and releases a large amount of energy" as a separate sentence, but not on the right of the arrow.
 
 - **Balanced chemical equation (Supplement)**:
 
   **C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O**
 
 - This equation is the exact reverse of the **photosynthesis** equation, but it is crucial to understand that they are two separate sets of reactions that take place in different organelles and are catalysed by completely different enzymes. If an exam question asks for the “equation for respiration”, you must never write the equation for photosynthesis.
+
+**Respiration vs photosynthesis (the pair most often confused – compare item by item)**:
+
+| Feature | Aerobic respiration | Photosynthesis |
+| :--- | :--- | :--- |
+| **Word equation** | glucose + oxygen → carbon dioxide + water | carbon dioxide + water → glucose + oxygen |
+| **Energy** | **releases** energy (chemical energy of the substrate → ATP / heat) | **absorbs** light energy and stores it as chemical energy in glucose |
+| **Site** | mitochondria (anaerobic respiration: cytoplasm) | chloroplasts |
+| **Cells** | **every living cell**, day and night | **only cells with chloroplasts**, and only in light |
+| **Gas exchange** | takes in O₂, gives out CO₂ (when aerobic) | takes in CO₂, gives out O₂ |
+| **Light** | not required | required |
+
+> The two equations are the reverse of each other, but they are **not one process run backwards**: different enzymes, different organelles, opposite energy flow – and they can run at the same time (in daylight a mesophyll cell does both, and the net gas exchange depends on which rate is higher).
 
 ### 12.2.4 Efficiency (Beyond syllabus)
 
@@ -153,7 +188,7 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 
 ### 12.3.1 Basic definition and features
 
-- **Anaerobic respiration** is the form of cell respiration that takes place **in the absence of oxygen**. It breaks down glucose **incompletely**; the products are still organic molecules (lactic acid or ethanol), so only a small amount of energy is released.
+- **Anaerobic respiration** is the form of cell respiration that takes place **in the absence of oxygen**. It breaks down **nutrient molecules** (usually glucose) **incompletely**; the products are still **organic** molecules (lactic acid or ethanol), so only a small amount of energy is released.
 - The two key features of anaerobic respiration must be remembered together: **(1) it does not require oxygen**; **(2) it releases much less energy than aerobic respiration**.
 - Another important feature is that all the reactions of anaerobic respiration take place in the **cytoplasm (cytosol)** and have nothing to do with mitochondria.
 
@@ -162,11 +197,13 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 - **Trigger**: During high‑intensity exercise such as sprinting or weightlifting, the oxygen demand of the muscles soars. The blood cannot deliver enough oxygen to the muscle cells in time. To meet the urgent energy demand, muscle cells temporarily switch to anaerobic respiration.
 - **Word equation**:
 
-  **glucose → lactic acid (+ a small amount of energy)**
+  **glucose → lactic acid**
+
+  (energy released is stated in a separate sentence; it does not go into the equation)
 
 - **Physiological effects of lactic acid**:
   - Lactic acid is an acidic substance. When it accumulates rapidly in the muscles and blood, it lowers the intracellular pH.
-  - The low pH inhibits the activity of many enzymes in the muscle cells and interferes with the normal mechanism of muscle contraction, leading to feelings of **soreness** and **weakness**, and ultimately to **fatigue**.
+  - The low pH inhibits the activity of many enzymes in the muscle cells. As for contraction itself, the extra **H⁺ ions compete with Ca²⁺ for binding sites on the contractile proteins**, so fewer cross-bridges form per unit time → less force and slower contraction (Beyond syllabus: the H⁺/Ca²⁺ competition for troponin is an A-Level detail; for 0610 it is enough to say "H⁺ interferes with the interaction of the contractile proteins, so the muscle generates less force"). The result is **soreness**, **weakness** and finally **fatigue**.
   - Because lactic acid accumulation quickly impairs muscle function, vigorous exercise that depends on anaerobic respiration can only be sustained for a **very short time** (usually no more than one or two minutes).
 
 ### 12.3.3 Scenario 2: Anaerobic respiration in yeast (industrial fermentation)
@@ -174,7 +211,11 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 - **Biological background**: Yeast is a single‑celled fungus. When oxygen is present, yeast preferentially carries out aerobic respiration, but under anaerobic conditions (e.g. inside dough or at the bottom of a fermentation vessel) it switches to anaerobic respiration.
 - **Word equation**:
 
-  **glucose → ethanol + carbon dioxide (+ a small amount of energy)**
+  **glucose → alcohol + carbon dioxide**
+
+  i.e. glucose → alcohol (ethanol) + carbon dioxide
+
+> **Wording point (Core 3 of 12.3 says *alcohol*)**: the syllabus statement is `glucose → alcohol + carbon dioxide` – the word used is **alcohol**. "Ethanol" and "alcohol" are the **same substance**; this file uses both. In a gap-fill do not hesitate when you see *alcohol*, and never replace it with "lactic acid".
 
 - **Balanced chemical equation (Supplement)**:
 
@@ -184,13 +225,17 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
   1. **Bread making**: The **carbon dioxide** produced by anaerobic respiration of yeast in the dough becomes trapped in the gluten network, causing the dough to rise and become light and spongy. The **ethanol** evaporates during baking and does not affect the flavour of the bread.
   2. **Brewing**: In sealed fermentation vessels that exclude air, yeast converts the sugars in grape juice or malted barley into **ethanol**, producing wine, beer and other alcoholic beverages.
   3. **Biofuel**: Large‑scale fermentation of sugars from sugar cane or maize produces ethanol, which can be used as a renewable motor fuel.
-- **Toxicity limitation (Beyond syllabus)**: Ethanol is itself toxic to yeast. When the ethanol concentration in the fermentation liquor reaches about 12–15%, the yeast is killed and fermentation stops naturally. This is why naturally fermented alcoholic drinks have a maximum alcohol content of around this level.
+- **Toxicity limitation (Beyond syllabus)**: Ethanol is itself toxic to yeast. When the ethanol concentration in the fermentation liquor reaches about 12–15%, the yeast's **enzymes are inhibited and then denatured**, so fermentation stops naturally (people often say "the yeast is killed", but the term to use is denatured – see the same point in 12.1.3). This is why naturally fermented alcoholic drinks have a maximum alcohol content of around this level.
 
 ### 12.3.4 Comparison of energy yields
 
-- Anaerobic respiration produces a net gain of only about **2 molecules of ATP** per molecule of glucose.
-- Compared with aerobic respiration, the energy yield is only about **1/15–1/16** (using the 30–32 ATP adopted in these notes: 2/30 ≈ 1/15 and 2/32 = 1/16; the figure of 1/19 only follows from the older 38 ATP value).
-- This is because most of the energy in the glucose molecule remains locked in the chemical bonds of lactic acid or ethanol and is not released.
+**The reason first (this is where the *explain* marks are)**: anaerobic respiration is an **incomplete** breakdown – a glucose molecule is split in two and the products (lactic acid or ethanol) are **still organic molecules holding most of the chemical energy**, which stays locked in their carbon skeletons and is not released. Aerobic respiration breaks the carbon skeleton all the way down to CO₂ and H₂O, so it can take almost all of the energy out. **How much energy is released depends on how far the molecule is taken apart.**
+
+**Then the magnitudes (Beyond syllabus – for a sense of scale only, 0610 does not require the numbers)**:
+
+- Anaerobic respiration gives a net gain of only about **2 molecules of ATP** per molecule of glucose.
+- Compared with aerobic respiration the energy yield is only about **1/15–1/16** (using the 30–32 ATP adopted in these notes: 2/30 ≈ 1/15 and 2/32 = 1/16; the figure of 1/19 only follows from the older 38 ATP value).
+- These numbers merely quantify "the molecule is not taken apart completely". For "why is less energy released?", the answer is **incomplete breakdown, with the energy left in the organic product**, not "because there are only 2 ATP".
 
 ### 12.3.5 The mechanism of oxygen debt
 
@@ -231,6 +276,7 @@ The following comparison table is essential for clearly distinguishing between t
 | **Site** | **Mitochondria** | **Cytoplasm** | **Cytoplasm** |
 | **Degree of breakdown** | **Complete** | **Incomplete** | **Incomplete** |
 | **End products** | Carbon dioxide + water | **Lactic acid** | **Ethanol + carbon dioxide** |
+| **Gas change per glucose** | uses **6 O₂**, releases **6 CO₂** (net gas change ≈ 0 – see 12.1.3.4) | uses no O₂, **no gas produced** (so lactic acid must be measured by pH or a dye, not by bubbles) | uses no O₂, releases **2 CO₂** (which is why the rate can be measured by bubble counting) |
 | **ATP yield per glucose molecule** | **High (about 30–32)** | **Low (only 2)** | **Low (only 2)** |
 | **Effect on organism** | Provides continuous, efficient energy | Lactic acid accumulation causes muscle fatigue, limiting exercise duration | Ethanol accumulation is toxic to yeast, limiting fermentation concentration |
 | **Typical situation** | Normal resting state, sustained exercise | Short bursts of intense exercise (e.g. sprinting, weightlifting) | Anaerobic fermentation environments (e.g. brewing, bread making)|
@@ -248,7 +294,7 @@ The following comparison table is essential for clearly distinguishing between t
 
 ### Paper 4 (Structured Questions)
 - **Yeast temperature investigation (Core 2)**: independent variable (temperature) / dependent variable (bubbles per minute or gas volume) / controlled variables / control (boiled then cooled yeast) / the mechanism of **denaturation** above the optimum / the **rise-then-fall** curve – all are standard mark-scheme points.
-- **Oxygen debt (Supplement 7(a)(b)(c))**: all three steps must appear – ① heart rate stays high (lactic acid transported in the blood to the liver); ② breathing stays deep and fast (supplying oxygen); ③ **aerobic** breakdown of lactic acid in the liver (partly converted back to glucose).
+- **Oxygen debt (Supplement 7(a)(b)(c))**: all three steps must appear – ① heart rate stays high (lactic acid transported in the blood to the liver); ② breathing stays deep and fast (supplying oxygen); ③ **aerobic** breakdown of lactic acid in the liver (stop there – converting lactic acid back to glucose/glycogen is beyond the syllabus and should not be added).
 - **Aerobic vs anaerobic comparison**: cover at least oxygen requirement / site / degree of breakdown / end products / energy yield.
 
 ### Common traps

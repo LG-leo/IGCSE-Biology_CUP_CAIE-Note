@@ -13,6 +13,12 @@
 
 ### 11.1.1 Four Key Features (Core)
 
+Gas exchange happens in the alveoli. How fast a gas diffuses is not a list of five facts to memorise; it is fixed by this relationship:
+
+**rate of diffusion ∝ (surface area × concentration difference) ÷ diffusion distance (thickness of the surface)**
+
+"Adapted for gas exchange" therefore means pushing each term of that expression as far as possible: **as large a surface area as possible**, **as steep a concentration difference as possible**, **as short a diffusion distance as possible**. The fourth feature, good ventilation, does not change any of these three terms itself – its job is to **keep the concentration difference steep**. If the air in the alveoli were not renewed, O₂ would be drained and CO₂ would build up, the gradient would flatten, and the first three features would achieve nothing.
+
 Efficient gas exchange in the alveoli requires the following four features:
 
 | Feature | Explanation | Exam application |
@@ -31,6 +37,8 @@ Efficient gas exchange in the alveoli requires the following four features:
 | **Moist surface** | Inner surface lined with a thin layer of fluid | Gases dissolve and diffuse more easily | gases dissolve → faster diffusion |
 | **Rich capillary network** | Hundreds of capillaries around each alveolus | Continuously take away O₂ and bring CO₂ | maintains steep concentration gradient |
 | **Ventilation** | Breathing movements renew air | Keeps alveolar O₂ high, CO₂ low | maintains concentration gradient |
+
+> These five rows are not five isolated facts: the first two change the **surface area** and the **thickness** in the expression above, and the last three (moist lining, capillary network, ventilation) all work to maintain the **concentration difference**. In an answer, say which term of the expression each feature changes – that is what "explain" is asking for.
 
 ### 11.1.3 Concentration gradient
 
@@ -66,13 +74,17 @@ Efficient gas exchange in the alveoli requires the following four features:
 
 > **Recognising the parts of the breathing system in a diagram (11.1 identify statement: first ask "is there cartilage?", then "how wide, and has it branched?")**
 >
+> - **Recognising the lungs**: ① position – the **whole of the thorax**, one on each side, enclosed by the ribcage and the diaphragm. ② shape – a large **spongy, cone-shaped organ, narrow above and wide below**, of even texture, with **fissures** dividing it into lobes. ③ neighbours – the heart lies against the medial side (leaving a hollow), the diaphragm is below, and the **hilum** in the middle is where bronchi and blood vessels enter and leave. ④ most easily confused with **clusters of alveoli** (a microscopic structure) or a **transverse section of a bronchus**: the lung is a **large organ filling the thorax** (in a diagram you see its outline and fissures), whereas alveoli are only thin-walled sacs inside it.
+> - **Recognising the larynx**: ① position – midline in the front of the neck, at the **very top of the trachea**, below the pharynx. ② shape – a **short, box-like structure**, with the **ridge of the thyroid cartilage (Adam's apple)** in front and the vocal cords inside. ③ neighbours – the pharynx above (air from the nose and mouth passes through it) and the trachea **continuing directly below**; the oesophagus lies behind. ④ most easily confused with the pharynx and the trachea: the larynx is the short "junction segment" between them – **shorter and wider than the trachea and appearing only once**, whereas once the trachea starts it is a **continuous straight tube** with C-shaped cartilage rings.
 > - **Recognising the trachea**: ① position – midline in the neck, running down from the larynx into the thorax. ② shape – its wall shows **segment-by-segment C-shaped cartilage rings**, with the **gap facing backwards** (towards the oesophagus). ③ neighbours – the oesophagus lies behind it, which is exactly why the C-shaped gap faces backwards: it lets the oesophagus bulge when food is swallowed. ④ most easily confused with the **oesophagus** (also behind the trachea and also a straight tube): the oesophagus has **no cartilage rings** and its lumen is usually drawn collapsed.
 > - **Recognising the bronchi**: ① position – where the trachea **divides** into the two lungs. ② shape – narrower than the trachea after the fork, with **incomplete plates of cartilage** (no longer complete C-rings). ③ neighbours – each bronchus enters the lung at the hilum and then keeps branching into bronchioles. ④ most easily confused with the trachea – **not yet divided = trachea, divided = bronchi**.
 > - **Recognising the bronchioles**: ① position – the **finer branches** inside the lung. ② shape – **thin wall and no cartilage**, only circular smooth muscle (the lumen is often drawn as a small round hole). ③ neighbours – their ends carry clusters of alveoli. ④ most easily confused with bronchi – **cartilage plates = bronchus, no cartilage = bronchiole**.
 > - **Recognising the alveoli**: ① position – at the very **ends of the bronchioles**. ② shape – **clusters of thin-walled sacs** (like a bunch of grapes or bubbles), wall only one cell thick. ③ neighbours – capillaries hug each sac, and neighbouring sacs are separated only by a very thin septum. ④ most easily confused with a transverse section of a bronchiole (a small round hole): alveoli are **clusters of thin-walled, interconnected sacs**, whereas a bronchiole is one continuous tube.
+> - **Recognising the associated capillaries**: ① position – pressed against the outer wall of every alveolus, joined into a **fine network** between the air sacs. ② shape – **extremely narrow tubes** (a red blood cell passes through in single file) with a wall only one endothelial cell thick; drawn as a fine mesh wrapped round each thin-walled sac. ③ neighbours – one end receives a branch of a small artery beside the bronchiole, the other drains into a small vein; the capillary wall plus the alveolar wall together form the **very thin alveolar–capillary membrane** (gas crosses only these two layers). ④ most easily confused with the thin septum between alveoli or with a bronchiole: a capillary is a **fine blood-filled tube lying outside the alveolus**, not an air passage.
 > - **Recognising the diaphragm**: ① position – the **floor of the thorax**, separating it from the abdomen. ② shape – one **dome-shaped (upwardly arched) sheet of muscle**, attached at its edges to the lower ribs and vertebral column. ③ neighbours – lungs and heart above, liver and stomach below. ④ most easily confused with the lower ribs (bony and curved): the diaphragm is a **continuous sheet of muscle**, not bone.
-> - **Recognising the intercostal muscles**: ① position – **between adjacent ribs**. ② shape – thin sheets of muscle filling the intercostal spaces, with fibres running at an angle to the ribs. ③ neighbours – arranged as an outer and an inner layer (external and internal intercostals). ④ most easily confused with the ribs themselves and with pectoral muscle: intercostal muscles lie **between the ribs**, never draped over the outside of them.
-> - **Recognising the pleural membranes**: ① position – one layer **on the surface of each lung** and one on the **inside of the chest wall**. ② shape – two **thin lines/membranes pressed close together**, leaving almost no space. ③ neighbours – between them is the very thin pleural cavity (with fluid); the lung layer follows the lung into the fissures between lobes. ④ most easily confused with the alveolar wall: the pleura wraps **the whole lung** (its outermost coat), whereas an alveolar wall wraps a single air sac.
+> - **Recognising the ribs**: ① position – the **side walls of the thorax**: a series of curved bones running from the vertebral column **forward round to the sternum** (12 pairs). ② shape – **long, slender, curved bones**; each is joined to the sternum by **cartilage** in front and to a vertebra behind, and the space between two neighbours is an intercostal space. ③ neighbours – intercostal muscles cover their outer surface, and pleura and lungs lie inside; the top pair sits near the clavicle and the lowest pairs are not attached to the sternum in front. ④ most easily confused with the diaphragm and the intercostal muscles: ribs are **bone**, drawn as pale hard bars; what fills the gaps **between** two of them is muscle, and the single sheet at the **floor** of the thorax is the diaphragm.
+> - **Recognising the intercostal muscles**: ① position – **between adjacent ribs**. ② shape – thin sheets of muscle filling the intercostal spaces, with fibres running obliquely. ③ neighbours – **two layers**: the **external intercostals** lie outermost (against the outer surface of the ribs), their fibres run **downwards and forwards** (the direction of "putting your hands in your pockets") and become a thin membrane (the external intercostal membrane) **towards the sternum**; the **internal intercostals** lie deeper, their fibres run **the opposite way** (downwards and backwards) and become a membrane **towards the vertebral column**. ④ **How to tell the two layers apart (this is exactly what Supplement 6 examines; "the fibres run at an obvious angle" is true of both layers and is therefore no criterion at all)**: a) **by depth** – in a section where both layers cross to form an **X**, the layer nearer the observer is the external intercostal; b) **by the direction of the fibres** – downwards and **forwards** = external, downwards and **backwards** = internal; c) **by which end is missing** – the externals are missing at the **sternal** end (membrane only) and the internals are missing at the **vertebral** end (membrane only). ⑤ most easily confused with the ribs themselves and with pectoral muscle: intercostal muscles lie **between the ribs**, never draped over the outside of them.
+> - **Recognising the pleural membranes (Beyond syllabus – the 10 structures in Core 2 do not include the pleura; identification aid only)**: ① position – one layer **on the surface of each lung** and one on the **inside of the chest wall**. ② shape – two **thin lines/membranes pressed close together**, leaving almost no space. ③ neighbours – between them is the very thin pleural cavity (with fluid); the lung layer follows the lung into the fissures between lobes. ④ most easily confused with the alveolar wall: the pleura wraps **the whole lung** (its outermost coat), whereas an alveolar wall wraps a single air sac.
 
 #### 11.1.5.2 Cartilage in the Trachea (Supplement)
 
@@ -92,7 +104,8 @@ Changes during inspiration (inhalation) and expiration (exhalation):
 | Process | Diaphragm | External intercostal muscles | Ribs | Thoracic volume | Intrapulmonary pressure | Air flow |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Inhalation** | contracts → flattens | contract | lift up and out | **increases** | **decreases (below atmospheric)** | **in** |
-| **Exhalation** | relaxes → domes up | relax | move down | **decreases** | **increases (above atmospheric)** | **out** |
+| **Exhalation** | relaxes → domes up | relax | **move down and in** | **decreases** | **increases (above atmospheric)** | **out** |
+| **Forced exhalation** (Supplement) | relaxes → domes up | relax; the **internal intercostals** contract as well | **pulled down and in more strongly** | **decreases more** | **increases more** | **out faster** |
 
 
 **How "volume increases" becomes "pressure falls" (this is where the Supplement 8 explain marks are)**:
@@ -103,7 +116,9 @@ Changes during inspiration (inhalation) and expiration (exhalation):
 
 > In the "intrapulmonary pressure" column, the comparison is always with **atmospheric pressure** ("below/above atmospheric" scores; "smaller/larger" on its own does not).
 
-> **Forced exhalation (Supplement)**: internal intercostal muscles contract, pulling ribs down further, reducing thoracic volume more → faster, harder exhalation.
+> ⚠ **Quiet exhalation is passive and does not need the internal intercostals**: as the external intercostals and the diaphragm relax, elastic recoil of the thorax is enough to push the air out. The **internal intercostals contract only in forced exhalation** (vigorous exercise, coughing, blowing). Putting "the internal intercostals contract" into quiet exhalation is the most common error in this section.
+
+> **Forced exhalation (Supplement)**: the internal intercostal muscles contract, pulling the ribs **more strongly downwards and inwards**, so thoracic volume decreases by more and air is expelled faster and harder. In quiet exhalation the internal intercostals take **no part** (see the note under the table in 11.1.6).
 
 ---
 
@@ -122,13 +137,22 @@ Changes during inspiration (inhalation) and expiration (exhalation):
 
 - O₂ decreases because it is taken up by blood for cellular respiration.
 - CO₂ increases because it is produced by cellular respiration and diffuses into alveoli.
-- Water vapour increases because air is warmed and moistened by the respiratory tract.
+- **Water vapour increases** because of this chain: the lining of the airways and the alveolar surface are **covered with a film of liquid** → as air flows past, that liquid **evaporates** into the air → at the same time the air is warmed to almost body temperature (about 37 °C), and **warm air can hold more water vapour** → by the time it reaches the alveoli the air is saturated. Expired air therefore always carries more water vapour than (usually cooler and drier) inspired air. Writing "the air is moistened, so there is more water vapour" is circular and earns nothing; the marks are for **evaporation from the liquid film** and for **warming raising the capacity**.
 
 #### 11.1.7.3 Testing for CO₂ with Limewater
 
 - **Reagent**: limewater (calcium hydroxide solution, Ca(OH)₂).
 - **Method**: bubble exhaled air through limewater.
-- **Positive result**: turns from colourless to **milky/cloudy** (due to formation of calcium carbonate precipitate).
+- **Positive result**: turns from colourless to **milky/cloudy**.
+
+**The chemistry (you must be able to write this on Paper 4)**:
+
+```
+CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O
+```
+
+- The **CaCO₃ formed is insoluble** and stays as extremely fine white particles **suspended** in the liquid. These particles **scatter** the light passing through the tube, which is why you see "milky/cloudy" – the solution itself has not turned into a white liquid.
+- How fast it turns cloudy therefore depends on **how many CaCO₃ particles are formed per unit time**, i.e. on the **total amount and the concentration of CO₂** bubbled through – which is exactly why the controlled comparison in 11.1.7.4 must pass **equal amounts of gas**.
 - **Uses**: this proves that expired air contains CO₂. It can also be used to compare inspired and expired air: inspired air has **very little CO₂ but not zero** (~0.04%), so bubbling **enough** inspired air through limewater **will also turn it cloudy – just much more slowly**. The two tubes must therefore be compared by **the time taken to turn cloudy** or **the number of bubbles needed to turn the limewater cloudy**, not by claiming that inspired air "does not turn it cloudy at all".
 
 #### 11.1.7.4 Controlled two-tube experiment (the "Investigate" half of 11.1 Core 3)
@@ -205,7 +229,27 @@ minute ventilation (dm³ min⁻¹) = breathing rate (breaths min⁻¹) × tidal 
 
 > **Answer wording**: for "how many times greater" write **8 times**; for "percentage increase" write **700%**. The two must not be mixed up — rising to 8 times the original value is a 700% increase; "an 800% increase" would mean 9 times.
 
-#### 11.1.8.5 Safety and methodological points
+#### 11.1.8.5 Reading a spirogram (breathing trace)
+
+A spirogram plots **the volume of air in the lungs against time**. Reading one takes only four steps:
+
+| What to read | How to read it off the trace | Trap |
+| :--- | :--- | :--- |
+| **Breathing rate** | count the **peaks (or the troughs) in 1 min** = number of breaths | breaths min⁻¹; count **one or the other**, never both |
+| **Tidal volume** | the **vertical height between one peak and the next trough** = volume moved per breath | read the y-axis scale first, then convert the unit (cm³ / dm³) |
+| **Change in rate** | a **shorter horizontal distance between peaks = faster**; longer = slower | distance and rate are **inversely** related – never quote the distance as the rate |
+| **Change in depth** | a **larger up-and-down swing = deeper breaths** | swing and rate are separate: bigger swing with unchanged spacing = deeper only, not faster |
+
+**Worked example**: the y-axis has 0.5 dm³ per small square and the x-axis 5 s per small square. Over 60 s the trace shows 20 peaks; the peaks read 3.0 dm³ and the troughs 2.5 dm³.
+
+- Breathing rate = 20 peaks in 60 s = **20 breaths min⁻¹**
+- Tidal volume = 3.0 − 2.5 = **0.5 dm³** (= 500 cm³)
+- Minute ventilation = 20 × 0.5 = **10 dm³ min⁻¹** (back to the formula in 11.1.8.4)
+- If a later part of the trace has peaks closer together **and** a bigger swing, then rate and depth have increased **together** – the typical pattern after exercise.
+
+> Two common errors: ① treating the **absolute height** of the trace as "how big this person's lungs are" – it is only the volume in the lungs **at that moment**; ② reading the spacing as min⁻¹ when the x-axis is in s, forgetting the ×60.
+
+#### 11.1.8.6 Safety and methodological points
 
 - **Measure immediately after exercise**: rate and depth begin to fall within **seconds** of stopping, so counting must start the moment the exercise ends (a partner gives the countdown and works the stopwatch, starting and stopping on the word).
 - **Same subject, before-and-after comparison**: the resting and post-exercise values come from **the same person**, so individual differences (lung capacity, fitness, age, sex) cancel out. Do **not** compare one student's resting value with another student's post-exercise value.
@@ -272,6 +316,16 @@ minute ventilation (dm³ min⁻¹) = breathing rate (breaths min⁻¹) × tidal 
 | **State the function of cartilage in the trachea.** | Keeps the trachea open (prevents collapse) during inhalation when pressure drops. |
 | **Explain how smoking causes lung disease.** (Beyond syllabus – extension only) | Tar contains carcinogens (lung cancer); smoke inflames airways (chronic bronchitis); enzymes break down alveolar walls (emphysema). |
 
+### Command words — how deep each syllabus verb wants you to go
+
+| Command word (as used in 11.1) | What it asks for | Where it lands in this topic | Typical mark loser |
+| :--- | :--- | :--- | :--- |
+| **State** | one fact, no explanation | function of cartilage; CO₂ excreted through the lungs | writing a mechanism but omitting the fact itself |
+| **Describe** | the sequence/what changes, with the keywords | diaphragm–intercostals–ribs–volume–pressure–airflow sequence; composition differences | "gets bigger/smaller" without "below/above atmospheric pressure" |
+| **Explain** | **cause → consequence**, every link stated | why ventilation maintains the gradient; why a rise in CO₂ speeds up breathing | answering as a description: phenomena listed with no "because" |
+| **Identify (in diagrams)** | point to it and give the **name** | the 10 breathing-system structures; internal vs external intercostals | giving a function instead of a name; not separating the two intercostal layers |
+| **Investigate** | independent / dependent / controlled variables, control, results | the two-tube limewater comparison (11.1.7.4); exercise and rate/depth of breathing (11.1.8.3–11.1.8.5) | "I did an experiment" with no control and no repeats |
+
 ---
 
 ## Appendix D Beyond syllabus
@@ -282,7 +336,7 @@ minute ventilation (dm³ min⁻¹) = breathing rate (breaths min⁻¹) × tidal 
 
 | Disease / effect | Causing agent | Mechanism |
 | :--- | :--- | :--- |
-| **Chronic bronchitis** | tar, smoke | chronic inflammation → goblet cell hyperplasia → excess mucus → persistent cough |
+| **Chronic bronchitis** | tar, smoke | tar **paralyses and destroys the cilia** (compare the mucus–cilia escalator in 11.1.9) → cilia beat weakly, **clearance falls** → mucus and particles **collect and stagnate** in the airways; chronic inflammation also makes goblet cells multiply and secrete more mucus → persistent cough, sputum, repeated infections |
 | **Emphysema** | particulates in smoke | inflammation → release of elastase by macrophages → breakdown of alveolar walls → reduced surface area → breathlessness |
 | **Lung cancer** | carcinogens in tar (e.g. benzopyrene) | DNA mutation in lung cells → uncontrolled cell division → tumour |
 | **Cardiovascular effects** | nicotine, carbon monoxide | CO binds to haemoglobin (irreversibly) reducing oxygen‑carrying capacity; nicotine causes vasoconstriction and raises blood pressure |

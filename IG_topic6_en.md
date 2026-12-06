@@ -27,7 +27,8 @@
 | Cellulose | cell wall | provides mechanical support; maintains cell shape |
 | Sucrose | transport in phloem | soluble and chemically stable; suitable for long-distance transport |
 | Respiration | release ATP | supplies energy for all life processes |
-| Other organics | growth & reproduction | synthesise amino acids (needs nitrates), fats, nectar, etc. |
+| **Nectar** | **attracts insects for pollination** | nectar is a sugar-containing liquid secreted by flowers; insects feeding on it carry **pollen** from one flower to another → **pollination** → fertilisation → seeds (Syllabus Core 5(e)) |
+| Other organics | growth & reproduction | synthesise amino acids (needs nitrates), fats, etc. |
 
 ---
 
@@ -55,19 +56,22 @@
 ### 6.1.4 Limiting factors of photosynthesis
 
 #### 6.1.4.1 What is a limiting factor?
-- **Definition**: a factor that, if increased, directly increases the rate of photosynthesis until another factor becomes limiting. When the graph plateaus, the current factor is no longer limiting – something else is.
+- **Definition**: provided that **all other factors are kept constant**, a factor whose increase raises the rate of photosynthesis; once that factor is no longer limiting, increasing it further does **not** raise the rate any more – **another** factor then becomes limiting. On a graph this is the plateau.
+- **Why “all other factors constant” must be stated**: if two factors change together (say light intensity and temperature), you cannot tell which one caused the change, so neither can be called *the* limiting factor. The syllabus wording of 6.1.8 (varying light intensity, carbon dioxide concentration and temperature) therefore means **vary one at a time**.
+- **How the rate is expressed**: rate of photosynthesis = **amount of product (O₂, glucose) formed, or of raw material (CO₂) used, per unit time**. In this note it is measured as **bubbles min⁻¹** or **cm³ min⁻¹** (volume of gas).
+- **Light intensity has no direct unit here**: in experiments the **distance between lamp and plant (cm)** stands for it – **the greater the distance, the lower the intensity**. “Light intensity = 40 cm” is wrong; “lamp at 40 cm, weaker light than at 10 cm” is right.
 
 #### 6.1.4.2 Three major limiting factors
 
 | Factor | Mechanism | Graph shape | Exam points |
 |--------|-----------|-------------|--------------|
-| **Light intensity** | light supplies the **energy** for photosynthesis (an energy source, not a raw material) | rising then plateau (limited by CO₂ or temperature) | shade vs sun plants; light saturation point |
+| **Light intensity** | chlorophyll **absorbs light and transfers energy from light into energy in chemicals** (Core 4); only that chemical energy can build CO₂ and water into carbohydrate – stronger light means more energy absorbed per second and more carbohydrate made per second, until CO₂ or temperature cannot keep up. Light is an **energy source, not a raw material** | rising then plateau (limited by CO₂ or temperature) | shade vs sun plants; light saturation point |
 | **Carbon dioxide concentration** | CO₂ is a **raw material** – it is built into glucose, so more CO₂ allows more carbohydrate to be made per unit time | rising then plateau (limited by other factors) | greenhouses add CO₂ to increase yield |
 | **Temperature** | photosynthesis is controlled by **enzymes**; the rate rises towards an **optimum** and falls above it as the enzymes **denature** | rises to optimum then falls (enzyme denaturation) | optimum ~25‑35°C; above ~45°C enzymes denature |
 
 > Water can become limiting in severe drought (stomata close), but it is not one of the “big three” in IGCSE.
 
-> **Beyond syllabus (A Level only)**: the detailed mechanism is described as the light‑dependent reactions (making ATP and NADPH) followed by the light‑independent reactions (the Calvin cycle, catalysed by RuBisCO). At IGCSE you only need “light supplies the energy / CO₂ is a raw material / temperature affects enzyme activity”.
+> **Beyond syllabus**: the detailed mechanism is described as the light‑dependent reactions (making ATP and NADPH) followed by the light‑independent reactions (the Calvin cycle, catalysed by RuBisCO). At IGCSE you only need “light supplies the energy / CO₂ is a raw material / temperature affects enzyme activity”.
 
 #### 6.1.4.3 Graph analysis template (Paper 4)
 - “Between X and Y, the rate increases as temperature increases because higher temperature gives molecules more kinetic energy, increasing collisions between enzymes and substrates.”
@@ -120,9 +124,9 @@ The final steps are the same for all three: **decolourise in ethanol (water bath
 2. **How to vary light intensity**: put **the same lamp** at **different distances** from the plant (10, 20, 30, 40, 50 cm) and **measure each distance with a metre rule**, recording the distance in the results table. The further away the lamp, the weaker the light *(Beyond syllabus: intensity is inversely proportional to the square of the distance, so doubling the distance gives about ¼ of the intensity – at IGCSE you only need “further away = weaker”)*.
 3. **How to control temperature**: place a **large beaker filled with water between the lamp and the plant as a heat screen**, and put a **thermometer** in the water around the plant, reading and recording it throughout.
 4. **Why the heat screen is essential**: a lamp (especially a filament or halogen lamp) **also heats the water** while it shines, so the water temperature rises during the experiment. **A higher temperature by itself speeds up photosynthesis**, so “closer lamp → brighter light” and “closer lamp → warmer water” change together: temperature becomes a **confounding variable** and you can no longer attribute the change in rate to light intensity. The heat screen absorbs the infrared (heat) radiation from the lamp and lets only light through, so temperature stays controlled. – “Why must a heat screen be used?” is a mark in its own right.
-5. **Carbon dioxide series**: use the concentration of **sodium hydrogencarbonate solution** to represent the CO₂ supply – **0 (distilled water, as the control), 0.25%, 0.5%, 0.75%, 1.0%**, with an **equal volume** in each tube (e.g. 50 cm³) and everything else the same.
+5. **Carbon dioxide series**: use the concentration of **sodium hydrogencarbonate solution** to represent the CO₂ supply – **0 (distilled water, as the control), 0.25%, 0.5%, 0.75%, 1.0%**, with an **equal volume** in each tube (e.g. 50 cm³) and everything else the same. **The 0% (distilled water) tube does not give zero bubbles**: distilled water still holds CO₂ dissolved from the air, so photosynthesis continues slowly – the 0% tube should give the **fewest bubbles but not none**. A tube with no bubbles at all usually means a blocked cut end or a damaged plant, not proof that “no CO₂ = no photosynthesis”; on the graph this point sits at the lowest value, not at the origin.
 6. **Temperature series**: stand the tube of pondweed in **water baths at 10, 20, 30, 40, 50 °C**, allowing 5 min to equilibrate before timing; while temperature is the variable, **light intensity (lamp distance) and CO₂ concentration must be fixed**.
-7. **Counting and conversion**: use a stopwatch to **count the bubbles released in 1 min**, counting 3 times in a row and averaging; if a **capillary tube or a syringe** is fitted over the cut end, read the **volume of gas (cm³)** collected in 1 min, giving a rate in **cm³ min⁻¹**. Bubble counts are only approximate (bubbles vary in size and merge after leaving the stem), so **prefer the volume whenever you can read one** (same reasoning as Topic 5 → 5.1.4.3).
+7. **Counting and conversion**: use a stopwatch to **count the bubbles released in 1 min**, counting 3 times in a row and averaging; if a **capillary tube or a syringe** is fitted over the cut end, read the **volume of gas (cm³)** collected in 1 min, giving a rate in **cm³ min⁻¹**. Bubble counts are only approximate (bubbles vary in size and merge after leaving the stem), so **prefer the volume whenever you can read one** (same reasoning as Topic 5 → 5.1.4.3). **Worked example**: 30 bubbles counted in 1 min → rate = 30 bubbles min⁻¹ = 30 ÷ 60 = **0.5 bubbles s⁻¹**; 4.5 cm³ collected in a syringe over 3 min → rate = 4.5 ÷ 3 = **1.5 cm³ min⁻¹** (always convert to a per-minute value before comparing runs of different length).
 8. **Repeat each condition 3 times** and average; plot rate against the independent variable and mark the **light saturation point** and the **optimum temperature**.
 
 **Variables (change only one at a time)**:
@@ -154,7 +158,7 @@ The final steps are the same for all three: **decolourise in ethanol (water bath
 
 **Control**: a tube with indicator only (no plant) should remain orange, proving that colour change is caused by the plant.
 
-**Mechanism (one sentence to memorise)**: **purple = CO₂ absorbed by photosynthesis > CO₂ released by respiration** → less CO₂ in solution → pH rises (more alkaline) → indicator turns purple; **yellow = CO₂ released by respiration > CO₂ absorbed by photosynthesis** (e.g. in the dark) → more CO₂ → pH falls (more acidic) → indicator turns yellow; orange = photosynthesis ≈ respiration, or equilibrium with atmospheric CO₂.
+**Mechanism (one sentence to memorise)**: CO₂ dissolves in water to form **carbonic acid (H₂CO₃)** (CO₂ + H₂O → H₂CO₃), and this acid is what makes the solution **acidic** – the missing link between “CO₂ level” and “pH”. Hence: **purple = CO₂ absorbed by photosynthesis > CO₂ released by respiration** → less CO₂ in solution → less carbonic acid formed → pH rises (more alkaline) → indicator turns purple; **yellow = CO₂ released by respiration > CO₂ absorbed by photosynthesis** (e.g. in the dark) → more CO₂ → more carbonic acid → pH falls (more acidic) → indicator turns yellow; orange = photosynthesis ≈ respiration, or equilibrium with atmospheric CO₂.
 
 ---
 
@@ -166,6 +170,13 @@ The final steps are the same for all three: **decolourise in ethanol (water bath
 | Night | no photosynthesis, only respiration | releases CO₂ | absorbs O₂ |
 
 > **Key point**: photosynthesis happens only **in the light** (on a dull day the light may be too weak for any net photosynthesis). **At night there is no light → only respiration → net CO₂ release.** Respiration happens all the time.
+
+#### 6.1.6.1 Compensation point and light saturation point
+- **Compensation point**: the light intensity at which the **rate of photosynthesis just equals the rate of respiration**. The **net** exchange of CO₂ and O₂ is then zero – the leaf neither gains nor loses gas overall – but photosynthesis **is still happening**: the CO₂ taken in by photosynthesis is exactly balanced by the CO₂ released by respiration.
+- **Why this must be stated**: zero net exchange ≠ photosynthesis has stopped. “At the compensation point the plant does not photosynthesise” is a standard error; the correct statement is “the rates of photosynthesis and respiration are equal, so net gas exchange is zero”.
+- **Three relations between light intensity and the compensation point**: below it (including at night) respiration > photosynthesis → net CO₂ release; at it → zero net exchange; above it → photosynthesis > respiration → net CO₂ uptake.
+- **Light saturation point**: the light intensity beyond which the rate no longer rises, because light is no longer the limiting factor – CO₂ concentration or temperature now limits the rate (see 6.1.4.1).
+- **Link to the indicator experiment** (6.1.5.3): orange ≈ photosynthesis equals respiration, i.e. near the compensation point; purple = light intensity above the compensation point; yellow = light too weak or darkness, i.e. below the compensation point.
 
 ---
 
@@ -181,11 +192,16 @@ The leaf is the main organ of photosynthesis. Its structure is highly specialise
 |-----------|----------|---------------|---------------|------------------------|
 | **Cuticle** | outer layer of upper/lower epidermis | transparent waxy layer, no cells | waxy and hydrophobic → **reduces water loss**; transparent, allows light through | gas exchange happens mainly through the **stomata**; **the cuticle is almost impermeable to gases**, so gases do not enter or leave the leaf through it |
 | **Upper epidermis** | below cuticle | single layer of transparent cells, no chloroplasts | protection, reduces light blockage | light passes through to mesophyll |
+| **Chloroplasts** | inside palisade and spongy mesophyll cells (not in epidermis cells) | organelles containing chlorophyll | **absorb light and carry out photosynthesis** (chlorophyll is inside chloroplasts, Core 3) | oxygen made in photosynthesis is produced here |
 | **Palisade mesophyll** | below upper epidermis | **cylindrical cells, tightly packed, many chloroplasts** | **main site of photosynthesis, produces oxygen** | oxygen produced here diffuses to air spaces |
-| **Spongy mesophyll** | below palisade layer | irregular cells with large **air spaces** | gas exchange (CO₂ in, O₂ and H₂O out) | oxygen diffuses from palisade cells into air spaces, then out via stomata |
+| **Spongy mesophyll** | below palisade layer | irregular cells with large air spaces between them | gas exchange (CO₂ in, O₂ and H₂O out) | oxygen diffuses from palisade cells into air spaces, then out via stomata |
+| **Air spaces** | between spongy mesophyll cells, connected to the stomata | the gaps between cells, filled with air | provide a very large **internal surface area** for gas diffusion inside the leaf | O₂ collects here and leaves through the stomata; CO₂ diffuses from here to the palisade cells |
 | **Lower epidermis** | bottom layer | has stomata (most plants) | protection, controls gas exchange | oxygen mainly exits through lower surface stomata |
-| **Stomata** | in lower epidermis (some plants also on upper) | surrounded by two **guard cells** | CO₂ enters, O₂ and H₂O vapour exit | **passage for oxygen release** |
-| **Vein (vascular bundle)** | throughout mesophyll | contains xylem (water) and phloem (sucrose) | transport and support | not directly involved in gas exchange |
+| **Guard cells** | in pairs, one on each side of a stoma (epidermal cells) | two kidney-shaped cells containing chloroplasts | change shape → **open and close the stoma** → control gas exchange and transpiration | when open, O₂ and water vapour leave and CO₂ enters; when closed, gas exchange almost stops |
+| **Stomata** | in lower epidermis (some plants also on upper) | a pore surrounded by two **guard cells** | CO₂ enters, O₂ and H₂O vapour exit | **passage for oxygen release** |
+| **Vascular bundle / vein** | throughout mesophyll | contains xylem and phloem | transport and support | not directly involved in gas exchange |
+| **Xylem** | inside the vascular bundle | thick-walled, hollow, dead continuous tube | carries **water and mineral ions** up from the root | the water used as a raw material reaches the mesophyll here |
+| **Phloem** | inside the vascular bundle | living cells with sieve plates in their end walls | carries **sucrose and amino acids** away from the leaf | the products of photosynthesis leave the leaf here |
 
 ### 6.2.2 Why palisade tissue is essential
 - Cylindrical shape allows tight packing → more chloroplasts per unit area.
@@ -234,7 +250,7 @@ The leaf is the main organ of photosynthesis. Its structure is highly specialise
 
 - [ ] Write the word and balanced symbol equations for photosynthesis
 - [ ] List 5 uses of glucose and explain each
-- [ ] Identify all leaf structures on a cross‑section diagram (cuticle, upper/lower epidermis, palisade mesophyll, spongy mesophyll, air spaces, stomata, guard cells, veins)
+- [ ] Identify all 12 leaf structures on a cross-section diagram (chloroplasts, cuticle, guard cells, stomata, upper epidermis, lower epidermis, palisade mesophyll, spongy mesophyll, air spaces, vascular bundles, xylem, phloem)
 - [ ] Explain how palisade cells are adapted for photosynthesis (cylindrical, packed, many chloroplasts, near light)
 - [ ] Explain how air spaces in spongy mesophyll facilitate gas exchange
 - [ ] Explain why most stomata are on the lower surface

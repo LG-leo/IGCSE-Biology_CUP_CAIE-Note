@@ -12,6 +12,8 @@
 
 ## 2.1 细胞结构 (Cell structure)
 
+> **编号对照**：本节 H3 是本文内部编号，与考纲条文号**不完全等同**。对回考纲：2.1.1 动植物细胞＝条文 **2.1.1**（结构）、**2.1.3**（在图上识别）、**2.1.4**（功能）；2.1.2 细菌细胞＝条文 **2.1.2**；2.1.3 特殊细胞＝条文 **2.1.6**；2.1.4 新细胞由已有细胞分裂产生＝条文 **2.1.5**；2.1.5.1 分化＝条文未单列；2.1.5.2 组织层次＝条文 **2.1.7**；2.2.1 光学与电子显微镜对比＝超纲拓展；2.2.2 放大与测算＝条文 **2.2.1–2.2.3**。
+
 ### 2.1.1 动植物细胞 (Animal and plant cells)
 
 | 细胞器 | 功能 | 动植物共有？ | 关键考试点 |
@@ -21,7 +23,7 @@
 | **细胞质 (Cytoplasm)** | site of chemical reactions; contains organelles | ✅ | （超纲拓展）糖酵解等具体代谢途径在此进行 |
 | **线粒体 (Mitochondria)** | site of **aerobic respiration**, produces ATP | ✅ | （超纲拓展）双层膜，内膜折叠形成嵴 (cristae) |
 | **核糖体 (Ribosomes)** | site of **protein synthesis** | ✅ | （超纲拓展）由 rRNA 和蛋白质组成，游离或附着在粗面内质网上 |
-| **细胞壁 (Cell wall)** | provides structural support; made of **cellulose** | ❌ (植物特有) | 全透性（不控制进出）；植物细胞特有，细菌细胞壁成分不同 |
+| **细胞壁 (Cell wall)** | provides structural support; made of **cellulose** | ❌ (植物特有) | 全透性（不控制进出）：纤维素纤维交织成网，网孔远大于水分子与溶质离子，且不含磷脂双层，因此**没有可选择的屏障**——水和溶质自由穿过。植物细胞特有，细菌细胞壁成分不同 |
 | **叶绿体 (Chloroplasts)** | site of **photosynthesis**; contains chlorophyll | ❌ (仅绿色部位) | **并非所有植物细胞都有**（如根细胞、表皮细胞通常无叶绿体） |
 | **大液泡 (Vacuole)** | stores water, salts, sugars; helps maintain turgor pressure | ❌ (植物特有) | 动物细胞可能有小液泡（吞噬泡等），但无中央大液泡 |
 
@@ -67,6 +69,14 @@
 
 **no nucleus, no membrane-bound organelles** 是细菌的核心特征， 考试常以此为基础考察细菌和真核（动物/植物）细胞的区别。
 
+**在图上认出细菌细胞**（条文 2.1.3 要求 identify 动植物**和细菌**三类细胞）：判据与动植物细胞不同，按顺序看四眼——
+1. **有外框但整体很小、形状规则**：多为杆状 (rod/bacillus)、球状 (coccus) 或螺旋状；尺寸比周围细胞小一大截（典型 0.5–5 µm，见下表）。
+2. **看不见核**：图上找不到有明确边界的圆形细胞核；遗传物质是**一团无膜的环状 DNA**（有时画成缠绕的线团，称 nucleoid 区），另有**小环**游离在细胞质中=**质粒**。
+3. **细胞壁与细胞膜都画在最外层**：外框是细胞壁，紧贴其内是细胞膜；**没有叶绿体、没有线粒体、没有大液泡**，细胞质里只有小点（核糖体）。
+4. **可能有鞭毛 (flagellum)**：从一端伸出的单根长线=运动结构；有鞭毛不等于它是动物细胞。
+
+> **一票否定的判据**：只要图上有**核膜包被的细胞核**，就不是细菌；只要有**叶绿体或大液泡**，也不是细菌。
+
 **细菌 vs 动植物细胞对比（Paper 2 常考）**
 
 | 特征 | 动植物细胞 | 细菌细胞 |
@@ -84,7 +94,7 @@
 
 #### 2.1.3.1 动物细胞
 
-| 细胞类型 | 适应特征 | 功能 | 与 Topic 1 联系 |
+| 细胞类型 | 适应特征 | 功能 | 跨 Topic 联系 |
 |:---|:---|:---|:---|
 | **红细胞 (Red blood cell)** | biconcave disc (增加表面积/体积比), no nucleus (更多空间容纳血红蛋白), contains haemoglobin | transport oxygen | Topic 9 血液循环 |
 | **精子 (Sperm cell)** | flagellum (尾部) 用于运动; midpiece with many mitochondria (提供能量); acrosome (顶体) 含酶以穿透卵细胞 | fertilisation (生殖) | Topic 16 生殖 |
@@ -96,7 +106,7 @@
 
 #### 2.1.3.2 植物细胞
 
-| 细胞类型 | 适应特征 | 功能 | 与 Topic 1 联系 |
+| 细胞类型 | 适应特征 | 功能 | 跨 Topic 联系 |
 |:---|:---|:---|:---|
 | **根毛细胞 (Root hair cell)** | long projection (增大表面积), many mitochondria (提供能量 for active transport) | absorb water and mineral ions from soil | Topic 8 植物运输 |
 | **栅栏叶肉细胞 (Palisade mesophyll)** | 很多叶绿体 (近上表皮), 圆柱形紧密排列 | photosynthesis (吸收最多光能) | Topic 6 植物营养 |
@@ -106,6 +116,12 @@
 | **导管细胞 (Xylem vessel)** | dead, hollow, no end walls, lignin‑thickened walls | transport water and minerals (xylem);提供支持 | Topic 8 |
 
 > **⚠️ 陷阱**：根毛细胞没有叶绿体（在地下无光），但 **有很多线粒体** 因为主动运输吸收离子需要大量能量。
+>
+> **把"结构 → 功能"补成因果链**（只写"表面积大、线粒体多"是结论，不是解释）：
+> - **根毛细胞**：细长突起 → **表面积 : 体积比大** → 单位时间内更多水分子与矿物离子有膜可跨 → 吸水/吸离子的速率高；同时**线粒体多 → 呼吸作用产生更多 ATP** → 主动运输（逆浓度梯度）能持续进行 → 土壤中浓度更低时离子照样被吸收。两段缺一段，链就断了。
+> - **红细胞**：双凹圆盘形 → 表面积 : 体积比大、**到中心的扩散距离短** → 血红蛋白更快被 O₂ 饱和；**无细胞核** → 胞内空间全部留给血红蛋白 → 单个细胞能装载更多 O₂。
+>
+> **保卫细胞"壁厚不均 → 开/关"中间的两环**：壁厚不均本身不会开关气孔，缺的是这两步——① 吸水（或失水）→ **膨压↑（或↓）**；② 膨压升高时，**靠气孔一侧的壁厚、不易拉长，背气孔一侧壁薄、拉得更长** → 细胞**向外弯曲**（膨压降低时反向变直）→ 两细胞之间的孔随之**张开（或关闭）**。
 
 ---
 
@@ -135,7 +151,7 @@
 | 层次 | 定义 | IGCSE 例子 |
 |:---|:---|:---|
 | **细胞 (Cell)** | 基本结构和功能单位 | muscle cell, red blood cell |
-| **组织 (Tissue)** | a group of similar cells that work together to perform a specific function | **muscle tissue** (多细胞), **xylem tissue**, **phloem tissue** |
+| **组织 (Tissue)** | a group of similar cells that work together to perform a specific function | **muscle tissue**, **xylem tissue**, **phloem tissue** |
 | **器官 (Organ)** | a group of different tissues that work together to perform a specific function | **heart** (心脏), **leaf**, **stomach** |
 | **系统 (Organ system)** | a group of organs that work together to perform a specific function | **circulatory system** (循环系统), **digestive system** |
 | **生物体 (Organism)** | a living individual composed of organ systems | human, frog, oak tree |
@@ -163,24 +179,45 @@
 
 ### 2.2.2 使用显微镜与计算 (Magnification and measurement)
 
-- **总放大倍数** = 目镜倍数 × 物镜倍数。
-- **计算公式**：
-  - `Magnification = observed (image) size ÷ actual size`（单位必须一致）
-  - `actual size = observed size ÷ magnification`
-- **使用标尺换算**：如果图像自带标尺（如“10 µm”），直接测量标尺长度后按比例换算标本大小，无需知道放大倍数。
-- **单位换算 mm ↔ µm（官方 Supplement 明确要求）**：
+- **总放大倍数 = 目镜倍数 × 物镜倍数**。为什么是相乘：两级透镜**串联**成像——目镜先把标本放大 m₁ 倍，物镜再把"已经被放大的像"放大 m₂ 倍，所以总倍数是 m₁ × m₂。放大倍数是一个**无量纲的比值**（像长 ÷ 物长），所以"×400"后面不带单位。
+- **公式与三个量**：
+  - `magnification = image size ÷ actual size`
+  - `actual size = image size ÷ magnification`
+  - `image size = actual size × magnification`
+  - 符号与单位：**image size 是图上量到的长度**（用尺量，单位 mm）；**actual size 是标本的真实长度**（单位与 image size 相同才可直接代入）；**magnification 无单位**。
+- **单位换算 mm ↔ µm（官方 Supplement 3 明确要求）**：
   - **1 mm = 1000 µm**
   - **mm → µm：× 1000**；**µm → mm：÷ 1000**
-  - 例：量得某细胞长度 **0.35 mm**，则实际长度 = 0.35 × 1000 = **350 µm**。
-  - 陷阱：公式中上下两行单位必须统一。若图像尺寸用 mm、答案要求 µm，**先换算再代入**，否则结果会差 1000 倍。
+  - 纯换算例：**0.07 mm = 0.07 × 1000 = 70 µm**。
+  - 陷阱：代入公式的 image size 与 actual size 必须**同单位**；若图上量的是 mm、题目要 µm，**先算完再换算**（或先统一到 mm 再算），两种做法结果相同，混着来就会差 1000 倍。
+- **图像自带标尺时（scale bar）怎么算**：标尺上标的值（如"10 µm"）**本身就是真实长度**，不要再给它换算一次。
+  - 公式：`magnification = 图上量到的标尺长度 ÷ 标尺标称值`（两个长度都从**同一张图**上量，单位一致，通常都用 mm）。
+  - 再用上面的主公式求标本：`actual size = image size ÷ magnification`。
+  - 算例：标尺长 20 mm，标称 **10 µm** → magnification = 20 mm ÷ 0.01 mm = **×2000**；图中某细胞长 12 mm → actual size = 12 ÷ 2000 = **0.006 mm = 6 µm**。
+  - 陷阱：不要拿标尺的标称值去和主公式的 image size 直接相除——标称值是**真实长度**，image size 是**图上长度**，两者不是同一类量。
+- **两个标准算例（一个算尺寸、一个算倍数）**：
+  - **算 actual size**：图像实测 **35 mm**，放大倍数 **×500** → actual size = 35 ÷ 500 = **0.07 mm**；题目要 µm 时 0.07 × 1000 = **70 µm**（与动物细胞 10–100 µm 的量级相符，可用来反查答案是否合理）。
+  - **算 magnification**：图像实测 **35 mm**，查资料得该细胞真实长度 **0.07 mm** → magnification = 35 ÷ 0.07 = **×500**（无量纲，不写单位）。
+  - 反查：算出的标本尺寸若与常识量级差 1000 倍（如算出"细胞 350 µm"），几乎一定是 mm/µm 没换或倍数没乘除。
+- **题目要 mm 还是要 µm？**：官方 Core 2 的原文是「以 **millimetres** 为单位计算」，所以题目给的测量值和默认答案都用 mm；**只有在题目指定 µm 时**才做 Supplement 3 的换算（mm → µm ×1000）。不要两套都写，也不要一处写 mm、一处写 µm。
 - **目镜测微计 (eyepiece graticule) 校准**（超纲拓展）：
   1. 将载物台测微器（stage micrometer，已知每格长度）放在显微镜下。
   2. 对齐两个刻度，计算目镜测微计每格对应的实际长度（µm/格）。
   3. 移去载物台测微器，用目镜测微计测量标本，乘以每格实际长度即得标本大小。
 
-**考试常见要求**：给出一个细胞图像和放大倍数（或比例尺），要求计算实际大小。务必写出公式、代入数值并**标清单位**：官方 Core 2 的原文要求是「以 millimetres 作答」，µm 只在 Supplement 3 的换算里出现——题目要求 µm 时才需换算。
+**尺寸量级速查表（超纲拓展，用来反查答案是否离谱）**：
 
-**完整算例（两种口径）**：①Core 版——图像实测 35 mm、放大倍数 ×100 → 实际 = 35 ÷ 100 = **0.35 mm**；②Supplement 版——题目要求 µm → 0.35 mm × 1000 = **350 µm**。两版答案数值相同、单位不同，写错单位会差 1000 倍。
+| 结构 | 典型尺寸 | 换算成 µm |
+|:---|:---|:---|
+| 动物/植物细胞 | 10–100 µm | 10–100 µm |
+| 细菌细胞 | 0.5–5 µm | 0.5–5 µm |
+| 叶绿体 | 长约 2–10 µm | 2–10 µm |
+| 线粒体 | 长约 0.5–2 µm（约 1 µm） | 0.5–2 µm |
+| 核糖体 | 约 20 nm | 约 0.02 µm |
+
+> 用法：算出答案后对照本表。若算得"细胞 350 µm"，超出动物/植物细胞上限近一个数量级，说明换算或倍数出错，而不是真的存在这么大的细胞。
+
+**Paper 6 作图规范（半句也不能省）**：用**削尖的铅笔**作图；**横、纵轴都要写清物理量与单位**（如 "sucrose concentration / mol dm⁻³"、"mean % change in mass"）；选取让数据占满坐标纸的**合适比例**；**点要画准**（用细十字或小圆点点出），曲线用**平滑的最佳拟合线**，不要用折线把每点硬连起来。
 
 ---
 
@@ -198,6 +235,10 @@
 | 植物细胞的能量储存物质是糖原 | 植物储 **淀粉**，动物储 **糖原** | 2.1 |
 | 筛管细胞有细胞核 | 成熟筛管细胞无细胞核，由伴胞提供代谢支持 | 2.1.5 |
 | 电子显微镜可观察活细胞 | 电子显微镜样品需固定脱水，不能观察活细胞 | 2.2 |
+| mm 与 µm 混用没关系 | **1 mm = 1000 µm**；image size 与 actual size 必须同单位，否则差 1000 倍 | 2.2 |
+| 放大倍数是"物镜倍数 + 目镜倍数" | 串联成像，所以是 **相乘**（目镜 × 物镜）；倍数是无量纲比值，不写单位 | 2.2 |
+| 标尺上的"10 µm"要再换算一次 | 标尺标称值**本身即真实长度**；用它求 magnification = 图上标尺长 ÷ 标称值，不能与 image size 直接相除 | 2.2 |
+| 算完不写单位 / 单位写成 µm 却按 mm 算 | 每步都写单位，最后一步才换算：Core 2 默认 **mm**，题目要 µm 时才 ×1000 | 2.2 |
 
 ---
 
@@ -218,7 +259,7 @@
 
 ---
 
-> 本文档覆盖 IGCSE Biology Topic 2 全部考纲内容，按 CAIE 0610 (2026–2028) 考纲逐条对照。**根毛细胞描述已优化**（去掉冗余的“无叶绿体”，保留“大量线粒体”并注明功能）。如需其他 Topic 笔记，请参考相应专题。
+> 本文档覆盖 IGCSE Biology Topic 2 全部考纲内容，按 CAIE 0610 (2026–2028) 考纲逐条对照。如需其他 Topic 笔记，请参考相应专题。
 
 ---
 
