@@ -67,6 +67,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
   - 题目问 "Define a dichotomous key"，高分答案必须写出 **"based on observable features"**，只写 "a series of paired statements" 不够充分。
   - "a systematic arrangement of organisms according to shared features" → 这是 **classification** 的定义，不是 **dichotomous key** 的定义！Paper 2 曾将两者作为干扰选项并列，要求考生区分。
   - "a branching diagram used to show evolutionary relationships" → 这是 **phylogenetic tree**，不是 **dichotomous key**。这是 Paper 2 选择题高频混淆点。
+- **会造也会用**：完整走通的键、造键五步、补全残缺键的练习见 **1.2.5**（官方 Core 1.2.4 要求 construct **与** use 两种能力）。
 
 ### 1.2.4 分类与进化关系
 
@@ -75,6 +76,46 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 - **分子生物学证据的分类优势**：传统分类基于**形态学**（形状/结构）和**解剖学**；现代分类同时使用 **DNA 序列**和氨基酸序列，更精确地反映进化关系。即使是外貌相似但 DNA 不同的物种，也会被重新分类。
 - **Paper 4 答题模板**：答案必须形成完整因果链——`groups share a more recent common ancestor → DNA base sequences more similar → classification reflects evolutionary relationships`。只写其中一句不完整。
 - **分类层级**：**Kingdom, Phylum, Class, Order, Family, Genus, Species** (记忆口诀：Kings Play Chess On Fine Green Silk)。
+
+### 1.2.5 构造与使用二分检索表 (Construct and use dichotomous keys)
+
+官方 Core 1.2.4 要求考生既能 **使用 (use)** 一把现成的键，也能自己 **构造 (construct)** 一把键。1.2.3 给的是定义与辨析，本节给出一把**完整走通的键**、**造键五步**和一道**补全残缺键**的练习。
+
+#### 1.2.5.1 一把完整走通的键（4 种生物）
+
+用下面这把键鉴定 **butterfly（蝴蝶）/ spider（蜘蛛）/ crab（蟹）/ centipede（蜈蚣）**。从第 1 步开始，每一步只回答一个问题，答案只能是 (a) 或 (b)：
+
+| 步 | 陈述 (a) | 若选 (a) | 陈述 (b) | 若选 (b) |
+|:---|:---|:---|:---|:---|
+| **1** | 有翅 (wings present) | → **butterfly** | 无翅 (wings absent) | → 转到第 2 步 |
+| **2** | 有 4 对足，身体分为头胸部与腹部 | → **spider** | 足多于 4 对 | → 转到第 3 步 |
+| **3** | 每个体节 1 对足，身体长而扁，1 对长触角 | → **centipede** | 5 对足（10 条）、**2 对**触角、有硬头胸甲 (carapace) | → **crab** |
+
+**验证这把键**：4 种生物需要 3 个分岔步（n 种生物至少 n − 1 步）；4 个名字各出现**一次**，每条路径**互不重叠**，每一步的两个陈述**互斥且穷尽**（"有翅 / 无翅"已经把所有情况说完，不会出现无法鉴定的生物）。
+
+#### 1.2.5.2 造键五步 (Construct)
+
+1. **只用可观察、可辨认的特征 (identifiable / observable features)**：足的对数、触角对数、有无翅、体节数、体表覆盖物这类**数得出、看得见**的特征。不要用行为（"会飞的"）、栖息地（"生活在水里"）或内部解剖（"有 3 个心室"）——那些在考场上看不见，也过不了阅卷。
+2. **每一步恰好两个陈述，并且互斥**：不能写成"有 6 条腿 / 有 8 条腿 / 有很多腿"三选一（那不是二分）；也不能两个陈述可以**同时成立**（"有翅"和"有 4 对足"并不互斥）；两个陈述合起来还必须**覆盖全部可能**，否则会有生物走不下去。
+3. **先按能分出最大群的特征分组**：第一步要选能把样本分成**最接近两半**的特征（如"有翅 / 无翅"），总步数才最少；不要第一步就用"触角上有 12 节"这种只能区分一个个体的细节。
+4. **正陈述优先**：把"有 X"写在 (a)，"无 X"写在 (b)。考生核对与阅卷都更容易，"无…"写在前面容易看漏。
+5. **每个生物只有一个终点**：写完通读一遍——每个名字只出现一次、只被一条路径到达。若两个生物落到同一步，说明这一步的陈述不够互斥，必须再加一步把它们分开。
+
+#### 1.2.5.3 练习：补全这把残缺的键 (Complete the key)
+
+下面这把键要区分 **ant（蚂蚁）/ spider（蜘蛛）/ crab（蟹）/ centipede（蜈蚣）**，但空了两处。先自己填，再看答案。
+
+| 步 | 陈述 (a) | 若选 (a) | 陈述 (b) | 若选 (b) |
+|:---|:---|:---|:---|:---|
+| **1** | 胸部有 3 对足 | → **ant** | 足多于 3 对 | → 转到第 2 步 |
+| **2** | ① ______ | → **spider** | 有触角 | → 转到第 3 步 |
+| **3** | 每个体节 1 对足，身体长而扁 | → **centipede** | ② ______ | → **crab** |
+
+**答案**：
+- **① 无触角 (no antennae)**：第 2 步的 (b) 写的是"有触角"，(a) 必须与它互斥才合格；蛛形纲正是一个"无触角"的可观察判据。
+- **② 5 对足（10 条）、2 对触角、有硬头胸甲 (carapace)**：第 3 步只剩 crab 与 centipede，(a) 已用"每个体节 1 对足"，(b) 就必须用甲壳纲独有的可观察特征把蟹认出来。
+
+**填完必须做什么**：回头验证——4 个名字各出现一次、每条路径互不重叠、每一步两个陈述互斥且穷尽。缺了这一步验证，填空就算"补完"也不算合格。
 
 ---
 
@@ -190,10 +231,10 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 | Class | Body Structure | Number of Legs | Antennae | Other Key Features | Examples |
 |:---|:---|:---|:---|:---|:---|
-| **Myriapods** (多足类) | Long, **segmented body** (each segment with 1‑2 pairs of legs) | Many pairs (from 30 up) | 1 pair | Numerous legs, slow movement (millipedes, herbivorous; centipedes, carnivorous with venomous claws) | centipede, millipede |
+| **Myriapods** (多足类) | Long, **segmented body** (each segment with 1‑2 pairs of legs) | 对数不固定（蜈蚣每个体节 1 对、马陆每个体节 2 对）；判据是**每个体节都有足**，不必记数字 | 1 pair | Numerous legs, slow movement (millipedes, herbivorous; centipedes, carnivorous with venomous claws) | centipede, millipede |
 | **Insects** (昆虫) | Three distinct body regions: **head, thorax, abdomen** | **3 pairs (6 legs)**, attached to thorax | 1 pair | Usually **2 pairs of wings** (attached to thorax); body covered by exoskeleton; many undergo metamorphosis | beetle, bee, butterfly |
 | **Arachnids** (蛛形纲) | Two body regions: **cephalothorax and abdomen** | **4 pairs (8 legs)** | **None** | No wings; simple eyes; many produce silk or venom；chelicerae (mouthparts) for feeding | spider, scorpion, tick |
-| **Crustaceans** (甲壳纲) | Often two main body parts (cephalothorax + abdomen) | Many pairs (usually 10+; first pair may be modified as claws) | **2 pairs** | Primarily **aquatic** (water‑living); have **gills**; often covered by hard **carapace** | crab, lobster, shrimp |
+| **Crustaceans** (甲壳纲) | Often two main body parts (cephalothorax + abdomen) | **通常 5 对（10 条）**（至少多于 4 对）；首对可特化成螯 (claws) | **2 pairs** | Primarily **aquatic** (water‑living); have **gills**; often covered by hard **carapace** | crab, lobster, shrimp |
 
 #### 1.3.5.2 ⚠️ 节肢动物高频考点与陷阱（Paper 2 选择题）
 
@@ -222,7 +263,8 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | Bacteria have a true nucleus | Bacteria (prokaryotes) have **no true nucleus**, DNA is circular and free in the cytoplasm | 1.3 |
 | Mule is a species | Horse and donkey are **different species** (mule is infertile) | 1.2 |
 | Binomial name as *Homo Sapiens* | Genus capitalised, species lower case: ***Homo sapiens*** (italicised or underlined) | 1.2 |
-| All arthropods have 6 legs | Insects 6 legs; arachnids 8; crustaceans many pairs | 1.3 |
+| All arthropods have 6 legs | Insects 3 pairs (6 legs); arachnids 4 pairs (8 legs); crustaceans usually **5 pairs (10 legs)** | 1.3 |
+| 把「10 条腿」当成「10 对足」 | 甲壳纲通常 **5 对足（10 条腿）**；昆虫 3 对、蛛形纲 4 对——数的是「对」不是「条」 | 1.3 |
 | All plants reproduce by seeds | Ferns reproduce by **spores** | 1.3 |
 | All vertebrates have lungs | Fish have **gills**; some amphibians use **skin** | 1.3 |
 | All reptiles lay eggs | Some reptiles (e.g., certain snakes and lizards) give birth to **live young** | 1.3 |
@@ -244,7 +286,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 - [ ] 能区分 **蕨类 vs. 开花植物** (繁殖方式)
 - [ ] 能区分 **单子叶 vs. 双子叶** (子叶数、叶脉、花瓣数、维管束排列、根系)
 - [ ] 能区分五界分类 (animal, plant, fungus, prokaryote, protoctist) 中常见成员的界归属
-- [ ] 能正确使用 **dichotomous key** 鉴定生物
+- [ ] 能正确使用 **dichotomous key** 鉴定生物，并能自己**造一把键**（只用可观察特征、每步两个互斥陈述、每个生物唯一终点）
 
 ---
 

@@ -55,7 +55,7 @@ This section is beyond the IGCSE syllabus, but it explains *why* enzymes are so 
 
 ### 5.1.2 Common Enzymes and Their Actions (moved from Topic 4)
 
-> ⚠ **Alignment note**: the official syllabus names the digestive enzymes under **7.4 Chemical digestion**, not under 5.1. The authoritative table (enzyme → substrate → product → site of action → optimum pH) is therefore kept **only in Topic 7 (7.4.1 and 7.4.2)** and is not duplicated here. Section 5.1 itself names no digestive enzyme; **catalase** appears only in practical work (see 5.1.4.1).
+> ⚠ **Alignment note**: the official syllabus names the digestive enzymes under **7.4 Chemical digestion**, not under 5.1. The authoritative table (enzyme → substrate → product → site of action → optimum pH) is therefore kept **only in Topic 7 (7.4.1 and 7.4.2)** and is not duplicated here. Section 5.1 names digestive enzymes **only when discussing optimum pH (pepsin / trypsin, see 5.1.3.2)**; **the complete digestive‑enzyme table is in Topic 7 → 7.4.1 / 7.4.2**. **Catalase** appears only in practical work (see 5.1.4.1).
 
 - **Official 7.4 names only these**: **amylase**, **maltase**, **protease** (including **pepsin** and **trypsin**) and **lipase** – substrate, product, site of action and optimum pH: **see Topic 7 → 7.4.1 / 7.4.2**.
 - **Catalase** (practical work: hydrogen peroxide → water + oxygen): **see 5.1.4.1** below.
@@ -79,6 +79,11 @@ This section is beyond the IGCSE syllabus, but it explains *why* enzymes are so 
 #### 5.1.3.1 Effect of Temperature
 _Temperature is the most frequently examined factor in Paper 2 and Paper 4._
 
+- **Below the optimum temperature (the cold side)**:
+    - The enzyme and substrate molecules have **little kinetic energy**, move slowly and therefore **collide less often**, so the rate of reaction is low.
+    - Low temperature does **not** break the bonds that hold the enzyme's 3D shape, so **the shape of the active site is NOT destroyed – this is not denaturation**; warm the enzyme back up and the rate returns immediately.
+    - In other words, "inactive when cold" and "denatured by heat" are two different things: the first is **reversible**, the second is **irreversible** (see Trap 7 in 5.1.5).
+
 - **As temperature increases (from low to optimum)**:
     - The enzyme and substrate molecules gain more **kinetic energy**. They move faster.
     - This increases the **frequency of collisions** between enzyme and substrate molecules.
@@ -93,7 +98,8 @@ _Temperature is the most frequently examined factor in Paper 2 and Paper 4._
     - The enzyme's shape is permanently changed – this is called **denaturation**.
     - The active site is no longer complementary to the substrate, so the substrate cannot bind. The **rate of reaction drops sharply** to zero once the enzyme is fully denatured.
     - **Key point**: Denaturation is **irreversible**. Once an enzyme has been denatured by high temperature, cooling it back down will NOT restore its activity. (This is a very common exam trap.)
-- **Typical graph shape**: Rate of reaction rises steadily → reaches a sharp peak at the optimum temperature → then falls steeply as denaturation occurs.
+- **Typical graph shape**: Rate of reaction rises steadily → reaches its maximum **around the optimum, where the peak is fairly rounded** (the optimum temperature is a narrow **range**, not one exact value; 37 °C is just the middle of that range for most human enzymes) → then falls steeply as denaturation occurs.
+- **Why the two sides are not symmetrical**: on the **falling‑temperature side** the effect is **kinetic** – the molecules simply have less kinetic energy and collide less often, so the rate falls **gradually** and recovers on warming. On the **rising‑temperature side** the effect is **denaturation** – the **proportion of denatured enzyme molecules builds up rapidly** with temperature, so the curve **plummets** and eventually reaches zero. That is why the high‑temperature fall is much steeper than the low‑temperature rise.
 
 #### 5.1.3.2 Effect of pH
 _pH is also a very common examination topic, often compared with temperature._
@@ -168,6 +174,10 @@ This is the **most common enzyme in IGCSE Paper 4 practical questions**. Know:
     - The dependent variable is what you measure (e.g. volume of oxygen, time taken for starch to disappear).
 - **Trap 6: Saying "rate increases with temperature" without qualification**
     - This is only true up to the optimum temperature. Beyond that, rate falls. Always mention "up to the optimum".
+- **Trap 7: "Cold" is NOT "denatured"**
+    - Low temperature only makes an enzyme **temporarily inactive**: little kinetic energy, few collisions – but **the shape of the active site is not destroyed**, so activity returns on warming.
+    - Only **high temperature** (and extreme pH) breaks the bonds and causes **denaturation**, which is **irreversible**.
+    - Writing "low temperature denatures the enzyme" loses marks; write "low temperature lowers activity / the enzyme is temporarily inactive and recovers on warming".
 
 ---
 

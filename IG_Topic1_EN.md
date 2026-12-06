@@ -52,11 +52,52 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 ### 1.2.3 Dichotomous Key
 - **Definition**: a series of **paired statements** used to identify organisms based on **observable features**.
 - **Trap**: Do not confuse with phylogenetic tree (branching diagram for evolution) or classification (systematic arrangement by shared features).
+- **Use and construct**: a complete worked key, the five steps for building one and a gap‑fill exercise are in **1.2.5** (Core 1.2.4 requires you to *construct* a key as well as *use* one).
 
 ### 1.2.4 DNA & Evolutionary Relationships
 - Classification aims to show **how closely related organisms are through evolution**.
 - DNA base sequences: more similar → more recent common ancestor → closer relationship.
 - Modern classification uses **DNA sequences** and **protein amino acid sequences** in addition to morphology/anatomy.
+
+### 1.2.5 Constructing and Using a Dichotomous Key
+
+Core 1.2.4 asks for **both** skills: **use** a key that is given to you, and **construct** one yourself. 1.2.3 gives the definition and the exam traps; this section gives a **complete worked key**, the **five steps for building one**, and a **gap‑fill exercise**.
+
+#### 1.2.5.1 A complete worked key (4 organisms)
+
+Use the key below to identify **butterfly / spider / crab / centipede**. Start at step 1; at each step you answer exactly one question, and the answer must be either (a) or (b):
+
+| Step | Statement (a) | If (a) | Statement (b) | If (b) |
+|:---|:---|:---|:---|:---|
+| **1** | wings present | → **butterfly** | wings absent | → go to step 2 |
+| **2** | 4 pairs of legs; body divided into cephalothorax and abdomen | → **spider** | more than 4 pairs of legs | → go to step 3 |
+| **3** | 1 pair of legs per body segment; long, flattened body; 1 pair of long antennae | → **centipede** | 5 pairs of legs (10 in total); **2 pairs** of antennae; hard carapace | → **crab** |
+
+**Checking the key**: 4 organisms need 3 branching steps (n organisms need at least n − 1 steps); each of the four names appears **once**; no two routes overlap; and the two statements at every step are **mutually exclusive and together exhaustive** ("wings present / wings absent" covers every possibility, so no organism can get stuck).
+
+#### 1.2.5.2 Building a key – five steps (Construct)
+
+1. **Use only identifiable, observable features**: number of pairs of legs, number of pairs of antennae, wings present or absent, number of body segments, type of body covering – features you can **see and count**. Do not use behaviour ("the one that flies"), habitat ("the one that lives in water") or internal anatomy ("has a 3‑chambered heart"); none of these can be observed in the exam, and none earns the mark.
+2. **Exactly two statements per step, and they must be mutually exclusive**: "6 legs / 8 legs / many legs" is a three‑way choice and is not dichotomous; two statements that can both be true ("has wings" and "has 4 pairs of legs") are not mutually exclusive. The pair must also **cover every possibility**, otherwise some organism cannot be identified.
+3. **Split on the feature that divides the group most evenly first**: the first step should divide the sample as close to two equal halves as possible (e.g. "wings present / wings absent"), which keeps the total number of steps small. Do not open with a detail such as "12 segments in the antenna" that separates only one individual.
+4. **Put the positive statement first**: "has X" goes in (a), "has no X" goes in (b). It is easier to check and to mark; a "no…" statement placed first is easily misread.
+5. **Each organism must reach exactly one end point**: read the finished key through – every name appears once and is reached by one route only. If two organisms arrive at the same end point, the statements at that step are not mutually exclusive and another step is needed.
+
+#### 1.2.5.3 Exercise: complete the incomplete key
+
+The key below is meant to separate **ant / spider / crab / centipede**, but two cells are blank. Fill them in first, then check the answers.
+
+| Step | Statement (a) | If (a) | Statement (b) | If (b) |
+|:---|:---|:---|:---|:---|
+| **1** | 3 pairs of legs on the thorax | → **ant** | more than 3 pairs of legs | → go to step 2 |
+| **2** | ① ______ | → **spider** | antennae present | → go to step 3 |
+| **3** | 1 pair of legs per body segment; long, flattened body | → **centipede** | ② ______ | → **crab** |
+
+**Answers**:
+- **① no antennae**: (b) of step 2 says "antennae present", so (a) must be its exact opposite; "no antennae" is the observable feature that identifies arachnids.
+- **② 5 pairs of legs (10 in total), 2 pairs of antennae, hard carapace**: step 3 has only crab and centipede left, and (a) already uses "1 pair of legs per segment", so (b) must use a feature unique to crustaceans to pick out the crab.
+
+**Always finish by checking**: each of the four names appears once, the routes do not overlap, and each pair of statements is mutually exclusive and exhaustive. A filled‑in key that has not been checked is not a finished key.
 
 ---
 
@@ -135,8 +176,8 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 |:---|:---|:---|:---|:---|
 | **Insects** | 3 pairs (6) | 1 pair | head, thorax, abdomen | beetle, bee |
 | **Arachnids** | 4 pairs (8) | none | cephalothorax + abdomen | spider, scorpion |
-| **Crustaceans** | many pairs (10+) | 2 pairs | often two main parts | crab, shrimp |
-| **Myriapods** | many pairs (30+) | 1 pair | long segmented body | centipede, millipede |
+| **Crustaceans** | usually **5 pairs (10 legs)** – always more than 4 pairs; first pair may be claws | 2 pairs | often two main parts | crab, shrimp |
+| **Myriapods** | variable – 1 pair per segment (centipede), 2 pairs per segment (millipede); every segment has legs | 1 pair | long segmented body | centipede, millipede |
 
 ---
 
@@ -150,7 +191,8 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 | Viruses are prokaryotes | Viruses belong to **no kingdom** |
 | Fungi have cellulose cell walls | Fungi have **chitin** cell walls |
 | Bacteria have a true nucleus | Bacteria have **no true nucleus** |
-| All arthropods have 6 legs | Only insects have 6 legs; arachnids 8, crustaceans many |
+| All arthropods have 6 legs | Only insects have 3 pairs (6 legs); arachnids 4 pairs (8 legs); crustaceans usually **5 pairs (10 legs)** |
+| 10 legs means 10 pairs of legs | Crustaceans have **5 pairs** (10 legs), insects 3 pairs, arachnids 4 pairs – count **pairs**, not legs |
 | All reptiles lay eggs | Some reptiles give birth to live young |
 | All vertebrates have lungs | Fish have gills; amphibians also use skin |
 | All fish have scales | Some fish (e.g. catfish) have no scales |
@@ -177,7 +219,7 @@ Metabolism is the word used to describe all the chemical reactions that happen w
 - [ ] Describe the four arthropod classes (legs, antennae, body parts)
 - [ ] Distinguish ferns from flowering plants (spores vs seeds)
 - [ ] Distinguish monocots from dicots (cotyledons, venation, roots, vascular bundles, floral parts)
-- [ ] Use a dichotomous key to identify an organism
+- [ ] Use a dichotomous key to identify an organism, and **construct** one (observable features only, two mutually exclusive statements per step, one end point per organism)
 
 ---
 

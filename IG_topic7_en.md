@@ -26,7 +26,7 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 
 | Nutrient | Principal Dietary Sources | Importance / Functions |
 | :--- | :--- | :--- |
-| **Carbohydrates** | Bread, rice, potatoes, pasta, cereals | Provide **energy** for respiration. Starch is the main storage carbohydrate in plants; glycogen is the storage form in animals. |
+| **Carbohydrates** | Bread, rice, potatoes, pasta, cereals | Provide **energy** for respiration. Starch is the main storage carbohydrate in plants; glycogen is the storage form in animals. Starch is hydrolysed by **amylase** to **simple reducing sugars**, e.g. **maltose** (see 7.4.1 / 7.4.2). |
 | **Fats and oils (lipids)** | Butter, cooking oils, cheese, fatty meat, nuts | Provide **energy** (twice as much per gram as carbohydrates); form part of **cell membranes**; provide **thermal insulation**; protect delicate organs (e.g. kidneys); store fat‑soluble vitamins – at IGCSE you only need **vitamin D** here *(vitamins A, E and K are Beyond syllabus; 7.1.2(d) limits vitamins to **C and D**)*. |
 | **Proteins** | Meat, fish, eggs, dairy products, beans, lentils, nuts | Needed for **growth and repair** of tissues; used to make enzymes, hormones (e.g. insulin) and haemoglobin. Proteins are broken down into amino acids and reassembled into human proteins. |
 | **Vitamins – Vitamin C** | Fresh fruits and vegetables, especially citrus fruits, peppers, tomatoes | Needed for synthesis of **collagen**, which keeps skin and gums healthy. **Deficiency causes scurvy**: bleeding gums, poor wound healing, weakness. |
@@ -55,7 +55,7 @@ The digestive system consists of the **alimentary canal** (the tube that food pa
 2. **Oesophagus** – carries food from mouth to stomach by **peristalsis** (rhythmic, wave‑like contractions of circular and longitudinal muscles).
 3. **Stomach** – physical digestion (churning of muscular walls); chemical digestion of protein by **pepsin** (a protease); hydrochloric acid kills pathogens and provides acidic pH (≈pH 2) for pepsin.
 4. **Small intestine** – consists of the **duodenum** (first part) and the **ileum** (second part).
-   - Duodenum: receives bile from liver/gall bladder and pancreatic juice; completes chemical digestion.
+   - Duodenum: receives **bile** from the liver/gall bladder and **pancreatic juice** from the pancreas; **carries out most of the chemical digestion** – the **final step (maltose → glucose) happens on the membranes of the small‑intestine epithelial cells** (see 7.4.2).
    - Ileum: **absorption** of digested nutrients into the blood and lymph (via villi).
 5. **Large intestine** – consists of the **colon**, **rectum** and **anus**.
    - Colon: absorbs most remaining water from undigested material, forming semi‑solid faeces.
@@ -96,7 +96,7 @@ Teeth are specialised structures that physically break food down through cutting
 | :--- | :--- | :--- |
 | **Incisors** | Chisel‑shaped, sharp edge at the front of the mouth | **Cutting and biting** food into smaller pieces |
 | **Canines** | Pointed, longer than incisors, located next to incisors | **Tearing** food (especially meat) |
-| **Premolars** | Broad surface with two cusps (ridges) | **Crushing and grinding** food |
+| **Premolars** | Broad surface with **two cusps** | **Crushing and grinding** food |
 | **Molars** | Broad surface with four or more cusps, larger than premolars | **Crushing and grinding** food into smaller, manageable pieces |
 
 ### 7.3.3 Structure of a tooth
@@ -133,9 +133,11 @@ A tooth consists of the crown (visible part above the gum) and the root (embedde
 
 | Enzyme | Where secreted | Where it acts | Substrate | Product(s) |
 | :--- | --- | --- | :--- | :--- |
-| **Amylase** | Salivary glands; pancreas | Mouth; small intestine (duodenum) | Starch | Maltose (a disaccharide; further broken down to glucose by maltase) |
+| **Amylase** | Salivary glands; pancreas | Mouth; small intestine (duodenum) | Starch | **Simple reducing sugars**, e.g. maltose (a disaccharide; further broken down to glucose by maltase) |
 | **Protease** (general term) | Stomach (pepsin); pancreas (trypsin) | Stomach; small intestine | Protein | Amino acids |
 | **Lipase** | Pancreas | Small intestine (duodenum) | Fats and oils (lipids) | Fatty acids and glycerol |
+
+> **Core vs Supplement wording**: Core 7.4.3(a) says only that amylase breaks down starch to **simple reducing sugars**; Supplement 7.4.6(a) then names the sugar as **maltose**, which Supplement 7.4.6(b) breaks down to **glucose** on the **membranes of the epithelium lining the small intestine**. So **simple reducing sugars is the umbrella term and maltose is the named example** – knowing only "the product is maltose" without the umbrella term loses marks on a Core‑level question.
 
 ### 7.4.2 Detailed digestion processes (Supplement)
 
@@ -200,6 +202,7 @@ A single villus contains:
 | **Digestion** | The breakdown of large, insoluble food molecules into small, soluble molecules (involves both physical and chemical digestion). |
 | **Physical digestion** | The breakdown of food into smaller pieces without chemical change to the food molecules; increases surface area for enzyme action. |
 | **Chemical digestion** | The breakdown of large, insoluble molecules into small, soluble molecules using enzymes. |
+| **Reducing sugar** | A sugar that reduces Benedict's solution (e.g. glucose, maltose). The products of amylase action on starch are **simple reducing sugars**, detectable with Benedict's test (see Topic 4 → 4.1.2). |
 | **Absorption** | The movement of small food molecules and ions through the wall of the intestine into the blood. |
 | **Assimilation** | The uptake and use of absorbed nutrients by body cells; for example, amino acids are used to build proteins, and glucose provides energy in respiration. |
 | **Egestion** | The removal of undigested food from the body as faeces through the anus. |
@@ -227,7 +230,7 @@ A single villus contains:
 - **Explain the role of bile (5–6 marks)**: State that (1) bile is produced by the liver, stored in the gall bladder and released into the duodenum; (2) it emulsifies fats (breaks large fat droplets into smaller ones) — this is physical digestion; (3) emulsification increases the surface area of fats, allowing lipase to digest them faster; (4) bile is alkaline and neutralises stomach acid; (5) this creates a suitable pH (≈7–8) for the enzymes in the small intestine (trypsin, amylase, lipase).
 - **Describe how the small intestine is adapted for absorption (5–6 marks)**: Mention (1) the small intestine is very long, providing large surface area; (2) the inner lining is folded and has millions of villi with microvilli, enormously increasing surface area; (3) the wall of each villus is one cell thick — short diffusion distance; (4) there is a dense network of blood capillaries in each villus to carry away absorbed products, maintaining a steep concentration gradient; (5) lacteals absorb fats into the lymphatic system.
 - **Assimilation definition**: You may be asked to define or explain assimilation. Always mention **"uptake and use of nutrients by cells"** and give a concrete example, such as amino acids being used to build muscle proteins, or glucose being used in respiration.
-- **Starch and protein digestion pathways**: Be prepared to describe the complete sequence for starch (amylase → maltose; maltase → glucose, on the epithelium) and for protein (pepsin in stomach; trypsin in small intestine). Mention the pH conditions.
+- **Starch and protein digestion pathways**: Be prepared to describe the complete sequence for starch (amylase → **simple reducing sugars**, i.e. maltose; maltase → glucose, on the membranes of the small‑intestine epithelial cells) and for protein (pepsin in stomach; trypsin in small intestine). Mention the pH conditions.
 - **Labelling diagrams**: You may be asked to label organs of the digestive system, parts of a tooth, or structures of a villus.
 
 ---

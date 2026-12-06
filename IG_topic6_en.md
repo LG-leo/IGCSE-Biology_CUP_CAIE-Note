@@ -113,7 +113,7 @@ The final steps are the same for all three: **decolourise in ethanol (water bath
 
 #### 6.1.5.3 Hydrogencarbonate indicator experiment (qualitative gas exchange)
 
-**Indicator**: bicarbonate indicator (changes colour with CO₂ concentration)
+**Indicator**: **hydrogencarbonate indicator** (changes colour with CO₂ concentration)
 
 | Condition | CO₂ level | pH | Indicator colour |
 |-----------|-----------|-----|------------------|
@@ -132,7 +132,7 @@ The final steps are the same for all three: **decolourise in ethanol (water bath
 | Day | photosynthesis > respiration | absorbs CO₂ | releases O₂ |
 | Night | no photosynthesis, only respiration | releases CO₂ | absorbs O₂ |
 
-> **Key point**: photosynthesis requires light, so it only happens during the day. Respiration happens all the time.
+> **Key point**: photosynthesis happens only **in the light** (on a dull day the light may be too weak for any net photosynthesis). **At night there is no light → only respiration → net CO₂ release.** Respiration happens all the time.
 
 ---
 
@@ -146,7 +146,7 @@ The leaf is the main organ of photosynthesis. Its structure is highly specialise
 
 | Structure | Location | Cell features | Main function | Relation to oxygen/gas |
 |-----------|----------|---------------|---------------|------------------------|
-| **Cuticle** | outer layer of upper/lower epidermis | transparent waxy layer, no cells | prevents water loss, allows light through | does not affect gas diffusion |
+| **Cuticle** | outer layer of upper/lower epidermis | transparent waxy layer, no cells | waxy and hydrophobic → **reduces water loss**; transparent, allows light through | gas exchange happens mainly through the **stomata**; **the cuticle is almost impermeable to gases**, so gases do not enter or leave the leaf through it |
 | **Upper epidermis** | below cuticle | single layer of transparent cells, no chloroplasts | protection, reduces light blockage | light passes through to mesophyll |
 | **Palisade mesophyll** | below upper epidermis | **cylindrical cells, tightly packed, many chloroplasts** | **main site of photosynthesis, produces oxygen** | oxygen produced here diffuses to air spaces |
 | **Spongy mesophyll** | below palisade layer | irregular cells with large **air spaces** | gas exchange (CO₂ in, O₂ and H₂O out) | oxygen diffuses from palisade cells into air spaces, then out via stomata |
