@@ -1,0 +1,6 @@
+# --- site build (CI: .github/workflows/build-deploy.yml) ---
+mkdocs>=1.6,<2
+mkdocs-material>=9.6,<10
+pymdown-extensions>=10.7
+# Chinese search tokeniser used by mkdocs-material's search plugin (lang: zh)
+jieba>=0.42

@@ -4,8 +4,12 @@ __pycache__/
 *.pyc
 *.docx
 
-# generated site
-_site/
+# MkDocs 构建产物与暂存目录
+docs/cn/
+docs/en/
+docs/assets/
+site/
 
-# site build staging
+# 旧版自建站点的产物目录（已废弃，防误提交）
+_site/
 .site-build/
