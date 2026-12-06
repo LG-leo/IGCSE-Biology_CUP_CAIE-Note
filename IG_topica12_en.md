@@ -11,8 +11,6 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 
 ## 12.1 Respiration
 
-> **⚠️ Syllabus warning (part of this section is A-Level extension)**: the following material – **ATP as an 'energy currency'**, the **internal structure of the mitochondrion (cristae / matrix / Krebs cycle / mitochondrial DNA)**, the precise figure of **30–32 ATP**, the **actin–myosin sliding filament / sarcomere** model, the **sodium–potassium pump and action potentials**, and the **12–15% ethanol toxicity threshold** – is A-Level extension content and is **not examined** in 0610 (2026–2028). It is kept only to aid understanding. For the exam you need 12.1 Core 1 (seven uses of energy), the yeast temperature investigation in 12.1.3 (Core 2), the definitions and equations in 12.2, and the comparison plus oxygen debt in 12.3.
-
 ### 12.1.1 The nature of respiration
 
 #### 12.1.1.1 What is respiration?
@@ -33,7 +31,7 @@ The ATP produced by respiration is used in the following seven essential energy�
 
 #### 12.1.2.1 Muscle contraction
 
-- ATP provides energy for the actin and myosin filaments in muscle cells to slide past each other, shortening the sarcomeres and ultimately producing muscle contraction. (Beyond syllabus: actin/myosin and sarcomeres are A-Level terms; in 0610 you only need 'ATP supplies the energy for muscle contraction'.)
+- ATP provides the energy for muscle contraction: muscle fibres shorten using ATP and pull on bones to produce movement.
 - This process powers all types of movement: voluntary movements (e.g. walking, writing), involuntary movements (e.g. heart beating, peristalsis) and the act of breathing itself all require ATP.
 
 #### 12.1.2.2 Protein synthesis
@@ -56,8 +54,7 @@ The ATP produced by respiration is used in the following seven essential energy�
 
 #### 12.1.2.6 Passage of nerve impulses
 
-- Nerve cells need to maintain concentration differences of ions across their cell membranes: sodium ions (Na⁺) are more concentrated outside the cell, potassium ions (K⁺) are more concentrated inside. The maintenance of these gradients depends on the **sodium‑potassium pump**, which requires ATP. (Beyond syllabus: the sodium–potassium pump and action potentials are A-Level content.)
-- After a nerve impulse (an action potential) has passed, the cell must rapidly pump the ions back to their original positions to prepare for the next impulse. The huge amount of information processed in the brain and nervous system makes this one of the most energy‑expensive processes in the body.
+- Nerve cells must keep the ion concentration difference across their membranes and restore ions to their original positions after an impulse has passed; every one of these processes needs ATP. The brain and nervous system are among the most energy-demanding parts of the body.
 
 #### 12.1.2.7 Maintenance of a constant body temperature
 
@@ -140,14 +137,10 @@ Bubble counting only works for the **gas-producing** anaerobic respiration of ye
 
 > The definition must say **nutrient molecules** (glucose is only the typical example): the syllabus does not restrict the substrate to glucose, so "it only breaks down glucose" misses the core of the definition.
 
-### 12.2.2 Where it occurs — the mitochondrion (Beyond syllabus)
+### 12.2.2 Where it occurs — the mitochondrion
 
-- Aerobic respiration takes place in **mitochondria**. A mitochondrion is an organelle bounded by a double membrane and is found in virtually all eukaryotic cells (except bacteria).
-- The structure of a mitochondrion is highly specialised:
-  - **Outer membrane**: smooth, separating the organelle from the cytoplasm.
-  - **Inner membrane**: folded inwards to form **cristae**. This folding greatly increases the surface area for the attachment of respiratory enzymes, allowing many of the reactions of aerobic respiration to take place simultaneously.
-  - **Matrix**: the fluid‑filled space enclosed by the inner membrane, containing circular DNA, ribosomes and the enzymes of the Krebs cycle.
-- The more active a cell and the greater its demand for energy, the more mitochondria it contains. For example, heart muscle cells and sperm cells are packed with large numbers of mitochondria.
+- Aerobic respiration takes place in **mitochondria** (see Topic 2, 2.1 Core 4: mitochondria are the **site of aerobic respiration**).
+- The more active a cell and the greater its demand for energy, the more mitochondria it contains – for example heart muscle cells and sperm cells are packed with them.
 
 ### 12.2.3 Equation(s)
 
@@ -176,11 +169,10 @@ Bubble counting only works for the **gas-producing** anaerobic respiration of ye
 
 > The two equations are the reverse of each other, but they are **not one process run backwards**: different enzymes, different organelles, opposite energy flow – and they can run at the same time (in daylight a mesophyll cell does both, and the net gas exchange depends on which rate is higher).
 
-### 12.2.4 Efficiency (Beyond syllabus)
+### 12.2.4 Efficiency
 
-- Theoretically, the complete oxidation of one molecule of glucose through aerobic respiration can yield about **30–32 molecules of ATP** (some older textbooks quote 38 ATP, which is the theoretical maximum for the entire pathway).
-- Regardless of the exact number, the key point is that the energy yield of aerobic respiration is far higher than that of anaerobic respiration.
-- This is why the vast majority of organisms rely on aerobic respiration for most of their energy needs.
+- Key point: **aerobic respiration is far more efficient than anaerobic respiration** – it breaks glucose down completely, whereas anaerobic respiration breaks it down only partly (see 12.3.4).
+- This is why almost all organisms rely on aerobic respiration almost all of the time.
 
 ---
 
@@ -231,12 +223,6 @@ Bubble counting only works for the **gas-producing** anaerobic respiration of ye
 
 **The reason first (this is where the *explain* marks are)**: anaerobic respiration is an **incomplete** breakdown – a glucose molecule is split in two and the products (lactic acid or ethanol) are **still organic molecules holding most of the chemical energy**, which stays locked in their carbon skeletons and is not released. Aerobic respiration breaks the carbon skeleton all the way down to CO₂ and H₂O, so it can take almost all of the energy out. **How much energy is released depends on how far the molecule is taken apart.**
 
-**Then the magnitudes (Beyond syllabus – for a sense of scale only, 0610 does not require the numbers)**:
-
-- Anaerobic respiration gives a net gain of only about **2 molecules of ATP** per molecule of glucose.
-- Compared with aerobic respiration the energy yield is only about **1/15–1/16** (using the 30–32 ATP adopted in these notes: 2/30 ≈ 1/15 and 2/32 = 1/16; the figure of 1/19 only follows from the older 38 ATP value).
-- These numbers merely quantify "the molecule is not taken apart completely". For "why is less energy released?", the answer is **incomplete breakdown, with the energy left in the organic product**, not "because there are only 2 ATP".
-
 ### 12.3.5 The mechanism of oxygen debt
 
 Oxygen debt is a central mechanism by which the body returns to its normal physiological state after vigorous exercise. It involves the coordinated work of the circulatory system, respiratory system and liver.
@@ -277,7 +263,7 @@ The following comparison table is essential for clearly distinguishing between t
 | **Degree of breakdown** | **Complete** | **Incomplete** | **Incomplete** |
 | **End products** | Carbon dioxide + water | **Lactic acid** | **Ethanol + carbon dioxide** |
 | **Gas change per glucose** | uses **6 O₂**, releases **6 CO₂** (net gas change ≈ 0 – see 12.1.3.4) | uses no O₂, **no gas produced** (so lactic acid must be measured by pH or a dye, not by bubbles) | uses no O₂, releases **2 CO₂** (which is why the rate can be measured by bubble counting) |
-| **ATP yield per glucose molecule** | **High (about 30–32)** | **Low (only 2)** | **Low (only 2)** |
+| **Energy released per glucose molecule** | **Much (complete breakdown)** | **Little (incomplete)** | **Little (incomplete)** |
 | **Effect on organism** | Provides continuous, efficient energy | Lactic acid accumulation causes muscle fatigue, limiting exercise duration | Ethanol accumulation is toxic to yeast, limiting fermentation concentration |
 | **Typical situation** | Normal resting state, sustained exercise | Short bursts of intense exercise (e.g. sprinting, weightlifting) | Anaerobic fermentation environments (e.g. brewing, bread making)|
 
@@ -299,5 +285,5 @@ The following comparison table is essential for clearly distinguishing between t
 
 ### Common traps
 - Writing 'the enzyme is killed by high temperature' → write **denatured** (and **irreversible**).
-- Writing 'anaerobic respiration produces 38 ATP' → anaerobic yields only **2 ATP** per glucose.
+- Writing "anaerobic and aerobic respiration release the same amount of energy" → anaerobic releases **far less**, because glucose is not broken down completely.
 - Confusing 'respiration increases' with 'breathing gets faster' → the first is a chemical reaction in cells, the second is ventilation.

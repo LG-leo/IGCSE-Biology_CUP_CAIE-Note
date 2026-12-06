@@ -130,7 +130,7 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 
 > **One-line chain**: fertiliser washed in → algal bloom → light blocked, underwater plants die → decomposers multiply → aerobic respiration uses up oxygen → dissolved oxygen falls → fish die
 
-> ⚠️ **One single convention for numbering and for "how many points to write" (Appendix B and Appendix G both follow it)**
+> ⚠️ **One single convention for numbering and for "how many points to write" (Appendix B and the single-point question section both follow it)**
 >
 > - **Officially required = 6 points** (20.3 Supplement 4): ① increased availability of nitrate and other ions → ② increased growth of producers → ③ increased **decomposition** after death of producers → ④ increased **aerobic respiration** by decomposers → ⑤ **reduction** in dissolved oxygen → ⑥ **death** of organisms requiring dissolved oxygen.
 > - The **7-step numbering** in this table exists so that the common textbook addition (shading) also has a place; in the table it is **step 3**, it is marked **(Beyond syllabus)** and is **optional**.

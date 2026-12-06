@@ -243,7 +243,7 @@ Part of heart muscle dies (irreversible)
 
 1. The working muscles **respire faster** → they need more O₂ and glucose and produce more **CO₂**.
 2. CO₂ diffuses into the blood → blood CO₂ concentration rises and pH falls slightly.
-3. **Chemoreceptors** in the medulla detect the change → impulses travel along the **sympathetic nerves** to the heart, and the **adrenal glands secrete adrenaline**.
+3. This change in the blood is **detected** (the position of the receptors is not in the 0610 statements, so do not name it) → nerve impulses reach the heart, and the **adrenal glands secrete adrenaline**.
 4. Sympathetic impulses and adrenaline act on cardiac muscle → **heart rate increases and contraction becomes more forceful**.
 5. Result: blood delivers **O₂ and glucose** to the muscles faster and carries **CO₂** away faster, so the rate of supply and removal matches the metabolic rate of the muscles.
 
@@ -414,27 +414,8 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 - [ ] List risk factors for coronary heart disease and ways to reduce risk
 - [ ] Identify renal artery, renal vein, hepatic artery, hepatic portal vein, hepatic vein
 - [ ] Describe the clotting process (fibrinogen → fibrin)
-- [ ] Describe the formation of tissue fluid and the role of lymph (beyond syllabus – see Appendix C)
 
 ---
-
-## Appendix C Beyond syllabus
-
-### Lymphatic system
-
-> The 0610 (2026–2028) Topic 9 syllabus has no lymphatic system statement in 9.1–9.4; the content below is beyond the syllabus and is kept only to help you understand how tissue fluid is returned to the blood.
-
-#### Formation and return of tissue fluid
-
-- **Filtration**: at the **arterial end** of a capillary the blood pressure is relatively high (about 30 mmHg) and exceeds the “suction” of the plasma proteins, so water, glucose, amino acids, oxygen and ions are **pressed out** through the wall to form **tissue fluid**, which bathes the cells.
-- **How the 90% gets back**: by the **venous end** the pressure has fallen to about 10 mmHg, while the plasma proteins are still inside the capillary and **draw water back** by osmosis, so about **90%** of the tissue fluid is reabsorbed.
-- **How the remaining 10% gets back**: the excess fluid (with the small amount of protein that leaked out) enters **lymph capillaries** – blind-ended vessels whose walls are more permeable than capillaries, so they can take up macromolecules and surplus fluid → lymph vessels and lymph nodes → finally the **subclavian vein**, returning to the blood. If this route is blocked (e.g. filariasis), fluid collects in the tissue spaces → **oedema**.
-
-#### Functions of lymph
-
-- Returns excess tissue fluid to the blood circulation
-- Transports fat absorbed in the small intestine (chyle)
-- Filters pathogens in **lymph nodes** as part of immune defence
 
 ---
 

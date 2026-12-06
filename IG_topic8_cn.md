@@ -19,9 +19,8 @@
 | **Function / 功能** | Transports water + mineral ions; provides support / 运输水分和矿物质离子；提供支撑 | Transports sucrose + amino acids (translocation) / 运输蔗糖和氨基酸（ translocation） |
 | **Direction / 方向** | Upward only (roots → leaves) / 仅向上（根→叶） | Bidirectional (source → sink) / 双向（源→库） |
 | **Cell type / 细胞类型** | Dead cells, no cytoplasm / 死细胞，无细胞质 | Living cells / 活细胞 |
-| **Cell wall / 细胞壁** | Thickened with lignin / 木质素加厚 | Cellulose, no lignin / 纤维素，无木质素 |
-| **End walls / 端壁** | Absent (continuous tube) / 无端壁（连续管状） | Sieve plates present / 有筛板 |
-| **伴胞 / Companion cells** | 无 / None（导管分子为死细胞） | IGCSE 不要求 / Not required at IGCSE |
+| **Cell wall / 细胞壁** | Thickened with lignin / 木质素加厚 | — |
+| **End walls / 端壁** | Absent (continuous tube) / 无端壁（连续管状） | — |
 
 **木质部结构 → 功能（考纲 8.1 Supplement 3）**：不只写出特征，还要说清它“有什么用”：
 - **细胞壁加厚并含木质素 (lignin)** → 木质素坚固且防水：① 让管壁**抵抗蒸腾拉力产生的张力**而不塌陷；② 防止水从侧壁渗漏，使水只能沿管腔向上走。
@@ -279,7 +278,6 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 
 ### 8.4.4 Paper 4 要点 (Key points for Paper 4)
 - Phloem transports **sucrose** (not glucose/starch) and **amino acids** / 韧皮部运输**蔗糖**（不是葡萄糖/淀粉）和**氨基酸**
-- This requires **energy (ATP)** — phloem cells are **living** / 这需要**能量(ATP)**——韧皮部细胞是**活的**
 - Movement is **bidirectional** — depends on source-sink positions / 移动是**双向的**——取决于源库位置
 
 ### 8.4.5 蒸腾 vs 韧皮部运输 对比 (Transpiration vs translocation)
@@ -290,7 +288,6 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 | **管道 / Tissue** | 木质部 (xylem) | 韧皮部 (phloem) |
 | **方向 / Direction** | 只向上（根 → 叶） | 双向（源 → 库） |
 | **细胞状态 / Cells** | 死细胞、中空管 | 活细胞 |
-| **能量 / Energy** | **不需要 ATP**：动力是**太阳提供的蒸发**（蒸腾拉力） | **需要 ATP**（活细胞主动装载） |
 | **动力来源 / Driving force** | 叶面蒸发 → 张力 → 内聚力拉动水柱 | 源端装入、库端卸出造成的压力差 |
 | **水势关系 / Water potential** | 沿水势梯度**下降**方向（土壤 → 叶 → 空气） | 与单纯的水势梯度无关，方向由源库位置定 |
 | **一句话 / One line** | 「水被动上升」 | 「糖主动分配」 |

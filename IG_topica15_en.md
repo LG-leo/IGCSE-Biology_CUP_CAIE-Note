@@ -18,8 +18,7 @@
 
 A **drug** is any substance taken into the body that **modifies or affects chemical reactions** in the body.
 
-Drugs are commonly split into medicinal, recreational and performance-enhancing groups (**an illustrative classification, not in the statements – see Appendix D**).
-The classification is not the exam point; the exam point is **how to use the definition**: any substance that is *taken into the body* and *modifies or affects chemical reactions* is a drug, and "legal or not / medical use or not" is **not** the test.
+The only exam point is **how to use the definition** – any substance that is *taken into the body* and *modifies or affects chemical reactions* is a drug, and "legal or not / medical use or not" is **not** the test.
 
 **What each part of the definition is there to rule out (learn it through this logic and the sentence will not come out mangled)**:
 
@@ -35,14 +34,9 @@ Drugs work by interfering with normal biochemical pathways in cells. Most medici
 
 **Antibiotics** are drugs that kill bacteria or prevent their growth. They are used to treat **bacterial infections**.
 
-**How antibiotics work:**
-- Different antibiotics work in different ways. For example, some antibiotics (such as penicillin) interfere with the synthesis of the bacterial **cell wall**. Without a properly formed cell wall, bacteria absorb too much water by osmosis and burst (lyse).
-- Other antibiotics inhibit protein synthesis in bacteria, preventing them from making essential enzymes and structural proteins.
-- Antibiotics do **not** harm our own cells because they target structures that are **unique to bacterial cells** (such as the cell wall), or molecules that differ enough from the human version – for example bacterial **70S** ribosomes differ from the **80S** ribosomes of human cells, and the drug binds only the bacterial type, so protein synthesis in human cells is unaffected. (Beyond syllabus: the 70S/80S distinction itself is not required – just understand that the target either does not exist in human cells or differs enough from ours.)
-
-**Key point – antibiotics do NOT kill viruses:**
-- Viruses do not have their own metabolic machinery – they use the host cell’s machinery to replicate. Antibiotics cannot target viruses because viruses do not possess the structures (such as cell walls or bacterial‑specific ribosomes) that antibiotics act upon.
-- Treating a viral infection (such as influenza, the common cold or COVID‑19) with antibiotics is ineffective. This is a critical public health fact, and overuse of antibiotics for viral illnesses is a key driver of antibiotic resistance.
+**Key point – antibiotics do NOT kill viruses (Core 4):**
+- **Antibiotics kill bacteria but do not affect viruses.**
+- So antibiotics are useless against viral infections; using them for a virus counts as "unnecessary use" and makes resistance worse (see 15.1.4).
 
 #### 15.1.2.1 Bacterial vs viral diseases
 
@@ -50,9 +44,8 @@ Whether an antibiotic works depends on the **type of pathogen**, not on the symp
 
 | Aspect | Bacterial disease | Viral disease |
 | :--- | :--- | :--- |
-| **Examples** | Cholera, tuberculosis, salmonella food poisoning | Influenza, HIV, measles, the common cold, COVID‑19 |
+| **Examples** | Cholera, tuberculosis, salmonella food poisoning | Influenza, HIV, measles, the common cold |
 | **Do antibiotics work?** | **Yes** (provided the strain is not resistant) | **No** |
-| **Why** | Antibiotics target structures unique to bacteria (cell wall) or sufficiently different from ours (70S ribosomes) | Viruses have no cell wall and no ribosomes of their own – they replicate using the host cell's machinery, so they lack any target an antibiotic could attack |
 
 > ⚠ Cholera is caused by a **bacterium** (*Vibrio cholerae*) – see **Topic 10, 10.1.9**. Do not mistake it for a virus just because it is a water‑borne infectious disease. Of the pathogens named above, only cholera (10.1.9), MRSA (15.1.4) and HIV (16.6) are named in the syllabus; the other disease names are (Beyond syllabus) examples.
 >
@@ -94,14 +87,10 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 **Ways to limit development of antibiotic resistance:**
 1. **Only take antibiotics when prescribed** by a doctor for a bacterial infection. Do not take antibiotics for viral infections (e.g. colds, flu).
 2. **Take the full prescribed course** (**Beyond syllabus | mark scheme not yet verified**: 15.1 contains no such statement, but past mark schemes commonly use it, so it is kept with the wording below) – if you stop as soon as symptoms improve, bacteria are still alive (the **individuals relatively less sensitive to the drug are the ones most likely to survive**); they keep multiplying → the infection **returns**, and in the returning population the **proportion of resistant individuals is higher**. Two cautions: ① do **not** write "to make sure all the bacteria are killed" – the bacteria in the body are never all killed (the normal flora alone rules that out) and it cannot explain why resistance rises; ② phrase it as "**take the full prescribed course**", not "you must finish every tablet".
-3. **Cut unnecessary use in other settings**: growth promotion in agriculture, cross-infection in hospitals and the community, and the pipeline of new drugs – these three are illustrative only; details are in **Appendix D** (beyond syllabus).
-
-> For marks, the first two points (use only when essential / take the full prescribed course) are the backbone; the last three are worth half a sentence each – do not spend your answer on them.
+3. **Use antibiotics only when a doctor prescribes them** – never for a viral infection (unnecessary use makes resistance worse).
 
 **Example — MRSA:**
 - MRSA is a strain of the bacterium *Staphylococcus aureus* that has become resistant to multiple antibiotics, including methicillin and often others.
-- MRSA infections are particularly dangerous in hospitals, where patients may have weakened immune systems, surgical wounds, or invasive devices.
-- Controlling MRSA requires strict hygiene (hand washing, sterilisation of equipment), isolation of infected patients, and using antibiotics cautiously.
 
 | Key Exam Point | Explanation |
 | :--- | :--- |
@@ -150,31 +139,3 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 ---
 
 > Written against the CAIE 0610 (2026–2028) syllabus section by section; content outside the syllabus is labelled *(Beyond syllabus)*.
-
-## Appendix D Beyond syllabus: examples not in the statements
-
-> Everything here lies outside the 15.1 statements. Its only job is to give concrete settings for "use antibiotics only when essential"; **you do not need to learn it**. Omitting it costs no marks, and including it earns none.
-
-**(a) Splitting drugs by purpose**
-
-| Category | Purpose | Typical examples |
-| :--- | :--- | :--- |
-| **Medicinal** | treat, prevent or diagnose disease | antibiotics, painkillers |
-| **Recreational** | pleasure/leisure, not medical | alcohol, nicotine, caffeine |
-| **Performance-enhancing** | improve physical ability | anabolic steroids |
-
-What they share: all are substances **taken into the body** that **modify or affect chemical reactions** – which is why they are all drugs, and why "legal or not / medical use or not" cannot be the test.
-
-**(b) Antibiotics in agriculture**
-
-- **Growth promotion**: low doses added to feed over long periods were historically used to speed up weight gain in livestock.
-- **Treatment and prevention**: used to control bacterial disease under intensive farming.
-- **Why it matters for resistance**: resistant bacteria from animals can reach humans through **food, the environment or direct contact** – an additional route of spread beyond the "unnecessary human use" in the statement.
-
-**(c) Infection control in hospitals and the community**
-
-Resistant strains such as MRSA spread by **contact**: hands, equipment, wounds and invasive devices. Hand-washing, sterilising equipment, isolating infected patients and prudent prescribing work together by **breaking the chain of transmission** – they do not kill the resistant bacteria inside a patient.
-
-**(d) Developing new antibiotics**
-
-Resistance makes old drugs fail, so new ones are needed. Development is slow and expensive, while using fewer antibiotics extends the useful life of existing drugs – which is why "only when essential" also makes economic sense.

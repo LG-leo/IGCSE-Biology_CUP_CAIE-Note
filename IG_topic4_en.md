@@ -170,22 +170,24 @@ The five points below explain where the colour comes from, to help you remember 
 
 ### 4.1.3 Carbohydrates
 
-#### 4.1.3.1 Classification (high‑frequency exam topic)
+#### 4.1.3.1 Sugars named in the statements
 
-| Type | Examples | Features | Exam points |
+4.1 Core 2 names only **three glucose polymers**; three other sugars are named in statements elsewhere. Listing them by "which statement names it" is more useful than a monosaccharide/disaccharide/polysaccharide taxonomy – **the taxonomy itself is not in the statements**.
+
+| Molecule | Made from | Named in | Exam point |
 |:---|:---|:---|:---|
-| **Monosaccharides** | glucose, fructose, galactose | simple sugars, reducing sugars, soluble | used in respiration; building blocks for di‑ and polysaccharides |
-| **Disaccharides** | maltose (glucose + glucose) | product of starch digestion by amylase | "give a disaccharide" → any one of these three |
-| | sucrose (glucose + fructose) | table sugar; the form in which sugar is transported in phloem | non‑reducing, so it must be hydrolysed before the Benedict's test (4.1.2.2) |
-| | lactose (glucose + galactose) | sugar in mammalian milk | hydrolysed by lactase (Topic 5 → 5.1.2) |
-| **Polysaccharides** | starch | glucose polymer (plants) | turns iodine blue‑black; plant energy store |
-| | glycogen | glucose polymer (animals) | animal energy store; highly branched |
-| | cellulose | glucose polymer (Beyond syllabus: β‑1,4 links) | **main component of plant cell walls**; humans cannot digest it (no cellulase) |
+| **Starch** | glucose polymer | 4.1 Core 2(a) | plant energy store; turns iodine blue-black |
+| **Glycogen** | glucose polymer | 4.1 Core 2(a) | animal and fungal store; highly branched |
+| **Cellulose** | glucose polymer | 4.1 Core 2(a) | **main component of plant cell walls**; humans cannot digest it (no cellulase) |
+| **Glucose** | – | 4.1 Core 2(a) (as the monomer) | substrate for respiration |
+| **Maltose** | glucose + glucose | 7.4 Core (amylase product) | intermediate of starch digestion |
+| **Sucrose** | glucose + fructose | 8.4 (form transported in phloem) | how sugar is transported in plants |
+| **Lactose** | glucose + galactose | 21.2 Supplement 5 (lactase substrate) | sugar in milk |
 
-> ⭐ **Exam common questions**:  
-> - “Polysaccharide for energy storage in plants” → **starch**; in animals → **glycogen**.  
-> - “Polysaccharide that makes up plant cell walls” → **cellulose**.  
-> - “Give an example of a disaccharide” → sucrose, maltose or lactose.
+> ⭐ **Exam common questions**:
+> - "Polysaccharide for energy storage in plants" → **starch**; in animals → **glycogen**.
+> - "Polysaccharide that makes up plant cell walls" → **cellulose**.
+> - "Large molecules made from smaller molecules" → general statement + three groups (starch/glycogen/cellulose ← glucose; proteins ← amino acids; fats ← fatty acids + glycerol).
 
 #### 4.1.3.2 Related equations and roles
 
@@ -233,16 +235,6 @@ The five points below explain where the colour comes from, to help you remember 
   - Transport proteins (haemoglobin)
 - **Test**: Biuret test → violet.
 - **Nitrogen balance**: proteins contain nitrogen; breakdown produces nitrogenous waste (urea) → deamination in liver, excretion by kidneys. (See **13.1**; Supplement.)
-
----
-
-### 4.1.6 Vitamin C
-
-- **Chemical name**: ascorbic acid.
-- **Sources**: fresh fruits (citrus, kiwi), vegetables (peppers, broccoli).
-- **Functions**: antioxidant, collagen synthesis, enhances iron absorption, immunity.
-- **Deficiency disease**: scurvy – bleeding gums, slow wound healing.
-- **Test**: DCPIP decolourisation (semi‑quantitative).
 
 ---
 
@@ -295,7 +287,6 @@ The five points below explain where the colour comes from, to help you remember 
 - [ ] State the chemical elements present in **carbohydrates, fats and proteins** (4.1 Core 1 covers only these three; the C,H,O,N,P of DNA and the composition of vitamin C are beyond syllabus and need not be memorised).
 - [ ] Describe and explain the four main food tests (iodine, Benedict’s, Biuret, ethanol emulsion) – reagents, procedure, positive results.
 - [ ] Distinguish between reducing and non‑reducing sugars; explain why sucrose does not react directly with Benedict’s solution.
-- [ ] Define monosaccharides, disaccharides and polysaccharides; give at least one example of each.
 - [ ] Explain the differences in storage and function of starch, glycogen and cellulose.
 - [ ] Describe the composition of fats (glycerol + fatty acids) and their main functions.
 - [ ] Describe proteins as polymers of amino acids and list their key functions (enzymes, hormones, antibodies, structure, transport).

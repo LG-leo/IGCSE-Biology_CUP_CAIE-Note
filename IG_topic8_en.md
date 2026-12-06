@@ -19,8 +19,8 @@
 | **Function** | Transports water and mineral ions; provides mechanical support | Transports sucrose and amino acids (translocation) |
 | **Direction of transport** | Upward only (roots → stem → leaves) | Bidirectional (source → sink) |
 | **Cell type** | Dead cells (no cytoplasm, no nucleus when mature) | Living cells |
-| **Cell wall** | Thickened with lignin | Cellulose, no lignin |
-| **End walls** | Absent — forms a continuous tube | Sieve plates present |
+| **Cell wall** | Thickened with lignin | — |
+| **End walls** | Absent — forms a continuous tube | — |
 | **Associated cells** | None | None required at IGCSE |
 
 **Relating structure to function (Syllabus 8.1 Supplement 3)** – state what each feature *does*, not just that it exists:
@@ -297,7 +297,6 @@ The same organ can change its role:
 |:---|:---|
 | **Substances transported** | Sucrose (not glucose/starch) and amino acids |
 | **Direction** | Bidirectional — depends on where the source and sink are |
-| **Energy required** | Yes — phloem cells are living and need ATP |
 | **Process name** | Translocation |
 
 ### 8.4.5 Transpiration vs translocation
