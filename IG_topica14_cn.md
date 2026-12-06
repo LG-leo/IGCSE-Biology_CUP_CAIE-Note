@@ -2,7 +2,7 @@
 
 > **重要说明**
 
-> 本文档严格依据 **CAIE 2026–2028 年教学大纲**（第 14 节，第 30–33 页）编写，涵盖 **Paper 2（选择题）** 和 **Paper 4（理论题）** 的全部内容。所有内容均已与官方大纲、chem‑bio.info 的考纲清单、超过 15 份历年真题（2017–2025）以及权威复习资料（包括 Save My Exams、IITian Academy、Tutopiya 和 Sparkl）进行交叉核对。本资料专为首次系统学习与深入理解而设计，提供详尽的解释、常见的误解辨析以及与现实生活的联系。
+> 本文档严格依据 **CAIE 2026–2028 年教学大纲**（第 14 节，第 30–33 页）编写，涵盖 **Paper 2（选择题）** 和 **Paper 4（理论题）** 的全部内容。本资料专为首次系统学习与深入理解而设计，提供详尽的解释、常见的误解辨析以及与现实生活的联系。
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -419,7 +419,7 @@
 
 ---
 
-**本文档已完整涵盖 CAIE IGCSE 生物学 0610（2026–2028 年）主题 14 的全部教学大纲要求。它专为首次深度学习而设计，并提供了解答考题所需的全部理论知识和实践技能。**
+> 本文档依据 CAIE 0610 (2026–2028) 考纲逐条编写；不在考纲内的内容已标注（超纲拓展）。
 
 ---
 

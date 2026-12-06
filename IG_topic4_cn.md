@@ -4,7 +4,7 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 > **完整知识点手册（覆盖 Core & Supplement，匹配 2026–2028 考纲 + 真题常考补充）**
 
-> 本文档基于 CAIE 最新考纲、超过 15 份历年真题（2018–2025）及官方评分标准整理。内容包括元素组成、食物试验、碳水化合物、脂肪、蛋白质、维生素C、DNA 等全部必考点。（酶与水的相关内容已迁移：酶 → Topic 5，水 → Topic 3）**单糖/双糖/多糖的区分属于真题高频考点，虽考纲未详细列出，但笔记已完整涵盖。**  
+> 本文档基于 CAIE 最新考纲及官方评分标准整理。内容包括元素组成、食物试验、碳水化合物、脂肪、蛋白质、维生素C、DNA 等全部必考点。（酶与水的相关内容已迁移：酶 → Topic 5，水 → Topic 3）**单糖/双糖/多糖的区分属于真题高频考点，虽考纲未详细列出，但本笔记已收录并标注其考纲归属。** 
 > 每个概念均给出 **标准定义**、**关键词**、**常见例子** 和 **考试陷阱**，可直接用于 Paper 2 和 Paper 4 备考。
 
 ---
@@ -211,7 +211,7 @@
 
 ---
 
-> 本文档覆盖 IGCSE Biology Topic 4 全部考纲内容，并补充了真题常考的 **单糖/双糖/多糖** 分类。基于 15+ 份真题和官方评分标准逐项核对。如需其他 Topic 笔记，请参考相应专题。
+> 本文档覆盖 IGCSE Biology Topic 4 全部考纲内容，并补充了真题常考的 **单糖/双糖/多糖** 分类。按 CAIE 0610 (2026–2028) 考纲逐条对照。如需其他 Topic 笔记，请参考相应专题。
 
 ## 附录 C 如何使用本资料 (How to use these notes)
 1. **Paper 2 (选择题)**：重点复习正文各 `N.x` 小节中的**加粗定义与关键词**及**附录 A 常见考试陷阱**。选择题常把定义中的关键词挖掉，需能准确识别完整定义。

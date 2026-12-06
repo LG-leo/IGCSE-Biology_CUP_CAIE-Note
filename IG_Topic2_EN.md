@@ -2,7 +2,7 @@
 
 > **🔬 Complete Notes (Core & Supplement, 2026–2028 Syllabus)**
 
-> Compiled using the latest CAIE syllabus, over 15 past papers (2018–2025) and trusted revision resources. Covers cell structure, organelle functions, animal vs plant cells, bacterial cells, differentiation, levels of organisation, microscopy, and more.  
+> Compiled using the latest CAIE syllabus and trusted revision resources. Covers cell structure, organelle functions, animal vs plant cells, bacterial cells, differentiation, levels of organisation, microscopy, and more. 
 > Each concept includes **standard definitions**, **keywords**, **examples** and **exam traps** – ready for Paper 2 and Paper 4.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -157,7 +157,9 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 - **Formulae**:
   - `Magnification = observed (image) size ÷ actual size` (units must be the same)
   - `actual size = observed size ÷ magnification`
-- **Using a scale bar**: If the image has a scale bar (e.g. “10 µm”), measure the bar length with a ruler and use proportions to calculate actual size – no need to know magnification.
+- **Using a scale bar**: If the image has a scale bar (e.g. “10 µm”), measure the bar length with a ruler and use proportions to calculate actual size – no need to know magnification. Formula: `actual length = (measured length of specimen ÷ measured length of bar) × bar value`; all three lengths must be measured in the same unit.
+- **Which unit must the answer be in?** The official Core 2 statement asks for the answer **in millimetres**; µm belongs to Supplement 3 (unit conversion) – convert only when the question asks for µm.
+- **Worked examples**: (i) Core version – measured image length 35 mm, magnification ×100 → actual = 35 ÷ 100 = **0.35 mm**; (ii) Supplement version – the question asks for µm → 0.35 mm × 1000 = **350 µm**. Same value, different unit; the wrong unit is a factor-of-1000 error.
 - **Converting mm ↔ µm (explicitly required by the Supplement)**:
   - **1 mm = 1000 µm**
   - **mm → µm: × 1000**; **µm → mm: ÷ 1000**
@@ -206,4 +208,4 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 
 ---
 
-> This document covers **all** IGCSE Biology Topic 2 content for the 2026–2028 syllabus, based on 15+ past papers and official mark schemes. Root hair cell description has been refined, chloroplasts clarified, ciliated epithelial cell added, and microscopy comparison included. For other topics, refer to the respective notes.
+> This document covers **all** IGCSE Biology Topic 2 content for the 2026–2028 syllabus. For other topics, refer to the respective notes.

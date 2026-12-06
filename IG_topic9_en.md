@@ -2,7 +2,7 @@
 
 > **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 
-> This document is based on the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. It covers the circulatory system, heart structure and function, blood vessels, blood components, immunity and clotting, coronary heart disease, advantages of double circulation, plasma and serum, renal vessels, reptile heart, valves and pressure relationships, and all other essential topics.  
+> This document is based on the latest CAIE syllabus. It covers the circulatory system, heart structure and function, blood vessels, blood components, immunity and clotting, coronary heart disease, advantages of double circulation, plasma and serum, renal vessels, reptile heart, valves and pressure relationships, and all other essential topics. 
 > Each concept includes **standard definitions**, **keywords**, **structure‑function links**, **examples** and **exam traps** – ready for Paper 2 and Paper 4.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -111,12 +111,12 @@ The cardiac cycle is the sequence of events in one complete heartbeat. It has tw
 
 | Phase | What happens | Valve movements | Sound |
 |:---|:---|:---|:---|
-| **0. Atrial contraction** | Atria contract → pressure in atria rises above ventricular pressure → AV valves are pushed open → blood is forced into the ventricles | AV valves **open** (pushed open by the pressure difference) | — |
+| **0. Atrial contraction (active filling)** | During ventricular relaxation ventricular pressure is already below atrial pressure, so the AV valves have **opened passively** and filled most of the ventricle; atrial contraction only squeezes blood through the open valve, adding the last ~20% | AV valves **stay open** (their opening/closing is decided solely by the pressure difference, not by atrial contraction pushing them open) | — |
 | **1. Ventricular contraction (systole)** | Ventricles contract → pressure inside ventricles rises → blood is pushed into arteries | AV valves **close** (prevent backflow into atria) → semilunar valves **open** (blood enters arteries) | **Lub** (AV valves closing) |
 | **2. Ventricular relaxation (diastole)** | Ventricles relax → pressure drops → arteries push blood back → semilunar valves close → AV valves open → blood flows from atria into ventricles | Semilunar valves **close** (prevent backflow from arteries) → AV valves **open** (ventricles fill with blood) | **Dub** (semilunar valves closing) |
 
 **Step-by-step sequence**:
-0. Atria contract → pressure in the atria exceeds ventricular pressure → AV valves are pushed open → blood flows into the ventricles
+0. Ventricles relax → ventricular pressure falls below atrial pressure → AV valves open passively → blood fills the ventricles passively; atrial contraction then adds the last ~20%
 1. Heart muscle (cardiac muscle) contracts
 2. Pressure inside chambers increases
 3. AV valves close → "lub"
@@ -383,4 +383,4 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 
 ---
 
-> This document covers all IGCSE Biology Topic 9 content for the 2026–2028 syllabus, based on 15+ past papers and official mark schemes. It includes plasma vs serum, the pump function of the heart, reptile heart structure, detailed advantages of double circulation, coronary arteries, the complete mechanism of heart sounds, integrated explanation of vessel structure and pressure, valves, renal and hepatic vessels, and more. For other topics, please refer to the corresponding notes.
+> This document covers all IGCSE Biology Topic 9 content for the 2026–2028 syllabus. It includes plasma vs serum, the pump function of the heart, reptile heart structure, detailed advantages of double circulation, coronary arteries, the complete mechanism of heart sounds, integrated explanation of vessel structure and pressure, valves, renal and hepatic vessels, and more. For other topics, please refer to the corresponding notes.

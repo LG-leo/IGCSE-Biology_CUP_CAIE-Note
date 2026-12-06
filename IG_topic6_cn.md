@@ -4,7 +4,7 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 > **🔬 完整学习笔记（覆盖 Core & Supplement，匹配 2026–2028 考纲）**
 
-> 本文档详细解释光合作用的每一个环节，包括叶片结构、气孔分布、叶肉细胞功能、矿质营养、限制因素及实验设计。所有内容均基于 CAIE 官方考纲、超过 15 份历年真题（2018–2025）及官方评分标准。  
+> 本文档详细解释光合作用的每一个环节，包括叶片结构、气孔分布、叶肉细胞功能、矿质营养、限制因素及实验设计。所有内容均基于 CAIE 官方考纲及官方评分标准。 
 > 适合系统学习，每个概念都配有 **物理原理**、**结构‑功能联系** 和 **考试常见表述**。
 
 ---

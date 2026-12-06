@@ -2,7 +2,7 @@
 
 > **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 
-> This document is based on the latest CAIE syllabus, over 15 past papers and official mark schemes. It covers the definition of excretion, major excretory organs, kidney structure and function, nephron (ultrafiltration, selective reabsorption, urine formation), the role of the liver (deamination), assimilation, importance of excretion, and all other key topics.  
+> This document is based on the latest CAIE syllabus. It covers the definition of excretion, major excretory organs, kidney structure and function, nephron (ultrafiltration, selective reabsorption, urine formation), the role of the liver (deamination), assimilation, importance of excretion, and all other key topics. 
 > Each concept includes **standard definitions**, **keywords**, **structure‑function links** and **exam traps** – ready for Paper 2 and Paper 4.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -59,7 +59,7 @@ The urinary system filters blood and produces and excretes urine.
 | **肾动脉** | Renal artery | carries oxygenated blood from the aorta to the kidney. |
 | **肾静脉** | Renal vein | carries filtered blood from the kidney back to the inferior vena cava. |
 
-> **Scope note**: Core 3 requires labelling only the **kidneys, ureters, bladder and urethra**. The **renal artery, renal vein** and **skin** (see 13.1.3) are (Beyond syllabus) – fair game if they appear in a question, but not a required labelling item.
+> **Scope note**: the Topic 13 Core 3 labelling requirement covers only the **kidneys, ureters, bladder and urethra**. However, the **renal artery and renal vein are examinable – they belong to Topic 9.3 Core 3(c)** (Topic 13 often uses this pair to ask about differences in blood composition). Only the **skin excretion route** (see 13.1.3) is *(Beyond syllabus)*.
 
 > **Trap**: Distinguish between the **ureter** (connects kidney to bladder) and **urethra** (carries urine out of the body).
 
@@ -191,7 +191,7 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 - [ ] Identify the major excretory organs and their products (lungs: CO₂; kidneys: urea/water/ions; skin: water/salt/small amount of urea).
 - [ ] Explain the importance of excreting CO₂ via the lungs (maintains blood pH).
 - [ ] Label the kidney, ureter, bladder and urethra on a diagram (the required Core 3 range, and know the English terms).
-- [ ] Additionally recognise the renal artery, renal vein and the skin excretion route (**Beyond syllabus**, not examinable).
+- [ ] Recognise the renal artery and renal vein (examinable – Topic 9.3 Core 3(c)); the skin excretion route is *(Beyond syllabus)*.
 - [ ] Describe the internal structure of the kidney (cortex and medulla).
 - [ ] Describe the structure of a nephron (glomerulus, Bowman’s capsule, proximal convoluted tubule, loop of Henle, distal convoluted tubule, collecting duct).
 - [ ] Explain the three steps of urine formation: ultrafiltration, selective reabsorption and urine formation.
@@ -203,4 +203,4 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 
 ---
 
-> This document covers all IGCSE Biology Topic 13 content for the 2026–2028 syllabus, based on 15+ past papers and official mark schemes. It has been corrected and supplemented with: accurate description of glomerulus/Bowman’s capsule, summary of selective reabsorption, English terms for ureter/urethra, and the importance of excretion. For other topics, please refer to the corresponding notes.
+> This document covers all IGCSE Biology Topic 13 content for the 2026–2028 syllabus. For other topics, please refer to the corresponding notes.

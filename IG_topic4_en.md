@@ -4,7 +4,7 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 > **🔬 Complete Notes (Core & Supplement, 2026–2028 Syllabus + Exam‑Style Additions)**
 
-> Compiled using the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. Includes element composition, food tests, carbohydrates, fats, proteins, vitamin C and DNA. (Enzymes moved to Topic 5; water moved to Topic 3.) **Monosaccharides / disaccharides / polysaccharides are high‑frequency exam topics – fully covered even though not explicitly listed in the syllabus.**  
+> Compiled using the latest CAIE syllabus. Includes element composition, food tests, carbohydrates, fats, proteins, vitamin C and DNA. (Enzymes moved to Topic 5; water moved to Topic 3.) **Monosaccharides / disaccharides / polysaccharides are high‑frequency exam topics – fully covered even though not explicitly listed in the syllabus.** 
 > Each concept gives **standard definitions**, **keywords**, **examples** and **exam traps** – ready for Paper 2 and Paper 4.
 
 ---
@@ -210,4 +210,4 @@
 
 ---
 
-> This document covers **all** IGCSE Biology Topic 4 content for the 2026–2028 syllabus. It also includes the high‑frequency **monosaccharide/disaccharide/polysaccharide** classification that appears in past papers. Based on 15+ past papers and official mark schemes. For other topics, please refer to the respective notes.
+> This document covers **all** IGCSE Biology Topic 4 content for the 2026–2028 syllabus. It also includes the high‑frequency **monosaccharide/disaccharide/polysaccharide** classification that appears in past papers. For other topics, please refer to the respective notes.

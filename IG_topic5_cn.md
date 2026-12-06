@@ -2,7 +2,7 @@
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
-本文档严格依据 **CAIE 2026–2028 考纲**（第 5.1 节，第 17 页）编写，覆盖 **Paper 2（选择题）** 和 **Paper 4（理论题）** 的全部内容。所有内容均与超过 15 份历年真题（2017–2025）及权威来源交叉核对，确保准确无误。本资源适合首次系统学习与深入理解，提供详尽解释并指出常见误区。
+本文档严格依据 **CAIE 2026–2028 考纲**（第 5.1 节，第 17 页）编写，覆盖 **Paper 2（选择题）** 和 **Paper 4（理论题）** 的全部内容。本资源适合首次系统学习与深入理解，提供详尽解释并指出常见误区。
 
 ## 附录 A 考纲对照
 
@@ -206,7 +206,7 @@
 
 ---
 
-**本文档完整覆盖了 CAIE IGCSE Biology 0610 （2026–2028） Topic 5 的考纲要求，适合首次深度学习，并提供解答试题所需的全部理论知识与实验技能。**
+> 本文档依据 CAIE 0610 (2026–2028) 考纲逐条编写；不在考纲内的内容已标注（超纲拓展）。
 
 ---
 

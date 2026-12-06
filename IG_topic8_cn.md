@@ -2,7 +2,7 @@
 
 > **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 
-> This document is based on the latest CAIE syllabus, over 15 past papers (2018–2025) and official mark schemes. It covers the structure and function of xylem and phloem, water and mineral uptake, transpiration, factors affecting transpiration, experiments, phloem translocation, source-sink relationships, and all other key topics.  
+> This document is based on the latest CAIE syllabus. It covers the structure and function of xylem and phloem, water and mineral uptake, transpiration, factors affecting transpiration, experiments, phloem translocation, source-sink relationships, and all other key topics. 
 > Each concept is presented with **standard definitions**, **key words**, **structure-function links**, **examples** and **exam traps**, ready for Paper 2 and Paper 4.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories

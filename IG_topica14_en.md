@@ -2,7 +2,7 @@
 
 > **Important Notes**
 
-> This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 14, pages 30–33) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with the official syllabus, syllabus checklists from chem‑bio.info, over 15 past papers (2017–2025), and authoritative revision sources including Save My Exams, IITian Academy, Tutopiya, and Sparkl. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
+> This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 14, pages 30–33) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**.info,. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -419,4 +419,4 @@ A **tropism** is a directional growth response of a plant, in which the directio
 
 ---
 
-**This document fully covers the Topic 14 syllabus requirements for CAIE IGCSE Biology 0610 (2026–2028). It is designed for deep first‑time learning and provides all the theoretical knowledge and practical skills needed to answer exam questions confidently.**
+> Written against the CAIE 0610 (2026–2028) syllabus section by section; content outside the syllabus is labelled *(Beyond syllabus)*.

@@ -5,9 +5,8 @@
 
 > **Important Notes**
 
-This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 10, pages 26–27) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross‑checked with the official syllabus and more than 15 past papers (2017–2025) and authoritative sources, including Save My Exams, Chem‑Bio syllabus checklists, Sparkl, and other teacher‑verified materials. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
+This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 10, pages 26–27) and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 
-This version has been refined to improve clarity, precision, and alignment with syllabus terminology, making it even easier to learn and revise.
 
 ## Appendix A Syllabus Mapping
 
@@ -168,7 +167,7 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 
 ---
 
-**This document fully covers the Topic 10 syllabus requirements for CAIE IGCSE Biology 0610 (2026–2028). It is designed for deep first‑time learning and provides all the theoretical knowledge and practical skills needed to answer exam questions confidently.**
+> Written against the CAIE 0610 (2026–2028) syllabus section by section; content outside the syllabus is labelled *(Beyond syllabus)*.
 
 ---
 

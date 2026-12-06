@@ -5,7 +5,7 @@
 
 > **Important Notes**
 
-This document is written strictly according to the **CAIE 2026–2028 syllabus** and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**. All content has been cross-checked with more than 15 past papers (2017–2025) and authoritative sources to ensure accuracy.
+This document is written strictly according to the **CAIE 2026–2028 syllabus** and covers all content for **Paper 2 (Multiple Choice)** and **Paper 4 (Theory)**.
 
 ## Appendix A Syllabus mapping
 
