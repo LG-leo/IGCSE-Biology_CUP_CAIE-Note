@@ -84,8 +84,8 @@
 ### 17.3.1 🔹 Definition
 
 - **Meiosis** is involved in the **production of gametes** (sperm and egg cells).
-- It is a **reduction division**:
-  - **Chromosome number is halved**: diploid (2n) → haploid (n)
+- It is a **reduction division** – a division that **halves the chromosome number**:
+  - **Result: chromosome number halved** – diploid (2n) → haploid (n)
   - Produces **genetically different** cells (increases genetic variation).
 
 ### 17.3.2 🔹 Key Points Summary
@@ -110,7 +110,7 @@
 |------|-----------|
 | **Inheritance** | The **transmission of genetic information** from generation to generation |
 | **Genotype** | The **genetic make-up** of an organism, described in terms of the alleles present |
-| **Phenotype** | The **observable features** of an organism (e.g. flower colour, blood type, height) |
+| **Phenotype** | The **observable features** of an organism (e.g. flower colour, blood type, earlobes, pea seed shape) |
 | **Homozygous** | Having **two identical alleles** of a particular gene (e.g. AA or aa) |
 | **Heterozygous** | Having **two different alleles** of a particular gene (e.g. Aa) |
 | **Dominant allele** | An allele that is **expressed if present** in the genotype (shown with a capital letter, e.g. A) |
@@ -132,24 +132,16 @@
 
 Parental genotypes: Aa × Aa
 
-```
-        A       a
-   A ┌──────┬──────┐
-     │  AA   │  Aa   │
-     │Purple │Purple │
-   a ├──────┼──────┤
-     │  Aa   │  aa   │
-     │Purple │White  │
-     └──────┴──────┘
-```
+| Gametes | A | a |
+| :--- | :--- | :--- |
+| **A** | AA (Purple) | Aa (Purple) |
+| **a** | Aa (Purple) | aa (White) |
 
 Phenotypic ratio: Purple : White = **3 : 1**
 
 ### 17.4.4 🔹 Pedigree Diagrams
 
 - You should be able to **interpret pedigree diagrams** to determine the inheritance pattern of a given characteristic (dominant or recessive).
-
----
 
 ### 17.4.5 🔹 Supplement Content
 

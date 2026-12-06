@@ -24,14 +24,14 @@
 
 ### 16.1.1 What is asexual reproduction?
 
-Asexual reproduction is a process resulting in the production of **genetically identical offspring** (clones) from **one parent**. It does not involve gametes (sex cells) or fertilisation. Cell division occurs by **mitosis**, which produces exact copies of the parent cell's genetic material. The offspring have exactly the same genes as the parent – they are **clones** .
+Asexual reproduction is a process resulting in the production of **genetically identical offspring** (clones) from **one parent**. It does not involve gametes (sex cells) or fertilisation. Cell division occurs by **mitosis** in eukaryotes (bacteria divide by **binary fission**), producing exact copies of the parent cell's genetic material. The offspring have exactly the same genes as the parent – they are **clones** .
 
 Key features of asexual reproduction:
 - Only **one parent** is involved 
 - No fusion of gametes
 - No mixing of genetic information
 - Offspring are **genetically identical** to the parent and to each other 
-- Cell division occurs by **mitosis** 
+- Cell division: **mitosis** in eukaryotes; **binary fission** in bacteria – both give genetically identical daughter cells
 
 ### 16.1.2 Examples of asexual reproduction
 
@@ -191,7 +191,7 @@ Wind‑pollinated flowers look very different from insect‑pollinated flowers. 
 2. **Germination** – the pollen grain absorbs sugar solution from the stigma and germinates, producing a **pollen tube**.
 3. **Pollen tube growth** – the pollen tube grows **down the style** towards the ovary. The tube secretes enzymes to digest its way through the style tissue. The pollen tube nucleus stays at the tip, directing growth.
 4. **Entry into the ovule** – the pollen tube enters the ovary and reaches a tiny opening (the micropyle) at the end of an ovule.
-5. **Fertilisation** – the tip of the pollen tube breaks, releasing the **male nucleus**. This nucleus travels down the pollen tube and **fuses with the female nucleus** inside the ovule, forming a **zygote**.
+5. **Fertilisation** – the pollen tube **enters the ovule**; its tip then breaks, releasing the **male nucleus**, which **fuses with the female nucleus** inside the ovule to form a **zygote**.
 6. **Post‑fertilisation changes** – The zygote develops into an **embryo plant** within the seed. The ovule develops into a **seed**. The ovary develops into a **fruit** (which encloses the seeds and aids their dispersal). Other flower parts (sepals, petals, stamens, stigma, style) wither and fall off.
 
 ### 16.3.6 Seed germination
@@ -297,7 +297,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | **Size** | Very small (~45 µm long) – among the smallest cells in the human body | Large (~0.15 mm diameter) – just visible to the naked eye. The largest cell in the human body |
 | **Structure** | Highly specialised: head region (nucleus + acrosome), mid‑piece (mitochondria), flagellum | Round, relatively unspecialised, surrounded by a jelly coat |
 | **Motility** | Capable of locomotion – actively swims using its flagellum | Not capable of locomotion – moved passively by cilia in the oviduct and by contractions of the oviduct wall |
-| **Numbers produced** | Produced in **huge numbers** every day after puberty (~100‑300 million released per ejaculation) | Thousands of immature eggs in each ovary, but usually only **one** matures and is released per menstrual cycle (ovulation). Only around 400–500 are ovulated over a woman's reproductive lifetime |
+| **Numbers produced** | Produced in **huge numbers** every day after puberty (~100‑300 million released per ejaculation) | About a **million** primary follicles in each ovary at birth, falling to a few hundred thousand by puberty; usually only **one** matures and is released per menstrual cycle (ovulation), and only around 400–500 are ovulated over a woman's reproductive lifetime |
 
 ### 16.4.6 Early development: zygote to implantation
 
@@ -375,7 +375,7 @@ The menstrual cycle is described in terms of **changes in the ovaries** and **ch
 | **Day 1–5** (Menstruation) | Hormone levels are low; **a new batch of follicles begins to develop under the influence of FSH** | The uterine lining **breaks down and is shed** as menstrual blood through the vagina (commonly called a "period")  |
 | **Day 6–13** (Follicular phase) | A **follicle** (a sac containing an immature egg) develops in the ovary. The follicle produces oestrogen  | The lining of the uterus **begins to thicken** again in response to oestrogen – becomes spongy and rich in blood vessels to prepare for possible implantation  |
 | **Day 14** (Ovulation) | **Ovulation**: a mature egg is released from the ovary. The egg is swept into the oviduct by the funnel‑shaped end of the oviduct  | The lining is now **thick and rich in blood vessels**, ready to receive a fertilised egg (zygote)  |
-| **Day 15–28** (Luteal phase) | The empty follicle (after the egg has been released) becomes the **corpus luteum** (Latin for "yellow body"). The corpus luteum secretes progesterone . | The lining **remains thick** and well‑supplied with blood under the influence of progesterone, ready for implantation . If no fertilisation occurs, the corpus luteum breaks down (usually around day 26–28), progesterone levels drop, and the lining is no longer maintained → this triggers the start of a new cycle (Day 1: menstruation). |
+| **Day 15–28** (Luteal phase) | The empty follicle (after the egg has been released) becomes the **corpus luteum** (Latin for "yellow body"). The corpus luteum secretes progesterone . | The lining **remains thick** and well‑supplied with blood under the influence of progesterone, ready for implantation . If no fertilisation occurs, the corpus luteum degenerates (breaks down), usually around day 26–28; progesterone levels drop, and the lining is no longer maintained → this triggers the start of a new cycle (Day 1: menstruation). |
 
 **If fertilisation occurs**: The zygote implants into the thick uterine lining. The developing embryo produces a hormone (hCG – human chorionic gonadotropin) that keeps the corpus luteum alive, so progesterone levels stay high and the lining is maintained. No menstruation occurs – this is the earliest sign of pregnancy.
 

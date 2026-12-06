@@ -32,11 +32,23 @@ Drugs work by interfering with normal biochemical pathways in cells. Most medici
 **How antibiotics work:**
 - Different antibiotics work in different ways. For example, some antibiotics (such as penicillin) interfere with the synthesis of the bacterial **cell wall**. Without a properly formed cell wall, bacteria absorb too much water by osmosis and burst (lyse).
 - Other antibiotics inhibit protein synthesis in bacteria, preventing them from making essential enzymes and structural proteins.
-- Because antibiotics target structures or processes that are specific to **bacterial cells** and are not present in human cells, they do **not** harm our own cells.
+- Antibiotics do **not** harm our own cells because they target structures that are **unique to bacterial cells** (such as the cell wall), or molecules that differ enough from the human version – for example bacterial **70S** ribosomes differ from the **80S** ribosomes of human cells, and the drug binds only the bacterial type, so protein synthesis in human cells is unaffected. (Beyond syllabus: the 70S/80S distinction itself is not required – just understand that the target either does not exist in human cells or differs enough from ours.)
 
 **Key point – antibiotics do NOT kill viruses:**
 - Viruses do not have their own metabolic machinery – they use the host cell’s machinery to replicate. Antibiotics cannot target viruses because viruses do not possess the structures (such as cell walls or bacterial‑specific ribosomes) that antibiotics act upon.
 - Treating a viral infection (such as influenza, the common cold or COVID‑19) with antibiotics is ineffective. This is a critical public health fact, and overuse of antibiotics for viral illnesses is a key driver of antibiotic resistance.
+
+#### 15.1.2.1 Bacterial vs viral diseases
+
+Whether an antibiotic works depends on the **type of pathogen**, not on the symptoms:
+
+| Aspect | Bacterial disease | Viral disease |
+| :--- | :--- | :--- |
+| **Examples** | Cholera, tuberculosis, MRSA, salmonella food poisoning | Influenza, HIV, measles, the common cold, COVID‑19 |
+| **Do antibiotics work?** | **Yes** (provided the strain is not resistant) | **No** |
+| **Why** | Antibiotics target structures unique to bacteria (cell wall) or sufficiently different from ours (70S ribosomes) | Viruses have no cell wall and no ribosomes of their own – they replicate using the host cell's machinery, so they lack any target an antibiotic could attack |
+
+> ⚠ Cholera is caused by a **bacterium** (*Vibrio cholerae*) – see **Topic 10, 10.1.9**. Do not mistake it for a virus just because it is a water‑borne infectious disease. Of the pathogens named above, only cholera (10.1.9), MRSA (15.1.4) and HIV (16.6) are named in the syllabus; the other disease names are (Beyond syllabus) examples.
 
 ### 15.1.3 Antibiotic Resistance
 
