@@ -1,0 +1,50 @@
+name: Rebuild site
+
+# 内容一改就重新生成根目录下的站点文件并提交，GitHub Pages（main / root）随之发布。
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'IG_*.md'
+      - 'README.md'
+      - 'syllabus_CAIE_26~28.md'
+      - 'web/**'
+      - 'tools/build_site.mjs'
+      - 'tools/check_site.mjs'
+      - 'tools/vendor/**'
+      - '_config.yml'
+      - '.github/workflows/rebuild-site.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-site
+  cancel-in-progress: true
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Build into .site-build
+        run: node tools/build_site.mjs --out .site-build --strict
+      - name: Verify
+        run: node tools/check_site.mjs --dir .site-build
+      - name: Publish into repo root
+        run: node tools/build_site.mjs --publish
+      - name: Commit if changed
+        run: |
+          git config user.name  'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -A -- '*.html' 'search.json' assets
+          if git diff --cached --quiet; then
+            echo '站点无变化，跳过提交'
+          else
+            git commit -m 'chore(site): 自动重建站点产物 [skip ci]'
+            git push
+          fi

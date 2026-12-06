@@ -17,29 +17,35 @@
 | `web/assets/app.js` | 主题切换、移动端抽屉、全文搜索、本页目录高亮、阅读进度 |
 | `web/data/topics.json` | 21 个 Topic 的清单：编号、中英标题、文件名、官方小节号 |
 | `web/assets/img/` | 从正文外链本地化下来的插图（T6 叶片横切面、T7 消化道） |
-| `_site/` | 构建产物（已 gitignore） |
+| `_site/`、`.site-build/` | 构建暂存目录（已 gitignore，不提交） |
+| `index.html`、`t01-cn.html`…、`assets/`、`search.json` | **站点产物，待在仓库根目录**（GitHub Pages 走 main / root）；由 `--publish` 生成，禁止手改 |
+| `_config.yml` | Jekyll 配置：排除 `tools/ web/ old/` 等源码目录 |
 
 ## 本地构建
 
 ```bash
-node tools/build_site.mjs                 # 输出到 ./_site
-node tools/build_site.mjs --out /tmp/site # 输出到别处预览
+node tools/build_site.mjs                 # 输出到 ./_site（预览用）
+node tools/build_site.mjs --out /tmp/site # 输出到别处
 node tools/build_site.mjs --strict        # 有 warning 即失败（CI 用）
+node tools/build_site.mjs --publish       # 构建到 .site-build，再同步到仓库根目录（发布用）
 node tools/check_site.mjs --dir _site     # 校验产物，有 ERROR 则退出码 1
 ```
 
 不需要 `npm install`，不需要联网。Node ≥ 18。
 
-## 两条部署路线（二选一，改一次仓库设置即可）
+## 部署方式（当前：分支发布，不需要改任何仓库设置）
 
-1. **GitHub Actions（推荐）**：仓库 Settings → Pages → Source 选 **GitHub Actions**。
-   之后每次 push 到 `main` 且改动涉及内容/样式/脚本时，`.github/workflows/pages.yml`
-   会自动 `build --strict` → `check_site` → 发布。内容一改，站点自动跟上。
-2. **纯静态目录**：`node tools/build_site.mjs --out docs`，提交 `docs/`，
-   Settings → Pages → Source 选 `main` / `docs`。
-   代价是产物要进版本库，且 `docs/` 会与现有 `ALIGN_*.md` 混在一起。
+GitHub Pages 设置为 **Deploy from a branch → `main` / `(root)`**，用的是内置 Jekyll。
 
-产物自带 `.nojekyll`，不需要 Jekyll。
+- 根目录的 `index.html` 会**盖过** `README.md` 成为站点首页 —— 首页即 21 个 Topic 的直达目录，
+  不再是 README 的单页渲染。`index-en.html` 是英文版首页。
+- 站点文件由 `node tools/build_site.mjs --publish` 写入仓库根目录：
+  `index.html` / `t01-cn.html … t21-en.html` / `about.html` / `syllabus.html` / `404.html` /
+  `search.json` / `assets/`。**这些是产物，改内容请改 `IG_*.md` 后重建，不要手改。**
+- `.github/workflows/rebuild-site.yml` 会在内容或构建脚本变更时自动执行
+  `build --strict → check_site → --publish → 自动提交`，因此正常情况你**不需要**手动重建。
+- 根目录**不放** `.nojekyll`：Jekyll 保持开启，旧的 `IG_Topic1_CN.html` 一类链接不会失效。
+- `.site-build/` 是暂存目录，`rm` 掉后重建即可，不提交。
 
 ## 构建期硬约束（故意的，别绕过）
 
@@ -67,3 +73,5 @@ node tools/check_site.mjs --dir _site     # 校验产物，有 ERROR 则退出�
 - 搜索是客户端 substring 匹配：中文不分词、按子串命中；英文按空白分词。索引 `search.json`
   约 940KB，首次聚焦搜索框时才加载。
 - PDF 附件 `697203-2026-2028-syllabus.pdf` 未纳入站点。
+- 站点 URL 直接挂在仓库根路径下（`…/IGCSE-Biology_CUP_CAIE-Note/t01-cn.html`），
+  没有子目录前缀；若日后改用 Actions 发布，可把产物放到独立目录、URL 保持不变。

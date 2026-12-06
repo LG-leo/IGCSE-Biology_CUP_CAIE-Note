@@ -5,6 +5,8 @@
  *   node tools/build_site.mjs                # -> ./_site
  *   node tools/build_site.mjs --out docs     # -> ./docs  (GitHub Pages: main /docs)
  *   node tools/build_site.mjs --out _site --strict   # exit 1 on any warning
+ *   node tools/build_site.mjs --publish              # build, then copy into the repo root
+ *                                                    # (GitHub Pages serves main / root)
  *
  * No dependencies: the GFM parser is vendored in tools/vendor/marked.min.js.
  */
@@ -24,8 +26,10 @@ const opt = (name, dflt) => {
   const i = argv.indexOf('--' + name);
   return i >= 0 && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[i + 1] : dflt;
 };
-const OUT = path.resolve(ROOT, opt('out', '_site'));
 const STRICT = argv.includes('--strict');
+const PUBLISH = argv.includes('--publish');
+const OUT = PUBLISH ? path.join(ROOT, '.site-build') : path.resolve(ROOT, opt('out', '_site'));
+if (OUT === ROOT) throw new Error('拒绝把站点直接构建到仓库根目录（会删掉仓库）：请用 --publish');
 const warnings = [];
 const warn = (m) => { warnings.push(m); console.warn('  ! ' + m); };
 
@@ -373,6 +377,38 @@ writePage('404.html', render({
 // assets
 fs.cpSync(path.join(ROOT, 'web/assets'), path.join(OUT, 'assets'), { recursive: true });
 fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
+
+if (PUBLISH) publishToRoot();
+
+function publishToRoot() {
+  // GitHub Pages for this repo is "Deploy from a branch: main / (root)". Generating the
+  // site straight into the root would nuke the repo, so we build in .site-build and copy
+  // the produced files over the top. Only files this build produces are touched.
+  if (OUT === ROOT) throw new Error('refuse to publish into the repo root');
+  const produced = [];
+  (function walk(dir) {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p = path.join(dir, e.name);
+      if (e.isDirectory()) walk(p);
+      else produced.push(path.relative(OUT, p));
+    }
+  })(OUT);
+
+  const skip = new Set(['.nojekyll']); // keep Jekyll enabled at the repo root (old IG_*.html URLs keep working)
+  const keep = produced.filter((f) => !skip.has(path.basename(f)));
+  const keepSet = new Set(keep);
+
+  let removed = 0;
+  for (const f of fs.readdirSync(ROOT)) {
+    if (/^t\d\d-(cn|en)\.html$/.test(f) && !keepSet.has(f)) { fs.rmSync(path.join(ROOT, f)); removed++; }
+  }
+  for (const f of keep) {
+    const dest = path.join(ROOT, f);
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    fs.copyFileSync(path.join(OUT, f), dest);
+  }
+  console.log(`published ${keep.length} files into the repo root${removed ? `, removed ${removed} stale page(s)` : ''}`);
+}
 
 const pages = fs.readdirSync(OUT).filter((f) => f.endsWith('.html')).length;
 const kb = (p) => Math.round(fs.statSync(p).size / 1024);

@@ -1,0 +1,16 @@
+# GitHub Pages 设置：Deploy from a branch → main / (root)，使用内置 Jekyll。
+#
+# 根目录下的 index.html / index-en.html / t01-cn.html … t21-en.html / about.html /
+# syllabus.html / 404.html / search.json / assets/ 全部由 `node tools/build_site.mjs --publish`
+# 生成，**不要手改**；改内容请改 IG_*.md，然后重新构建（CI 也会自动重建）。
+#
+# 下面排除的是"源"而不是"站点"，减少 Pages 构建噪声、避免把源码当页面发布。
+exclude:
+  - _site
+  - .site-build
+  - tools
+  - web
+  - old
+  - node_modules
+
+# 保留原有行为：IG_*.md 仍会被 Jekyll 渲染成 IG_*.html（历史链接不断）

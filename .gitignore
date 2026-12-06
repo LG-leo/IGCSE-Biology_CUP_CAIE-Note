@@ -6,3 +6,6 @@ __pycache__/
 
 # generated site
 _site/
+
+# site build staging
+.site-build/
