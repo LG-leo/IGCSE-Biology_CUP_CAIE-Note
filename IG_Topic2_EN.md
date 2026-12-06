@@ -39,6 +39,18 @@
 
 > **⭐ Paper 4 template**: If asked “State two structures present in plant cells but absent in animal cells”, give **cell wall**, **chloroplast**, **large vacuole** (any two). But remember chloroplasts are only found in photosynthetic parts.
 
+> **Recognising cell structures in diagrams and photomicrographs (how to answer the 2.1 "identify" statement: position → relative size → shape → neighbours → rule out the look-alike)**
+>
+> - **Recognising the nucleus**: ① position – usually **central or pushed to one side** (central in animal cells; squeezed to the edge by the large vacuole in plant cells). ② shape – one **rounded or oval mass with a clear outline**, containing a darker spot (nucleolus). ③ neighbours – surrounded by cytoplasm and **never in direct contact with the cell wall**. ④ most easily confused with the **vacuole**: both are "large, round and membrane-bound", but the vacuole is uniformly pale and empty-looking while the nucleus has internal texture. Seeing the double membrane requires an electron microscope (Beyond syllabus).
+> - **Recognising the (large) vacuole**: ① position – occupies **most of the volume** of a plant cell, pushing the nucleus and cytoplasm aside. ② shape – the **largest** rounded/oval space in the whole image, with a thin, smooth edge. ③ neighbours – pressed against the inside of the cell wall, with only a thin film of cytoplasm outside it. ④ most easily confused with an **air bubble** in a slide (thick black edge, too perfectly round) and with the nucleus.
+> - **Recognising chloroplasts**: ① position – mainly **around the edge** of the cell, in the thin layer of cytoplasm between the cell wall and the vacuole (typical of mesophyll cells; absent from root cells and onion epidermis). ② shape – small **green** oval/lens-shaped bodies. ③ neighbours – numerous and evenly small, often **lined up just inside the cell wall**. ④ most easily confused with the nucleus and mitochondria: only chloroplasts are **green** by themselves, which is the one colour clue; if the image is stained the colour is unreliable, so use "lined up inside the wall" instead.
+> - **Recognising mitochondria**: ① position – scattered anywhere in the cytoplasm, no fixed place. ② shape – rod-shaped or oval bodies about 1 µm long. ③ neighbours – lying free in the cytoplasm, not attached to the membrane or wall. ④ most easily confused with ribosomes (smaller, no internal detail); under a light microscope only dots or short rods show up – the double membrane and cristae need an electron microscope (Beyond syllabus).
+> - **Recognising ribosomes**: ① position – free in the cytoplasm, or attached to the rough endoplasmic reticulum (Beyond syllabus). ② shape – the **smallest** granules in the image (about 20 nm), uniform tiny dots. ③ neighbours – single, or in rows on the surface of a membrane. ④ most easily confused with the grainy "noise" of an electron micrograph; **they are never visible under a light microscope – only in electron micrographs**.
+> - **Recognising the cell wall**: ① position – the **outermost layer** of the cell. ② shape – a **thick, straight** line that makes the cell a regular polygon or box. ③ neighbours – two adjacent cells share one wall (it looks like a double line), and the cell membrane lies just inside it. ④ most easily confused with the cell membrane: the membrane is too thin to see with a light microscope, so **any visible outer frame is the wall**.
+>
+> **Plant vs animal cell – the one-look test (three give-aways)**: check only three things – **cell wall / large vacuole / chloroplasts**. Any one present → plant cell; all three absent → animal cell.
+> Three cautions: ① the **nucleus, cell membrane, cytoplasm, mitochondria and ribosomes are present in both** and can never be used to separate them (the commonest lost mark); ② chloroplasts occur only in green parts, so **a root-tip cell without chloroplasts is still a plant cell** – the priority is "cell wall + large vacuole" first, chloroplasts second; ③ **bacteria have a cell wall too**, but bacterial cells are much smaller, usually rod- or sphere-shaped and have **no nucleus** – never call something a plant cell just because it has a wall.
+
 ---
 
 ### 2.1.2 Bacterial cell
@@ -193,7 +205,7 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 
 ## Appendix B Syllabus Checklist
 
-- [ ] Draw and label animal and plant cells (cell membrane, nucleus, cytoplasm, mitochondria, ribosomes; plant add cell wall, chloroplasts, large vacuole) – note chloroplasts only in green parts.
+- [ ] **Identify** (point out and name in a diagram or photomicrograph) the main organelles of animal and plant cells (cell membrane, nucleus, cytoplasm, mitochondria, ribosomes; plant add cell wall, chloroplasts, large vacuole) – note chloroplasts only in green parts. **Drawing cells is not part of the 2.1 statement** (its verb is "identify in diagrams and images", not "draw").
 - [ ] State the functions of organelles (mitochondria, chloroplasts, ribosomes, cell membrane, etc.)
 - [ ] List at least three differences between animal and plant cells.
 - [ ] Describe adaptations of: root hair cell, red blood cell, sperm cell, **egg cell**, neurone, palisade mesophyll, sieve tube, xylem vessel, **ciliated epithelial cell**.

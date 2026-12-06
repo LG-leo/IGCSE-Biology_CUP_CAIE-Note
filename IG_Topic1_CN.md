@@ -178,8 +178,10 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | **Root system** | Fibrous/adventitious roots from rhizome (no tap-root) | **Fibrous** (many similarly sized roots from base) | **Tap-root** (one main root, smaller lateral roots) |
 | **Vascular bundles** | Loose ring (less distinct) | **Scattered** (no distinct arrangement) | **Arranged in a ring** (distinct) |
 | **Floral parts** | None (spores) | **Multiples of 3** | **Multiples of 4 or 5** |
-| **Secondary growth** | Limited / absent | Generally absent (mostly herbaceous) | Usually present (most woody plants) |
+| **Secondary growth**（超纲拓展） | Limited / absent | Generally absent (mostly herbaceous) | Usually present (most woody plants) |
 | **Examples** | Dryopteris filix-mas (male fern) | Zea mays (maize) / grasses, lilies, orchids, palms | Rosa spp. (rose) / beans, oaks, sunflowers |
+
+> **Secondary growth 不是 0610 要求的内容**（超纲拓展），列出来只是因为干扰项有时会提"木本茎"；必背的是子叶数、叶脉、根系、维管束排列和花部基数。
 
 ### 1.3.4 脊椎动物五大纲 (Vertebrate Classes) – 详细版
 
@@ -242,7 +244,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 |:---|:---|:---|
 | "All insects have wings." | ❌ | 部分昆虫（如 ants、worker termites）无翅膀 |
 | "All arthropods have antennae." | ❌ | 蛛形纲没有触角 |
-| "All arthropods have 6 legs." | ❌ | 只有昆虫是 3 pairs (6 legs) |
+| "All arthropods have 6 legs." | ❌ | 只有**昆虫 3 对（6 条腿）**；**蛛形纲 4 对（8 条腿）**；**甲壳纲通常 5 对（10 条腿）**；**多足类每个体节 1–2 对（蜈蚣 1 对、马陆 2 对），腿很多** |
 | "All arthropods have an exoskeleton." | ✅ | 所有节肢动物都有外骨骼，这是它们的共有特征 |
 | "Crustaceans always live in water." | ❌ | 大部分生活在水中，但有些（如 woodlice）生活在潮湿的陆地环境中 |
 | "Myriapods include centipedes and millipedes." | ✅ | 多足类包括蜈蚣（centipedes）和马陆（millipedes） |
@@ -263,7 +265,7 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | Bacteria have a true nucleus | Bacteria (prokaryotes) have **no true nucleus**, DNA is circular and free in the cytoplasm | 1.3 |
 | Mule is a species | Horse and donkey are **different species** (mule is infertile) | 1.2 |
 | Binomial name as *Homo Sapiens* | Genus capitalised, species lower case: ***Homo sapiens*** (italicised or underlined) | 1.2 |
-| All arthropods have 6 legs | Insects 3 pairs (6 legs); arachnids 4 pairs (8 legs); crustaceans usually **5 pairs (10 legs)** | 1.3 |
+| All arthropods have 6 legs | Insects **3 pairs (6 legs)**; arachnids **4 pairs (8 legs)**; crustaceans usually **5 pairs (10 legs)**; myriapods **1–2 pairs per segment** (centipedes 1 pair, millipedes 2 pairs) → many legs | 1.3 |
 | 把「10 条腿」当成「10 对足」 | 甲壳纲通常 **5 对足（10 条腿）**；昆虫 3 对、蛛形纲 4 对——数的是「对」不是「条」 | 1.3 |
 | All plants reproduce by seeds | Ferns reproduce by **spores** | 1.3 |
 | All vertebrates have lungs | Fish have **gills**; some amphibians use **skin** | 1.3 |

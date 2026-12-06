@@ -127,14 +127,25 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 
 #### 1.3.3.2 Flowering Plants (Angiosperms)
 
-| Feature | Monocotyledons | Dicotyledons |
-|:---|:---|:---|
-| Cotyledons | 1 | 2 |
-| Leaf venation | **parallel** | **reticulate (netted)** |
-| Root system | fibrous | tap root |
-| Vascular bundles | scattered | arranged in a ring |
-| Floral parts | multiples of 3 | multiples of 4 or 5 |
-| Examples | maize, grass, lily | rose, bean, oak |
+- Reproduce by **flowers → seeds** (not spores).
+- Two groups: **monocotyledons (monocots)** and **dicotyledons (dicots)**.
+
+#### 1.3.3.3 Monocots and Dicots – Comparison Table
+
+(The ferns column is kept so that all three plant groups can be compared in one place, exactly as in the Chinese version.)
+
+| Feature | Ferns (Pteridophytes) | Monocotyledons (Monocots) | Dicotyledons (Dicots) |
+|:---|:---|:---|:---|
+| **Seeds / Spores** | Spores only | Seeds present | Seeds present |
+| **Cotyledons** | 0 (free-living gametophyte, no cotyledon) | 1 (single seed leaf within the embryo) | 2 (two seed leaves) |
+| **Leaf venation** | Pinnate or dichotomous | **Parallel** (veins run parallel along leaf length) | **Reticulate / Netted** (veins form branching network) |
+| **Root system** | Fibrous/adventitious roots from rhizome (no tap-root) | **Fibrous** (many similarly sized roots from base) | **Tap-root** (one main root, smaller lateral roots) |
+| **Vascular bundles** | Loose ring (less distinct) | **Scattered** (no distinct arrangement) | **Arranged in a ring** (distinct) |
+| **Floral parts** | None (spores) | **Multiples of 3** | **Multiples of 4 or 5** |
+| **Secondary growth** (Beyond syllabus) | Limited / absent | Generally absent (mostly herbaceous) | Usually present (most woody plants) |
+| **Examples** | Dryopteris filix-mas (male fern) | Zea mays (maize) / grasses, lilies, orchids, palms | Rosa spp. (rose) / beans, oaks, sunflowers |
+
+> **Secondary growth** is **not required by 0610** (Beyond syllabus); it is included only because exam distractors sometimes mention "woody stems". What you must know is cotyledon number, venation, root type, vascular-bundle arrangement and floral-part number.
 
 ### 1.3.4 Vertebrate Classes (Detailed)
 
@@ -191,7 +202,7 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 | Viruses are prokaryotes | Viruses belong to **no kingdom** |
 | Fungi have cellulose cell walls | Fungi have **chitin** cell walls |
 | Bacteria have a true nucleus | Bacteria have **no true nucleus** |
-| All arthropods have 6 legs | Only insects have 3 pairs (6 legs); arachnids 4 pairs (8 legs); crustaceans usually **5 pairs (10 legs)** |
+| All arthropods have 6 legs | Only insects have **3 pairs (6 legs)**; arachnids **4 pairs (8 legs)**; crustaceans usually **5 pairs (10 legs)**; myriapods **1–2 pairs per segment** (centipedes 1 pair, millipedes 2 pairs) → many legs |
 | 10 legs means 10 pairs of legs | Crustaceans have **5 pairs** (10 legs), insects 3 pairs, arachnids 4 pairs – count **pairs**, not legs |
 | All reptiles lay eggs | Some reptiles give birth to live young |
 | All vertebrates have lungs | Fish have gills; amphibians also use skin |

@@ -116,9 +116,10 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 #### 8.3.5.2 实验步骤 (Procedure)
 1. **Cut shoot underwater** — prevents air bubbles blocking xylem / 在水下剪枝——防止气泡堵塞木质部
 2. **Insert into potometer, seal joints** with petroleum jelly / 插入蒸腾计，用凡士林密封接口
-3. **Allow to acclimatise**, then measure air bubble movement / 让植物适应，然后测量气泡移动
-4. **Change one factor** (light, temp, humidity, wind) / 改变一个因素
-5. **Repeat** for reliable results / 重复以确保结果可靠
+3. **Allow to acclimatise** (a few minutes), then reset the air bubble to the zero mark / 让植物适应环境（数分钟），再打开活塞把气泡调回零刻度
+4. **Measure** how far the air bubble moves in a measured time with a stopwatch (or the volume of water taken up) — this reading IS the raw data / 用秒表计时，读出气泡在设定时间内**移动的距离**（或吸入的水量）——这一步得到的才是原始数据
+5. **Change one factor** (light, temp, humidity, wind) and repeat the reading / 改变一个因素（光、温度、湿度、风）后重新读一次
+6. **Repeat** and take a mean for reliable results / 重复并取平均值，确保结果可靠
 
 > **容易失分的一点**：蒸腾计**并不直接测蒸腾速率**，它测的是吸水速率，只能作为估算值。
 

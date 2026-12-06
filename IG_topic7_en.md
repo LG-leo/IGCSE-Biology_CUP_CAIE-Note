@@ -70,6 +70,15 @@ The digestive system consists of the **alimentary canal** (the tube that food pa
 | **Gall bladder** | Stores bile and releases it into the duodenum via the bile duct. |
 | **Pancreas** | Produces **digestive enzymes** (amylase, protease/trypsin, lipase) and releases them into the duodenum; also secretes alkaline fluid to help neutralise stomach acid. |
 
+> **Recognising the organs of the alimentary canal in a diagram (the 7.2 identify statement: position → shape → what it joins on to)**
+>
+> - **Recognising the oesophagus**: ① position – runs **vertically down** from below the mouth and **passes through the diaphragm** into the abdomen. ② shape – a long, thin **straight tube**, clearly narrower than the stomach and intestine. ③ neighbours – it is the tube that **pierces the diaphragm**; the trachea lies in front (ventral) of it and the vertebral column behind. ④ most easily confused with the **trachea** (also a straight tube): the trachea is in front of the oesophagus and its wall shows the transverse bands of **cartilage rings**, which the oesophagus lacks.
+> - **Recognising the stomach**: ① position – upper left of the abdomen, just under the diaphragm. ② shape – a **J-shaped sac**, entrance (cardiac sphincter) at the top, exit (pyloric sphincter) at the lower right. ③ neighbours – oesophagus above, duodenum below; the **inner curve (lesser curvature) is short and concave, the outer curve (greater curvature) long and bulging**. ④ most easily confused with the **colon** (also wide): the colon is divided into bulging sacs (haustra), while the stomach wall shows longitudinal **rugae**.
+> - **Recognising the small intestine**: ① position – **central** in the abdomen, coiled below the stomach. ② shape – the **longest, thinnest, most tightly coiled** part of the whole canal. ③ neighbours – one end joins the pylorus of the stomach (duodenum), the other joins the large intestine (caecum/colon). ④ most easily confused with the **large intestine**: the large intestine is wider and frames the outside of the abdomen as a square, while the small intestine is thin and coils in the middle. In an **enlarged (sectioned) view** the small intestine is lined with **finger-like villi**, giving the lumen a feathery/radial look.
+> - **Recognising the large intestine (colon)**: ① position – **around the edge** of the abdomen, like an upside-down U or a square frame. ② shape – **wider than the small intestine** and divided into bulging **haustra**. ③ neighbours – small intestine joins at one end, rectum leads to the anus at the other. ④ most easily confused with the small intestine: "**wide and segmented = large, thin and smooth = small**".
+> - **Recognising the pancreas**: ① position – **behind the stomach**, tucked into the curve of the duodenum. ② shape – a **lobulated (bunch-of-grapes) elongated gland**, one end pointing to the left. ③ neighbours – a duct (pancreatic duct) runs **straight into the duodenum**. ④ most easily confused with the **salivary glands** (similar texture but around the mouth) and the liver (larger, one solid mass).
+> - **Recognising the liver**: ① position – **upper right of the abdomen**, just under the diaphragm. ② shape – the **largest, darkest (red-brown) gland** in the abdomen, spanning left to right, right lobe bigger than left. ③ neighbours – the small green **gall bladder** hangs beneath it and a bile duct leads to the duodenum. ④ most easily confused with the lungs: the lungs are **inside the thorax** (above the diaphragm) and are attached to the trachea and large vessels, i.e. higher up.
+
 ### 7.2.2 The five processes of the digestive system
 
 | Process | Definition |
@@ -99,6 +108,13 @@ Teeth are specialised structures that physically break food down through cutting
 | **Premolars** | Broad surface with **two cusps** | **Crushing and grinding** food |
 | **Molars** | Broad surface with four or more cusps, larger than premolars | **Crushing and grinding** food into smaller, manageable pieces |
 
+> **Recognising the four tooth types in a diagram (7.3 identify statement: count the cusps, don't judge by size)**
+>
+> - **Recognising the incisors**: ① position – **front of the mouth**, either side of the midline. ② shape – a **chisel-like single edge**, the crown flat like a spade. ③ neighbours – two per side, next to the midline and beside the canines. ④ most easily confused with the premolars: an incisor has **one straight edge**, not two cusps.
+> - **Recognising the canines**: ① position – **outside** the incisors (one per side). ② shape – **cone-shaped with a single point**, the **longest and sharpest** tooth in the set. ③ neighbours – wedged between incisor and premolar. ④ most easily confused with the incisors: a canine is a "spike", an incisor is a "spade".
+> - **Recognising the premolars**: ① position – behind the canines, two per side. ② shape – **two cusps (two cusps)** visible on the biting surface. ③ neighbours – canine in front, molar behind. ④ most easily confused with the molars: **count the cusps** – 2 → premolar, 4 or more → molar.
+> - **Recognising the molars**: ① position – **back of the mouth**, three per side (including the wisdom tooth). ② shape – **widest biting surface and the most cusps (4+)**, usually 2–3 roots. ③ neighbours – the rearmost teeth, nearest the throat. ④ most easily confused with the premolars (see above).
+
 ### 7.3.3 Structure of a tooth
 
 A tooth consists of the crown (visible part above the gum) and the root (embedded in the jaw bone).
@@ -111,6 +127,13 @@ A tooth consists of the crown (visible part above the gum) and the root (embedde
 | **Cement** (cementum) | A thin, hard, bone‑like layer covering the root of the tooth. Anchors the tooth to the jaw bone via fibres. |
 | **Gums** | Soft tissue surrounding the base of the teeth. Seals and protects deeper tissues from bacteria. |
 | **Jaw bone** | The bone in which the roots of the teeth are embedded and supported. |
+
+> **Recognising the layers in a longitudinal section of a tooth (7.3 identify statement: count outward-in, and watch the gum line)**
+>
+> - **Recognising the enamel**: ① position – the **outermost layer**, but only over the **crown**; it stops at the gum line. ② shape – the **whitest, brightest, most uniform** thick shell, thickest at the top of the crown, thinning towards the neck. ③ neighbours – the outer face is exposed to the mouth, the inner face rests on the dentine. ④ most easily confused with the cement: **the outer layer of a crown is always enamel, the outer layer of a root is always cement**.
+> - **Recognising the dentine**: ① position – **beneath the enamel** and continuous down into the root. ② shape – the **thickest middle layer**, slightly yellow, often drawn with fine radiating tubules. ③ neighbours – outside it lies enamel (crown) or cement (root); inside it surrounds the pulp cavity. ④ most easily confused with the enamel: "**white and shiny at the very top = enamel, pale yellow and taking up most of the tooth = dentine**".
+> - **Recognising the pulp**: ① position – the **central cavity** of the tooth, running from the crown down into the root. ② shape – a soft-tissue space containing thin lines (nerves) and small round holes (blood vessels). ③ neighbours – completely enclosed by dentine, with only a **small opening at the root tip** for vessels and nerves. ④ most easily confused with vessels in the jaw bone – check whether it sits in the **central cavity of the tooth itself**.
+> - **Recognising the cement**: ① position – the **outermost layer of the root** (below the gum line). ② shape – a thin, bone-like layer, often drawn with fine fibres anchoring it. ③ neighbours – outside it the periodontal membrane and jaw bone, inside it the dentine. ④ most easily confused with the enamel: **the gum line is the border – crown outside = enamel, root outside = cement**.
 
 ### 7.3.4 The role of the stomach in physical digestion
 
@@ -193,6 +216,13 @@ A single villus contains:
 
 ---
 
+> **Recognising the parts of a villus in a longitudinal/transverse section (7.5 Supplement identify statement: find the central vessel first, then check how thick the wall is)**
+>
+> - **Recognising the single layer of epithelium**: ① position – the **outermost ring** of the villus. ② shape – a single row of cells **one cell thick** (you can count one row of nuclei). ③ neighbours – the outer face is exposed to the lumen, the inner face rests on the capillaries and lacteal. ④ most easily confused with the capillary wall (also one cell thick): but a capillary has **red blood cells inside its lumen**, the epithelium does not.
+> - **Recognising the microvilli**: ① position – on the **lumen-facing surface** of the epithelial cells. ② shape – a **fine brush border of short hairs** on the epithelium, far shorter than the villus itself. ③ neighbours – outside the single epithelial layer, projecting into the lumen. ④ most easily confused with the **villus itself**: a villus is a finger-like projection in which you can see vessels and a lacteal, whereas microvilli are only the fine brush edge of the cell membrane, visible only at much higher magnification.
+> - **Recognising the capillary network**: ① position – **immediately below the epithelium**, running along the length of the villus. ② shape – a fine network of tubes; in transverse section, a **ring of small round holes** inside the epithelial ring. ③ neighbours – **parallel to, but not connected with**, the central lacteal (two separate sets of tubes). ④ most easily confused with the lacteal: capillaries contain **red blood cells**, are narrower and lie nearer the edge; the lacteal has **no red cells**, is wider and lies in the centre.
+> - **Recognising the lacteal**: ① position – the **centre** of the villus. ② shape – a **blind-ended** tube (closed at the tip, not open to the lumen) with a lumen wider than a capillary. ③ neighbours – surrounded by the capillary network, **not joined to the blood vessels**, draining downwards into lymph vessels. ④ most easily confused with the capillaries (see above). Memory hook: "**central, blind-ended, no blood cells = lacteal**".
+
 ## Appendix B Glossary
 
 | Term | Definition |
@@ -202,7 +232,12 @@ A single villus contains:
 | **Digestion** | The breakdown of large, insoluble food molecules into small, soluble molecules (involves both physical and chemical digestion). |
 | **Physical digestion** | The breakdown of food into smaller pieces without chemical change to the food molecules; increases surface area for enzyme action. |
 | **Chemical digestion** | The breakdown of large, insoluble molecules into small, soluble molecules using enzymes. |
+| **Maltase** | Enzyme located **on the membranes** of the small-intestine epithelium; hydrolyses **maltose** into **glucose** – the last step of starch digestion (Supplement). |
+| **Pepsin** | Protease secreted by the gastric glands; most active in the **acidic** stomach (pH ≈2), breaking proteins down into smaller polypeptides (Supplement). |
+| **Trypsin** | Protease secreted by the pancreas and released into the small intestine; most active in the **alkaline** conditions (pH ≈8), breaking polypeptides down into amino acids (Supplement). |
 | **Reducing sugar** | A sugar that reduces Benedict's solution (e.g. glucose, maltose). The products of amylase action on starch are **simple reducing sugars**, detectable with Benedict's test (see Topic 4 → 4.1.2). |
+| **Duodenum** | First part of the small intestine; receives **bile** from the gall bladder and **pancreatic juice** from the pancreas – the site of most chemical digestion. |
+| **Ileum** | Later part of the small intestine; **absorbs** digested nutrients through villi and microvilli and is the main site of absorption. |
 | **Absorption** | The movement of small food molecules and ions through the wall of the intestine into the blood. |
 | **Assimilation** | The uptake and use of absorbed nutrients by body cells; for example, amino acids are used to build proteins, and glucose provides energy in respiration. |
 | **Egestion** | The removal of undigested food from the body as faeces through the anus. |

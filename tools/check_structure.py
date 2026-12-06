@@ -108,8 +108,16 @@ def check_file(path, tid):
     if "[reference:" in text:
         errs.append(f"残留 [reference:N] {text.count('[reference:')} 处")
     prev = None
+    in_fence = False
     for i, l in enumerate(lines, 1):
         s = l.strip()
+        # 跳过 ``` 围栏内的内容：ASCII 示意图里的 | 会被误判成表格行
+        if s.startswith("```"):
+            in_fence = not in_fence
+            prev = None
+            continue
+        if in_fence:
+            continue
         if s.startswith("|") and s.endswith("|"):
             n = s.count("|") - 1
             if prev is not None and n != prev:
@@ -117,6 +125,8 @@ def check_file(path, tid):
             prev = n
         else:
             prev = None
+    if in_fence:
+        errs.append("代码围栏 ``` 未闭合")
     return errs, warns
 
 def main():

@@ -138,11 +138,13 @@ The final steps are the same for all three: **decolourise in ethanol (water bath
 
 **Indicator**: **hydrogencarbonate indicator** (changes colour with CO₂ concentration)
 
-| Condition | CO₂ level | pH | Indicator colour |
-|-----------|-----------|-----|------------------|
-| Initial (atmospheric equilibrium) | 0.04% | ~8.4 | orange |
-| Light (with plant) | decreases (photosynthesis absorbs CO₂) | rises (alkaline) | **purple** |
-| Dark (with plant) | increases (respiration releases CO₂) | falls (acidic) | **yellow** |
+| Condition | CO₂ level | Relative strength of photosynthesis and respiration | Indicator colour |
+|-----------|-----------|---------------------------------------------------|------------------|
+| Initial (atmospheric equilibrium) | balanced with the air (0.04%) | photosynthesis ≈ respiration, net change ≈ 0 | orange |
+| Light (with plant) | decreases (photosynthesis absorbs CO₂) | **photosynthesis > respiration** | **purple** |
+| Dark (with plant) | increases (respiration releases CO₂) | **respiration > photosynthesis** | **yellow** |
+
+> **Why there is no pH column**: the syllabus only requires the **direction** of the colour change with CO₂ level (less CO₂ → more alkaline → purple; more CO₂ → more acidic → yellow). Exact pH values depend on the particular indicator formulation and no primary source states them, so none are given here – do not quote a number in an answer either.
 
 **Steps (4 steps – miss one and the answer is incomplete)**:
 1. **Record the initial colour first**: after setting up each tube and before sealing it, note the **starting colour** of the indicator (with atmospheric CO₂ it should be **orange**). Why this step is examined on its own: the colour change is a **relative** change, so without the starting colour you cannot tell “turned purple (CO₂ removed)” from “turned yellow (CO₂ added)”; and if the indicator had already gone slightly yellow from long storage, “turning yellow” would prove nothing about respiration.

@@ -176,7 +176,7 @@ The catalase route measures “how much O₂ is produced”; the amylase route m
 | Variable | How to write it (ready to copy into an exam) |
 | :--- | :--- |
 | **Independent** | **Temperature**: water baths at 0, 20, 30, 40, 50, 60 °C (set with a thermostatic bath, or ice/water checked with a thermometer); or **pH**: make up the starch and enzyme solutions in **buffer** solutions of pH 2, 4, 7, 9, 11 (the buffer also acts as a control variable). |
-| **Dependent** | **Time t (s) to reach the colour end‑point**, then rate = 1000 ÷ t (s⁻¹) (see 5.1.4.4). **The shorter the time, the more active the enzyme.** |
+| **Dependent** | **Time t (s) to reach the colour end‑point**, then **rate = 1 ÷ t (s⁻¹)** (see 5.1.4.4); if the paper uses the ×1000 form, write 1000 ÷ t (one form only throughout a paper). **The shorter the time, the more active the enzyme.** |
 | **Controls** | **5 cm³ of starch and 5 cm³ of enzyme**; **both at 1%**; the **same buffer / same pH** when temperature is the variable; **same water bath and same thermometer**; same number of iodine drops; same sampling interval (30 s); identical test tubes. |
 | **Equilibration – 5 min** | The enzyme and the starch must **each be pre‑warmed in the target water bath for 5 min before mixing**. If you mix straight away the liquid has not reached the target temperature, so the first 30 s of reaction happens while the mixture is still warming up, t is too long and the whole curve is shifted. This is the most frequently missed mark in this practical. |
 
@@ -194,7 +194,8 @@ The catalase route measures “how much O₂ is produced”; the amylase route m
 - **General formula**: `rate = amount changed ÷ time`. There are two kinds of data in this topic:
     - **Gas‑volume data**: `rate = volume ÷ time`, in cm³ min⁻¹ or cm³ s⁻¹.
     - **Time data** (time for starch to disappear, time for a disc to rise): **the shorter the time, the faster the rate**, so take the **reciprocal**: `rate ∝ 1 ÷ t`.
-- **The form used in mark schemes**: `rate = 1000 ÷ t` (t in **seconds**, s; the answer is in **s⁻¹**). Multiplying by 1000 only scales the numbers into a convenient range for comparison and for plotting – it does not change which set is faster. Strictly speaking, **1 ÷ t already is the rate in s⁻¹**; `1000 ÷ t` is the same rate rescaled (the number of “events per 1000 s”). **Use one form throughout a paper** – never 1/t for one row and 1000/t for another.
+- **Main formula (the convention used in these notes)**: `rate = 1 ÷ t` – t is in **seconds (s)**, so the unit of the answer is **s⁻¹** (“how many per second”). This is the true rate; the larger the value, the more active the enzyme.
+- **If the paper uses the ×1000 form**: `rate = 1000 ÷ t` (t still in s; the unit is still **s⁻¹**). Multiplying by 1000 only scales the numbers into a convenient range for comparison and for plotting – it does not change which set is faster. It is the same rate **rescaled** (the number of “events per 1000 s”), not a different quantity. **Use only one form in a paper**: once you start with 1/t keep 1/t, and once you start with 1000/t keep 1000/t – never 1/t for one row and 1000/t for the next.
 - **Worked examples**:
 
 | Temperature | Time for starch to disappear, t | rate = 1 ÷ t | rate = 1000 ÷ t |
@@ -204,7 +205,7 @@ The catalase route measures “how much O₂ is produced”; the amylase route m
 
 > **How to read it**: the rate at 40 °C (25 s⁻¹) is **twice** the rate at 20 °C (12.5 s⁻¹) because the time needed is **halved** (40 s vs 80 s). Rate and time are **inversely proportional** – the commonest place to lose marks in this type of question.
 >
-> **Units**: `1000 ÷ t` gives **s⁻¹** (“how many per second”), not cm³ min⁻¹ (that unit belongs to the gas‑volume method).
+> **Units**: both `1 ÷ t` and `1000 ÷ t` give **s⁻¹** (“how many per second”) and differ only by a factor of 1000; neither is cm³ min⁻¹ (that unit belongs to the gas‑volume method).
 
 #### 5.1.4.5 How to write a control (3 examples you can write in the exam)
 

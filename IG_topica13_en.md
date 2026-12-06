@@ -63,6 +63,13 @@ The urinary system filters blood and produces and excretes urine.
 
 > **Trap**: Distinguish between the **ureter** (connects kidney to bladder) and **urethra** (carries urine out of the body).
 
+> **Recognising the organs in a diagram of the urinary system (13.1 identify statement: locate top-to-bottom first, then check which tube it joins)**
+>
+> - **Recognising a kidney**: ① position – at the **back (dorsal) of the abdominal cavity**, one either side of the vertebral column, further back than the liver and stomach. ② shape – **bean-shaped** (a bean with one hollowed side), about a fist in size in an adult. ③ neighbours – the hollowed side (hilum) faces the vertebral column, and the renal artery, renal vein and ureter all enter/leave there. ④ most easily confused with the **adrenal gland** (a small cap sitting on top of the kidney – Beyond syllabus) and other abdominal glands: a kidney is a **single solid bean-shaped organ** and it must be continuous with a ureter.
+> - **Recognising a ureter**: ① position – running **down and slightly inwards** from the hilum of the kidney to the bladder. ② shape – one **long, thin, straight tube** (far longer than the urethra). ③ neighbours – the **upper end joins the kidney, the lower end joins the back of the bladder**. ④ most easily confused with the **urethra**: a ureter runs "kidney → bladder", a urethra runs "bladder → outside", so **check whether it connects to the kidney or leads out of the body**.
+> - **Recognising the bladder**: ① position – **lowest part of the pelvis, on the midline**. ② shape – a **sac (an expandable bag)**, wide at the top and narrowing to an inverted cone/pear. ③ neighbours – two ureters enter at the top, one urethra leaves at the bottom centre. ④ most easily confused with the uterus (which lies behind the bladder in female diagrams): the bladder is a **thin-walled hollow sac** and **always has two ureters entering it**.
+> - **Recognising the urethra**: ① position – running **straight down from the base of the bladder** to the outside. ② shape – a short, straight single tube (longer in males, where it passes through the penis). ③ neighbours – **connected only to the bladder**, with no other tube joining it. ④ most easily confused with a ureter (see above): "**joined to the kidney = ureter, leads outside = urethra**".
+
 #### 13.1.5.2 Internal Structure of the Kidney (Supplement)
 
 - **Cortex**: the **outer** layer, darker in colour; contains the **glomeruli (inside Bowman’s capsules)** and the **proximal and distal convoluted tubules** (granular appearance in section).
@@ -70,6 +77,12 @@ The urinary system filters blood and produces and excretes urine.
 - **Renal pyramids**: the cone-shaped bundles of collecting ducts inside the medulla (**Beyond syllabus**; the 0610 Supplement 4 statement asks only for recognising the cortex and medulla).
 
 ---
+
+> **Recognising cortex, medulla and renal pelvis in a longitudinal section of a kidney (13.1 Supplement identify statement: check shade first, then look for striping)**
+>
+> - **Recognising the cortex**: ① position – the **outermost layer** of the kidney, just under the capsule. ② shape/colour – a **darker, evenly granular** region. ③ neighbours – the capsule outside, and a **bow-shaped (arched) boundary** with the medulla inside. ④ most easily confused with the medulla: the cortex is **granular (fine dots) with no stripes**, whereas the medulla is striped. The graininess comes from the **glomeruli inside Bowman's capsules**.
+> - **Recognising the medulla**: ① position – the **inner layer**, deep to the cortex. ② shape/colour – lighter, made of **radially parallel stripes** (like the teeth of a comb or rays of light). ③ neighbours – the points of the stripes face the renal pelvis on the hilum side. ④ most easily confused with the cortex (see above): **the striped region is always the medulla**, and the stripes are **loops of Henle and collecting ducts running parallel**.
+> - **Recognising the renal pelvis**: ① position – **central and medial**, next to the hilum. ② shape – a **funnel-shaped cavity** (a pale space) that collects urine from the medulla. ③ neighbours – collecting ducts open into it upstream; **downstream it continues directly as the ureter**. ④ most easily confused with the gall bladder/bladder (all are cavities): the renal pelvis is **inside the kidney** and is **continuous with the ureter**.
 
 ### 13.1.6 Basic Structure and Function of the Kidney
 
@@ -90,6 +103,15 @@ The nephron is the functional unit of the kidney; each kidney contains about one
 - **Filtrate route**: capsular space of Bowman’s capsule → proximal convoluted tubule → loop of Henle (descending → ascending limb) → distal convoluted tubule → collecting duct → renal pelvis. The filtrate flows along the lumen of the tubule; substances reabsorbed from it pass back into the **peritubular capillaries**.
 
 ---
+
+> **Recognising the parts of a nephron in a diagram (13.1 Supplement identify statement: find the "capillary knot + cup-shaped capsule" first, then follow the lumen downstream)**
+>
+> - **Recognising the glomerulus**: ① position – in the cortex, **inside** Bowman's capsule. ② shape – a **tangled knot of capillaries** (round, dark, "ball of wool" appearance). ③ neighbours – **one arteriole at each end**: the wider afferent arteriole entering and the narrower efferent arteriole leaving (its unique signature – a capillary with arteries at both ends). ④ most easily confused with the peritubular capillary network (the fine network in cortex/medulla): the glomerulus is **enclosed by a cup-shaped capsule** and exists only in the cortex.
+> - **Recognising Bowman's capsule**: ① position – in the cortex, wrapped round the glomerulus. ② shape – a **cup-shaped, double-walled capsule** (a squashed sphere) with a cavity (the capsular space) inside. ③ neighbours – its **inner wall hugs the glomerular capillaries**, and the capsular space **continues straight into the proximal convoluted tubule**. ④ most easily confused with the glomerulus itself: the **"ball" is inside, the capsule is outside** – check whether a thin layer wraps around it.
+> - **Recognising the proximal convoluted tubule**: ① position – **immediately after Bowman's capsule**, still in the cortex. ② shape – a **highly coiled** tubule with a **thicker wall (cuboidal cells, darkly stained)** and a narrower lumen. ③ neighbours – one end joins the capsular space, the other runs down into the medulla as the descending limb of the loop of Henle. ④ most easily confused with the distal convoluted tubule: both are coiled and both are in the cortex, so use **position and connections** – **the segment nearest the capsule is the proximal tubule**.
+> - **Recognising the loop of Henle**: ① position – **dipping down into the medulla** (from the cortex–medulla boundary). ② shape – a **long thin U-shaped loop** with a descending limb and an ascending limb; the **descending limb has a thin wall, the ascending limb a thicker one**. ③ neighbours – its two upper ends join the proximal and distal convoluted tubules respectively. ④ most easily confused with the collecting duct: the collecting duct is **straight, unbranched and runs all the way down** to the renal pelvis, whereas the loop is a **hairpin (U-shaped) turn**.
+> - **Recognising the distal convoluted tubule**: ① position – coiled again **after returning from the medulla to the cortex**. ② shape – a coiled tubule whose wall is **thinner and paler** than the proximal tubule, with a relatively wide lumen. ③ neighbours – its upper end joins the ascending limb of the loop, its lower end **empties into a collecting duct**. ④ most easily confused with the proximal tubule (see above): "**capsule → proximal first; back in the cortex → distal**".
+> - **Recognising the collecting duct**: ① position – runs **straight down through the medulla** from the cortex to the renal pelvis. ② shape – a **wider straight tube that keeps collecting tributaries** (many join into one, like roots converging). ③ neighbours – several distal tubules join its upper end; its **lower end opens into the renal pelvis**. ④ most easily confused with the loop of Henle (U-shaped) and the convoluted tubules (coiled): **straight, wide, and fewer as you go down = collecting duct**.
 
 ### 13.1.7 Urine Formation (Supplement)
 

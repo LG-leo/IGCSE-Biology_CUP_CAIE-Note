@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""对比 base-clean 基线，确认重组过程没有丢正文。
+"""对比基线标签，确认改动过程没有意外丢正文。
+
+基线默认 base-clean（重组前）；内容修复阶段请改用最新验收标签：
+    IG_BASELINE=v2.0-audited python3 tools/check_preserved.py
+注意：本脚本把「替换一行」记为「丢失 1 + 新增 1」，因此只适合查"意外整段删除"。
 
 判定口径：非标题、非空行的内容行，按「去首尾空白 + 压缩内部空白」后做多重集比较。
 标题行、纯分隔线不计入（重组本来就要改它们）。
@@ -7,7 +11,9 @@
 """
 import subprocess, sys, pathlib, re, collections
 
-BASE = "base-clean"
+import os
+# 基线标签可用环境变量覆盖：IG_BASELINE=v2.0-audited python3 tools/check_preserved.py
+BASE = os.environ.get("IG_BASELINE", "base-clean")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 def body_lines(text):

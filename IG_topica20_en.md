@@ -3,59 +3,17 @@
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
----
-
-## Appendix A Paper 2 High-frequency Points and Keywords
-
-| Topic area | Question keyword | Answer key |
-| :--- | :--- | :--- |
-| **Definition of biodiversity** | Which of the following is an accurate definition of biodiversity? | The number of different species that live in an area. |
-| **Causes of habitat destruction** | Which of the following is a cause of habitat destruction? | Urbanisation / expansion of agriculture / extraction of natural resources / pollution. |
-| **Negative effects of monoculture** | What are the disadvantages of large-scale monoculture? | Reduced genetic diversity / increased risk of pests and disease / depletion of soil nutrients / reduced biodiversity. |
-| **Effects of deforestation** | Which of the following is **least likely** to be a result of deforestation? | **An increase in biodiversity**. |
-| **Direct causes of deforestation** | What is the main cause of deforestation? | Expansion of agricultural land / urbanisation / logging. |
-| **Effects of non-biodegradable plastics** | What are the effects of plastic pollution on aquatic and terrestrial ecosystems? | Animals ingest or become entangled in plastic / plastic breaks down into microplastics / release of toxins. |
-| **Identifying pollutants** | Which of the following pollutants causes eutrophication? | Untreated sewage / fertilisers (rich in nitrates and phosphates). |
-| **Definition of a sustainable resource** | What is a sustainable resource? | A resource which is produced as rapidly as it is removed from the environment so that it does not run out. |
-| **Methods of conserving fish stocks** | Which of the following helps to maintain fish stocks? | Establishing protected areas / closed seasons / controlling mesh size / quota management. |
-| **Methods of conserving endangered species** | Which of the following is a method of conserving endangered species? | Captive breeding programmes / seed banks / education and habitat protection. |
-| **Enhanced greenhouse effect** | The concentration of which atmospheric gases has increased because of human activity, causing the enhanced greenhouse effect? | Carbon dioxide (CO₂) and methane (CH₄). |
-| **Effects of burning fossil fuels** | What is the main environmental consequence of the combustion of fossil fuels? | An increase in atmospheric carbon dioxide, which enhances the greenhouse effect. |
-| **Definition of overfishing** | Which of the following is the most accurate definition of overfishing? | Catching fish at a rate faster than the population can naturally replace itself. |
-| **Effects of introduced species** | What is the main negative effect of introduced species on a native ecosystem? | They compete with native species for resources and may have no natural predators, so native species decline or become extinct. |
 
 ---
 
-## Appendix B Paper 4 Model Questions and Answer Templates
+## 📌 卷首速查 (Quick reference)
 
-| Question type | Question keyword | Answer template (according to the mark scheme) |
-| :--- | :--- | :--- |
-| **Effects of deforestation** | Explain the undesirable effects of deforestation. | **Reduced biodiversity**: loss of habitats for many species, leading to extinction. **Loss of soil**: tree roots hold soil together; without them, soil is easily eroded by rain and wind. **Flooding**: less water absorbed by trees and soil, increased surface runoff leads to flooding. **Increase in atmospheric CO₂**: fewer trees for photosynthesis and burning/rotting trees release CO₂. |
-| **The process of eutrophication (6-mark question; 7-step numbering)** | Explain the process of eutrophication. | **7 steps, numbered exactly as in §20.3.2:** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 3. Algae block light → underwater plants die *(Beyond syllabus)*. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. |
-| **Enhanced greenhouse effect** | Explain the enhanced greenhouse effect and how it leads to climate change. | Human activities (burning fossil fuels, deforestation, agriculture) release greenhouse gases (CO₂, methane). These gases trap infrared (thermal) radiation in the atmosphere. This causes the enhanced greenhouse effect, leading to global warming and climate change (rising sea levels, extreme weather). |
-| **Sustainable forest management** | Describe how forests can be conserved sustainably. | **Education**: teaching the importance of forests and sustainable use. **Protected areas**: establishing national parks and reserves. **Quotas**: limiting the amount of timber harvested. **Replanting**: planting new trees to replace those cut down. |
-| **Sustainable management of fish stocks** | Describe how fish stocks can be conserved sustainably. | **Education**: educating fishermen about sustainable practices. **Closed seasons**: banning fishing during breeding seasons. **Protected areas**: creating marine protected areas. **Controlled net types and mesh size**: using nets that allow small/young fish to escape. **Quotas**: setting limits on total catch. **Monitoring**: regularly assessing fish populations. |
-| **Effects of overfishing** | Explain how overfishing affects the ecosystem. | Removing a large number of fish reduces food availability for predators (e.g., seabirds, larger fish). It may cause population increase in prey species (e.g., zooplankton). This disrupts the balance of the food web and can lead to collapse of fish stocks. |
-| **Methods of conserving endangered species** | Describe how endangered species can be conserved. | **Monitoring and protecting species and habitats**; **Education** to raise awareness; **Captive breeding programmes** to increase population numbers; **Seed banks** to preserve genetic diversity of plant species. |
-| **Advantages and disadvantages of monocultures** | Discuss the advantages and disadvantages of large-scale monocultures of crop plants. | **Advantages**: efficient for planting, management, and harvesting using machinery; high yields. **Disadvantages**: lack of genetic variation makes crops vulnerable to disease or pests; reduces biodiversity; depletes soil nutrients. |
-| **Bioaccumulation (Beyond syllabus)** | Explain how pesticides can accumulate in food chains. | Pesticides are non-biodegradable and persist in the environment. They are absorbed by plants or small organisms. When animals eat these organisms, the pesticide accumulates in their bodies. Concentration increases at each trophic level (biomagnification), causing harm to top predators. |
-| **Ways to reduce pollution from fertilisers** | Suggest ways to reduce pollution from fertilisers. | Use organic fertilisers instead of chemical fertilisers; apply fertilisers in appropriate amounts (not excess); use buffer strips of vegetation to absorb runoff; plant cover crops to reduce nutrient leaching. |
-
----
-
-## Appendix C Common Exam Traps
-
-| Trap | Correct understanding | Typical wrong-option features |
-| :--- | :--- | :--- |
-| **Confusing the greenhouse effect with the enhanced greenhouse effect** | The greenhouse effect is a natural process that keeps the Earth warm; the **enhanced greenhouse effect** is caused by human activities (burning fossil fuels, deforestation) and leads to global warming. | Options that state “greenhouse effect is caused by humans” (confusing the two). |
-| **Confusing the cause and the result of eutrophication** | Eutrophication is caused by **excess nutrients (nitrates, phosphates)**, not by a lack of oxygen. The drop in oxygen is the **result**, not the cause. | Options that state “lack of oxygen causes eutrophication”. |
-| **Confusing the environmental effects of fertilisers and insecticides** | Fertilisers → eutrophication; insecticides → bioaccumulation/biomagnification (Beyond syllabus). | Options that state “fertilisers cause bioaccumulation”. |
-| **Confusing the effect of deforestation on CO₂** | Deforestation **increases** atmospheric CO₂ (less photosynthesis + CO₂ released by burning/decay). | Options that state “deforestation decreases CO₂”. |
-| **Confusing sustainable and non-renewable resources** | Sustainable resources (e.g. forests, fish) can **regenerate** while they are being used; fossil fuels are **non-renewable**. | Options that state “fossil fuels are sustainable resources”. |
-| **Confusing artificial insemination and in vitro fertilisation** | AI: sperm is inserted into the female's body, so fertilisation is **internal**; IVF: sperm and egg fuse outside the body, so fertilisation is **external**, and the embryo is then implanted in the uterus. | Options that mix up the two definitions. |
-| **Confusing insecticides and herbicides** | **Insecticides** kill insects; **herbicides** kill weeds/plants. | Options that state “insecticides kill weeds”. |
-| **Confusing the causes of extinction** | Habitat destruction, overharvesting, pollution, climate change and introduced species can all cause extinction. | Options that give only one cause, or list unrelated causes. |
-| **Assuming all pollutants are non-biodegradable** | Some pollutants (e.g. organic matter in sewage) can be **broken down** by microorganisms; plastics and heavy metals are **non-biodegradable**. | Options that state “all pollutants are non-biodegradable”. |
+| Syllabus section | Key point in one sentence |
+| :--- | :--- |
+| **20.1 Food supply** | Machinery, fertilisers, insecticides, herbicides and selective breeding raise yields; monocultures and intensive livestock each have advantages and disadvantages. |
+| **20.2 Habitat destruction** | Biodiversity = the number of different species; habitat destruction (housing, farming, resource extraction, pollution) and deforestation → loss of biodiversity, extinction, loss of soil, flooding, more atmospheric CO₂. |
+| **20.3 Pollution** | Sewage and excess fertiliser → eutrophication (algal bloom → decomposers use up oxygen → dissolved oxygen falls → fish die); non-biodegradable plastics; CO₂ and methane → enhanced greenhouse effect → climate change. |
+| **20.4 Conservation** | Sustainable resource = removed no faster than it is replaced; sustainable forest and fish management, conserving endangered species, AI/IVF, genetic risks of small populations. |
 
 ---
 
@@ -176,6 +134,14 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 - **Natural greenhouse effect**: steps 1-3 above are a **natural** process. Without it the Earth's average temperature would be far lower and life would be difficult to sustain; it is **not** caused by humans.
 - **Enhanced greenhouse effect**: human activities (burning fossil fuels, deforestation, agriculture) have **increased the concentration** of CO₂ and CH₄ → more infrared radiation is absorbed and re-radiated in step 3 → the atmosphere warms **beyond the natural level** → global warming → **climate change** (extreme weather, rising sea levels, habitat loss).
 
+### 20.3.5 🔹 Bioaccumulation (生物富集与生物放大) (Beyond syllabus)
+
+| Concept | Explanation |
+|---------|-------------|
+| **Bioaccumulation (生物富集)** | Pesticides (e.g. insecticides) are mostly **non-biodegradable**; once absorbed they are not easily excreted, so they build up in the body. |
+| **Biomagnification (生物放大)** | The concentration **increases at each trophic level** up the food chain → **top predators reach the highest concentration and are harmed most** (e.g. birds of prey, humans). |
+| **Distinction from fertilisers** | **Fertilisers** → eutrophication; **insecticides** → bioaccumulation / biomagnification. Do not mix them up (see Appendix C). |
+
 ---
 
 ## 20.4 Conservation
@@ -262,6 +228,60 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 
 ---
 
+## Appendix A Paper 2 High-frequency Points and Keywords
+
+| Topic area | Question keyword | Answer key |
+| :--- | :--- | :--- |
+| **Definition of biodiversity** | Which of the following is an accurate definition of biodiversity? | The number of different species that live in an area. |
+| **Causes of habitat destruction** | Which of the following is a cause of habitat destruction? | Urbanisation / expansion of agriculture / extraction of natural resources / pollution. |
+| **Negative effects of monoculture** | What are the disadvantages of large-scale monoculture? | Reduced genetic diversity / increased risk of pests and disease / depletion of soil nutrients / reduced biodiversity. |
+| **Effects of deforestation** | Which of the following is **least likely** to be a result of deforestation? | **An increase in biodiversity**. |
+| **Direct causes of deforestation** | What is the main cause of deforestation? | Expansion of agricultural land / urbanisation / logging. |
+| **Effects of non-biodegradable plastics** | What are the effects of plastic pollution on aquatic and terrestrial ecosystems? | Animals ingest or become entangled in plastic / plastic breaks down into microplastics / release of toxins. |
+| **Identifying pollutants** | Which of the following pollutants causes eutrophication? | Untreated sewage / fertilisers (rich in nitrates and phosphates). |
+| **Definition of a sustainable resource** | What is a sustainable resource? | A resource which is produced as rapidly as it is removed from the environment so that it does not run out. |
+| **Methods of conserving fish stocks** | Which of the following helps to maintain fish stocks? | Establishing protected areas / closed seasons / controlling mesh size / quota management. |
+| **Methods of conserving endangered species** | Which of the following is a method of conserving endangered species? | Captive breeding programmes / seed banks / education and habitat protection. |
+| **Enhanced greenhouse effect** | The concentration of which atmospheric gases has increased because of human activity, causing the enhanced greenhouse effect? | Carbon dioxide (CO₂) and methane (CH₄). |
+| **Effects of burning fossil fuels** | What is the main environmental consequence of the combustion of fossil fuels? | An increase in atmospheric carbon dioxide, which enhances the greenhouse effect. |
+| **Definition of overfishing** | Which of the following is the most accurate definition of overfishing? | Catching fish at a rate faster than the population can naturally replace itself. |
+| **Effects of introduced species** | What is the main negative effect of introduced species on a native ecosystem? | They compete with native species for resources and may have no natural predators, so native species decline or become extinct. |
+
+---
+
+## Appendix B Paper 4 Model Questions and Answer Templates
+
+| Question type | Question keyword | Answer template (according to the mark scheme) |
+| :--- | :--- | :--- |
+| **Effects of deforestation** | Explain the undesirable effects of deforestation. | **Reduced biodiversity**: loss of habitats for many species, leading to extinction. **Loss of soil**: tree roots hold soil together; without them, soil is easily eroded by rain and wind. **Flooding**: less water absorbed by trees and soil, increased surface runoff leads to flooding. **Increase in atmospheric CO₂**: fewer trees for photosynthesis and burning/rotting trees release CO₂. |
+| **The process of eutrophication (6-mark question; 7-step numbering)** | Explain the process of eutrophication. | **7 steps, numbered exactly as in §20.3.2:** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 3. Algae block light → underwater plants die *(Beyond syllabus)*. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. |
+| **Enhanced greenhouse effect** | Explain the enhanced greenhouse effect and how it leads to climate change. | Human activities (burning fossil fuels, deforestation, agriculture) release greenhouse gases (CO₂, methane). These gases trap infrared (thermal) radiation in the atmosphere. This causes the enhanced greenhouse effect, leading to global warming and climate change (rising sea levels, extreme weather). |
+| **Sustainable forest management** | Describe how forests can be conserved sustainably. | **Education**: teaching the importance of forests and sustainable use. **Protected areas**: establishing national parks and reserves. **Quotas**: limiting the amount of timber harvested. **Replanting**: planting new trees to replace those cut down. |
+| **Sustainable management of fish stocks** | Describe how fish stocks can be conserved sustainably. | **Education**: educating fishermen about sustainable practices. **Closed seasons**: banning fishing during breeding seasons. **Protected areas**: creating marine protected areas. **Controlled net types and mesh size**: using nets that allow small/young fish to escape. **Quotas**: setting limits on total catch. **Monitoring**: regularly assessing fish populations. |
+| **Effects of overfishing** | Explain how overfishing affects the ecosystem. | Removing a large number of fish reduces food availability for predators (e.g., seabirds, larger fish). It may cause population increase in prey species (e.g., zooplankton). This disrupts the balance of the food web and can lead to collapse of fish stocks. |
+| **Methods of conserving endangered species** | Describe how endangered species can be conserved. | **Monitoring and protecting species and habitats**; **Education** to raise awareness; **Captive breeding programmes** to increase population numbers; **Seed banks** to preserve genetic diversity of plant species. |
+| **Advantages and disadvantages of monocultures** | Discuss the advantages and disadvantages of large-scale monocultures of crop plants. | **Advantages**: efficient for planting, management, and harvesting using machinery; high yields. **Disadvantages**: lack of genetic variation makes crops vulnerable to disease or pests; reduces biodiversity; depletes soil nutrients. |
+| **Bioaccumulation (生物富集与生物放大)** (see §20.3.5) | Explain how pesticides can accumulate in food chains. | Pesticides are non-biodegradable and persist in the environment. They are absorbed by plants or small organisms. When animals eat these organisms, the pesticide accumulates in their bodies. Concentration increases at each trophic level (biomagnification), causing harm to top predators. |
+| **Ways to reduce pollution from fertilisers (Beyond syllabus)** | Suggest ways to reduce pollution from fertilisers. | Use organic fertilisers instead of chemical fertilisers; apply fertilisers in appropriate amounts (not excess); use buffer strips of vegetation to absorb runoff; plant cover crops to reduce nutrient leaching. |
+
+---
+
+## Appendix C Common Exam Traps
+
+| Trap | Correct understanding | Typical wrong-option features |
+| :--- | :--- | :--- |
+| **Confusing the greenhouse effect with the enhanced greenhouse effect** | The greenhouse effect is a natural process that keeps the Earth warm; the **enhanced greenhouse effect** is caused by human activities (burning fossil fuels, deforestation) and leads to global warming. | Options that state “greenhouse effect is caused by humans” (confusing the two). |
+| **Confusing the cause and the result of eutrophication** | Eutrophication is caused by **excess nutrients (nitrates, phosphates)**, not by a lack of oxygen. The drop in oxygen is the **result**, not the cause. | Options that state “lack of oxygen causes eutrophication”. |
+| **Confusing the environmental effects of fertilisers and insecticides** | Fertilisers → eutrophication; insecticides → bioaccumulation/biomagnification (Beyond syllabus). | Options that state “fertilisers cause bioaccumulation”. |
+| **Confusing the effect of deforestation on CO₂** | Deforestation **increases** atmospheric CO₂ (less photosynthesis + CO₂ released by burning/decay). | Options that state “deforestation decreases CO₂”. |
+| **Confusing sustainable and non-renewable resources** | Sustainable resources (e.g. forests, fish) can **regenerate** while they are being used; fossil fuels are **non-renewable**. | Options that state “fossil fuels are sustainable resources”. |
+| **Confusing artificial insemination and in vitro fertilisation** | AI: sperm is inserted into the female's body, so fertilisation is **internal**; IVF: sperm and egg fuse outside the body, so fertilisation is **external**, and the embryo is then implanted in the uterus. | Options that mix up the two definitions. |
+| **Confusing insecticides and herbicides** | **Insecticides** kill insects; **herbicides** kill weeds/plants. | Options that state “insecticides kill weeds”. |
+| **Confusing the causes of extinction** | Habitat destruction, overharvesting, pollution, climate change and introduced species can all cause extinction. | Options that give only one cause, or list unrelated causes. |
+| **Assuming all pollutants are non-biodegradable** | Some pollutants (e.g. organic matter in sewage) can be **broken down** by microorganisms; plastics and heavy metals are **non-biodegradable**. | Options that state “all pollutants are non-biodegradable”. |
+
+---
+
 ## Appendix D Quick overview
 
 ```
@@ -276,7 +296,7 @@ Human Influences on Ecosystems
 │   └── Deforestation effects: biodiversity loss, extinction, soil erosion, flooding, CO₂ increase
 ├── 20.3 Pollution
 │   ├── Water: sewage & fertiliser → eutrophication (algal bloom → O₂ depletion → fish death)
-│   ├── Plastics: non-biodegradable → ingestion, entanglement, microplastics
+│   ├── Plastics: non-biodegradable → ingestion, entanglement, microplastics entering the food chain (Beyond syllabus)
 │   └── Air: CO₂ & methane → enhanced greenhouse effect → climate change
 └── 20.4 Conservation
     ├── Sustainable resource = used as fast as replaced

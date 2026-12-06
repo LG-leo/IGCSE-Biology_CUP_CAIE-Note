@@ -143,19 +143,19 @@ ATMOSPHERE (CO2)
 
 The nitrogen cycle describes the transformation of nitrogen in the environment. Key processes include:
 
-| Process | Explanation | Microorganisms Involved |
-|---------|-------------|------------------------|
-| **Decomposition** | Breakdown of animal and plant proteins → release of **ammonium ions (NH₄⁺)** | Decomposers (bacteria, fungi) |
-| **Nitrification** | Ammonium ions (NH₄⁺) → **nitrites (NO₂⁻)** → **nitrates (NO₃⁻)** | Nitrifying bacteria |
-| **Nitrogen fixation** | Atmospheric nitrogen (N₂) → **nitrogen compounds** (e.g. ammonia/nitrates) | Nitrogen-fixing bacteria (e.g. Rhizobium) |
-| **Nitrogen fixation by lightning** | High energy from lightning causes N₂ to react with O₂, forming nitrogen oxides that dissolve in rain to become nitrates | No microorganisms needed |
-| **Absorption** | Plants absorb **nitrate ions (NO₃⁻)** through their roots | — |
-| **Protein synthesis** | Plants use nitrates to make **amino acids and proteins** | — |
-| **Feeding and digestion** | Animals obtain proteins by eating plants; proteins are digested and used to make their own proteins | — |
-| **Deamination** | Animals break down excess amino acids → produces nitrogenous waste (e.g. urea) | — |
-| **Denitrification** | Nitrates (NO₃⁻) → nitrogen gas (N₂) released back into the atmosphere | Denitrifying bacteria |
+| Order | Process | Participants (who does it) | Transformation (substrate → product) |
+|-------|---------|----------------------------|---------------------------------------|
+| **① Entry** | **Nitrogen fixation** | Nitrogen-fixing bacteria (e.g. Rhizobium in root nodules of legumes; free-living fixers also exist) | Atmospheric nitrogen (N₂) → **nitrogen compounds** (e.g. ammonia / ammonium ions) |
+| **① Entry** | **Nitrogen fixation by lightning** | No microorganisms needed – the high energy of lightning | N₂ reacts with O₂ to form nitrogen oxides → dissolve in rain as **nitrates (NO₃⁻)** |
+| **② Ammonium pool** | **Decomposition** | Decomposers (bacteria, fungi) | Proteins and other organic matter in dead bodies → **ammonium ions (NH₄⁺)** |
+| **③ Nitrate pool ↑** | **Nitrification** | Nitrifying bacteria | Ammonium ions (NH₄⁺) → **nitrites (NO₂⁻)** → **nitrates (NO₃⁻)** |
+| **③ Nitrate pool ↓** | **Denitrification** | Denitrifying bacteria (anaerobic conditions) | Nitrates (NO₃⁻) → nitrogen gas (N₂) released back into the atmosphere |
+| **④ Absorption** | **Absorption** | Plant roots (root hair cells) | Nitrate ions (NO₃⁻) from the soil → into the plant |
+| **⑤ Synthesis** | **Protein synthesis** | Plants | Nitrates → **amino acids → proteins** |
+| **⑥ Feeding** | **Feeding and digestion** | Animals (consumers) | Plant proteins → animal proteins (digested to amino acids, then built up again) |
+| **⑦ Deamination** | **Deamination** | Animals | Excess amino acids → **nitrogenous waste (e.g. urea)** → handed back to decomposers |
 
-> **Order hint**: **nitrogen fixation** is the **entry** of N₂ into living organisms and is **parallel** to **nitrification** (ammonium ions → nitrate) — it is not a later step. The urea from **deamination** returns to the decomposers, and only then is the cycle closed.
+> **Order hint (memorise the order of the table above – body text and Appendix A are now identical)**: **① entry = nitrogen fixation** (N₂ → nitrogen compounds; fixation by lightning is the other route at the same position) → **② ammonium pool = decomposition** (proteins in dead bodies → NH₄⁺) → **③ nitrate pool = nitrification ↑ / denitrification ↓** (NH₄⁺ ⇄ NO₃⁻: nitrification keeps nitrogen in the soil and moves it up, denitrification returns it to the air as N₂ and moves it down) → **④ absorption of NO₃⁻ by plants** → **⑤ amino acids / proteins** → **⑥ feeding** (transfer along the food chain) → **⑦ deamination to urea**, which the decomposers then break down, closing the cycle. Note: **nitrogen fixation and nitrification are two parallel ways of adding nitrogen to the soil** – fixation is not the step before nitrification.
 
 **Summary of Microorganisms' Roles in the Nitrogen Cycle:**
 
@@ -243,7 +243,7 @@ Organisms and Their Environment
 │   ├── Human impact: overharvesting, introducing foreign species
 │   ├── Pyramids: Numbers / Biomass / Energy
 │   └── Low energy transfer efficiency (~10%), food chains usually ≤ 5 levels
-├── 19.3 Nutrient Cycles
+├── 19.3 Nutrient Cycles — the syllabus requires only the carbon and nitrogen cycles
 │   ├── Carbon cycle: photosynthesis, respiration, feeding, decomposition, fossil fuels, combustion
 │   └── Nitrogen cycle: entry (nitrogen fixation: bacteria / lightning) → ammonium ion pool (decomposition) ⇄ nitrate (nitrification ↑ / denitrification ↓) → absorption of nitrate by plants → amino acids / proteins → feeding → deamination to urea (back to decomposition)
 └── 19.4 Populations

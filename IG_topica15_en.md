@@ -77,7 +77,7 @@ The key principle is that every time antibiotics are used, selection pressure is
 **Ways to limit development of antibiotic resistance:**
 1. **Only take antibiotics when prescribed** by a doctor for a bacterial infection. Do not take antibiotics for viral infections (e.g. colds, flu).
 2. **Complete the full course of antibiotics** – even if symptoms improve, stopping early can leave some bacteria alive, including those that may be partially resistant.
-3. **Avoid using antibiotics in agriculture** as growth promoters for livestock. This practice has historically contributed to the rise of resistant bacteria that can spread to humans.
+3. **Avoid using antibiotics in agriculture** as growth promoters for livestock. In intensive farming they are also used to **treat and prevent** bacterial disease, and this is a **key route by which resistance spreads** (resistant bacteria from animals reach humans through food, the environment or direct contact). This practice has historically contributed to the rise of resistant bacteria that can spread to humans.
 4. **Good hygiene and infection control** in hospitals and the community to reduce the spread of resistant strains.
 5. **Research and development** of new antibiotics and alternative treatments.
 

@@ -11,72 +11,17 @@
 
 ---
 
-## 附录 A Paper 2 高频考点与答题关键词
+## 📌 卷首速查 (Quick reference)
 
-| 考点类别 | 真题关键词 (Question Keyword) | 答题关键词 (Answer Key) |
-| :--- | :--- | :--- |
-| **生物多样性定义** | 以下哪个是对生物多样性 (biodiversity) 的准确定义？ | The number of different species that live in an area. |
-| **栖息地破坏原因** | 以下哪项是栖息地破坏的原因？ | 城市化 / 农业扩张 / 开采自然资源 / 污染。 |
-| **单一栽培负面影响** | 大规模单一栽培 (monoculture) 的缺点是什么？ | 降低遗传多样性 / 增加病虫害风险 / 耗竭土壤养分 / 降低生物多样性。 |
-| **森林砍伐的影响** | 以下哪项最不可能 (least likely) 是森林砍伐 (deforestation) 的结果？ | **生物多样性增加** (An increase in biodiversity)。 |
-| **森林砍伐的直接原因** | 森林砍伐的主要原因是什么？ | 农业用地扩张 / 城市化 / 伐木。 |
-| **不可生物降解塑料的影响** | 塑料污染对水生和陆地生态系统的影响包括？ | 动物摄入或缠绕 / 分解为微塑料 / 释放毒素。 |
-| **污染物识别** | 以下哪种污染物会导致水体富营养化 (eutrophication)？ | 未经处理的污水 / 化肥 (富含硝酸盐和磷酸盐)。 |
-| **可持续资源的定义** | 什么是可持续资源 (sustainable resource)？ | A resource which is produced as rapidly as it is removed from the environment so that it does not run out。 |
-| **保护渔业的方法** | 以下哪项有助于维持鱼类资源 (fish stocks)？ | 建立保护区 / 设置禁渔期 / 控制网眼大小 / 配额管理。 |
-| **保护濒危物种的方法** | 以下哪项是保护濒危物种 (endangered species) 的方法？ | 人工繁育计划 / 种子库 / 教育和栖息地保护。 |
-| **温室效应增强** | 人类活动导致大气中哪种气体浓度增加，导致温室效应增强？ | 二氧化碳 (Carbon dioxide, CO₂) 和甲烷 (Methane, CH₄)。 |
-| **化石燃料燃烧的影响** | 燃烧化石燃料 (combustion of fossil fuels) 的主要环境后果是什么？ | 增加大气中的二氧化碳，增强温室效应。 |
-| **过度捕捞的定义** | 以下哪项是对过度捕捞 (overfishing) 的最准确定义？ | 以超过种群自然补充的速度捕捞鱼类。 |
-| **外来物种的影响** | 引入外来物种 (introduced species) 对本地生态系统的主要负面影响是什么？ | 与本地物种竞争资源，可能没有天敌，导致本地物种减少或灭绝。 |
+| 考纲小节 | 一句话考点 |
+| :--- | :--- |
+| **20.1 Food supply** | 机械、化肥、杀虫剂、除草剂、选择性育种提高产量；单一栽培与集约化畜牧业各有优缺点。 |
+| **20.2 Habitat destruction** | 生物多样性 = 不同物种的数量；栖息地破坏（住房、农业、资源开采、污染）与森林砍伐 → 生物多样性下降、灭绝、土壤流失、洪水、大气 CO₂ 增加。 |
+| **20.3 Pollution** | 污水与过量肥料 → 富营养化（藻华 → 分解者耗氧 → 溶解氧下降 → 鱼死）；不可降解塑料；CO₂ 与甲烷 → 增强温室效应 → 气候变化。 |
+| **20.4 Conservation** | 可持续资源 = 取出速度不快于再生速度；森林与渔业的可持续管理、濒危物种保护、AI/IVF、小种群的遗传风险。 |
 
 ---
 
-## 附录 B Paper 4 典型题目与答题模板
-
-| 题型 | 真题关键词 | 答题模板 (按评分标准) |
-| :--- | :--- | :--- |
-| **森林砍伐的影响** | Explain the undesirable effects of deforestation. | **Reduced biodiversity**: loss of habitats for many species, leading to extinction. **Loss of soil**: tree roots hold soil together; without them, soil is easily eroded by rain and wind. **Flooding**: less water absorbed by trees and soil, increased surface runoff leads to flooding. **Increase in atmospheric CO₂**: fewer trees for photosynthesis and burning/rotting trees release CO₂. |
-| **富营养化过程 (6 分题；7 步编号)** | Explain the process of eutrophication. | **7 步，编号与正文 20.3.2 完全一致：** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 3. Algae block light → underwater plants die *(Beyond syllabus)*. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. |
-| **温室效应增强** | Explain the enhanced greenhouse effect and how it leads to climate change. | Human activities (burning fossil fuels, deforestation, agriculture) release greenhouse gases (CO₂, methane). These gases trap infrared (thermal) radiation in the atmosphere. This causes the enhanced greenhouse effect, leading to global warming and climate change (rising sea levels, extreme weather). |
-| **可持续森林管理** | Describe how forests can be conserved sustainably. | **Education**: teaching the importance of forests and sustainable use. **Protected areas**: establishing national parks and reserves. **Quotas**: limiting the amount of timber harvested. **Replanting**: planting new trees to replace those cut down. |
-| **可持续渔业管理** | Describe how fish stocks can be conserved sustainably. | **Education**: educating fishermen about sustainable practices. **Closed seasons**: banning fishing during breeding seasons. **Protected areas**: creating marine protected areas. **Controlled net types and mesh size**: using nets that allow small/young fish to escape. **Quotas**: setting limits on total catch. **Monitoring**: regularly assessing fish populations. |
-| **过度捕捞的影响** | Explain how overfishing affects the ecosystem. | Removing a large number of fish reduces food availability for predators (e.g., seabirds, larger fish). It may cause population increase in prey species (e.g., zooplankton). This disrupts the balance of the food web and can lead to collapse of fish stocks. |
-| **保护濒危物种的方法** | Describe how endangered species can be conserved. | **Monitoring and protecting species and habitats**; **Education** to raise awareness; **Captive breeding programmes** to increase population numbers; **Seed banks** to preserve genetic diversity of plant species. |
-| **单一栽培的优缺点** | Discuss the advantages and disadvantages of large-scale monocultures of crop plants. | **Advantages**: efficient for planting, management, and harvesting using machinery; high yields. **Disadvantages**: lack of genetic variation makes crops vulnerable to disease or pests; reduces biodiversity; depletes soil nutrients. |
-| **生物富集（超纲拓展）** | Explain how pesticides can accumulate in food chains. | Pesticides are non-biodegradable and persist in the environment. They are absorbed by plants or small organisms. When animals eat these organisms, the pesticide accumulates in their bodies. Concentration increases at each trophic level (biomagnification), causing harm to top predators. |
-| **减少污染的方法** | Suggest ways to reduce pollution from fertilisers. | Use organic fertilisers instead of chemical fertilisers; apply fertilisers in appropriate amounts (not excess); use buffer strips of vegetation to absorb runoff; plant cover crops to reduce nutrient leaching. |
-
----
-
-## 附录 C 常见考试陷阱
-
-| 陷阱 | 正确理解 | 错误选项特征 |
-| :--- | :--- | :--- |
-| **混淆温室效应与增强温室效应** | 温室效应是自然过程，使地球保持温暖；**增强温室效应**由人类活动（燃烧化石燃料、森林砍伐）导致，引起全球变暖。 | 选项中写“greenhouse effect is caused by humans” (混淆两者)。 |
-| **混淆富营养化的原因和结果** | 富营养化由**过量营养盐（硝酸盐、磷酸盐）** 引起，不是由氧气减少引起。氧气减少是**结果**，不是原因。 | 选项中写“lack of oxygen causes eutrophication”。 |
-| **混淆化肥和杀虫剂的环境影响** | 化肥 → 富营养化；杀虫剂 → 生物富集/生物放大（超纲拓展）。 | 选项中写“fertilisers cause bioaccumulation”。 |
-| **混淆森林砍伐对CO₂的影响** | 森林砍伐**增加**大气CO₂（光合作用减少 + 燃烧/腐烂释放CO₂）。 | 选项中写“deforestation decreases CO₂”。 |
-| **混淆可持续资源与不可再生资源** | 可持续资源（如森林、鱼类）可在消耗的同时**再生**；化石燃料是**不可再生**资源。 | 选项中写“fossil fuels are sustainable resources”。 |
-| **混淆人工授精和体外受精** | 人工授精 (AI)：精子注入雌性体内，**体内受精**；体外受精 (IVF)：精卵在体外融合，**体外受精**，再将胚胎植入子宫。 | 选项中混淆两者定义。 |
-| **混淆杀虫剂和除草剂** | **杀虫剂** (insecticides) 杀死昆虫；**除草剂** (herbicides) 杀死杂草/植物。 | 选项中写“insecticides kill weeds”。 |
-| **混淆灭绝的原因** | 栖息地破坏、过度捕捞、污染、气候变化、引入外来物种都可能导致灭绝。 | 选项中只列出一个原因，或列出无关原因。 |
-| **错误认为所有污染物都不可生物降解** | 一些污染物（如污水中的有机物）可被微生物**分解**；塑料和重金属**不可生物降解**。 | 选项中写“all pollutants are non-biodegradable”。 |
-
----
-
-## 附录 D 学习自检清单
-
-| 考纲小节 | 内容 | 已覆盖 |
-| :--- | :--- | :---: |
-| **20.1 Food supply (Core)** | 人类增加食物产量的方法（农业机械、化肥、杀虫剂、除草剂、选择育种）；大规模单一栽培的优缺点；集约化畜牧业的优缺点 | ✅ |
-| **20.2 Habitat destruction (Core)** | 生物多样性定义；栖息地破坏的原因（住房、作物生产、畜牧生产、资源开采、污染）；森林砍伐的影响（减少生物多样性、灭绝、土壤流失、洪水、大气CO₂增加） | ✅ |
-| **20.3 Pollution (Core)** | 未经处理的污水和过量化肥对水生生态系统的影响；不可生物降解塑料的影响（水生和陆地生态系统）；甲烷和二氧化碳对空气的污染（增强温室效应、气候变化） | ✅ |
-| **20.3 Pollution (Supplement)** | 富营养化过程（硝酸盐/磷酸盐增加→藻类大量繁殖→分解者耗氧→水生生物死亡） | ✅ |
-| **20.4 Conservation (Core)** | 可持续资源定义；森林和鱼类资源的可持续管理；生物濒危/灭绝的原因（气候变化、栖息地破坏、狩猎、过度捕捞、污染、引入物种）；濒危物种的保护方法（监测和保护、教育、人工繁育计划、种子库） | ✅ |
-| **20.4 Conservation (Supplement)** | 森林保护方法（教育、保护区、配额、再植）；鱼类资源保护方法（教育、禁渔期、保护区、网型/网眼控制、配额、监测）；保护计划的原因（维持/增加生物多样性、减少灭绝、保护脆弱生态系统、维持生态系统功能）；人工授精 (AI) 和体外受精 (IVF) 在人工繁育计划中的应用；种群规模减小导致遗传变异减少的风险 | ✅ |
-
----
 ## 20.1 食物供应 (Food supply)
 
 ### 20.1.1 🔹 人类如何增加食物产量
@@ -194,6 +139,14 @@
 - **自然温室效应 (natural greenhouse effect)**：上面 3 步是**自然过程**。没有它，地球平均气温会低得多，生命难以维持；它**不是**人类造成的。
 - **增强温室效应 (enhanced greenhouse effect)**：人类活动（燃烧化石燃料、森林砍伐、农业）**增加**了 CO₂ 和 CH₄ 的浓度 → 第 3 步吸收并再辐射的红外辐射**更多** → 大气升温**超出自然水平** → 全球变暖 → **气候变化**（极端天气、海平面上升、栖息地丧失）。
 
+### 20.3.5 🔹 生物富集与生物放大 (Bioaccumulation)（超纲拓展）
+
+| 概念 | 解释 |
+|------|------|
+| **生物富集 (bioaccumulation)** | 农药（如杀虫剂）多为**非生物降解 (non-biodegradable)**，被生物体吸收后难以排出，在体内逐渐积累。 |
+| **生物放大 (biomagnification)** | 沿食物链向上，每一营养级的**浓度逐级升高** → **顶级捕食者体内浓度最高、受害最重**（如猛禽、人类）。 |
+| **与化肥的区别** | **化肥** → 富营养化 (eutrophication)；**杀虫剂** → 生物富集 / 生物放大，两者不要混答（见附录 C）。 |
+
 ---
 
 ## 20.4 保护 (Conservation)
@@ -280,6 +233,73 @@
 
 ---
 
+## 附录 A Paper 2 高频考点与答题关键词
+
+| 考点类别 | 真题关键词 (Question Keyword) | 答题关键词 (Answer Key) |
+| :--- | :--- | :--- |
+| **生物多样性定义** | 以下哪个是对生物多样性 (biodiversity) 的准确定义？ | The number of different species that live in an area. |
+| **栖息地破坏原因** | 以下哪项是栖息地破坏的原因？ | 城市化 / 农业扩张 / 开采自然资源 / 污染。 |
+| **单一栽培负面影响** | 大规模单一栽培 (monoculture) 的缺点是什么？ | 降低遗传多样性 / 增加病虫害风险 / 耗竭土壤养分 / 降低生物多样性。 |
+| **森林砍伐的影响** | 以下哪项最不可能 (least likely) 是森林砍伐 (deforestation) 的结果？ | **生物多样性增加** (An increase in biodiversity)。 |
+| **森林砍伐的直接原因** | 森林砍伐的主要原因是什么？ | 农业用地扩张 / 城市化 / 伐木。 |
+| **不可生物降解塑料的影响** | 塑料污染对水生和陆地生态系统的影响包括？ | 动物摄入或缠绕 / 分解为微塑料 / 释放毒素。 |
+| **污染物识别** | 以下哪种污染物会导致水体富营养化 (eutrophication)？ | 未经处理的污水 / 化肥 (富含硝酸盐和磷酸盐)。 |
+| **可持续资源的定义** | 什么是可持续资源 (sustainable resource)？ | A resource which is produced as rapidly as it is removed from the environment so that it does not run out。 |
+| **保护渔业的方法** | 以下哪项有助于维持鱼类资源 (fish stocks)？ | 建立保护区 / 设置禁渔期 / 控制网眼大小 / 配额管理。 |
+| **保护濒危物种的方法** | 以下哪项是保护濒危物种 (endangered species) 的方法？ | 人工繁育计划 / 种子库 / 教育和栖息地保护。 |
+| **温室效应增强** | 人类活动导致大气中哪种气体浓度增加，导致温室效应增强？ | 二氧化碳 (Carbon dioxide, CO₂) 和甲烷 (Methane, CH₄)。 |
+| **化石燃料燃烧的影响** | 燃烧化石燃料 (combustion of fossil fuels) 的主要环境后果是什么？ | 增加大气中的二氧化碳，增强温室效应。 |
+| **过度捕捞的定义** | 以下哪项是对过度捕捞 (overfishing) 的最准确定义？ | 以超过种群自然补充的速度捕捞鱼类。 |
+| **外来物种的影响** | 引入外来物种 (introduced species) 对本地生态系统的主要负面影响是什么？ | 与本地物种竞争资源，可能没有天敌，导致本地物种减少或灭绝。 |
+
+---
+
+## 附录 B Paper 4 典型题目与答题模板
+
+| 题型 | 真题关键词 | 答题模板 (按评分标准) |
+| :--- | :--- | :--- |
+| **森林砍伐的影响** | Explain the undesirable effects of deforestation. | **Reduced biodiversity**: loss of habitats for many species, leading to extinction. **Loss of soil**: tree roots hold soil together; without them, soil is easily eroded by rain and wind. **Flooding**: less water absorbed by trees and soil, increased surface runoff leads to flooding. **Increase in atmospheric CO₂**: fewer trees for photosynthesis and burning/rotting trees release CO₂. |
+| **富营养化过程 (6 分题；7 步编号)** | Explain the process of eutrophication. | **7 步，编号与正文 20.3.2 完全一致：** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 3. Algae block light → underwater plants die *(Beyond syllabus)*. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. |
+| **温室效应增强** | Explain the enhanced greenhouse effect and how it leads to climate change. | Human activities (burning fossil fuels, deforestation, agriculture) release greenhouse gases (CO₂, methane). These gases trap infrared (thermal) radiation in the atmosphere. This causes the enhanced greenhouse effect, leading to global warming and climate change (rising sea levels, extreme weather). |
+| **可持续森林管理** | Describe how forests can be conserved sustainably. | **Education**: teaching the importance of forests and sustainable use. **Protected areas**: establishing national parks and reserves. **Quotas**: limiting the amount of timber harvested. **Replanting**: planting new trees to replace those cut down. |
+| **可持续渔业管理** | Describe how fish stocks can be conserved sustainably. | **Education**: educating fishermen about sustainable practices. **Closed seasons**: banning fishing during breeding seasons. **Protected areas**: creating marine protected areas. **Controlled net types and mesh size**: using nets that allow small/young fish to escape. **Quotas**: setting limits on total catch. **Monitoring**: regularly assessing fish populations. |
+| **过度捕捞的影响** | Explain how overfishing affects the ecosystem. | Removing a large number of fish reduces food availability for predators (e.g., seabirds, larger fish). It may cause population increase in prey species (e.g., zooplankton). This disrupts the balance of the food web and can lead to collapse of fish stocks. |
+| **保护濒危物种的方法** | Describe how endangered species can be conserved. | **Monitoring and protecting species and habitats**; **Education** to raise awareness; **Captive breeding programmes** to increase population numbers; **Seed banks** to preserve genetic diversity of plant species. |
+| **单一栽培的优缺点** | Discuss the advantages and disadvantages of large-scale monocultures of crop plants. | **Advantages**: efficient for planting, management, and harvesting using machinery; high yields. **Disadvantages**: lack of genetic variation makes crops vulnerable to disease or pests; reduces biodiversity; depletes soil nutrients. |
+| **生物富集与生物放大**（见 §20.3.5） | Explain how pesticides can accumulate in food chains. | Pesticides are non-biodegradable and persist in the environment. They are absorbed by plants or small organisms. When animals eat these organisms, the pesticide accumulates in their bodies. Concentration increases at each trophic level (biomagnification), causing harm to top predators. |
+| **减少污染的方法（超纲拓展）** | Suggest ways to reduce pollution from fertilisers. | Use organic fertilisers instead of chemical fertilisers; apply fertilisers in appropriate amounts (not excess); use buffer strips of vegetation to absorb runoff; plant cover crops to reduce nutrient leaching. |
+
+---
+
+## 附录 C 常见考试陷阱
+
+| 陷阱 | 正确理解 | 错误选项特征 |
+| :--- | :--- | :--- |
+| **混淆温室效应与增强温室效应** | 温室效应是自然过程，使地球保持温暖；**增强温室效应**由人类活动（燃烧化石燃料、森林砍伐）导致，引起全球变暖。 | 选项中写“greenhouse effect is caused by humans” (混淆两者)。 |
+| **混淆富营养化的原因和结果** | 富营养化由**过量营养盐（硝酸盐、磷酸盐）** 引起，不是由氧气减少引起。氧气减少是**结果**，不是原因。 | 选项中写“lack of oxygen causes eutrophication”。 |
+| **混淆化肥和杀虫剂的环境影响** | 化肥 → 富营养化；杀虫剂 → 生物富集/生物放大（超纲拓展）。 | 选项中写“fertilisers cause bioaccumulation”。 |
+| **混淆森林砍伐对CO₂的影响** | 森林砍伐**增加**大气CO₂（光合作用减少 + 燃烧/腐烂释放CO₂）。 | 选项中写“deforestation decreases CO₂”。 |
+| **混淆可持续资源与不可再生资源** | 可持续资源（如森林、鱼类）可在消耗的同时**再生**；化石燃料是**不可再生**资源。 | 选项中写“fossil fuels are sustainable resources”。 |
+| **混淆人工授精和体外受精** | 人工授精 (AI)：精子注入雌性体内，**体内受精**；体外受精 (IVF)：精卵在体外融合，**体外受精**，再将胚胎植入子宫。 | 选项中混淆两者定义。 |
+| **混淆杀虫剂和除草剂** | **杀虫剂** (insecticides) 杀死昆虫；**除草剂** (herbicides) 杀死杂草/植物。 | 选项中写“insecticides kill weeds”。 |
+| **混淆灭绝的原因** | 栖息地破坏、过度捕捞、污染、气候变化、引入外来物种都可能导致灭绝。 | 选项中只列出一个原因，或列出无关原因。 |
+| **错误认为所有污染物都不可生物降解** | 一些污染物（如污水中的有机物）可被微生物**分解**；塑料和重金属**不可生物降解**。 | 选项中写“all pollutants are non-biodegradable”。 |
+
+---
+
+## 附录 D 学习自检清单
+
+| 考纲小节 | 内容 | 已覆盖 |
+| :--- | :--- | :---: |
+| **20.1 Food supply (Core)** | 人类增加食物产量的方法（农业机械、化肥、杀虫剂、除草剂、选择育种）；大规模单一栽培的优缺点；集约化畜牧业的优缺点 | ✅ |
+| **20.2 Habitat destruction (Core)** | 生物多样性定义；栖息地破坏的原因（住房、作物生产、畜牧生产、资源开采、污染）；森林砍伐的影响（减少生物多样性、灭绝、土壤流失、洪水、大气CO₂增加） | ✅ |
+| **20.3 Pollution (Core)** | 未经处理的污水和过量化肥对水生生态系统的影响；不可生物降解塑料的影响（水生和陆地生态系统）；甲烷和二氧化碳对空气的污染（增强温室效应、气候变化） | ✅ |
+| **20.3 Pollution (Supplement)** | 富营养化过程（硝酸盐/磷酸盐增加→藻类大量繁殖→分解者耗氧→水生生物死亡） | ✅ |
+| **20.4 Conservation (Core)** | 可持续资源定义；森林和鱼类资源的可持续管理；生物濒危/灭绝的原因（气候变化、栖息地破坏、狩猎、过度捕捞、污染、引入物种）；濒危物种的保护方法（监测和保护、教育、人工繁育计划、种子库） | ✅ |
+| **20.4 Conservation (Supplement)** | 森林保护方法（教育、保护区、配额、再植）；鱼类资源保护方法（教育、禁渔期、保护区、网型/网眼控制、配额、监测）；保护计划的原因（维持/增加生物多样性、减少灭绝、保护脆弱生态系统、维持生态系统功能）；人工授精 (AI) 和体外受精 (IVF) 在人工繁育计划中的应用；种群规模减小导致遗传变异减少的风险 | ✅ |
+
+---
+
 ## 附录 E 知识框架速览
 
 ```
@@ -294,7 +314,7 @@
 │   └── 森林砍伐的影响：生物多样性丧失、灭绝、水土流失、洪水、CO₂增加
 ├── 20.3 污染 (Pollution)
 │   ├── 水污染：污水和肥料 → 富营养化（藻华 → 氧气耗尽 → 鱼类死亡）
-│   ├── 塑料：不可生物降解 → 摄入、缠绕、微塑料
+│   ├── 塑料：不可生物降解 → 摄入、缠绕、微塑料进入食物链（超纲拓展）
 │   └── 空气污染：CO₂和甲烷 → 增强温室效应 → 气候变化
 └── 20.4 保护 (Conservation)
     ├── 可持续资源 = 使用速度与再生速度相同

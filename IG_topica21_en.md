@@ -54,6 +54,33 @@
   - Work effectively at **lower temperatures** → saves energy and money
   - Effectively remove **organic stains**
 
+#### 21.2.4.1 🔹 Investigating washing powders — how to design the experiment
+
+Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological washing powders"**, so besides learning the advantages you must be able to **design and describe** a comparison experiment.
+
+**Experimental design (ready to copy into an exam)**:
+
+1. **Cloth squares**: same fabric (e.g. cotton), same size (e.g. 5 cm × 5 cm), cut several and label them.
+2. **Add the stain**: put the **same amount of the same** stain on each square – a protein stain (e.g. 1 cm³ of egg white / milk / blood) **or** a fat stain (e.g. 1 drop of cooking oil) – spread it over an equal area with a glass rod and let it dry.
+3. **Independent variable (choose one)**:
+   - **Temperature**: wash in water baths at **20 ℃ / 40 ℃ / 60 ℃**, everything else identical (same brand, same type, same concentration of powder);
+   - **Type of powder**: **biological (enzyme) powder vs non-biological powder**, at the same temperature (e.g. 40 ℃) and the same concentration.
+4. **Controlled variables (list them one by one)**: volume of water (e.g. 100 cm³), mass/concentration of powder, washing time (e.g. 10 min), method and speed of agitation (same stirrer, same setting), fabric and size of the cloth, type and amount of stain, pH and hardness of the water.
+5. **Measure the dependent variable (cleanliness)**: (i) after drying, compare the **area of stain remaining** (trace the patch on graph paper and count squares → mm²); or (ii) compare with a **standard grey scale** and give a **score from 1 to 5**. Both must be judged under the **same lighting**.
+6. **Repeat and process the data**: **repeat each condition 3 times** and average; tabulate/plot cleanliness (remaining area or score) against the independent variable.
+
+| Variable type | Detail |
+| :--- | :--- |
+| **Independent** | Temperature (20 / 40 / 60 ℃) **or** type of powder (enzyme vs non-enzyme) |
+| **Dependent** | **Cleanliness**: area of stain remaining (mm²) or grey-scale score (1–5) |
+| **Controlled** | Fabric and size of cloth, type and amount of stain, volume of water, powder concentration, washing time, speed of agitation, pH of the water |
+
+**Why a higher temperature is not better (one sentence you must know)**: enzymes are proteins, and **above about 40–50 ℃ they denature** – the shape of the active site is destroyed so the substrate no longer fits and the cleaning power **falls**. That is why "high temperature does not work", and why biological powders are advertised as working below 40 ℃. The poorer result at 60 ℃ is the evidence of denaturation.
+
+**How to write the conclusion**: between 20 and 40 ℃ cleaning improves as temperature rises, with the optimum usually **around 40 ℃** (it varies between products); at 60 ℃ the enzyme powder's performance **drops clearly** (denaturation). At the same temperature, the biological powder removes **protein / fat** stains better than the non-biological powder, but has **no advantage against stains such as mud** that are neither protein nor fat – a demonstration of enzyme **specificity**.
+
+**Why use "enzyme vs no enzyme" as the control**: it isolates the contribution of the enzyme – the two sets differ in nothing else, so any difference in cleaning must be due to the enzyme.
+
 ### 21.2.5 🔹 Use of Lactase to Produce Lactose-free Milk (Supplement)
 
 - **Lactase** breaks down lactose (the sugar in milk) into **glucose** and **galactose**.
@@ -173,7 +200,7 @@ Biotechnology and Genetic Modification
 │   ├── Yeast anaerobic respiration → ethanol (biofuels)
 │   ├── Yeast anaerobic respiration → CO₂ (bread-making)
 │   ├── Pectinase → higher juice yield, clearer juice
-│   ├── Biological washing powders → proteases, lipases
+│   ├── Biological washing powders → proteases, lipases; investigation: 20/40/60 ℃ or enzyme vs non-enzyme powder, compare cleanliness
 │   ├── Lactase → lactose-free milk (Supplement)
 │   ├── Fermenters → control temperature, pH, oxygen, nutrients, waste
 │   │   └── How: water jacket + probe, stirrer + sterile air, pH probe + acid/alkali, fresh medium, batch harvest
@@ -208,8 +235,9 @@ Biotechnology and Genetic Modification
     *   **Keywords**: Yeast, anaerobic respiration, glucose → ethanol + carbon dioxide (+ energy).
     *   **Answer points**: yeast respires anaerobically, breaking glucose down into ethanol and carbon dioxide; the ethanol can be used as a biofuel.
 *   **Biological washing powders**:
-    *   **Keywords**: Enzymes (protease, lipase), break down stains, lower temperatures.
+    *   **Keywords**: Enzymes (protease, lipase), break down stains, lower temperatures; investigation: same cloth, same stain, vary temperature (20/40/60 ℃) or enzyme vs non-enzyme powder, compare cleanliness.
     *   **Answer points**: proteases and lipases break down protein and fat stains and work effectively at lower temperatures, saving energy and protecting fabrics.
+    *   **Investigation points** (21.2 Core 4): identical cloth squares + the same amount of the same stain → change the temperature (20/40/60 ℃) or swap the enzyme powder for a non-enzyme powder → keep everything else the same (water volume, concentration, time, agitation, cloth) → compare cleanliness by remaining stain area or a grey-scale score; **above about 40–50 ℃ the enzymes denature**, so the 60 ℃ set is actually worse.
 *   **Lactose intolerance**:
     *   **Keywords**: Lactase, break down lactose, glucose and galactose.
     *   **Answer points**: lactase breaks down the lactose in milk into glucose and galactose and is used to produce lactose-free milk.
