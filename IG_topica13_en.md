@@ -65,8 +65,9 @@ The urinary system filters blood and produces and excretes urine.
 
 #### 13.1.5.2 Internal Structure of the Kidney (Supplement)
 
-- **Cortex**: outer layer, darker in colour, contains glomeruli and renal tubules.
-- **Medulla**: inner layer, lighter in colour, contains renal pyramids and tubules.
+- **Cortex**: the **outer** layer, darker in colour; contains the **glomeruli (inside Bowman’s capsules)** and the **proximal and distal convoluted tubules** (granular appearance in section).
+- **Medulla**: the **inner** layer, lighter in colour; contains the **loops of Henle (descending and ascending limbs)** and the **collecting ducts**, which run parallel and give a **radially stripy** appearance in section.
+- **Renal pyramids**: the cone-shaped bundles of collecting ducts inside the medulla (**Beyond syllabus**; the 0610 Supplement 4 statement asks only for recognising the cortex and medulla).
 
 ---
 
@@ -81,15 +82,18 @@ The urinary system filters blood and produces and excretes urine.
 
 The nephron is the functional unit of the kidney; each kidney contains about one million nephrons. It begins in the cortex (Bowman’s capsule and glomerulus), goes down into the medulla, returns to the cortex, and finally joins a collecting duct.
 
-**Nephron structure (for understanding)**:
+**The two routes in a nephron (for understanding – blood and filtrate must not be chained into one arrow sequence)**:
 
-Afferent arteriole → glomerulus (capillary knot) → Bowman’s capsule (surrounds glomerulus) → proximal convoluted tubule → loop of Henle (descending and ascending limbs) → distal convoluted tubule → collecting duct.
+> Supplement 5 requires the nephron **and its associated blood vessels**: blood always stays inside blood vessels while the filtrate always stays in the lumen of the tubule, and the two only exchange substances across the tubule wall during reabsorption.
+
+- **Blood route**: afferent arteriole → glomerulus (capillary knot) → **efferent arteriole → peritubular capillary network → renal vein**. The blood stays inside vessels the whole time and **never enters** the tubule.
+- **Filtrate route**: capsular space of Bowman’s capsule → proximal convoluted tubule → loop of Henle (descending → ascending limb) → distal convoluted tubule → collecting duct → renal pelvis. The filtrate flows along the lumen of the tubule; substances reabsorbed from it pass back into the **peritubular capillaries**.
 
 ---
 
 ### 13.1.7 Urine Formation (Supplement)
 
-Urine formation consists of three core steps: **ultrafiltration**, **selective reabsorption**, and **urine formation**.
+Urine formation is best understood as three steps: **ultrafiltration** → **selective reabsorption** → **formation of urine (finalising and concentrating)**. The first two are *processes*, the third is the *outcome*: the composition of the fluid actually changes all along the **whole tubule**, and the collecting duct only carries out the final finalising and concentrating.
 
 #### 13.1.7.1 Step 1: Ultrafiltration
 
@@ -120,7 +124,7 @@ In selective reabsorption, **all glucose**, **most water** and **some ions** are
 
 #### 13.1.7.3 Step 3: Urine Formation
 
-- **Definition**: substances that are not reabsorbed form urine.  
+- **Definition**: substances that are not reabsorbed form urine – urine starts to form as soon as ultrafiltration has happened, its composition keeps changing along the whole tubule, and it is finally **finalised and concentrated in the collecting duct**.  
 - **Composition**: **urea**, **excess water** and **excess ions**.  
 - **Pathway**: Urine drains from the collecting duct into the renal pelvis, travels via the **ureter** to the **bladder** for storage, and is finally expelled through the **urethra**.
 
@@ -130,7 +134,7 @@ In selective reabsorption, **all glucose**, **most water** and **some ions** are
 | :--- | :--- | :--- | :--- |
 | **Ultrafiltration** | Glomerulus (inside Bowman’s capsule) | Form filtrate, remove small waste and useful substances | high‑pressure filtration |
 | **Selective reabsorption** | Renal tubules (especially PCT) | Reabsorb useful molecules (e.g., glucose) and most water back into blood | active transport, osmosis, etc. |
-| **Urine formation** | Collecting duct | Excrete waste (urea, excess substances), regulate water balance | regulated water reabsorption (ADH) |
+| **Urine formation** | **Along the whole tubule** (the filtrate gradually becomes urine as it passes each region; it is finally **finalised/concentrated in the collecting duct**, then drains into the renal pelvis) | Excrete waste (urea, excess substances), regulate water balance | filtrate composition changes with reabsorption in each region; ADH further concentrates the urine in the collecting duct (**ADH is beyond syllabus**) |
 
 ---
 

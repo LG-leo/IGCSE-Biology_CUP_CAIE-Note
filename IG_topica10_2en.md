@@ -30,24 +30,26 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 | Method | How it controls disease spread |
 | :--- | :--- |
 | **Clean water supply** | Prevents the transmission of water‑borne diseases (e.g. cholera, typhoid) by removing pathogenic microorganisms from drinking water. This interrupts the faecal‑oral route of infection. |
-| **Hygienic food preparation** | Stops food‑borne infections (e.g. *Salmonella*, *Campylobacter*) by ensuring food is cooked thoroughly and stored correctly, killing pathogens before they enter the body. |
+| **Hygienic food preparation** | (1) **Cooking thoroughly (heat)** kills pathogens in the food (e.g. *Salmonella*, *Campylobacter*) – this is the only step that actually **kills** them; (2) **refrigeration, covering and keeping raw and cooked food apart** do **not** kill pathogens – they only **slow down their reproduction** and prevent **cross-contamination** (e.g. juices from raw meat dripping onto cooked food). Both are needed to prevent food‑borne infection. |
 | **Good personal hygiene** | Hand‑washing removes pathogens from hands before they can be transferred to the mouth, nose or eyes, breaking the chain of transmission. |
 | **Waste disposal** | Proper disposal of household and garden waste eliminates breeding sites for vectors (e.g. flies, rats) that carry pathogens. |
-| **Sewage treatment** | Treating sewage removes pathogenic microorganisms and nutrients before the treated water is released back into the environment, preventing water contamination. |
+| **Sewage treatment** | (1) **Removing/killing pathogens** → stops pathogens in the treated water from reaching water sources (directly relevant to disease spread, e.g. cholera, typhoid); (2) **removing nutrients** (nitrates, phosphates) → prevents **eutrophication** of the water it is released into (algal blooms, oxygen depletion) – an **environmental** benefit, **not** a reason why disease spread is reduced. |
 
 All these methods are essential components of public health strategies to reduce the spread of communicable diseases.
 
 ### 10.1.3 Body Defences
 
-**Non‑specific defences (first line):**
+**Body defences (physical barriers / chemical barriers / cells):**
 
-| Defence | Mechanism |
-| :--- | :--- |
-| **Skin** | Acts as a **physical barrier**. The outer layer of dead cells is tough and impermeable, preventing pathogen entry. Cuts and grazes can breach this barrier. |
-| **Hairs in the nose** | Trap larger dust particles and pathogens before they can enter the respiratory system. |
-| **Mucus** | A sticky substance lining the trachea and bronchi (produced by goblet cells). It traps pathogens and particles. Cilia then waft the mucus upwards to the throat, where it is swallowed or coughed out. |
-| **Stomach acid** | Hydrochloric acid (HCl) in the stomach kills most ingested pathogens due to the very low pH (≈2). |
-| **White blood cells** | Provide the **second line** of defence. There are two main types: **phagocytes** (carry out phagocytosis — engulfing and digesting pathogens non‑specifically) and **lymphocytes** (produce specific antibodies that bind to antigens on pathogens). |
+> The 0610 statement for 10.1 Core 4 asks only for skin, hairs in the nose, mucus, stomach acid and white blood cells. The first four are **non-specific** physical or chemical barriers that act **before** the pathogen enters the body; white blood cells are **cell-mediated** defences – phagocytosis is still non-specific, but **lymphocyte antibody production is specific (third line) immunity** (see 10.1.4–10.1.6).
+
+| Defence | Type | Mechanism |
+| :--- | :--- | :--- |
+| **Skin** | physical barrier (non-specific) | The outer layer of dead cells is tough and impermeable, preventing pathogen entry. Cuts and grazes can breach this barrier. |
+| **Hairs in the nose** | physical barrier (non-specific) | Trap larger dust particles and pathogens before they can enter the respiratory system. |
+| **Mucus** | physical barrier (non-specific) | A sticky substance lining the trachea and bronchi (produced by goblet cells). It traps pathogens and particles. Cilia then waft the mucus upwards to the throat, where it is swallowed or coughed out. |
+| **Stomach acid** | chemical barrier (non-specific) | Hydrochloric acid (HCl) in the stomach kills most ingested pathogens due to the very low pH (≈2). |
+| **White blood cells** | cell-mediated: **phagocytes non-specific**; **lymphocytes specific (third line)** | Phagocytes carry out phagocytosis – they engulf and digest pathogens non-specifically; lymphocytes produce specific antibodies that bind to antigens on pathogens (a **specific** immune response, i.e. third line defence, not a first line physical/chemical barrier). |
 
 ### 10.1.4 Antigens, Antibodies, and Specificity (Supplement)
 
@@ -180,7 +182,7 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 | Name the disease caused by the bacterium *Vibrio cholerae*. | Cholera |
 | Which component of blood produces antibodies? | White blood cells / lymphocytes |
 | State the type of immunity gained by being vaccinated against a disease. | Active immunity |
-| Name one chemical barrier in the body. | Stomach acid / mucus |
+| Name one chemical barrier in the body. | Stomach acid (HCl); mucus is better classed as a **physical** barrier (it traps, it does not kill) |
 | What is the role of memory cells in immunity? | Enable rapid antibody production upon re‑infection (long‑term immunity) |
 | State the name of the bacterium that causes cholera. | *Vibrio cholerae* |
 | How is HIV transmitted? | Sexual contact / contact with infected blood / mother to child |

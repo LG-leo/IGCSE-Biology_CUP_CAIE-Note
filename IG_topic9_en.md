@@ -316,12 +316,19 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 
 | Component | Appearance | Function | Key adaptations |
 | :--- | :--- | :--- | :--- |
-| **Red blood cells** | biconcave disc, no nucleus | oxygen transport (contains haemoglobin) | no nucleus leaves more space for haemoglobin |
+| **Red blood cells** | biconcave disc, no nucleus | oxygen transport – O₂ bound by **haemoglobin** (see 9.4.4) | no nucleus leaves more space for haemoglobin |
 | **White blood cells (phagocytes)** | irregular shape, large nucleus | **phagocytosis** – engulf and digest pathogens | can change shape; rich in lysosomes |
 | **White blood cells (lymphocytes)** | large round nucleus almost filling the cell | produce **specific antibodies** | involved in immune memory |
 | **Platelets** | cell fragments, no nucleus | blood clotting (thrombus formation) | formed by fragmentation of megakaryocytes |
 
-### 9.4.4 Blood Clotting Process
+### 9.4.4 Haemoglobin and Oxyhaemoglobin (Core 3(a))
+
+- **Haemoglobin (Hb)**: the iron-containing protein inside red blood cells; each Hb molecule has 4 haem groups, each carrying one Fe²⁺ that can bind one O₂ molecule.
+- **Binding in the lungs**: O₂ concentration in the lung capillaries is high → Hb binds O₂ **reversibly** to form **oxyhaemoglobin**, and the blood becomes bright red.
+- **Dissociation in the tissues**: O₂ concentration in respiring tissues is low (the cells keep using O₂ up) → oxyhaemoglobin **dissociates** into Hb + O₂; O₂ diffuses into the cells for **respiration**, and the blood becomes dark red.
+- **Adaptations for oxygen transport**: (1) the red blood cell has **no nucleus**, so almost all of its space is available for haemoglobin; (2) the **biconcave disc** shape gives a large surface area to volume ratio for fast O₂ diffusion and lets the cell deform to squeeze through narrow capillaries; (3) the large amount of Hb means each unit volume of blood carries far more O₂ than the same volume of plasma could dissolve.
+
+### 9.4.5 Blood Clotting Process
 1. **Platelets** aggregate at the damaged vessel site and release clotting factors.
 2. Soluble **fibrinogen** → insoluble **fibrin** (catalysed by thrombin).
 3. Fibrin forms a mesh that traps blood cells and platelets, forming a clot.
@@ -338,6 +345,7 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 | All white blood cells produce antibodies | Only **lymphocytes** produce antibodies |
 | Left and right ventricles have the same wall thickness | Left ventricle is much thicker |
 | Red blood cells have a nucleus | Mature mammalian red blood cells have **no nucleus** |
+| Haemoglobin "binds" O₂ in the tissues | In tissues it **dissociates**: oxyhaemoglobin → Hb + O₂; binding (Hb + O₂ → oxyhaemoglobin) happens in the lungs – a reversible reaction |
 | Double circulation means the heart pumps twice | Double circulation means blood passes through the heart **twice per circuit** |
 | Serum is the same as plasma | Serum is plasma minus fibrinogen (clotting factors) |
 | Venous pressure is high | Venous pressure is **very low**; relies on valves and muscle pump |
@@ -356,6 +364,7 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 - [ ] Compare pressure in arteries and veins; explain the role of venous valves
 - [ ] Distinguish between plasma and serum (serum is beyond syllabus)
 - [ ] Describe the adaptations and functions of red blood cells, phagocytes, lymphocytes and platelets
+- [ ] Explain that haemoglobin binds O₂ **reversibly** in the lungs (forming oxyhaemoglobin) and **dissociates** to release O₂ in low-O₂ tissues (9.4 Core 3(a))
 - [ ] List risk factors for coronary heart disease and ways to reduce risk
 - [ ] Identify renal artery, renal vein, hepatic artery, hepatic portal vein, hepatic vein
 - [ ] Describe the clotting process (fibrinogen → fibrin)

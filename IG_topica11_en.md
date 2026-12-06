@@ -96,7 +96,7 @@ Changes during inspiration (inhalation) and expiration (exhalation):
 | :--- | :--- | :--- | :--- |
 | **Oxygen (O₂)** | ~21% | **~16%** | used for cellular respiration |
 | **Carbon dioxide (CO₂)** | ~0.04% | **~4%** | waste product of respiration |
-| **Water vapour (H₂O)** | low (variable) | **~1–5%** (saturated) | air is humidified in airways |
+| **Water vapour (H₂O)** | low and variable (depends on ambient humidity) | **saturated** (already saturated with water vapour at 37 °C – no percentage given) | air is warmed to near body temperature and humidified as it passes along the airways |
 | **Nitrogen (N₂)** | ~78% | ~78% | inert, not used |
 
 #### 11.1.7.2 Differences in Composition Explained (Supplement)
@@ -110,7 +110,7 @@ Changes during inspiration (inhalation) and expiration (exhalation):
 - **Reagent**: limewater (calcium hydroxide solution, Ca(OH)₂).
 - **Method**: bubble exhaled air through limewater.
 - **Positive result**: turns from colourless to **milky/cloudy** (due to formation of calcium carbonate precipitate).
-- **Uses**: to compare CO₂ content of inhaled vs exhaled air (exhaled air produces more turbidity).
+- **Uses**: this proves that expired air contains CO₂. It can also be used to compare inspired and expired air: inspired air has **very little CO₂ but not zero** (~0.04%), so bubbling **enough** inspired air through limewater **will also turn it cloudy – just much more slowly**. The two tubes must therefore be compared by **the time taken to turn cloudy** or **the number of bubbles needed to turn the limewater cloudy**, not by claiming that inspired air "does not turn it cloudy at all".
 
 ---
 
@@ -122,7 +122,7 @@ Changes during inspiration (inhalation) and expiration (exhalation):
 | :--- | :--- |
 | **Rate increases** | number of breaths per minute goes up |
 | **Depth increases** | tidal volume (amount per breath) increases |
-| **Recovery time** | takes time to return to resting after exercise |
+| **Recovery period lengthens** | after exercise the rate and depth of breathing do not fall immediately – **several minutes** are needed before they return to resting values; the harder the exercise, the longer the recovery period |
 
 #### 11.1.8.2 Mechanism (Supplement – Paper 4 essential)
 
