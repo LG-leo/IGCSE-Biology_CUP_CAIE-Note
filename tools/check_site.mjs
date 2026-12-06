@@ -68,7 +68,12 @@ for (const m of EXP) if (!has(m)) err(m, 0, '缺少页面（21 号 × 2 语言�
 for (const f of gotTopic) if (!EXP.includes(f)) err(f, 0, '多余的 /^t\\d\\d-/ 产物');
 if (gotTopic.length !== 42) err(`t*-*.html`, 0, `topic 页数量 = ${gotTopic.length}（应为 42）`);
 
-for (const req of ['index.html', 'index-en.html', 'about.html', 'syllabus.html', '404.html', 'search.json', '.nojekyll']) {
+// `.nojekyll` is only required for Jekyll-less output; the repo-root publish keeps Jekyll
+// on (so old IG_*.html links survive) and ships _config.yml instead.
+const jekyllMode = exists('_config.yml');
+const required = ['index.html', 'index-en.html', 'about.html', 'syllabus.html', '404.html', 'search.json']
+  .concat(jekyllMode ? [] : ['.nojekyll']);
+for (const req of required) {
   if (!exists(req)) {
     const hint = req === 'index-en.html' && has('index.html') && /<html[^>]+lang="en"/i.test(T.get('index.html'))
       ? '；index.html 内容为 lang="en" 且卡片指向 tNN-en.html → build 的 indexPage() 两语言都写 index.html，CN 首页被覆盖'
