@@ -74,6 +74,21 @@
 | **Nutrient supply** | Microorganisms need nutrients (sugar, nitrogen sources, etc.) for growth and product synthesis |
 | **Waste products** | Accumulation of waste products inhibits microbial growth and needs to be removed regularly |
 
+#### 21.2.6.1 🔹 How are these conditions controlled?
+
+The syllabus asks not only **what** must be controlled but **how** fermenters are used to control it (describe **how** fermenters can be used; describe **and explain** the conditions). Marks are for the **apparatus or method**, so "keep the temperature at the optimum" alone scores nothing.
+
+| Condition | How it is controlled |
+|-----------|----------------------|
+| **Temperature** | A **water jacket** around the vessel carries **cold water** to remove the heat produced by respiration (microbial growth releases heat, so cooling must be continuous); warm water or a heater is used if the vessel needs warming. A **temperature probe/sensor** inside the vessel monitors continuously and feeds back to a controller that opens and closes the valves |
+| **Oxygen** | Aerobic processes: **sterile air** is pumped in at the base of the vessel while a **stirrer (paddle)** breaks the air into small bubbles (some vessels add a **sparger** to make finer bubbles); this increases the surface area for gas exchange so oxygen dissolves in the culture. Anaerobic processes (ethanol, bread dough) are **sealed and not aerated** |
+| **pH** | A **pH probe** monitors continuously and, when the pH drifts from the optimum, the controller **automatically adds acid or alkali** (e.g. HCl / NaOH) |
+| **Nutrient supply** | The medium is made up at the start and **fresh culture medium is added periodically** during the fermentation (more sugar and nitrogen source) to keep growth and product synthesis going |
+| **Waste products** | Waste-containing medium or product is **run off periodically** so that waste does not inhibit growth; after a certain time the whole vessel is **harvested** — this is **batch culture (Beyond syllabus)** — then cleaned, sterilised and re-inoculated for the next batch |
+| **Aseptic conditions (Beyond syllabus)** | The vessel and pipework are **sterilised** first and the incoming air is filtered, so that contaminating microorganisms cannot compete for nutrients |
+
+> **The type of product decides whether air is supplied.** Compare the product table below: **penicillin** is made by *Penicillium* (a fungus, **aerobic**), so air **and** stirring are needed; **ethanol (biofuel) and bread** rely on the **anaerobic** respiration of yeast, so the culture must be **kept sealed from air**. There is therefore no single answer for "oxygen" — it depends on the product.
+
 **Examples of products made using fermenters:**
 
 | Product | Microorganism Used | Use |
@@ -124,6 +139,14 @@ Joined by DNA ligase → recombinant plasmid
 Inserted into bacteria → bacteria multiply → human protein produced
 ```
 
+#### 21.3.3.1 🔹 Why GM crops are bred for several generations first
+
+- In the first generation (T₀) the inserted gene is usually only **heterozygous**, so several generations of selfing/crossing and selection are needed to obtain a **homozygous** line, in which the gene is **inherited stably** and no longer segregates in later offspring.
+- The inserted gene lands at a **random position** in the chromosomes, so **expression differs greatly** between lines — some lines hardly express it, or it becomes **silenced (gene silencing) (Beyond syllabus)**; breeding over several generations with testing **removes these non-expressing lines**.
+- Only a line that has been selected over many generations and whose offspring are **uniform in phenotype** can be **released commercially** — otherwise the crop grown from the seed would vary in height and resistance, and yield could not be guaranteed.
+
+> Three marking points: **homozygous → stable → uniform** (stable inheritance, stable expression, uniform phenotype).
+
 ### 21.3.4 🔹 Advantages and Disadvantages of Genetically Modified Crops (Supplement)
 
 Using **soya, maize, and rice** as examples:
@@ -152,13 +175,15 @@ Biotechnology and Genetic Modification
 │   ├── Pectinase → higher juice yield, clearer juice
 │   ├── Biological washing powders → proteases, lipases
 │   ├── Lactase → lactose-free milk (Supplement)
-│   └── Fermenters → control temperature, pH, oxygen, nutrients, waste
-│       └── Products: insulin, penicillin, mycoprotein
+│   ├── Fermenters → control temperature, pH, oxygen, nutrients, waste
+│   │   └── How: water jacket + probe, stirrer + sterile air, pH probe + acid/alkali, fresh medium, batch harvest
+│   │       └── Products: insulin, penicillin, mycoprotein
 └── 21.3 Genetic Modification
     ├── Definition: removing, changing, or inserting genes
     ├── Examples: human proteins in bacteria, herbicide resistance, pest resistance, improved nutrition
     ├── Process (Supplement):
     │   Restriction enzymes → sticky ends → DNA ligase → recombinant plasmid → into bacteria → expression
+    ├── Why breed for several generations: homozygous → stable inheritance; remove non-expressing lines; uniform phenotype before release
     └── Advantages & Disadvantages (Supplement):
         ├── Advantages: higher yield, less pesticide, better nutrition, stress tolerance
         └── Disadvantages: unknown health effects, allergies, gene flow, reduced biodiversity, ethics
@@ -213,6 +238,13 @@ Biotechnology and Genetic Modification
         *   **Oxygen**: supply oxygen for aerobic fermentation, or keep the conditions anaerobic for anaerobic fermentation.
         *   **Nutrients**: supply enough carbon and nitrogen sources for microbial growth and product synthesis.
         *   **Aseptic conditions (Beyond syllabus)**: prevent contamination by unwanted microorganisms, which would compete for nutrients or produce harmful substances.
+*   **How the conditions are controlled (condition → method, see 21.2.6.1)**:
+    *   **Temperature**: a water jacket carrying cold water, plus a temperature probe that feeds back to the heating/cooling system.
+    *   **Oxygen**: sterile air pumped in at the base + a stirrer (and sparger) to disperse the bubbles; anaerobic products (ethanol, bread) are sealed from air.
+    *   **pH**: a pH probe + automatic addition of acid/alkali.
+    *   **Nutrients**: fresh culture medium added periodically (carbon and nitrogen sources).
+    *   **Waste products**: removed periodically; in batch culture the whole vessel is harvested.
+    *   **Aeration depends on the product**: penicillin (fungus, aerobic) → aerated; ethanol / bread (yeast, anaerobic) → sealed from air.
 
 ---
 

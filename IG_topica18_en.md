@@ -17,7 +17,7 @@
 | Feature | Continuous Variation | Discontinuous Variation |
 |---------|---------------------|------------------------|
 | **Definition** | Results in a **range of phenotypes** between two extremes | Results in a **limited number of phenotypes** with **no intermediates** |
-| **Graph shape** | Bell-shaped curve (normal distribution) | Bar chart with distinct categories |
+| **Graph shape** | Bell-shaped curve (normal distribution); **plotted as a histogram** (see 18.1.6) | **Separated bars**, one per category, with no intermediates |
 | **Examples** | Body length, body mass, height, weight, skin colour | ABO blood groups, seed shape in peas, seed colour in peas, gender (male/female) |
 | **Causes** | Caused by **both genes and the environment** | Usually caused by **genes only** |
 
@@ -53,6 +53,39 @@ There are **four main sources** of genetic variation in populations:
 | **Meiosis** | During meiosis, chromosomes are shuffled, producing genetically different gametes |
 | **Random mating** | Individuals mate randomly, mixing alleles in the population |
 | **Random fertilisation** | Which sperm fertilises which egg is random, creating unique combinations of alleles |
+
+### 18.1.6 🔹 Investigating variation
+
+Core statement 5 requires you to "**investigate and describe** examples of continuous and discontinuous variation" — not just to quote definitions, but to design, carry out and **report** an investigation. Four steps: sample → measure → graph → describe.
+
+**1. Sampling**
+
+- **Random sampling**: every individual in the population must have an equal chance of being chosen (e.g. draw numbers at random, take items blindly from a bag). Do **not** pick only the tallest or the shortest → the aim is to avoid **bias**.
+- **The sample must be large enough**: with a very small sample (e.g. 5 people), one extreme value dominates the mean and the range, so the results **do not represent the whole population**; 30 or more individuals is usually reliable.
+
+**2. Measuring and recording**
+
+- **Same body part, same method, same precision**: measure "height" for everyone (shoeless, against a wall, in cm, to the nearest 1 cm) — do not measure height in some students and arm span in others, and do not mix mm precision with 10 cm precision.
+- Record each individual's value or category in a **results table**, adding a **frequency / tally** column to make the next step (graphing) straightforward.
+
+**3. Choosing the right graph — the step where marks are most often lost**
+
+| Type of data | Which graph to draw | Why that graph |
+|---|---|---|
+| **Continuous data** (height, body mass, leaf length…) | **Histogram**: the x-axis is the **class intervals** into which the values are grouped, and the bars **touch each other** | Continuous values have no natural categories, so groups must be created; touching bars show that the values are continuous with no gaps between groups. Bar height = frequency of the group, and the overall outline approximates a bell-shaped (normal) curve |
+| **Discontinuous data** (ABO blood groups, pea seed shape…) | **Bar chart**: the x-axis is a set of **separate categories**, and the bars are **separated by gaps** | There is no order and no intermediate value between categories; separated bars correctly signal that "there is no intermediate between group A and group B" |
+
+> ⚠️ Drawing continuous data as separate bars is a common error: separated bars imply that the categories are discontinuous, which contradicts the fact that continuous variation has intermediates.
+
+**4. Describing the results**
+
+- **Continuous variation**: state the **range** (minimum → maximum) and the **peak (mode)**, e.g. "heights 150–190 cm, most between 165 and 170 cm".
+- **Discontinuous variation**: state the **count or proportion in each category**, e.g. "12 students group A, 5 group B, 3 group AB, 10 group O", and state that there are no intermediates.
+
+**5. Two worked examples**
+
+- **Measuring the heights of classmates → continuous variation**: height is measured as a continuous number and there are countless intermediate values between students, so group the values and draw a **histogram** (touching bars), then describe the range and the peak.
+- **Recording the ABO blood groups of classmates → discontinuous variation**: there are only four separate categories (A / B / AB / O), so count them and draw a **bar chart** (separated bars), then describe the proportions of each category.
 
 ---
 
@@ -170,6 +203,7 @@ Variation and Selection
 ├── 18.1 Variation
 │   ├── Continuous variation (range, genes + environment)
 │   ├── Discontinuous variation (distinct categories, genes only)
+│   ├── Investigating variation: random sampling, large sample, consistent measuring; continuous → histogram, discontinuous → bar chart
 │   ├── Mutation → new alleles
 │   └── Sources of genetic variation: mutation, meiosis, random mating, random fertilisation
 ├── 18.2 Adaptive Features

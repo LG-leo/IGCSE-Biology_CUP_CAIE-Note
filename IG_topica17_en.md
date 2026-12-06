@@ -143,6 +143,82 @@ Phenotypic ratio: Purple : White = **3 : 1**
 
 - You should be able to **interpret pedigree diagrams** to determine the inheritance pattern of a given characteristic (dominant or recessive).
 
+#### 17.4.4.1 Reading a Pedigree Diagram
+
+The official requirement (17.4 Core 10) is **Interpret pedigree diagrams for the inheritance of a given characteristic**. A pedigree diagram uses a fixed set of symbols to record the matings and offspring of a family over several generations. Reading it has exactly one goal: **work out, from "who is affected, who is unaffected, and who had children with whom", whether the characteristic is controlled by a dominant or a recessive allele, whether the gene lies on a sex chromosome, and then calculate probabilities**.
+
+**Symbols**
+
+| Symbol | Meaning |
+| :--- | :--- |
+| □ | Male, does **not** show the characteristic |
+| ○ | Female, does **not** show the characteristic |
+| ■ / ● | Male / female that **shows the characteristic** ("shaded"). The actual drawing may be a solid block, hatching or colouring; what matters is that the individual is affected |
+| ◇ | Sex unknown or not given (used when the sex is left out) |
+| □——○ | The horizontal line between two symbols = **mating** |
+| Vertical line | A vertical line dropping from the mating line = **offspring**; several individuals hanging on the same line are **siblings** |
+| Ⅰ Ⅱ Ⅲ / 1 2 3 | **Generation** numbers; individuals are named "generation-number" (e.g. Ⅱ-3 = third individual of the second generation) |
+
+> Always read it as "**shape = sex, shading = phenotype**". Colour, pattern or size beyond shape and shading carries no genetic information — do not use them as clues.
+
+**Three core rules of interpretation**
+
+| What you see in the diagram | Conclusion | Reason |
+| :--- | :--- | :--- |
+| Both parents unaffected, but **some** offspring affected | The characteristic is **recessive** | If it were dominant, every affected individual would have at least one affected parent, so two unaffected parents could not produce an affected child. This combination is only possible if the recessive allele is carried by parents who look normal (autosomal case: Aa × Aa → aa; sex-linked case: the mother is a carrier, because a son's X comes only from his mother): the recessive allele can hide inside a phenotypically normal carrier |
+| **Both parents affected**, but **some** offspring unaffected | The characteristic is **dominant** | If it were recessive, affected parents would both be homozygous aa, their gametes would all carry a, and every child would be affected. Since an unaffected child appears, both parents must be heterozygous Aa and the unaffected child is aa |
+| The **sex distribution of affected individuals is strongly skewed** (far more males than females) | The characteristic is probably **X-linked recessive** | A male has only one X chromosome, so a recessive allele on that X is expressed immediately. A female has two X chromosomes and must carry the allele on both. The same recessive allele therefore needs "one copy" in a male but "two copies" in a female, so affected males greatly outnumber affected females |
+
+> Rule 3 is **supporting evidence, not a law**: in a small family the sex ratio can be skewed by chance, and X-linked dominant or autosomal recessive characteristics can also differ between the sexes. With only 2–3 affected individuals, treat it as one strand of evidence and check it against rules 1 and 2.
+
+**Example: a pedigree of 8 individuals in 3 generations (red-green colour blindness)**
+
+The colour vision of one family is given below (read with the symbols above: ■ / ● = colour blind):
+
+| Individual | Relationship | Sex | Phenotype |
+| :--- | :--- | :--- | :--- |
+| Ⅰ-1 | Grandfather | Male | Normal vision |
+| Ⅰ-2 | Grandmother | Female | Normal vision |
+| Ⅱ-1 | Son of Ⅰ-1 and Ⅰ-2 | Male | **Colour blind** |
+| Ⅱ-2 | Daughter of Ⅰ-1 and Ⅰ-2 | Female | Normal vision |
+| Ⅱ-3 | Daughter of Ⅰ-1 and Ⅰ-2 | Female | Normal vision |
+| Ⅱ-4 | Husband of Ⅱ-2 | Male | Normal vision |
+| Ⅲ-1 | Son of Ⅱ-2 and Ⅱ-4 | Male | **Colour blind** |
+| Ⅲ-2 | Daughter of Ⅱ-2 and Ⅱ-4 | Female | Normal vision |
+
+That is 3 generations and 8 individuals. Work through it in three steps: **dominance → chromosome → probability**.
+
+**Step 1: dominant or recessive?** Ⅰ-1 and Ⅰ-2 both have normal vision, yet their son Ⅱ-1 is colour blind → the characteristic is **recessive**. By rule 1: if it were dominant, Ⅱ-1 would need at least one affected parent. He has none, so the recessive allele must have been carried by a parent without being expressed there — it was hidden in a phenotypically normal carrier (whether father, mother or both carried it is settled in step 2).
+
+**Step 2: which chromosome?** Both affected individuals (Ⅱ-1 and Ⅲ-1) are **male**, and no female is affected. More decisively, the father Ⅱ-4 has normal vision yet his son Ⅲ-1 is colour blind — a son's X chromosome can only come from his mother, because the father gives him a Y. The allele must therefore be **on the X chromosome** (the Y carries no corresponding gene). Combining the two steps: the characteristic is **X-linked recessive**.
+
+**Step 3: calculate probabilities.** Work out the genotypes first:
+
+- Ⅲ-1 is XᵇY and his Xᵇ came from his mother Ⅱ-2, who is herself unaffected → Ⅱ-2 is **XᴮXᵇ (a carrier)**;
+- Ⅱ-1 is XᵇY and his Xᵇ came from his mother Ⅰ-2, who is also unaffected → Ⅰ-2 is **XᴮXᵇ (a carrier)**;
+- Ⅰ-1 and Ⅱ-4 are unaffected males → both are **XᴮY**.
+
+Now set out Ⅰ-1 × Ⅰ-2 as a genetic diagram:
+
+| Mother's gametes ＼ Father's gametes | Xᴮ | Y |
+| :--- | :--- | :--- |
+| **Xᴮ** | XᴮXᴮ — daughter, normal | XᴮY — son, normal |
+| **Xᵇ** | XᴮXᵇ — daughter, carrier (normal) | XᵇY — son, **colour blind** |
+
+- Offspring genotype ratio: XᴮXᴮ : XᴮXᵇ : XᴮY : XᵇY = **1 : 1 : 1 : 1**;
+- All daughters have normal vision (half of them are carriers); among sons, **½ normal : ½ colour blind**.
+- The cross Ⅱ-2 (XᴮXᵇ) × Ⅱ-4 (XᴮY) gives an identical square and identical conclusions.
+
+**The probability depends on how the question is worded — this is where marks are most often lost:**
+
+| Question | How to work it out | Answer |
+| :--- | :--- | :--- |
+| Probability that their **next child** is colour blind | Only XᵇY out of the four boxes is colour blind (sex not specified) | **¼** |
+| Probability that their **next son** is colour blind / a boy is born colour blind | The child is known to be a boy, so count only the XᴮY and XᵇY boxes | **½** |
+| Probability that their next daughter is a carrier | The child is known to be a girl, so count only the XᴮXᴮ and XᴮXᵇ boxes | **½** |
+
+> (Beyond syllabus) The transmission pattern "unaffected grandfather → carrier daughter → affected grandson" is called **criss-cross inheritance**, and a chromosome that is not a sex chromosome is an **autosome**. Neither term is in the 0610 vocabulary list: answer with "sex-linked" / "the gene is on the X chromosome" — never trade a marking point for a term.
+
 ### 17.4.5 🔹 Supplement Content
 
 #### 17.4.5.1 Test Cross
@@ -199,9 +275,61 @@ Aa × aa → ½ Aa (dominant) : ½ aa (recessive) = 1:1
 
 > Colour blindness is **much more common in males** than in females. A female needs two copies of the recessive allele to be colour blind, while a male only needs one.
 
-#### 17.4.5.4 Extended Genetic Diagrams
+#### 17.4.5.4 Worked Examples: Sex Linkage & Codominance
 
 - Use genetic diagrams and Punnett squares to predict the results of crosses involving **codominance** or **sex linkage**, and calculate phenotypic ratios.
+
+The official requirement (17.4 Supplement 18) is to write out the **whole chain of reasoning**, not just a ratio. The usual Paper 4 marking points (e.g. 0610/41 O/N 2024 Q5(b)) are: **parental phenotypes → parental genotypes → gametes → offspring genotypes → offspring phenotypes → probability**. The **gametes** line is the one most often left out, yet it is the only thing that explains where the ratio comes from, so it must be written on its own line.
+
+**Example 1 (sex linkage): carrier female × colour-blind male**
+
+Symbols: Xᴮ = normal vision (dominant), Xᵇ = colour blind (recessive), the Y chromosome carries no corresponding allele.
+
+| Step | What to write |
+| :--- | :--- |
+| ① Parental phenotypes | Carrier female (normal vision) × colour-blind male |
+| ② Parental genotypes | **XᴮXᵇ × XᵇY** |
+| ③ Gametes | Mother: **Xᴮ or Xᵇ** (½ each); father: **Xᵇ or Y** (½ each); i.e. the gamete line is **Xᴮ / Xᵇ × Xᵇ / Y** |
+| ④ Punnett square | See the table below |
+| ⑤ Offspring genotypes | XᴮXᵇ : XᵇXᵇ : XᴮY : XᵇY = **1 : 1 : 1 : 1** |
+| ⑥ Offspring phenotypes | Daughters: ½ carriers (normal) : ½ colour blind; sons: ½ normal : ½ colour blind; overall **½ normal : ½ colour blind** |
+| ⑦ Probability | Colour blind among all children = **½**; colour blind among sons = **½**; carrier among daughters = **½** |
+
+| Mother's gametes ＼ Father's gametes | Xᵇ | Y |
+| :--- | :--- | :--- |
+| **Xᴮ** | XᴮXᵇ — daughter, carrier, normal vision | XᴮY — son, normal vision |
+| **Xᵇ** | XᵇXᵇ — daughter, **colour blind** | XᵇY — son, **colour blind** |
+
+**Why males are affected more often:** the Y chromosome carries no corresponding allele, so a male has only **one** X — if that X carries Xᵇ it is expressed at once (XᵇY), with no second X to mask it. A female has **two** X chromosomes and must carry Xᵇ on both to be colour blind (XᵇXᵇ); with only one copy the other allele Xᴮ masks it and she is a "carrier" (XᴮXᵇ), phenotypically normal. The same recessive allele therefore needs one copy to be expressed in a male but two in a female, so affected males greatly outnumber affected females — and the Xᵇ can be passed quietly from a phenotypically normal carrier mother to her son.
+
+**Example 2 (codominance): type AB × type O**
+
+Symbols: Iᴬ = A antigen, Iᴮ = B antigen, i = no A or B antigen (equivalent to I^O in the syllabus).
+
+| Step | What to write |
+| :--- | :--- |
+| ① Parental phenotypes | Type AB × type O |
+| ② Parental genotypes | **IᴬIᴮ × ii** |
+| ③ Gametes | AB parent: **Iᴬ or Iᴮ** (½ each); O parent: **only i** (every gamete is i); i.e. the gamete line is **Iᴬ / Iᴮ × i / i** |
+| ④ Punnett square | See the table below |
+| ⑤ Offspring genotypes | Iᴬi : Iᴮi = **1 : 1** |
+| ⑥ Offspring phenotypes | **½ type A : ½ type B** |
+| ⑦ Probability | A child is type A = ½, type B = ½; **type AB is impossible, and so is type O** |
+
+| Gametes ＼ Gametes | Iᴬ | Iᴮ |
+| :--- | :--- | :--- |
+| **i** | Iᴬi — type A | Iᴮi — type B |
+| **i** | Iᴬi — type A | Iᴮi — type B |
+
+> The type O parent produces only i gametes, so the two rows of the square are identical. That is correct, not a slip: a gamete ratio of 1 : 0 appears as a repeated row.
+
+**How codominance shows up here:** there is **no dominance relationship** between Iᴬ and Iᴮ, so in the heterozygote IᴬIᴮ both alleles are **expressed in full** — the red cells carry A antigen and B antigen at the same time, giving phenotype AB. This is neither "Iᴬ overriding Iᴮ" nor "a blended intermediate antigen": two separate instructions are each carried out, and both results coexist. Contrast the Iᴬ / i and Iᴮ / i pairs: i produces no antigen at all, so in a heterozygote the blood group is decided entirely by the allele that does produce antigen (Iᴬi → type A, Iᴮi → type B). That is why Iᴬ and Iᴮ are both **dominant** to i.
+
+**Multiple alleles**
+
+- In the **population** the ABO gene has **3** alleles: **Iᴬ, Iᴮ, i**. The syllabus (17.4 Supplement 15) writes them **I^A, I^B, I^O**, where **I^O is exactly equivalent to i** (both mean "produces neither A nor B antigen"); these notes use i throughout.
+- But **each individual carries only 2 of them**, because a person has 2 homologous chromosomes and therefore only 2 copies of the gene. So there are only **6** possible genotypes — IᴬIᴬ, IᴬIᴮ, Iᴬi, IᴮIᴮ, Iᴮi, ii — giving **4** phenotypes: A, B, AB and O.
+- Common errors: reading "3 alleles in the population" as "3 alleles in one person", or writing a genotype such as IᴬIᴮi, which cannot exist; and assuming in a codominance question that a heterozygote must show the dominant trait, so writing IᴬIᴮ as type A.
 
 ---
 

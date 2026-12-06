@@ -136,6 +136,27 @@ In selective reabsorption, **all glucose**, **most water** and **some ions** are
 | **Selective reabsorption** | Renal tubules (especially PCT) | Reabsorb useful molecules (e.g., glucose) and most water back into blood | active transport, osmosis, etc. |
 | **Urine formation** | **Along the whole tubule** (the filtrate gradually becomes urine as it passes each region; it is finally **finalised/concentrated in the collecting duct**, then drains into the renal pelvis) | Excrete waste (urea, excess substances), regulate water balance | filtrate composition changes with reabsorption in each region; ADH further concentrates the urine in the collecting duct (**ADH is beyond syllabus**) |
 
+#### 13.1.7.5 Composition of Blood, Filtrate and Urine (common Paper 4 question)
+
+> How to read the table: the "blood" column is blood in the **renal artery**, i.e. before filtration; "filtrate" is the fluid just formed inside the **capsular space** of Bowman’s capsule; "urine" is the final urine leaving the body.
+
+| Component | Blood (renal artery) | Filtrate (in Bowman’s capsule) | Urine |
+| :--- | :--- | :--- | :--- |
+| **Blood cells** | present | **absent** (too large to be filtered out) | absent |
+| **Proteins (large molecules)** | present | **absent** (molecules too large to be filtered out) | absent |
+| **Glucose** | present | present | **absent** (**all** of it is reabsorbed in the PCT) |
+| **Urea** | present | present | **concentration much higher** (urea is **not** reabsorbed, while water is, so it becomes concentrated) |
+| **Mineral salts / ions** | present | present | variable (reabsorbed according to need; the excess is left behind) |
+| **Water** | present | large amount | small amount (most of it is reabsorbed) |
+
+Three conclusions (marked point by point in Paper 4):
+
+1. **Proteins never appear in the filtrate** because protein molecules are too large to pass through the glomerular capillary wall and the wall of Bowman’s capsule (blood cells are held back for the same reason).
+2. **Healthy urine contains no glucose** because the PCT reabsorbs **all** of the glucose in the filtrate back into the blood by active transport; so **glucose in the urine (a positive urine test for glucose) indicates a blood glucose concentration that is too high, as in diabetes**.
+3. **Urea is not reabsorbed**, whereas most of the water is, so the **concentration of urea in urine is far higher than in blood** (the filtrate is concentrated and the urea is "left behind").
+
+> Only the level "reabsorbed by active transport / by osmosis" is required: Supplement 5(c) states explicitly that *details of these processes are not required*.
+
 ---
 
 ### 13.1.8 Role of the Liver in Excretion
@@ -152,6 +173,8 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
   3.  Excess amino acids that cannot be stored undergo **deamination** in the liver.
   4.  The nitrogen‑containing amino group (–NH₂) is removed and immediately converted into highly toxic **ammonia**, which is rapidly converted into less toxic **urea**.
   5.  Urea dissolves in the blood, is carried to the kidneys and excreted in the urine (a small amount is also lost in sweat).
+      - **Transport route (a regular Paper 4 point)**: liver → **hepatic vein** → inferior vena cava → right side of the heart → lungs → left side of the heart → aorta → **renal artery** → kidney.
+      - **Comparing concentrations along the route**: blood entering the liver is blood in the **hepatic portal vein**, coming from the small intestine, which has a **high amino acid concentration but a low urea concentration**; blood leaving the liver is blood in the **hepatic vein**, which has a **high urea concentration** (the urea has just been made inside the liver). At the kidney the comparison is the other way round: **urea concentration in the renal vein is lower than in the renal artery**, because the kidney has filtered the urea out and excreted it in the urine.
   6.  The remaining nitrogen‑free part (carbon skeleton) can be converted into **glycogen** stored in the liver or used in respiration to provide energy.
 - **Importance**:
   - Urea is less toxic than ammonia, but it is still harmful if allowed to accumulate. It must be excreted by the kidneys to maintain homeostasis.
