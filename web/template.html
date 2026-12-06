@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="{{HTML_LANG}}" data-lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<meta name="theme-color" content="#0f7b6c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem('igb-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body data-topic="{{TOPIC_NO}}" data-lang="{{LANG}}">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="progress" class="progress" aria-hidden="true"></div>
+
+<header class="topbar">
+  <button id="navToggle" class="icon-btn only-mobile" aria-label="打开目录" aria-expanded="false" aria-controls="sidebar">☰</button>
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">🧬</span>
+    <span class="brand-text"><b>IGCSE Biology</b><i>0610 · 2026–2028</i></span>
+  </a>
+  <div class="search" role="search">
+    <input id="searchInput" type="search" autocomplete="off" spellcheck="false"
+           placeholder="{{SEARCH_PH}}" aria-label="{{SEARCH_PH}}" aria-controls="searchResults">
+    <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    <div id="searchResults" class="search-results" role="listbox" aria-label="{{SEARCH_PH}}" hidden></div>
+  </div>
+  <nav class="top-actions" aria-label="工具">
+    <a class="chip" id="langSwitch" href="{{OTHER_LANG_HREF}}" hreflang="{{OTHER_LANG}}" title="{{OTHER_LANG_TITLE}}">{{OTHER_LANG_LABEL}}</a>
+    <button id="themeToggle" class="icon-btn" aria-label="{{THEME_LABEL}}" title="{{THEME_LABEL}}">◐</button>
+  </nav>
+</header>
+
+<div class="shell">
+  <aside id="sidebar" class="sidebar" aria-label="{{SIDEBAR_LABEL}}">
+    <nav class="topics" aria-label="{{SIDEBAR_LABEL}}">
+      {{SIDEBAR}}
+    </nav>
+  </aside>
+
+  <main id="main" class="main">
+    <nav class="crumbs" aria-label="breadcrumb">{{CRUMBS}}</nav>
+    <article class="doc" id="doc">
+{{BODY}}
+    </article>
+    <nav class="pager" aria-label="{{PAGER_LABEL}}">{{PAGER}}</nav>
+    <footer class="foot">
+      <p>{{FOOT_NOTE}}</p>
+      <p class="foot-meta">© 2026 Leo Yang · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener">CC BY-NC-SA 4.0</a> ·
+        <a href="syllabus.html">{{SYLLABUS_LABEL}}</a> · <a href="about.html">{{ABOUT_LABEL}}</a> · <a href="https://github.com/LG-leo/IGCSE-Biology_CUP_CAIE-Note" rel="noopener">GitHub</a></p>
+    </footer>
+  </main>
+
+  <aside class="rail" aria-label="{{TOC_LABEL}}">
+    <div class="rail-inner">
+      <p class="rail-title">{{TOC_LABEL}}</p>
+      <nav id="pageToc" class="toc-page">{{TOC}}</nav>
+    </div>
+  </aside>
+</div>
+
+<button id="toTop" class="to-top" aria-label="{{TOTOP_LABEL}}" title="{{TOTOP_LABEL}}" hidden>↑</button>
+<div id="drawerMask" class="drawer-mask" hidden></div>
+<script id="i18n" type="application/json">{{I18N}}</script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

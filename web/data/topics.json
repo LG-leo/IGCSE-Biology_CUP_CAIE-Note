@@ -1,0 +1,542 @@
+{
+ "topics": [
+  {
+   "n": 1,
+   "slug": "t01",
+   "cn": {
+    "title": "生物的特征与分类",
+    "file": "IG_Topic1_CN.md"
+   },
+   "en": {
+    "title": "Characteristics and classification of living organisms",
+    "file": "IG_Topic1_EN.md"
+   },
+   "sections": [
+    {
+     "id": "1.1",
+     "title": "Characteristics of living organisms"
+    },
+    {
+     "id": "1.2",
+     "title": "Concept and uses of classification systems"
+    },
+    {
+     "id": "1.3",
+     "title": "Features of organisms"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "t02",
+   "cn": {
+    "title": "生物体的组成",
+    "file": "IG_Topic2_CN.md"
+   },
+   "en": {
+    "title": "Organisation of the organism",
+    "file": "IG_Topic2_EN.md"
+   },
+   "sections": [
+    {
+     "id": "2.1",
+     "title": "Cell structure"
+    },
+    {
+     "id": "2.2",
+     "title": "Size of specimens"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "t03",
+   "cn": {
+    "title": "物质进出细胞",
+    "file": "IG_topic3_cn.md"
+   },
+   "en": {
+    "title": "Movement into and out of cells",
+    "file": "IG_topic3_en.md"
+   },
+   "sections": [
+    {
+     "id": "3.1",
+     "title": "Diffusion"
+    },
+    {
+     "id": "3.2",
+     "title": "Osmosis"
+    },
+    {
+     "id": "3.3",
+     "title": "Active transport"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "t04",
+   "cn": {
+    "title": "生物分子",
+    "file": "IG_topic4_cn.md"
+   },
+   "en": {
+    "title": "Biological molecules",
+    "file": "IG_topic4_en.md"
+   },
+   "sections": [
+    {
+     "id": "4.1",
+     "title": "Biological molecules"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "t05",
+   "cn": {
+    "title": "酶",
+    "file": "IG_topic5_cn.md"
+   },
+   "en": {
+    "title": "Enzymes",
+    "file": "IG_topic5_en.md"
+   },
+   "sections": [
+    {
+     "id": "5.1",
+     "title": "Enzymes"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "t06",
+   "cn": {
+    "title": "植物营养",
+    "file": "IG_topic6_cn.md"
+   },
+   "en": {
+    "title": "Plant nutrition",
+    "file": "IG_topic6_en.md"
+   },
+   "sections": [
+    {
+     "id": "6.1",
+     "title": "Photosynthesis"
+    },
+    {
+     "id": "6.2",
+     "title": "Leaf structure"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "t07",
+   "cn": {
+    "title": "人类营养",
+    "file": "IG_topic7_cn.md"
+   },
+   "en": {
+    "title": "Human nutrition",
+    "file": "IG_topic7_en.md"
+   },
+   "sections": [
+    {
+     "id": "7.1",
+     "title": "Diet"
+    },
+    {
+     "id": "7.2",
+     "title": "Digestive system"
+    },
+    {
+     "id": "7.3",
+     "title": "Physical digestion"
+    },
+    {
+     "id": "7.4",
+     "title": "Chemical digestion"
+    },
+    {
+     "id": "7.5",
+     "title": "Absorption"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "t08",
+   "cn": {
+    "title": "植物的运输",
+    "file": "IG_topic8_cn.md"
+   },
+   "en": {
+    "title": "Transport in plants",
+    "file": "IG_topic8_en.md"
+   },
+   "sections": [
+    {
+     "id": "8.1",
+     "title": "Xylem and phloem"
+    },
+    {
+     "id": "8.2",
+     "title": "Water uptake"
+    },
+    {
+     "id": "8.3",
+     "title": "Transpiration"
+    },
+    {
+     "id": "8.4",
+     "title": "Translocation"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "t09",
+   "cn": {
+    "title": "动物的运输",
+    "file": "IG_topic9_cn.md"
+   },
+   "en": {
+    "title": "Transport in animals",
+    "file": "IG_topic9_en.md"
+   },
+   "sections": [
+    {
+     "id": "9.1",
+     "title": "Circulatory systems"
+    },
+    {
+     "id": "9.2",
+     "title": "Heart"
+    },
+    {
+     "id": "9.3",
+     "title": "Blood vessels"
+    },
+    {
+     "id": "9.4",
+     "title": "Blood"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "t10",
+   "cn": {
+    "title": "疾病与免疫",
+    "file": "IG_topica10.cn.md"
+   },
+   "en": {
+    "title": "Diseases and immunity",
+    "file": "IG_topica10_2en.md"
+   },
+   "sections": [
+    {
+     "id": "10.1",
+     "title": "Diseases and immunity"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "t11",
+   "cn": {
+    "title": "人类的气体交换",
+    "file": "IG_topica11_cn.md"
+   },
+   "en": {
+    "title": "Gas exchange in humans",
+    "file": "IG_topica11_en.md"
+   },
+   "sections": [
+    {
+     "id": "11.1",
+     "title": "Gas exchange in humans"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "t12",
+   "cn": {
+    "title": "呼吸作用",
+    "file": "IG_topica12_cn.md"
+   },
+   "en": {
+    "title": "Respiration",
+    "file": "IG_topica12_en.md"
+   },
+   "sections": [
+    {
+     "id": "12.1",
+     "title": "Respiration"
+    },
+    {
+     "id": "12.2",
+     "title": "Aerobic respiration"
+    },
+    {
+     "id": "12.3",
+     "title": "Anaerobic respiration"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "t13",
+   "cn": {
+    "title": "人类的排泄",
+    "file": "IG_topica13_cn.md"
+   },
+   "en": {
+    "title": "Excretion in humans",
+    "file": "IG_topica13_en.md"
+   },
+   "sections": [
+    {
+     "id": "13.1",
+     "title": "Excretion in humans"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "t14",
+   "cn": {
+    "title": "协调与反应",
+    "file": "IG_topica14_cn.md"
+   },
+   "en": {
+    "title": "Coordination and response",
+    "file": "IG_topica14_en.md"
+   },
+   "sections": [
+    {
+     "id": "14.1",
+     "title": "Coordination and response"
+    },
+    {
+     "id": "14.2",
+     "title": "Sense organs"
+    },
+    {
+     "id": "14.3",
+     "title": "Hormones"
+    },
+    {
+     "id": "14.4",
+     "title": "Homeostasis"
+    },
+    {
+     "id": "14.5",
+     "title": "Tropic responses"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "t15",
+   "cn": {
+    "title": "药物",
+    "file": "IG_topica15_cn.md"
+   },
+   "en": {
+    "title": "Drugs",
+    "file": "IG_topica15_en.md"
+   },
+   "sections": [
+    {
+     "id": "15.1",
+     "title": "Drugs"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "slug": "t16",
+   "cn": {
+    "title": "生殖",
+    "file": "IG_topica16_cn.md"
+   },
+   "en": {
+    "title": "Reproduction",
+    "file": "IG_topica16_en.md"
+   },
+   "sections": [
+    {
+     "id": "16.1",
+     "title": "Asexual reproduction"
+    },
+    {
+     "id": "16.2",
+     "title": "Sexual reproduction"
+    },
+    {
+     "id": "16.3",
+     "title": "Sexual reproduction in plants"
+    },
+    {
+     "id": "16.4",
+     "title": "Sexual reproduction in humans"
+    },
+    {
+     "id": "16.5",
+     "title": "Sex hormones in humans"
+    },
+    {
+     "id": "16.6",
+     "title": "Sexually transmitted infections"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "slug": "t17",
+   "cn": {
+    "title": "遗传",
+    "file": "IG_topica17_cn.md"
+   },
+   "en": {
+    "title": "Inheritance",
+    "file": "IG_topica17_en.md"
+   },
+   "sections": [
+    {
+     "id": "17.1",
+     "title": "Chromosomes, genes and proteins"
+    },
+    {
+     "id": "17.2",
+     "title": "Mitosis"
+    },
+    {
+     "id": "17.3",
+     "title": "Meiosis"
+    },
+    {
+     "id": "17.4",
+     "title": "Monohybrid inheritance"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "slug": "t18",
+   "cn": {
+    "title": "变异与选择",
+    "file": "IG_topica18_cn.md"
+   },
+   "en": {
+    "title": "Variation and selection",
+    "file": "IG_topica18_en.md"
+   },
+   "sections": [
+    {
+     "id": "18.1",
+     "title": "Variation"
+    },
+    {
+     "id": "18.2",
+     "title": "Adaptive features"
+    },
+    {
+     "id": "18.3",
+     "title": "Selection"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "slug": "t19",
+   "cn": {
+    "title": "生物与环境",
+    "file": "IG_topica19_cn.md"
+   },
+   "en": {
+    "title": "Organisms and their environment",
+    "file": "IG_topica19_en.md"
+   },
+   "sections": [
+    {
+     "id": "19.1",
+     "title": "Energy flow"
+    },
+    {
+     "id": "19.2",
+     "title": "Food chains and food webs"
+    },
+    {
+     "id": "19.3",
+     "title": "Nutrient cycles"
+    },
+    {
+     "id": "19.4",
+     "title": "Populations"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "slug": "t20",
+   "cn": {
+    "title": "人类对生态系统的影响",
+    "file": "IG_topica20_cn.md"
+   },
+   "en": {
+    "title": "Human influences on ecosystems",
+    "file": "IG_topica20_en.md"
+   },
+   "sections": [
+    {
+     "id": "20.1",
+     "title": "Food supply"
+    },
+    {
+     "id": "20.2",
+     "title": "Habitat destruction"
+    },
+    {
+     "id": "20.3",
+     "title": "Pollution"
+    },
+    {
+     "id": "20.4",
+     "title": "Conservation"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "slug": "t21",
+   "cn": {
+    "title": "生物技术与遗传改造",
+    "file": "IG_topica21_cn.md"
+   },
+   "en": {
+    "title": "Biotechnology and genetic modification",
+    "file": "IG_topica21_en.md"
+   },
+   "sections": [
+    {
+     "id": "21.1",
+     "title": "Biotechnology and genetic modification"
+    },
+    {
+     "id": "21.2",
+     "title": "Biotechnology"
+    },
+    {
+     "id": "21.3",
+     "title": "Genetic modification"
+    }
+   ]
+  }
+ ]
+}
