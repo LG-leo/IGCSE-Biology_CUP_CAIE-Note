@@ -17,6 +17,13 @@
 
 > **考场应对**：如果题目要求给代谢下定义，必须包含 **"all chemical reactions"** 和 **"in a cell or organism"** 这两个关键词，缺一不可。
 
+<details markdown="1">
+<summary>English version — 1.1.1</summary>
+
+Metabolism is the word used to describe all the chemical reactions that happen within a cell or organism. Some reactions join smaller molecules together to make bigger ones (anabolism), while others break larger molecules into smaller ones (catabolism) to release energy.
+
+</details>
+
 ### 1.1.2 七大生命过程 (MRS GREN) – 代谢视角
 
 MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出了每个过程的 **标准定义（Mark Scheme 版本）** 及 **代谢联系**，可直接用于 Paper 4 简答题。
@@ -33,12 +40,39 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 > **⭐ Paper 4 高分技巧**：如果题目问 "Explain why excretion is important"，你需要把 **"removal of waste products of metabolism"** 写出来，并说明如果不移除，这些废物会 **accumulate and interfere with normal metabolic reactions**。因果链越完整，得分越高。
 
+<details markdown="1">
+<summary>English version — 1.1.2</summary>
+
+| Process | Definition (Mark Scheme) | Key Words | Common Trap |
+|:---|:---|:---|:---|
+| **Movement** | an action by an organism or part of an organism causing a change of position or place | action, change of position | Plant growth towards light is movement |
+| **Respiration** | the chemical reactions in cells that break down nutrient molecules and release energy for metabolism | chemical reactions, release energy | ≠ breathing / gas exchange |
+| **Sensitivity** | the ability to detect and respond to changes in the internal or external environment | detect, respond, stimuli | Also called irritability |
+| **Growth** | a permanent increase in size and **dry mass** | permanent, dry mass | Seed swelling is NOT growth (dry mass unchanged) |
+| **Reproduction** | the processes that make more of the same kind of organism | make more, same kind | Asexual vs sexual |
+| **Excretion** | the removal of the waste products of **metabolism** and substances in excess of requirements | metabolic waste, removal | NOT egestion (undigested food) |
+| **Nutrition** | the taking in of materials for energy, growth and development | taking in materials, energy | Plants are autotrophic but still nutrition |
+
+> **Metabolism** = all chemical reactions within a cell/organism. Excretion removes metabolic waste (urea, CO₂) – otherwise they accumulate and interfere with normal metabolism.
+
+</details>
+
 ### 1.1.3 Dry Mass vs. Wet Mass – 生长测量的唯一标准
 
 - **Dry mass**：去除所有水分后的物质质量。
 - **为什么是“干质量”而不是“湿质量”？** 水分含量会因环境变化而波动（例如雨后植物吸水），导致湿质量测量不准确。只有去除水分的干质量才能反映**真正的新物质合成**（生长）。
 - **测量干质量的方法**：将样本在烤箱中烘干至恒重，再用天平称量。缺点是会杀死样本，因此通常只用于批量取样。
 - 考试陷阱：如果选项中用 "increase in mass" 而不提 "dry" 或 "permanent"，大概率是错误选项；Paper 2 常在此设陷阱。
+
+<details markdown="1">
+<summary>English version — 1.1.3</summary>
+
+- **Dry mass**: the mass of an organism after all its water has been removed.
+- **Why dry mass and not wet mass?** Water content fluctuates with the environment (e.g. a plant takes up water after rain, or loses it in drought), so wet mass gives a false reading. Only a permanent increase in **dry mass** reflects the synthesis of genuinely new cell material, i.e. growth.
+- **How is dry mass measured?** Dry the sample in an oven at a low temperature **until the mass is constant** (heating to constant mass), then weigh it on a balance. The method kills the sample, so it is normally used only for batch samples.
+- **Exam trap**: an option that says only "increase in mass" without "dry" or "permanent" is almost certainly wrong.
+
+</details>
 
 ### 1.1.4 命令词决定作答深度 (Command words)
 
@@ -56,6 +90,25 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ---
 
+<details markdown="1">
+<summary>English version — 1.1.4</summary>
+
+The verb in the syllabus statement is the ruler used for marking: the same content demands a different depth and length depending on the verb. Topic 1 uses five verbs:
+
+| Command word | What it demands | Topic 1 example | Not enough |
+|:---|:---|:---|:---|
+| **State** | Give the conclusion or term in one sentence; no reason needed | "State the features of viruses" → protein coat + genetic material | A whole paragraph on replication (no extra marks) |
+| **Describe** | Say **what it is / what it is made of**, in order – the "how", not the "why" | "Describe the characteristics of living organisms" → give all seven processes with their definitions | Listing the seven names only, with no definitions |
+| **Explain** | Give a **causal chain** (because → so), answering "why" | "Explain that classification systems aim to reflect evolutionary relationships" → more recent common ancestor → more similar DNA base sequences → groups reflect evolutionary relationships | "because they are related" |
+| **Identify** | **Point out and name** from a diagram or table; description not required | Given a drawing → "4 pairs of legs, two body regions → arachnid" | A full lecture on classification |
+| **Classify** | Use the features **already given** to place an organism in a group, and state which feature you used | Given an organism → "insect: 3 pairs of legs, body in head/thorax/abdomen" | "It is an insect" with no criterion |
+
+> **One fact, three questions**: state wants key words, describe wants item-by-item coverage, explain wants a causal chain. Writing only key words when the verb is *explain* is the commonest way to lose marks on Paper 4.
+
+---
+
+</details>
+
 ## 1.2 分类系统的概念与应用 (Concept and uses of classification systems)
 
 **Core 1.2.1 原句**：organisms can be classified into groups by **the features that they share**——生物按它们**共有的特征**归入类群。这是分类的起点：先找共同特征（"都有羽毛""细胞壁含纤维素""都有脊柱"），再据此归组；1.3 的界、门、纲就是在这类共有特征上层层细分出来的。
@@ -72,6 +125,18 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
   - **细菌**没有有性生殖，也就没有"能否产生可育后代"这个可测的判据，所以不要把物种定义硬套到细菌头上。
   - 考试里若题干给的是"两个种群交配后能/不能产生可育后代"，直接套定义；若给的是细菌或明确的无性繁殖生物，就改用"共有特征/DNA 序列"作依据，不要硬套。
 
+<details markdown="1">
+<summary>English version — 1.2.1</summary>
+
+- **Definition**: a group of organisms that can reproduce to produce **fertile offspring**.
+- **Example**: horse + donkey → mule (infertile) → horse and donkey are different species.
+- **Where the definition stops applying**: the syllabus wording is "can reproduce to produce fertile offspring", so the criterion **presupposes sexual reproduction** – it asks whether two organisms can interbreed and give **fertile** offspring, not whether they look alike.
+  - **Organisms that reproduce only asexually** (bacteria, many protoctists, plants that spread vegetatively) **cannot be judged by this definition**: they do not produce offspring by mating, so they are grouped using other evidence such as DNA base sequences or morphology.
+  - **Bacteria** have no sexual reproduction, so there is no "fertile offspring" test to apply – do not force the species definition onto bacteria.
+  - In an exam: if the question states that two populations can / cannot produce fertile offspring, apply the definition directly; if it is about bacteria or clearly asexual organisms, use "shared features / DNA sequences" as the basis instead.
+
+</details>
+
 ### 1.2.2 双名法 (Binomial Naming)
 
 - **官方定义**：an **internationally agreed** system（国际通用的命名系统），每个物种的学名由**两部分**组成——属名 (genus) + 种加词 (species)。
@@ -79,6 +144,16 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 - **例子**：*Homo sapiens* (人类)，*Panthera leo* (狮子)。
 - **常见错误**：写 *Homo Sapiens*（species 首字母大写）或 *Homo sapiens*（未斜体）。Paper 2 选择题常以 "Which is the correct way to write the binomial name?" 考查规则。
 - **Genus 的定义**：The first part of a binomial name (e.g., *Panthera*). **All lions belong to the genus *Panthera***. 狮子不是 *Panthera leo* 的唯一物种，豹、虎等也属于 *Panthera* 属。
+
+<details markdown="1">
+<summary>English version — 1.2.2</summary>
+
+- **Definition (official)**: an **internationally agreed** system in which the scientific name of an organism is made up of **two parts** showing the genus and the species.
+- Genus capitalised, species lower case; *italicised* (underlined if handwritten).
+- Example: *Homo sapiens*, *Panthera leo*.
+- **Trap**: *Homo Sapiens* (wrong – species must not be capitalised).
+
+</details>
 
 ### 1.2.3 二分检索表 (Dichotomous Key)
 
@@ -91,6 +166,15 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
   - "a branching diagram used to show evolutionary relationships" → 这是 **phylogenetic tree**，不是 **dichotomous key**。这是 Paper 2 选择题高频混淆点。
 - **会造也会用**：完整走通的键、造键五步、补全残缺键的练习见 **1.2.5**（官方 Core 1.2.4 要求 construct **与** use 两种能力）。
 
+<details markdown="1">
+<summary>English version — 1.2.3</summary>
+
+- **Definition**: a series of **paired statements** used to identify organisms based on **observable features**.
+- **Trap**: Do not confuse with phylogenetic tree (branching diagram for evolution) or classification (systematic arrangement by shared features).
+- **Use and construct**: a complete worked key, the five steps for building one and a gap‑fill exercise are in **1.2.5** (Core 1.2.4 requires you to *construct* a key as well as *use* one).
+
+</details>
+
 ### 1.2.4 分类与进化关系（Supplement）
 
 - **分类是现代分类学的核心原则**：classification aims to show **how closely related organisms are through evolution**。
@@ -98,6 +182,15 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 - **分子生物学证据的分类优势**：传统分类基于**形态学**（形状/结构）和**解剖学**；现代分类同时使用 **DNA 序列**和氨基酸序列，更精确地反映进化关系。即使是外貌相似但 DNA 不同的物种，也会被重新分类。
 - **Paper 4 答题模板**：答案必须形成完整因果链——`groups share a more recent common ancestor → DNA base sequences more similar → classification reflects evolutionary relationships`。只写其中一句不完整。
 - **分类层级**：**Kingdom, Phylum, Class, Order, Family, Genus, Species** (记忆口诀：Kings Play Chess On Fine Green Silk)。
+
+<details markdown="1">
+<summary>English version — 1.2.4</summary>
+
+- Classification aims to show **how closely related organisms are through evolution**.
+- DNA base sequences: more similar → more recent common ancestor → closer relationship.
+- Modern classification uses **DNA sequences** and **protein amino acid sequences** in addition to morphology/anatomy.
+
+</details>
 
 ### 1.2.5 构造与使用二分检索表 (Construct and use dichotomous keys)
 
@@ -142,6 +235,52 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 
 ---
 
+<details markdown="1">
+<summary>English version — 1.2.5</summary>
+
+Core 1.2.4 asks for **both** skills: **use** a key that is given to you, and **construct** one yourself. 1.2.3 gives the definition and the exam traps; this section gives a **complete worked key**, the **five steps for building one**, and a **gap‑fill exercise**.
+
+**1.2.5.1 A complete worked key (4 organisms)**
+
+Use the key below to identify **butterfly / spider / crab / centipede**. Start at step 1; at each step you answer exactly one question, and the answer must be either (a) or (b):
+
+| Step | Statement (a) | If (a) | Statement (b) | If (b) |
+|:---|:---|:---|:---|:---|
+| **1** | wings present | → **butterfly** | wings absent | → go to step 2 |
+| **2** | 4 pairs of legs | → **spider** | not 4 pairs of legs (more or fewer) | → go to step 3 |
+| **3** | 1 pair of legs per body segment; long, flattened body; 1 pair of long antennae | → **centipede** | more than 4 pairs of legs (typically 5 pairs = 10 legs); **2 pairs** of antennae; hard carapace | → **crab** |
+
+**Checking the key**: 4 organisms need 3 branching steps (n organisms need at least n − 1 steps); each of the four names appears **once**; no two routes overlap; and the two statements at every step are **mutually exclusive and together exhaustive** ("wings present / wings absent" and "4 pairs of legs / not 4 pairs of legs" already cover every possibility, so no organism can fall between the two branches and get stuck).
+> **Why step 2 must not mention body regions**: if (a) were written as "4 pairs of legs **and** body divided into cephalothorax and abdomen" while (b) stayed "more than 4 pairs of legs", an organism with 4 pairs of legs but no body division would match neither statement and the key would break. "Body divided into cephalothorax and abdomen" is a good **descriptive** feature of arachnids to put in a written answer, but a dichotomous statement must be a property that a yes/no answer can settle.
+
+**1.2.5.2 Building a key – five steps (Construct)**
+
+1. **Use only identifiable, observable features**: number of pairs of legs, number of pairs of antennae, wings present or absent, number of body segments, type of body covering – features you can **see and count**. Do not use behaviour ("the one that flies"), habitat ("the one that lives in water") or internal anatomy ("has a 3‑chambered heart"); none of these can be observed in the exam, and none earns the mark.
+2. **Exactly two statements per step, and they must be mutually exclusive**: "6 legs / 8 legs / many legs" is a three‑way choice and is not dichotomous; two statements that can both be true ("has wings" and "has 4 pairs of legs") are not mutually exclusive. The pair must also **cover every possibility**, otherwise some organism cannot be identified.
+3. **Split on the feature that divides the group most evenly first**: the first step should divide the sample as close to two equal halves as possible (e.g. "wings present / wings absent"), which keeps the total number of steps small. Do not open with a detail such as "12 segments in the antenna" that separates only one individual.
+4. **Put the positive statement first**: "has X" goes in (a), "has no X" goes in (b). It is easier to check and to mark; a "no…" statement placed first is easily misread.
+5. **Each organism must reach exactly one end point**: read the finished key through – every name appears once and is reached by one route only. If two organisms arrive at the same end point, the statements at that step are not mutually exclusive and another step is needed.
+
+**1.2.5.3 Exercise: complete the incomplete key**
+
+The key below is meant to separate **ant / spider / crab / centipede**, but two cells are blank. Fill them in first, then check the answers.
+
+| Step | Statement (a) | If (a) | Statement (b) | If (b) |
+|:---|:---|:---|:---|:---|
+| **1** | 3 pairs of legs on the thorax | → **ant** | more than 3 pairs of legs | → go to step 2 |
+| **2** | ① ______ | → **spider** | antennae present | → go to step 3 |
+| **3** | 1 pair of legs per body segment; long, flattened body | → **centipede** | ② ______ | → **crab** |
+
+**Answers**:
+- **① no antennae**: (b) of step 2 says "antennae present", so (a) must be its exact opposite; "no antennae" is the observable feature that identifies arachnids.
+- **② more than 4 pairs of legs (typically 5 pairs = 10 legs), 2 pairs of antennae, hard carapace**: step 3 has only crab and centipede left, and (a) already uses "1 pair of legs per segment", so (b) must use a feature unique to crustaceans to pick out the crab.
+
+**Always finish by checking**: each of the four names appears once, the routes do not overlap, and each pair of statements is mutually exclusive and exhaustive. A filled‑in key that has not been checked is not a finished key.
+
+---
+
+</details>
+
 ## 1.3 生物的主要类群 (Features of organisms)
 
 > **编号对照**：本节 H3 编号是本文内部编号，与考纲条文号**不完全等同**，对回考纲时按下表：1.3.1 五界＝条文 **1.3.4**；1.3.2 病毒＝条文 **1.3.7**；1.3.3 植物类群＝条文 **1.3.5**；1.3.4 脊椎动物与 1.3.5 节肢动物合起来＝条文 **1.3.2**；1.3.6 分类实操＝条文 **1.3.3 与 1.3.6** 两条 Classify 条文；条文 1.3.1（动物与植物入界）的判据见 1.3.1 表中 Animalia / Plantae 两行。
@@ -169,6 +308,26 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 - "Which kingdom has members that are prokaryotic?" → **Prokaryotae**。
 - 有机体可以属于多个界？**No**，每个物种只能属于一个界。
 
+<details markdown="1">
+<summary>English version — 1.3.1</summary>
+
+| Kingdom | Nuclear membrane (eukaryote / prokaryote) | Cell wall material | Nutrition | Other key features | Examples |
+|:---|:---|:---|:---|:---|:---|
+| **Animalia** | present (eukaryote) | **none** | **heterotrophic** (ingestion, internal digestion) | multicellular, mostly move | human, insect, fish |
+| **Plantae** | present (eukaryote) | **cellulose** | **autotrophic** (photosynthesis) | multicellular | moss, fern, flowering plant |
+| **Fungi** | present (eukaryote) | **chitin** | **saprotrophic** (secretes enzymes, digests outside, then absorbs) | multicellular (except yeast) | mushroom, mould, yeast |
+| **Prokaryotae** | **absent** (circular DNA free in cytoplasm, no membrane‑bound organelles) | present (not cellulose or chitin; peptidoglycan, Beyond syllabus) | autotrophic or heterotrophic | unicellular | bacteria, archaea |
+| **Protoctista** | present (eukaryote) | present in some, absent in others | some autotrophic, some heterotrophic | mostly unicellular | Amoeba, Paramecium, algae |
+
+**The three axes** (to place any organism in a kingdom, ask three questions in order):
+1. **Is there a nuclear membrane?** No → **Prokaryotae**; yes → go on.
+2. **Is there a cell wall, and what is it made of?** None → most likely **Animalia** (or unicellular with a nucleus → Protoctista); **cellulose** → **Plantae**; **chitin** → **Fungi**.
+3. **What is the nutrition?** Photosynthetic autotroph → Plantae; saprotrophic (digests outside, then absorbs) → Fungi; heterotrophic ingestion → Animalia; unicellular and can be either → Protoctista.
+
+> These three axes are exactly the "main features used to place all organisms into one of the five kingdoms" required by clause 1.3.4: given an unfamiliar organism ("unicellular, has a nuclear membrane, has a cell wall, no chloroplasts"), work through ①→②→③ and eliminate.
+
+</details>
+
 ### 1.3.2 病毒 (Viruses)（Supplement）
 
 - **为什么不是生物**：**not considered living**; 没有细胞结构，只有 **protein coat** 和 **genetic material (DNA or RNA)**; **reproduce only inside living host cells**。
@@ -189,6 +348,29 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | Nutrition | ✗ | 不摄食、不自己合成有机物，原料全部取自宿主 |
 
 > **怎么写成答案**：先说七项**一项都不能独立完成**（其中 reproduction 必须借宿主），所以按 1.1 的定义它**不是生物**；再补一句它只有 **protein coat + genetic material**、无细胞结构，因此**不属于任何界**。这样写同时覆盖"为什么不是生物"和"病毒的结构"两问。
+
+<details markdown="1">
+<summary>English version — 1.3.2</summary>
+
+- **Not considered living** – acellular, no metabolism, cannot reproduce outside a host.
+- Have a **protein coat** and **genetic material (DNA or RNA)**.
+- **Belong to no kingdom**.
+
+**Worked example: check a virus against the seven processes in 1.1** (every reason comes from the 1.1 definitions – nothing extra is needed)
+
+| The seven processes (1.1) | Can a virus do it on its own? | Why |
+|:---|:---|:---|
+| Movement | ✗ | no structures for movement; it is carried passively by host cells or body fluids |
+| Respiration | ✗ | no cells, so no "chemical reactions in cells that break down nutrient molecules and release energy" |
+| Sensitivity | ✗ | outside a host it neither detects nor responds to changes |
+| Growth | ✗ | it does not permanently increase in size and dry mass by its own metabolism; new particles are **assembled** inside a host cell |
+| Reproduction | ✗ | it can only replicate **inside a living host cell**; it does not reproduce on its own |
+| Excretion | ✗ | no metabolism, therefore no metabolic waste to remove |
+| Nutrition | ✗ | it takes in nothing and makes no organic molecules of its own; all raw material comes from the host |
+
+> **How to write the answer**: say that it cannot carry out **any** of the seven on its own (reproduction in particular needs a host), so by the 1.1 definitions it is **not living**; then add that it has only a **protein coat + genetic material** and no cell structure, so it **belongs to no kingdom**. That covers both "why it is not living" and "the structure of a virus".
+
+</details>
 
 ### 1.3.3 植物类群 (Plant Groups) – 详细版（Supplement）
 
@@ -227,6 +409,38 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | **Examples** | Dryopteris filix-mas (male fern) | Zea mays (maize) / grasses, lilies, orchids, palms | Rosa spp. (rose) / beans, oaks, sunflowers |
 
 > **Secondary growth 不是 0610 要求的内容**（超纲拓展），列出来只是因为干扰项有时会提"木本茎"；必背的是子叶数、叶脉、根系、维管束排列和花部基数。
+
+<details markdown="1">
+<summary>English version — 1.3.3</summary>
+
+**1.3.3.1 Ferns (Pteridophytes)**
+- Reproduce by **spores** (not seeds).
+- True roots, stems, leaves; **no cotyledons**. Chain of reasoning: a **cotyledon is the first leaf of the embryo inside a seed** → cotyledons exist only in **seeds** → ferns produce **no seeds** (they reproduce by spores and have a free‑living gametophyte) → so ferns have **no cotyledons**. The "0" is a conclusion, not a special case to memorise.
+- Example: *Dryopteris* (male fern).
+
+**1.3.3.2 Flowering Plants (Angiosperms)**
+
+- Reproduce by **flowers → seeds** (not spores).
+- Two groups: **monocotyledons (monocots)** and **dicotyledons (dicots)**.
+
+**1.3.3.3 Monocots and Dicots – Comparison Table**
+
+(The ferns column is kept so that all three plant groups can be compared in one place, exactly as in the Chinese version.)
+
+| Feature | Ferns (Pteridophytes) | Monocotyledons (Monocots) | Dicotyledons (Dicots) |
+|:---|:---|:---|:---|
+| **Seeds / Spores** | Spores only | Seeds present | Seeds present |
+| **Cotyledons** | 0 (free-living gametophyte, no cotyledon) | 1 (single seed leaf within the embryo) | 2 (two seed leaves) |
+| **Leaf venation** | Pinnate or dichotomous | **Parallel** (veins run parallel along leaf length) | **Reticulate / Netted** (veins form branching network) |
+| **Root system** | Fibrous/adventitious roots from rhizome (no tap-root) | **Fibrous** (many similarly sized roots from base) | **Tap-root** (one main root, smaller lateral roots) |
+| **Vascular bundles** | Loose ring (less distinct) | **Scattered** (no distinct arrangement) | **Arranged in a ring** (distinct) |
+| **Floral parts** | None (spores) | **Multiples of 3** | **Multiples of 4 or 5** |
+| **Secondary growth** (Beyond syllabus) | Limited / absent | Generally absent (mostly herbaceous) | Usually present (most woody plants) |
+| **Examples** | Dryopteris filix-mas (male fern) | Zea mays (maize) / grasses, lilies, orchids, palms | Rosa spp. (rose) / beans, oaks, sunflowers |
+
+> **Secondary growth** is **not required by 0610** (Beyond syllabus); it is included only because exam distractors sometimes mention "woody stems". What you must know is cotyledon number, venation, root type, vascular-bundle arrangement and floral-part number.
+
+</details>
 
 ### 1.3.4 脊椎动物五大纲 (Vertebrate Classes) – 详细版
 
@@ -267,6 +481,47 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | "Reptiles’ skin is moist." | ❌ | 爬行动物的皮肤是干燥的，有鳞片 |
 | "Mammals are the only vertebrates with hair." | ✅ | 哺乳动物是唯一有毛发/皮毛的脊椎动物 |
 
+<details markdown="1">
+<summary>English version — 1.3.4</summary>
+
+**1.3.4.1 General definition**
+
+- **Vertebrates** = animals with a **backbone (spinal column)**. They are placed into **5 classes**: fish, amphibians, reptiles, birds and mammals.
+
+**1.3.4.2 Detailed features of each class**
+
+| Class | Body Covering | Respiration | Reproduction | Temperature | Unique Features |
+|:---|:---|:---|:---|:---|:---|
+| **Fish** | scales (mostly) | gills | external fertilisation, eggs in water | ectothermic | fins, lateral line |
+| **Amphibians** | moist, smooth, permeable skin | gills (larva) → lungs + skin (adult) | eggs in water, jelly‑like | ectothermic | metamorphosis |
+| **Reptiles** | dry, scaly skin | lungs | amniotic eggs (leathery/hard shell) on land | ectothermic | eggs can develop on land; some species give birth to live young |
+| **Birds** | feathers | lungs + air sacs | hard‑shelled eggs | **endothermic** | hollow bones, beak |
+| **Mammals** | hair / fur | **lungs** | most give birth to live young (except monotremes) | **endothermic** | mammary glands produce milk |
+
+**1.3.4.3 Exam-level adaptations (Beyond syllabus)**
+
+| Class | Key adaptations used in "explain" answers |
+|:---|:---|
+| **Fish** | Streamlined body reduces water resistance when swimming; gills extract dissolved oxygen from water; lateral line detects vibrations/movement |
+| **Amphibians** | Moist permeable skin allows cutaneous respiration (supplements the lungs); metamorphosis lets the tadpole exploit aquatic resources and the adult exploit terrestrial ones |
+| **Reptiles** | Amniotic egg (leathery/hard shell) allows reproduction on dry land without returning to water; dry scaly skin reduces water loss on land |
+| **Birds** | Feathers give insulation and flight surfaces; hollow bones reduce body mass for flight; endothermy sustains the high metabolic rate needed for sustained flight |
+| **Mammals** | Hair/fur insulates in cold environments; endothermy keeps body temperature stable; mammary glands nourish the young after birth, reducing dependence on external food |
+
+> **Diaphragm** (the breathing muscle between thorax and abdomen): covered in detail in **Topic 11 (Gas exchange)**. The official 1.3 requirements do not include the diaphragm, so do not learn it as a "unique mammalian feature" here.
+
+**1.3.4.4 ⚠️ Common exam traps (Paper 2 multiple choice)**
+
+| Stem / option | True? | Why |
+|:---|:---|:---|
+| "All fish have scales." | ❌ | Some fish (e.g. catfish) have no scales. Paper 2 has used "all" as the trap word |
+| "All birds can fly." | ❌ | Ostriches and penguins cannot fly |
+| "Amphibians rely only on lungs for gas exchange." | ❌ | The skin is an important gas-exchange surface (cutaneous respiration) |
+| "Reptiles' skin is moist." | ❌ | Reptile skin is dry and scaly |
+| "Mammals are the only vertebrates with hair." | ✅ | Mammals are the only vertebrates with hair/fur |
+
+</details>
+
 ### 1.3.5 节肢动物四大纲 (Arthropod Classes) – 详细版
 
 #### 1.3.5.1 节肢动物的共有特征
@@ -294,6 +549,37 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 | "Crustaceans always live in water." | ❌ | 大部分生活在水中，但有些（如 woodlice）生活在潮湿的陆地环境中 |
 | "Myriapods include centipedes and millipedes." | ✅ | 多足类包括蜈蚣（centipedes）和马陆（millipedes） |
 
+<details markdown="1">
+<summary>English version — 1.3.5</summary>
+
+**1.3.5.1 Features shared by all arthropods**
+
+**Features shared by all arthropods** (the basis for placing an organism in this group):
+- **Exoskeleton** of chitin (must be shed for growth – ecdysis / moulting)
+- **Segmented body** with jointed appendages
+- **Open circulatory system** (haemolymph pumped into the body cavity)
+- **Ventral nerve cord**
+
+| Class | Legs | Antennae | Body parts | Examples |
+|:---|:---|:---|:---|:---|
+| **Insects** | 3 pairs (6) | 1 pair | head, thorax, abdomen | beetle, bee |
+| **Arachnids** | 4 pairs (8) | none | cephalothorax + abdomen | spider, scorpion |
+| **Crustaceans** | **more than 4 pairs of legs**, typically **5 pairs (10 legs)**; the number need not be memorised – the criterion is "more than 4 pairs"; first pair may be claws | 2 pairs | often two main parts | crab, shrimp |
+| **Myriapods** | variable – 1 pair per segment (centipede), 2 pairs per segment (millipede); every segment has legs | 1 pair | long segmented body | centipede, millipede |
+
+**1.3.5.2 ⚠️ Arthropod traps (Paper 2 multiple choice)**
+
+| Stem / option | True? | Why |
+|:---|:---|:---|
+| "All insects have wings." | ❌ | Some insects (e.g. ants, worker termites) are wingless |
+| "All arthropods have antennae." | ❌ | Arachnids have no antennae |
+| "All arthropods have 6 legs." | ❌ | Only **insects have 3 pairs (6 legs)**; **arachnids 4 pairs (8)**; **crustaceans usually 5 pairs (10)**; **myriapods 1–2 pairs per segment** (centipede 1, millipede 2) – very many legs |
+| "All arthropods have an exoskeleton." | ✅ | Every arthropod has an exoskeleton – this is a shared feature |
+| "Crustaceans always live in water." | ❌ | Most are aquatic, but some (e.g. woodlice) live in damp terrestrial habitats |
+| "Myriapods include centipedes and millipedes." | ✅ | Myriapods = centipedes + millipedes |
+
+</details>
+
 ### 1.3.6 分类实操：把生物放进类群 (Classify)
 
 条文 **1.3.3（Core）**要求用 1.3.1 与 1.3.2 的特征分类，条文 **1.3.6（Supplement）**要求用 1.3.4 与 1.3.5 的特征分类。两条的答法相同：**先给类群名，再写判据（写出用的是哪几条特征）**。
@@ -310,6 +596,26 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 > **判据优先于名字**：只写"蝙蝠是哺乳类"通常拿不到分，必须写出"体表有毛 + 胎生哺乳"这类**可观察特征**。反过来，遇到陌生生物时按 1.3.1 的三条分界轴 → 1.3.2 的足数／触角／体区 逐句排除，最后才落名字。
 
 ---
+
+<details markdown="1">
+<summary>English version — 1.3.6</summary>
+
+Clause **1.3.3 (Core)** asks you to classify using the features in 1.3.1 and 1.3.2; clause **1.3.6 (Supplement)** asks you to classify using the features in 1.3.4 and 1.3.5. Both are answered the same way: **give the group name, then give the criterion (which features you used)**.
+
+| Organism | Place it in | Criterion (must be written out) | Clause |
+|:---|:---|:---|:---|
+| bat | vertebrate – mammal | has a backbone (→ vertebrate); hair on the body; gives birth to live young and feeds them milk from mammary glands; breathes with lungs | 1.3.3 (Core) |
+| spider | arthropod – arachnid | exoskeleton, segmented body, jointed legs (→ arthropod); **4 pairs of legs**; **no antennae**; body in cephalothorax + abdomen | 1.3.3 (Core) |
+| butterfly | arthropod – insect | **3 pairs of legs** attached to the thorax; body in head, thorax and abdomen; 2 pairs of wings; 1 pair of antennae | 1.3.3 (Core) |
+| yeast | kingdom Fungi | cell wall of **chitin**; saprotrophic; unicellular **but has a nuclear membrane** → not Prokaryotae | 1.3.6 (Supplement) |
+| fern | kingdom Plantae – fern | cellulose cell wall, photosynthetic autotroph (→ Plantae); **reproduces by spores, no seeds**; no cotyledons, no flowers → not a flowering plant | 1.3.6 (Supplement) |
+| maize | kingdom Plantae – flowering plant – monocotyledon | has seeds and flowers (→ flowering plant); **1 cotyledon**; parallel veins; fibrous roots; floral parts in **multiples of 3** | 1.3.6 (Supplement) |
+
+> **The criterion outranks the name**: writing only "a bat is a mammal" usually scores nothing – you must give observable features such as "hair + gives birth to live young and feeds milk". Conversely, with an unfamiliar organism, work through the three axes of 1.3.1 and then the leg number / antennae / body regions of 1.3.2, and only name the group at the end.
+
+---
+
+</details>
 
 ## 附录 A 常见考试陷阱
 

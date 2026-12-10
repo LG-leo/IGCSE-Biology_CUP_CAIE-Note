@@ -96,13 +96,59 @@ The syllabus qualifier in 8.1.2 is “**non-woody dicotyledonous plants**”. Th
 > 3. **相邻关系**：外侧贴着土壤颗粒与空隙，内侧与皮层细胞相邻；内部有**大液泡**，细胞质贴壁。
 > 4. **最容易混淆的三种**：① **普通表皮细胞**——短、无突起；② **根冠细胞**——在根尖最前端、排列松散会脱落；③ **真菌菌丝**——有分枝、无大液泡、不是植物细胞。
 
+<details markdown="1">
+<summary>English version — 8.2.1</summary>
+
+**Functions of root hair cells (Core 8.2.1 requires “state their functions”)**: ① to **absorb water and mineral ions** (ions by active transport); ② the long hair greatly **increases the surface area of the root**, so uptake is faster. Root hair cells do not photosynthesise and do not transport water themselves.
+
+| Adaptation | How it helps |
+|:---|:---|
+| **Long root hair** | Increases surface area for absorption |
+| **Thin cell wall** | Shortens diffusion distance |
+| **Many mitochondria** | Provide ATP for active transport of mineral ions |
+| **Large vacuole** | Maintains osmotic gradient for water entry |
+| **High solute concentration** | Keeps water potential low → water enters by osmosis |
+
+> **🔍 Recognising a root hair cell in a diagram (the image part of P2 and of P4 "identify and state the function")**
+>
+> 1. **Position**: on the **outermost layer (epidermis)** of the root, projecting **outwards towards the soil**; they occur in a band just behind the root tip (the mature zone), not on the root cap.
+> 2. **Shape**: the cell **itself is drawn out into a long tubular projection** (it is not a hair growing out of the cell); no chloroplasts, thin wall.
+> 3. **Neighbours**: the outer side touches soil particles and air spaces, the inner side touches cortex cells; a **large vacuole** fills most of the cell with the cytoplasm against the wall.
+> 4. **Three things it is confused with**: ① an **ordinary epidermal cell** — short, no projection; ② a **root cap cell** — at the very tip, loosely arranged and shed; ③ a **fungal hypha** — branched, no large vacuole, not a plant cell.
+
+</details>
+
 ### 8.2.2 水分吸收 (Water absorption)
 **Osmosis** — water moves from soil (high water concentration) into root hair cell (low water concentration). No energy needed. / **渗透作用** — 水从土壤（高水浓度）进入根毛细胞（低水浓度）。无需能量。
+
+<details markdown="1">
+<summary>English version — 8.2.2</summary>
+
+- **Mechanism**: Osmosis
+- Water moves from **soil** (high water concentration / more dilute) into **root hair cell** (lower water concentration / more concentrated)
+- Requires **no energy**
+
+</details>
 
 ### 8.2.3 矿物质离子吸收 (Mineral ion absorption)
 **Active transport** — ions move **against** concentration gradient. Requires **ATP** (from respiration) and **carrier proteins**. / **主动运输** — 离子逆浓度梯度移动。需要**ATP**和**载体蛋白**。
 
 ---
+
+<details markdown="1">
+<summary>English version — 8.2.3</summary>
+
+- **Mechanism**: Active transport
+- Ions move **against** their concentration gradient (from low in soil to high in root)
+- Requires **energy (ATP)** from respiration
+- Requires **carrier proteins** in the cell membrane
+
+> **Paper 4 question**: "Why do root hair cells need many mitochondria?"
+> **Answer**: To produce ATP by aerobic respiration for active transport of mineral ions.
+
+---
+
+</details>
 
 ### 8.2.4 染色实验 (Dye experiment)
 
@@ -119,6 +165,24 @@ The syllabus qualifier in 8.1.2 is “**non-woody dicotyledonous plants**”. Th
 
 ---
 
+<details markdown="1">
+<summary>English version — 8.2.4</summary>
+
+| Aspect | Detail |
+|:---|:---|
+| **Material** | A leafy shoot plus a solution of **eosin** or food colouring in water |
+| **Procedure** | Cut the base of the shoot **underwater** (air must not enter the xylem), stand it in the dye and leave it **in the light for several hours** – light opens the stomata and speeds up transpiration, so both uptake and staining are faster |
+| **Sectioning and microscopy** | Take the shoot out and cut a **transverse section of the stem** (and, if needed, of the petiole / leaf vein). Under the low-power lens find the **red-stained** tissue: it lies on the **inner side of the vascular bundle = xylem** (in a leaf vein it is the upper side) |
+| **Result** | Only the **xylem (vessels)** is stained; phloem, cortex and pith are not |
+| **Control** | A shoot of the same species and similar size stands in **plain water** (no dye) for the same time and is sectioned → no red anywhere, proving the colour comes from the dye and not from the plant's own pigments |
+| **Repeats** | At least **3 shoots**, several sections from each; conclude only if all three show colour in the xylem alone |
+| **Conclusion** | Water travels through the **xylem** from stem to leaf; the xylem is a continuous pathway from root to leaf |
+| **Errors** | ① Cutting the stem in air → air bubbles block the vessels and dye cannot rise (so cut **underwater**) ② too short a staining time → the colour is too faint ③ sections too thick → layers overlap and you cannot tell which tissue is stained |
+
+---
+
+</details>
+
 ## 8.3 蒸腾作用 (Transpiration)
 
 ### 8.3.1 定义 (Definition)
@@ -128,11 +192,31 @@ The syllabus qualifier in 8.1.2 is “**non-woody dicotyledonous plants**”. Th
 1. 水从**叶肉细胞的表面蒸发**，进入**气室 (air spaces)**；
 2. 水蒸气再**经气孔扩散**出叶（以水蒸气的形式进入大气）。
 
+<details markdown="1">
+<summary>English version — 8.3.1</summary>
+
+**Transpiration**: Loss of water vapour from leaves, mainly through stomata.
+
+Syllabus 8.3.2 splits this definition into **two steps**; miss one and you lose a marking point:
+1. Water **evaporates from the surfaces of the mesophyll cells** into the **air spaces**;
+2. The water vapour then **diffuses out of the leaf through the stomata** as water vapour.
+
+</details>
+
 ### 8.3.2 水分子路径 (Pathway of water)
 ```
 Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xylem (leaf vein) → mesophyll cells → air spaces → stomata → atmosphere
 土壤 → 根毛细胞 → 根皮层 → 木质部（根）→ 木质部（茎）→ 木质部（叶脉）→ 叶肉细胞 → 细胞间隙 → 气孔 → 大气
 ```
+
+<details markdown="1">
+<summary>English version — 8.3.2</summary>
+
+```
+Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xylem (leaf vein) → mesophyll cells → air spaces → stomata → atmosphere
+```
+
+</details>
 
 ### 8.3.3 内聚力-张力理论 (Cohesion-tension theory)（Supplement）
 
@@ -150,6 +234,27 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 
 ---
 
+<details markdown="1">
+<summary>English version — 8.3.3</summary>
+
+This explains how water moves upward in xylem:
+
+| Step | What happens |
+|:---|:---|
+| 1 | Water evaporates from the **surfaces of the mesophyll cells** into the air spaces (transpiration) |
+| 2 | Mesophyll cells lose water → their water concentration drops → they absorb water from xylem vessels |
+| 3 | **How the tension arises**: the top of the water column is "pulled" away by evaporation, so a **negative pressure (tension)** develops inside the xylem — this is the direct cause of the upward pull |
+| 4 | **Cohesion** (water molecules stick to each other) keeps the water column continuous — it does not break |
+| 5 | Tension is transmitted all the way down to the roots |
+| 6 | Water enters xylem from root hair cells by osmosis, replacing the water lost |
+| 7 | Result: continuous upward movement of water = **transpiration stream** |
+
+> **Key term**: **Cohesion** = attraction between water molecules (hydrogen bonds — but you don't need this term at IGCSE)
+
+---
+
+</details>
+
 ### 8.3.4 影响蒸腾速率的因素 (Factors affecting transpiration rate)
 
 | Factor / 因素 | Increase → Effect / 增加→效果 | Reason / 原因 |
@@ -164,6 +269,24 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 > 叶的**结构**本身也决定了失水的基线速率（内部表面积、气孔大小与数目）——见 **8.3.7**。
 
 ---
+
+<details markdown="1">
+<summary>English version — 8.3.4</summary>
+
+| Factor | Change | Effect on transpiration rate | Explanation |
+|:---|:---|:---|:---|
+| **Light intensity** | Increases | **Increases** | Stomata open to allow CO₂ in for photosynthesis → water vapour escapes |
+| **Temperature** | Increases | **Increases** | Water molecules gain **kinetic energy → faster evaporation** → more vapour in the air spaces → **steeper water-vapour concentration gradient** between leaf and air → faster diffusion out through the stomata |
+| **Humidity** | Increases | **Decreases** | Smaller concentration gradient of water vapour between leaf and air → slower diffusion |
+| **Wind speed** | Increases | **Increases** | Moving air removes water vapour near leaf surface → maintains steep concentration gradient |
+
+> **Note on the syllabus list**: statement 3 of 8.3 (Core) names only **temperature** and **wind speed**; statement 6 (Supplement) names **temperature, wind speed and humidity**. The **light** row is extremely common in past papers but is *(Beyond syllabus)* – quote it only as extra detail.
+
+> Leaf **structure** also sets the baseline rate of loss (internal surface area, stomatal size and number) – see **8.3.7**.
+
+---
+
+</details>
 
 ### 8.3.5 蒸腾计 (Potometer)
 
@@ -270,6 +393,116 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 
 ---
 
+<details markdown="1">
+<summary>English version — 8.3.5</summary>
+
+**8.3.5.1 What it measures**
+A potometer measures **water uptake rate** by the plant. Assuming most water taken up is lost by transpiration, water uptake rate ≈ transpiration rate.
+
+**8.3.5.2 Procedure**
+
+| Step | Detail |
+|:---|:---|
+| 1 | **Cut a leafy shoot underwater** — prevents air bubbles entering xylem and blocking water flow |
+| 2 | **Insert shoot into potometer** and seal all joints with petroleum jelly — ensures airtight |
+| 3 | **Allow shoot to acclimatise** to conditions |
+| 4 | **Measure** how far the air bubble moves per unit time (or volume of water taken up) |
+| 5 | **Change one environmental factor** (light, temperature, humidity, or wind using a fan) |
+| 6 | **Repeat** and calculate a mean — reduces random error |
+
+> **Important**: The potometer does NOT directly measure transpiration — it measures water uptake, which is an estimate.
+
+**8.3.5.3 From bubble distance to a rate — formula and worked example**
+
+A potometer reading is only a **distance**. It must be divided by the time to give a rate, otherwise different runs cannot be compared:
+
+```
+rate of water uptake = distance moved by the air bubble (mm) ÷ time taken (s)
+if you read a volume instead: rate = volume taken up (mm³ or cm³) ÷ time (s)
+```
+
+**Worked example**: the bubble moves **135 mm** in **300 s** →
+rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**
+If the question asks for a rate per minute: 0.45 mm s⁻¹ × 60 = **27 mm min⁻¹**.
+
+| Time (s) | Distance moved (mm) | Rate (mm s⁻¹) |
+|:---|:---|:---|
+| 300 | 90 | 0.30 |
+| 300 | 135 | **0.45** |
+| 300 | 210 | 0.70 |
+
+> **Three points that must be written correctly**
+> 1. **Never leave out the unit**: "0.45" alone scores nothing; it must be **mm s⁻¹** (or mm min⁻¹).
+> 2. **Use the same counting time**: in every run read over the same interval (e.g. 300 s), otherwise the rates are not directly comparable.
+> 3. Syllabus 8.3 Core 3 says *investigate **and describe** the effects*: the description must be in terms of a **rate** — “the rate increased from 0.30 to 0.70 mm s⁻¹”, not merely “the bubble moved faster”.
+
+**A three-sentence template for describing a trend (one marking point each)**
+1. **Overall direction**: As … increases, the rate of transpiration **increases / decreases**. (state the direction first)
+   - If the curve rises **monotonically but less steeply each time**, add **"the increase is broadly progressive — a positive correlation, not a strict proportion"** (correlation ≠ proportionality; this sentence itself earns a description mark in Paper 4)
+2. **Quote the data with units**: It rises **from 0.30 mm s⁻¹ to 0.70 mm s⁻¹** as the fan setting goes from 0 to 2. (numbers + unit are compulsory)
+3. **Mechanism**: This is because … , so … (link the cause back to sentence 1)
+> If the curve **plateaus**, rewrite sentence 3 as: Above … the rate **levels off** because … is no longer limiting (e.g. the leaf is cooled, or water loss is so fast that the stomata close).
+
+**8.3.5.4 Variables, repeats and resetting the bubble**
+
+| Type of variable | What it is | How to handle it |
+|:---|:---|:---|
+| **Independent variable** | **Wind speed** (fan setting 1/2/3, or distance from fan to shoot 10/20/30 cm); alternatively **temperature**, **humidity** or **light intensity** | Change **one at a time**; keep all the others fixed |
+| **Dependent variable** | **Distance moved by the bubble per unit time** (mm s⁻¹) — i.e. water uptake rate ≈ transpiration rate | Same graduated capillary, same counting interval, every run starting at the 0 mark |
+| **Controlled variables** | ① **Same shoot** (same leaf area) ② shoot **freshly cut**, and cut **underwater** ③ all joints **sealed** with petroleum jelly, no leaks ④ **same room temperature** ⑤ **same light intensity** | Re-check the seal and the temperature after every change; **do not hold the shoot or the capillary in your hand** (body heat shifts the temperature) |
+
+**Repeats**: carry out each condition **three times** and calculate the **mean** — this reduces random error and exposes an abnormal run (e.g. a leak makes the bubble jump forward). If one run is clearly out, state the reason (leak / broken bubble / damaged leaf) and repeat it; do **not** simply delete the inconvenient figure and keep a nicer one.
+
+**Resetting the bubble after each reading**: once the bubble reaches the end of the scale you cannot keep counting, so reset it:
+1. **Open the tap on the reservoir** so water from the reservoir enters the capillary and pushes the bubble back towards the **0 mark**; or
+2. **slowly push water in with a syringe** connected to the tubing until the bubble is back at 0;
+3. close the tap, **wait about 1 min** for the system to settle (the shoot returns to a steady uptake rate), then start the next timing.
+
+> Do not blow into the tubing or flick it to "bounce" the bubble back — that splits the bubble into two, or warms the water with your hand.
+
+**8.3.5.5 Full investigation: effect of wind speed on transpiration rate (covers 8.3 Core 3 "Investigate")**
+
+**Question**: how does increasing wind speed affect the rate of transpiration?
+
+**Hypothesis**: the greater the wind speed, the greater the distance the bubble moves per unit time (the higher the rate) — moving air carries water vapour away from the leaf surface, making the water vapour concentration gradient between the leaf and the air steeper, so diffusion is faster.
+
+| Stage | What to do |
+|:---|:---|
+| **Apparatus** | Potometer (same graduated capillary) + leafy shoot from the same plant (similar leaf area, freshly cut) + electric fan + thermometer + hygrometer + stopwatch + petroleum jelly |
+| **Quantifying wind speed** | Use fan **settings 1/2/3** with the fan fixed in **the same position at the same distance (e.g. 30 cm)**; for a stricter design read the speed directly with an **anemometer** in m s⁻¹. **Setting 0 (fan off) = the control** |
+| **Controlling temperature** | Run all groups in the **same room, same position, same time of day**; record the thermometer reading each time and require the temperatures to be within 1 °C, otherwise wait until the room returns to its original temperature |
+| **Controlling humidity** | Same room and position; record relative humidity (RH) with a hygrometer and require groups to be within 5% RH; if room humidity drifts, put the **whole apparatus, fan included**, inside the same large plastic box with a damp cloth / silica gel to hold RH at a similar value |
+| **Reading** | Reset the bubble to 0 before each run; time for **300 s** and read the distance moved (mm); **repeat each group 3 times** and average |
+| **Calculate** | rate = distance ÷ time (see 8.3.5.3); tabulate the rates for every setting (control 0 included) |
+| **Expected result** | Rate rises as the setting rises. Example (same data set as the table in 8.3.5.3 – 90 / 135 / 210 mm in 300 s): setting 0 = **0.30**, setting 1 = **0.45**, setting 2 = **0.70 mm s⁻¹**; one setting higher the rate is still greater but the **increase is smaller** (see the note below) |
+| **Conclusion** | With temperature, humidity, light and shoot kept the same, **a higher wind speed increases the transpiration rate**: wind removes water vapour from near the leaf surface, maintaining a steep water vapour concentration gradient, so water vapour diffuses out faster |
+
+**8.3.5.6 Full investigation: effect of temperature on transpiration rate (the second variable named in 8.3 Core 3)**
+
+**Question**: how does increasing temperature affect the rate of transpiration?
+
+**Hypothesis**: the higher the temperature, the greater the distance the bubble moves per unit time – water molecules have more kinetic energy, evaporate faster, put more vapour into the air spaces, steepen the concentration gradient between leaf and air, and so diffuse out faster.
+
+| Stage | What to do |
+|:---|:---|
+| **Apparatus** | Potometer + leafy shoot from the same plant (freshly cut, similar leaf area) + **water bath or incubator** + thermometer + hygrometer + stopwatch + petroleum jelly |
+| **Varying temperature** | Stand the whole apparatus (shoot and capillary included) in **water baths at 15 / 20 / 25 / 30 °C**; allow **5 min to equilibrate** at each setting before timing; measure and record the temperature next to the shoot with a thermometer |
+| **Controls** | **Wind fixed** (fan off or the same setting at the same distance), **humidity fixed** (same room / same closed box), **light fixed** (same lamp, same distance), same shoot, same counting interval (300 s) |
+| **Reading** | Reset the bubble to 0 before each run, time for **300 s**, read the distance moved (mm); **repeat each temperature 3 times** and average |
+| **Calculate** | rate = distance ÷ time (8.3.5.3); tabulate the four temperatures side by side |
+| **Expected result (example)** | Distances of 75 / 120 / 150 / 165 mm in 300 s → **0.25 / 0.40 / 0.50 / 0.55 mm s⁻¹**: higher temperature → higher rate (the increments get smaller)
+> Note: these numbers and the 90 / 135 / 210 mm of the wind-speed experiment are **two independent example data sets – they cannot be converted into each other or cross-referenced**, because the independent variable is different. |
+| **Conclusion** | With wind, humidity, light and shoot kept the same, **a higher temperature increases the transpiration rate**: more kinetic energy → faster evaporation → more vapour in the air spaces → steeper gradient → faster diffusion through the stomata |
+| **Caution** | Temperature also changes **enzyme activity and stomatal aperture**; above about 35 °C the leaf may lose water so fast that the **stomata close** and the rate falls again – the curve may therefore rise and then fall |
+
+> **Safety and reducing error**: do not leave the fan blowing on a person for long; take care when cutting underwater (sharp blade); read with your **eye level with the meniscus** (avoid parallax); the counting interval must be identical in every group.
+>
+> **(Beyond syllabus)** At very high wind speeds the rate may stop rising or even fall (the leaf is cooled, or loses water so fast that the stomata close). Core only requires "higher wind speed → higher rate" — do **not** write "the stronger the wind, the faster the rate, without limit".
+
+---
+
+</details>
+
 ### 8.3.6 萎蔫 (Wilting)（Supplement）
 
 - **Cause**: water loss > water uptake / **原因**：失水>吸水
@@ -279,6 +512,20 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 - **Consequence**: 气孔可能关闭 → 进一步减少失水，但也降低光合速率 / stomata may close → less water loss but less photosynthesis
 
 ---
+
+<details markdown="1">
+<summary>English version — 8.3.6</summary>
+
+| Aspect | Detail |
+|:---|:---|
+| **Definition** | Drooping of leaves and stems due to excessive water loss |
+| **Cause** | Water loss (transpiration) > water uptake by roots |
+| **Cellular change** | Cells lose water → **loss of turgor pressure** → cells become **flaccid** → the leaf droops. Only with more severe water loss do the cells become **plasmolysed** (the protoplast pulls away from the cell wall). |
+| **Why lost turgor means drooping** | Normally the cell takes up water and swells: the **turgor pressure pushes the protoplast outwards and stretches the cell wall**, which is what holds the leaf up. When water is lost the turgor falls, so **the cell wall is no longer pushed outwards**, the cells become soft, the tissue loses its support, and the petiole and lamina can no longer hold their own weight. |
+| **Effect** | Loss of **turgor pressure** → leaf droops |
+| **Consequence** | Stomata may close → reduces further water loss but also reduces photosynthesis |
+
+</details>
 
 ### 8.3.7 叶结构如何决定失水速率 (Why leaf structure sets the rate of water loss)（Supplement）
 
@@ -296,10 +543,36 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 
 ---
 
+<details markdown="1">
+<summary>English version — 8.3.7</summary>
+
+Water vapour leaves a leaf at a rate fixed by two structural features: the internal surface area available for evaporation, and the number and size of the stomata.
+
+| Structural feature | How it changes the rate of water loss |
+|:---|:---|
+| **Interconnecting air spaces between the mesophyll cells** | The air spaces are joined together and are in contact with a very large total **surface area** of moist mesophyll cells. Water evaporates from these surfaces into the air spaces, so a **large internal surface area** = a large evaporation surface = **faster** loss of water vapour (it also speeds up CO₂ uptake). |
+| **Number of stomata** | Every stoma is an exit route for water vapour. The **more stomata** per unit leaf area, the **faster** water vapour diffuses out; a leaf with few stomata loses water more slowly. |
+| **Size (aperture) of stomata** | Wider stomatal pores offer **less resistance** to diffusion, so water vapour leaves **faster**; when the guard cells close the stoma the aperture is zero and water loss almost stops. |
+
+> **Exam wording (8.3.4, Supplement)**: water vapour loss is related to **the large internal surface area provided by the interconnecting air spaces between mesophyll cells** and to **the size and number of stomata**.
+
+> **(Beyond syllabus) Mechanism of stomatal opening and closing**: guard cells actively take up **K⁺** (with Cl⁻ and malate) → **solute concentration rises → water potential falls** → water enters the guard cells **by osmosis** → **turgor pressure rises** → because the inner wall is thicker than the outer wall the guard cells curve outwards → **the stoma opens**; K⁺ is pumped out → solute concentration falls → water leaves → turgor falls → **the stoma closes**. IGCSE only needs the result (open in the light, closed when water is short), but this chain explains *why* stomata close in drought.
+
+---
+
+</details>
+
 ## 8.4 韧皮部运输 (Translocation)（仅 Supplement）
 
 ### 8.4.1 定义 (Definition)
 **Translocation**: movement of sucrose and amino acids in phloem from **sources** to **sinks**. / **运输**：蔗糖和氨基酸在韧皮部中从**源**到**库**的移动。
+
+<details markdown="1">
+<summary>English version — 8.4.1</summary>
+
+**Translocation**: The movement of sucrose and amino acids in phloem from sources to sinks.
+
+</details>
 
 ### 8.4.2 源 vs 库 (Source vs sink)
 
@@ -310,6 +583,16 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 
 > An organ can change: e.g. potato tuber is a **sink** in summer, becomes a **source** in spring when it sprouts. / 一个器官可以改变：例如马铃薯块茎夏季是**库**，春季发芽时变成**源**。
 
+<details markdown="1">
+<summary>English version — 8.4.2</summary>
+
+| Term | Definition | Examples |
+|:---|:---|:---|
+| **Source** | Part of plant that **releases** sucrose or amino acids | Photosynthesising leaves, germinating seeds (breaking down starch), storage organs (e.g. tubers) |
+| **Sink** | Part of plant that **uses or stores** sucrose or amino acids | Growing roots, shoot tips, developing fruits, storage organs (e.g. seeds, tubers) |
+
+</details>
+
 ### 8.4.3 源库角色转换 (Source-sink change)
 
 **一般原理（8.4 S3 考的是 "Explain why"，不要只背例子）**：一个器官是源还是库，取决于它**当前是向外输出、还是向内输入**蔗糖/氨基酸，而这由它**所处的发育阶段**决定：正在生长、正在把糖储存起来 → **输入（库）**；正在萌发、正在把储存物分解外运、或正在光合制造糖 → **输出（源）**。所以同一器官在不同时间可以换角色。
@@ -319,9 +602,33 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 - **叶片**：白天进行光合作用时是**源**；夜间不能光合作用时可能变成**库**（从别处获得糖分）。
 - **萌发的种子**：萌发时淀粉分解 → 释放蔗糖/氨基酸 → 是**源**；发育中的种子 → 是**库**。
 
+<details markdown="1">
+<summary>English version — 8.4.3</summary>
+
+**The general principle (8.4 S3 asks you to “Explain why”, so do not just recite examples)**: whether an organ is a source or a sink depends on whether it is currently **exporting or importing** sucrose/amino acids, and that depends on its **stage of development**: growing, or storing sugar away → **importing (sink)**; germinating, breaking down stores for export, or photosynthesising → **exporting (source)**. That is why the same organ can switch roles at different times.
+
+The same organ can change its role:
+- **Potato tuber** in summer = **sink** (receives sucrose from leaves for storage)
+- **Potato tuber** in spring = **source** (breaks down starch to sucrose to supply new shoots)
+- **Leaves** during the day = **source** (photosynthesising)
+- **Leaves** at night = may become **sink** (cannot photosynthesise, receive sugars from elsewhere)
+
+</details>
+
 ### 8.4.4 Paper 4 要点 (Key points for Paper 4)
 - Phloem transports **sucrose** (not glucose/starch) and **amino acids** / 韧皮部运输**蔗糖**（不是葡萄糖/淀粉）和**氨基酸**
 - Movement is **bidirectional** — depends on source-sink positions / 移动是**双向的**——取决于源库位置
+
+<details markdown="1">
+<summary>English version — 8.4.4</summary>
+
+| What to know | Detail |
+|:---|:---|
+| **Substances transported** | Sucrose (not glucose/starch) and amino acids |
+| **Direction** | Bidirectional — depends on where the source and sink are |
+| **Process name** | Translocation |
+
+</details>
 
 ### 8.4.5 蒸腾 vs 韧皮部运输 对比 (Transpiration vs translocation)
 
@@ -336,6 +643,24 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 | **一句话 / One line** | 「水被动上升」 | 「糖主动分配」 |
 
 ---
+
+<details markdown="1">
+<summary>English version — 8.4.5</summary>
+
+| Feature | Transpiration (water upward) | Translocation |
+|:---|:---|:---|
+| **Substances** | water and mineral ions | sucrose and amino acids |
+| **Tissue** | xylem | phloem |
+| **Direction** | upward only (root → leaf) | bidirectional (source → sink) |
+| **Cells** | dead, hollow tube | living cells |
+| **Energy** | **no ATP needed**: driven by **evaporation powered by the Sun** (transpiration pull) | **ATP needed** (active loading by living cells) |
+| **Driving force** | evaporation at the leaf → tension → cohesion pulls the column up | pressure difference set up by loading at the source and unloading at the sink |
+| **Water potential** | down the water potential gradient (soil → leaf → air) | not set by the water potential gradient; direction is set by source and sink positions |
+| **One line** | “water rises passively” | “sugar is distributed actively” |
+
+---
+
+</details>
 
 ## 附录 A 常见考试陷阱
 

@@ -12,6 +12,14 @@
 - **变异 (Variation)**：**同一物种不同个体之间的差异**。
 - 所有种群中都存在变异——没有两个个体（同卵双胞胎除外）是完全相同的。
 
+<details markdown="1">
+<summary>English version — 18.1.1</summary>
+
+- **Variation**: the **differences between individuals of the same species**.
+- Variation exists in all populations — no two individuals (except identical twins) are exactly alike.
+
+</details>
+
 ### 18.1.2 🔹 变异的类型
 
 | 特征 | 连续变异 (Continuous Variation) | 不连续变异 (Discontinuous Variation) |
@@ -39,6 +47,36 @@
 - ABO 血型：你只能是 A、B、AB 或 O 型——没有"中间"血型。
 - 豌豆种子形状：要么是圆的，要么是皱的——没有中间形状。
 
+<details markdown="1">
+<summary>English version — 18.1.2</summary>
+
+| Feature | Continuous Variation | Discontinuous Variation |
+|---------|---------------------|------------------------|
+| **Definition** | Results in a **range of phenotypes** between two extremes | Results in a **limited number of phenotypes** with **no intermediates** |
+| **Graph shape** | Bell-shaped curve (normal distribution); **plotted as a histogram** (see 18.1.6) | **Separated bars**, one per category, with no intermediates |
+| **Examples** | Body length, body mass, height, weight, skin colour | ABO blood groups, seed shape in peas, seed colour in peas, gender (male/female) |
+| **Causes** | Caused by **both genes and the environment** | Usually caused by **genes only** |
+| **How many pairs of genes control it** | **Many pairs of genes (polygenes)**, each with a very small effect, but the effects **add up** | Usually **one or a few pairs of genes**, with a large, easily countable effect (e.g. ABO blood groups are decided by **one** gene, Iᴬ/Iᴮ/i) |
+
+**Why continuous variation plots as a bell curve (many in the middle, few at the extremes)**:
+
+1. Height is decided by **many pairs of genes**, each contributing **a little**;
+2. The number of "tallness alleles" an individual receives is the result of **random combination** across many pairs – the extremes (getting the "tall" version at almost every pair, or the "short" version at almost every pair) require every pair to fall the same way, which is **extremely unlikely**;
+3. The middle case (half the pairs pushing up, half pushing down) can be produced by **very many different combinations**, so it is the **most likely**;
+4. So if you plot the number of individuals against the total gene contribution, you get a **bell-shaped (normal) distribution with a high middle and low ends**; environmental factors (nutrition, illness) then **flatten and widen** the curve further.
+
+> In one line: **the bell curve is not a rule, it is the mathematical outcome of adding up many small random effects**. By the same logic, **discontinuous variation has only two or a few bars**, because it is decided by **one pair of genes** – there are only 3 possible combinations (AA, Aa, aa) and no middle ground.
+
+**Continuous Variation Example:**
+- Human height: individuals range from very short to very tall, with most people somewhere in between.
+- The environment also plays a role (e.g. nutrition affects height).
+
+**Discontinuous Variation Example:**
+- ABO blood groups: you can only be A, B, AB, or O — there is no "in-between" blood type.
+- Pea seed shape: either round or wrinkled — no intermediate shapes.
+
+</details>
+
 ### 18.1.3 🔹 突变 (Mutation)
 
 - **突变**：**遗传物质的变化**（DNA 的变化）。
@@ -55,11 +93,39 @@
 
 > **共同的底层原理**：突变 = **碱基序列改变**（18.1 Supplement 9）。所以任何"能改变碱基序列"的物理或化学因素都会提高突变率：**打断它、让它变形、或骗过复制机器**——三者任一条都通向"序列改变"。这也解释了为什么这些因素 **不保证** 一定产生突变（只是 **提高概率**），以及为什么突变的方向 **不可控**（不能说"为了适应抗生素而突变"）。
 
+<details markdown="1">
+<summary>English version — 18.1.3</summary>
+
+- **Mutation**: a **genetic change** (a change in the DNA).
+- Mutation is the **way in which new alleles are formed** — it is the **ultimate source of all genetic variation**.
+- **Factors that increase mutation rate** (do not just memorise the list – be able to say **why** each one raises the rate):
+  - **Ionising radiation** (X-rays, gamma rays) and **non-ionising radiation** (ultraviolet)
+  - **Some chemicals** (e.g. certain toxins, carcinogens)
+
+| Mutagen | Why it raises the mutation rate (the underlying mechanism) | Features |
+| :--- | :--- | :--- |
+| **Ionising radiation** (X-rays, gamma rays) | The photons carry high energy and can **break the DNA backbone and break base rings**, causing **single- or double-strand breaks**; when the break is repaired it is easily rejoined wrongly, so the base sequence changes | Highly penetrating; hits DNA **at random anywhere** → the mutation site cannot be predicted |
+| **Ultraviolet (UV)** | Lower energy (non-ionising); it is absorbed mainly by **two adjacent pyrimidine bases**, making them join into a **pyrimidine dimer**, which distorts the double helix → the sequence is misread during replication | Poorly penetrating, so it only affects **cells in the skin surface** → hence the link between excessive sun exposure and skin cancer |
+| **Some chemicals** (certain toxins, carcinogens, some viruses) | Their molecules are **shaped like normal bases** and are mistakenly inserted as bases during replication (base analogues); or they **chemically modify bases** so that the partner they pair with changes | Needs **long or repeated exposure**; the effect is cumulative |
+
+> **The shared underlying principle**: a mutation is **a change in the base sequence** (18.1 Supplement 9). So any physical or chemical factor that can alter the base sequence raises the mutation rate: **break it, distort it, or fool the copying machinery** – any one of the three leads to "a changed sequence". This is also why these factors **do not guarantee** a mutation (they only **raise the probability**), and why the direction of mutation is **not directed** (you cannot say a bacterium "mutated in order to become resistant").
+
+</details>
+
 ### 18.1.4 🔹 基因突变 (Gene mutation)（Supplement）
 
 - **基因突变**：DNA 碱基序列的 **随机变化**。
   - 可能涉及碱基的替换、插入或缺失。
   - 碱基序列的改变可能导致编码不同的氨基酸，从而可能改变所产生的蛋白质。
+
+<details markdown="1">
+<summary>English version — 18.1.4</summary>
+
+- **Gene mutation**: a **random change in the base sequence of DNA**.
+  - This can involve substitution, insertion, or deletion of bases.
+  - A change in base sequence may lead to a different amino acid being coded for, potentially altering the protein produced.
+
+</details>
 
 ### 18.1.5 🔹 遗传变异的来源（Supplement）
 
@@ -71,6 +137,20 @@
 | **减数分裂 (Meiosis)** | 减数分裂使配子 **互不相同**。具体靠 **两个机制**：① **交叉互换 (crossing over)**——第一次分裂前期，同源染色体的非姐妹染色单体交换片段，使一条染色体上出现 **新的等位基因组合**；② **同源染色体的随机分配 (independent assortment)**——每一对同源染色体"哪一条去哪个子细胞"各自独立随机，人类 23 对就有 **2²³ ≈ 800 万种** 组合 |
 | **随机交配 (Random mating)** | 个体随机交配，在种群中混合等位基因 |
 | **随机受精 (Random fertilisation)** | 哪个精子与哪个卵子结合是随机的，产生独特的等位基因组合 |
+
+<details markdown="1">
+<summary>English version — 18.1.5</summary>
+
+There are **four main sources** of genetic variation in populations:
+
+| Source | Explanation |
+|--------|-------------|
+| **Mutation** | Random changes in DNA base sequences create **new alleles** |
+| **Meiosis** | Meiosis makes gametes **different from each other**, through **two mechanisms**: ① **crossing over** – in prophase I, non-sister chromatids of homologous chromosomes exchange segments, producing **new combinations of alleles** on one chromosome; ② **independent assortment of homologous chromosomes** – which chromosome of each pair goes to which daughter cell is independent and random, giving **2²³ ≈ 8 million** combinations in humans |
+| **Random mating** | Individuals mate randomly, mixing alleles in the population |
+| **Random fertilisation** | Which sperm fertilises which egg is random, creating unique combinations of alleles |
+
+</details>
 
 ### 18.1.6 🔹 变异的调查方法 (Investigating variation)
 
@@ -107,12 +187,58 @@
 
 ---
 
+<details markdown="1">
+<summary>English version — 18.1.6</summary>
+
+Core statement 5 requires you to "**investigate and describe** examples of continuous and discontinuous variation" — not just to quote definitions, but to design, carry out and **report** an investigation. The whole procedure is **four stages**: **sample → measure → graph → describe** (sections 1–4 below are those four; section 5 is a **worked example**, not a fifth stage).
+
+**1. Sampling**
+
+- **Random sampling**: every individual in the population must have an equal chance of being chosen (e.g. draw numbers at random, take items blindly from a bag). Do **not** pick only the tallest or the shortest → the aim is to avoid **bias**.
+- **The sample must be large enough**: with a very small sample (e.g. 5 people), one extreme value dominates the mean and the range, so the results **do not represent the whole population**; 30 or more individuals is usually reliable.
+
+**2. Measuring and recording**
+
+- **Same body part, same method, same precision**: measure "height" for everyone (shoeless, against a wall, in cm, to the nearest 1 cm) — do not measure height in some students and arm span in others, and do not mix mm precision with 10 cm precision.
+- Record each individual's value or category in a **results table**, adding a **frequency / tally** column to make the next step (graphing) straightforward.
+
+**3. Choosing the right graph — the step where marks are most often lost**
+
+| Type of data | Which graph to draw | Why that graph |
+|---|---|---|
+| **Continuous data** (height, body mass, leaf length…) | **Histogram**: the x-axis is the **class intervals** into which the values are grouped, and the bars **touch each other** | Continuous values have no natural categories, so groups must be created; touching bars show that the values are continuous with no gaps between groups. Bar height = frequency of the group, and the overall outline approximates a bell-shaped (normal) curve |
+| **Discontinuous data** (ABO blood groups, pea seed shape…) | **Bar chart**: the x-axis is a set of **separate categories**, and the bars are **separated by gaps** | There is no order and no intermediate value between categories; separated bars correctly signal that "there is no intermediate between group A and group B" |
+
+> ⚠️ Drawing continuous data as separate bars is a common error: separated bars imply that the categories are discontinuous, which contradicts the fact that continuous variation has intermediates.
+
+**4. Describing the results**
+
+- **Continuous variation**: state the **range** (minimum → maximum) and the **peak (mode)**, e.g. "heights 150–190 cm, most between 165 and 170 cm".
+- **Discontinuous variation**: state the **count or proportion in each category**, e.g. "12 students group A, 5 group B, 3 group AB, 10 group O", and state that there are no intermediates.
+
+**Worked example: the four stages joined up (this is not a fifth stage)**
+
+- **Measuring the heights of classmates → continuous variation**: height is measured as a continuous number and there are countless intermediate values between students, so group the values and draw a **histogram** (touching bars), then describe the range and the peak.
+- **Recording the ABO blood groups of classmates → discontinuous variation**: there are only four separate categories (A / B / AB / O), so count them and draw a **bar chart** (separated bars), then describe the proportions of each category.
+
+---
+
+</details>
+
 ## 18.2 适应性特征 (Adaptive features)
 
 ### 18.2.1 🔹 定义
 
 - **适应性特征**：帮助生物体在其环境中 **生存和繁殖** 的 **遗传特征**。
 - 这些特征是经过许多世代自然选择进化的结果。
+
+<details markdown="1">
+<summary>English version — 18.2.1</summary>
+
+- **Adaptive feature**: an **inherited feature** that helps an organism to **survive and reproduce** in its environment.
+- These features are the result of evolution by natural selection over many generations.
+
+</details>
 
 ### 18.2.2 🔹 核心要求
 
@@ -131,6 +257,27 @@
 | **骆驼** | **耐脱水（可长时间不喝水）** | 能耐受较大幅度的体液浓缩，排尿量少、粪便干燥 → **减少水分流失** |
 
 > **答题分界**：题目用 `describe` → 写"厚皮毛、脂肪层、白色毛"这类 **标签** 即可；题目用 `explain` → 必须写出"**困住空气 / 脂肪导热低 → 减少散热 → 维持体温 → 在寒冷中存活更久 → 更可能繁殖**"这条链。只写标签在 `explain` 题里通常只给 1 分。
+
+<details markdown="1">
+<summary>English version — 18.2.2</summary>
+
+- You should be able to **interpret images or other information** about a species to **describe its adaptive features**.
+
+**Examples: turning the "labels" into mechanisms (a `describe` answer is the label; an `explain` answer needs the mechanism)**
+
+| Species | Adaptive feature (label) | Mechanism: how it helps the organism survive and reproduce |
+| :--- | :--- | :--- |
+| **Polar bear** | **Thick fur** | The hairs **trap a layer of still air** between them; air is a **poor conductor of heat**, so this layer separates body heat from the cold outside air and **reduces heat loss by conduction and convection** |
+| **Polar bear** | **Layer of blubber** | Fat (lipid) has **very low thermal conductivity** and acts as **insulation**; it is also an **energy store**, oxidised to release energy when food is scarce → insulation and fuel at once |
+| **Polar bear** | **White fur** | **Camouflage** against snow, so the bear is not seen as it approaches prey (seals) → **higher hunting success** |
+| **Polar bear** | **Large body, relatively small surface area** | Volume grows with the cube of length while surface area grows with the square, so a large body has a **small surface-area-to-volume ratio** → **less surface per unit body mass for heat loss** |
+| **Camel** | **Fat stored in the hump** | Concentrating the fat in the hump leaves **little insulating fat over the rest of the body** → easier heat loss; and oxidising that fat also produces **metabolic water**, easing water shortage |
+| **Camel** | **Long eyelashes, closable nostrils** | Physically **block blown sand**, protecting the eyes and airways |
+| **Camel** | **Tolerance of dehydration** | Can tolerate a greater concentration of body fluids, produces little urine and dry faeces → **reduces water loss** |
+
+> **Where the answer changes gear**: if the question says `describe` → the **labels** ("thick fur, blubber, white fur") are enough; if it says `explain` → you must write the chain "**trapped air / low-conductivity fat → less heat loss → body temperature maintained → survives longer in the cold → more likely to reproduce**". Labels alone usually earn 1 mark in an `explain` question.
+
+</details>
 
 ### 18.2.3 🔹 水生植物与旱生植物 (Hydrophytes and xerophytes)（Supplement）
 
@@ -159,6 +306,36 @@
 
 ---
 
+<details markdown="1">
+<summary>English version — 18.2.3</summary>
+
+**18.2.3.1 🌊 Hydrophytes (水生植物) — Plants adapted to living in water**
+
+| Adaptive Feature | Explanation |
+|-----------------|-------------|
+| **Thin or no cuticle** | Cuticle prevents water loss, but hydrophytes don't need to conserve water; a thin cuticle allows gas exchange and water absorption directly through the surface |
+| **Stomata on upper surface** | In floating plants (e.g. water lily), stomata are on the **upper surface** of leaves (not the lower surface) to access air |
+| **Air spaces (aerenchyma)** | Large air spaces in stems and leaves provide **buoyancy** (floatation) and allow oxygen to diffuse to submerged parts |
+| **Reduced roots** | Water and minerals can be absorbed directly through stems and leaves, so roots are often small or absent |
+| **Flexible stems** | Stems are flexible to withstand water currents without breaking |
+
+**18.2.3.2 🏜️ Xerophytes (旱生植物) — Plants adapted to living in dry/arid conditions**
+
+| Adaptive Feature | Explanation |
+|-----------------|-------------|
+| **Thick cuticle** | A waxy, thick cuticle reduces water loss from the surface of leaves and stems |
+| **Sunken stomata** | Stomata are located in pits (depressions) to trap moist air, reducing the concentration gradient and slowing water loss |
+| **Reduced leaf surface area** | Leaves may be small (e.g. pine needles) or absent (e.g. cactus spines) to reduce the surface area for transpiration |
+| **Water storage tissue** | Succulent stems or leaves store water for use during dry periods (e.g. cactus) |
+| **Hairy leaves** | Hairs trap a layer of moist air near the leaf surface, reducing the water concentration gradient |
+| **Rolled leaves** | Some xerophytes (e.g. marram grass) can roll their leaves to hide stomata from the wind |
+| **Deep tap root** | A **vertical** root reaching **deep underground water**, taking water straight from below – suited to "water deep down, dry at the surface" (e.g. a desert aquifer) |
+| **Shallow, widespread roots** | Roots spread **over a wide area near the surface** to catch **occasional rainfall** – suited to "little rain, but rain that soaks into the surface layer". **Note: this and the deep tap root are two opposite water-collecting strategies – do not merge them into one label "deep root system"**: one goes down for water, the other spreads sideways to grab it, and a given plant usually relies mainly on one or the other |
+
+---
+
+</details>
+
 ## 18.3 选择 (Selection)
 
 ### 18.3.1 🔹 自然选择 (Natural Selection) — 核心
@@ -175,10 +352,35 @@
 
 > 经过许多世代，**有利等位基因的频率在种群中增加**，种群变得 **更好地适应其环境**。
 
+<details markdown="1">
+<summary>English version — 18.3.1</summary>
+
+Natural selection is the process by which organisms better adapted to their environment tend to survive and reproduce more successfully. The key steps are:
+
+| Step | Description |
+|------|-------------|
+| **(a) Genetic variation** | Individuals within a population show **genetic variation** (due to mutation, meiosis, random mating, random fertilisation) |
+| **(b) Overproduction** | Populations produce **many offspring** — more than the environment can support |
+| **(c) Struggle for survival** | There is a **struggle for survival** due to limited resources (food, water, shelter, mates) — this includes **competition** |
+| **(d) Differential survival & reproduction** | Individuals with **adaptive features** that are better suited to the environment are **more likely to survive and reproduce** |
+| **(e) Inheritance of advantageous alleles** | These surviving individuals **pass on their advantageous alleles** to the next generation |
+
+> Over many generations, the **frequency of advantageous alleles increases** in the population, and the population becomes **better adapted** to its environment.
+
+</details>
+
 ### 18.3.2 🔹 适应作为一个过程 (Adaptation as a process)（Supplement）
 
 - **适应**（作为一个过程）：**由自然选择导致** 的过程，通过该过程，种群经过许多世代 **变得更适应其环境**。
 - 不是个体在适应——而是 **种群随着时间的推移而改变**。
+
+<details markdown="1">
+<summary>English version — 18.3.2</summary>
+
+- **Adaptation** (as a process): the process, **resulting from natural selection**, by which populations become **more suited to their environment over many generations**.
+- It is not individuals that adapt — it is **populations** that change over time.
+
+</details>
 
 ### 18.3.3 🔹 细菌的抗生素耐药性 (Antibiotic resistance in bacteria)（Supplement）
 
@@ -207,6 +409,37 @@
 | (e) 传递等位基因 | 抗性等位基因频率逐代上升 → 该农药 **逐渐失效**（农民于是加大剂量或换药，进一步加速选择） |
 
 > **与抗生素的两点差别**（只是施用对象不同，机制完全一致）：① 农药的选择压力施加在 **农田生态系统** 中，抗生素施加在 **人体/畜体或环境** 中；② 农药抗性往往 **更快** 出现，因为昆虫 **世代时间短、后代数量大**，(b) 这一步"抽奖次数"更多。
+
+<details markdown="1">
+<summary>English version — 18.3.3</summary>
+
+This is the example the syllabus names (18.3 Supplement 5) for natural selection. **Every one of the five steps (a)–(e) from 18.3.1 must be matched**, or a marking point is lost:
+
+| Syllabus step | What it corresponds to in the bacteria example | The detail for bacteria |
+| :--- | :--- | :--- |
+| **(a) Genetic variation** | Individuals in the population **already differ** | The bacterial population contains **genetic variation** – a few bacteria carry a resistance allele produced by **mutation** and are naturally **insensitive** to that antibiotic. **The variation existed before the antibiotic was used**; the antibiotic does not create resistance |
+| **(b) Production of many offspring** | Reproduction is very fast and numbers are enormous | Bacteria divide by **binary fission**, roughly every 20 minutes under favourable conditions; one population can produce **hundreds of millions** of offspring in a short time → far **more offspring than the environment (host, nutrients) can support**, and enough individuals for the "lottery" to work |
+| **(c) Struggle for survival (including competition for resources)** | Resources are limited → competition and elimination | The antibiotic kills bacteria, the host immune system clears bacteria, and the bacteria **compete with each other for nutrients and space** → the great majority **die**; only a few survive |
+| **(d) Better-adapted individuals more likely to reproduce** | Differential survival and reproduction | **Bacteria carrying the resistance allele survive and keep reproducing** while non-resistant ones are killed → resistant individuals have a **higher relative reproductive success** |
+| **(e) Advantageous alleles passed to the next generation** | Allele frequency rises | The surviving resistant bacteria **pass the resistance allele** to their offspring → over **many generations** the **frequency of the allele rises**, until the population is **mostly or entirely resistant** and the antibiotic becomes **ineffective** against that strain |
+
+> **Why "over many generations" cannot be left out** (the step most often dropped): within **one** generation the antibiotic can only **kill the non-resistant individuals** – it does **not let any bacterium "acquire" resistance**. Only a few individuals in the population carry the allele and its frequency rises only slightly. For the allele to go from "carried by a few" to "carried by almost all", **resistant individuals must reproduce again and again, passing the allele on each time**, while **non-resistant individuals are eliminated again and again**. **Each generation moves the frequency a small step; only many generations complete the journey** – that is why "many generations" is not optional. Another necessary condition is that the antibiotic **keeps applying the selection pressure**: once it is withdrawn, resistance often carries a **fitness cost** (resistant bacteria compete poorly without the drug) and the allele's frequency may fall back.
+>
+> ⚠️ **Why "overusing antibiotics" is dangerous** (do not just write "it creates superbugs" – give the causal chain): **overuse or misuse** (using them when not needed, too low a dose, an incomplete course) → the antibiotic is **present continuously**, so **selection pressure ↑** → every course **kills large numbers of sensitive bacteria**, leaving only resistant ones → resistant bacteria get **more opportunities to reproduce and more time** → **the resistance allele's frequency rises faster**; with a low dose or an interrupted course, bacteria held in a "partly inhibited" state **survive**, effectively giving moderately resistant individuals an extra reproductive window. The result is **multiply resistant "superbugs"** such as MRSA (meticillin-resistant *Staphylococcus aureus*), common antibiotics stop working, and infections become harder to treat.
+
+**The same mechanism in another example: pesticide resistance in insect pests** (Appendix C lists it as an example of natural selection; here is the expansion – it uses the **same (a)–(e)**):
+
+| Syllabus step | In the pesticide example |
+| :--- | :--- |
+| (a) Genetic variation | A few individuals in the pest population are already **insensitive** to the pesticide because of **mutation** |
+| (b) Many offspring | Insects reproduce quickly and lay many eggs, so a single growing season contains **many generations** and huge numbers |
+| (c) Struggle for survival | Spraying kills most individuals; the survivors still **compete for the crop and for space** |
+| (d) Differential survival and reproduction | **Resistant individuals survive and reproduce**; sensitive ones are eliminated |
+| (e) Passing on alleles | The resistance allele's frequency rises generation by generation → the pesticide **gradually fails** (so farmers increase the dose or switch chemicals, which speeds selection up further) |
+
+> **Two differences from antibiotics** (only the target differs; the mechanism is identical): ① the selection pressure is applied in a **farm ecosystem** rather than in a human/animal body or the environment; ② pesticide resistance often appears **faster**, because insects have **short generation times and huge numbers of offspring**, so step (b) provides many more "lottery tickets".
+
+</details>
 
 ### 18.3.4 🔹 人工选择 / 选择性育种 (Selective Breeding) — 核心
 
@@ -242,6 +475,43 @@
 - **必须同时写出的代价**（否则答案不完整）：长期只选产奶量 → **遗传多样性下降** → 群体对 **疾病、热应激** 等新压力的适应能力变差；同时产奶量与其他性状（如抗病力、繁殖力）常呈 **负相关**，一味提高产奶量会导致繁殖问题。**这正是"选择性育种"与"自然选择"的根本区别**（见 18.3.5）。
 - **换情境怎么套**：把"产奶量"替换成题目给的性状即可（如"小麦的蛋白质含量""蛋鸡的产蛋量""狗的温顺性"），四步骨架 **不变**；若题目给的是 **限性性状**（只有一种性别表现，如产奶、产蛋），第 1 步必须补上"看 **近亲（母系）** 的表现"这一句——这是"apply"题最容易被扣分的地方。
 
+<details markdown="1">
+<summary>English version — 18.3.4</summary>
+
+- **Selective breeding (artificial selection)**: **humans** select individuals with **desirable features** and breed them together.
+
+**Process:**
+
+| Step | Description |
+|------|-------------|
+| 1 | **Select** individuals with desirable features from a population |
+| 2 | **Cross (breed)** these selected individuals to produce the next generation |
+| 3 | From the offspring, **select** those that show the desirable features most strongly |
+| 4 | Repeat this process **over many generations** |
+
+**Examples of selective breeding:**
+
+| Area | Examples of Desirable Features |
+|------|-------------------------------|
+| **Crop plants** | Larger fruits, higher yield, disease resistance, drought tolerance, better taste |
+| **Domesticated animals** | Higher milk production (cows), more meat (chickens, pigs), faster growth, docile temperament (dogs) |
+
+**18.3.4.1 Applying the four steps to a given context: increasing milk yield in dairy cattle**
+
+> The second half of 18.3 Core 3 is **apply this to given contexts** – the exam gives you a situation you have not seen (some crop, some farm animal, a pet) and you have to fit the four steps into it. Below is one demonstration using "increasing milk yield in dairy cattle"; **the step numbers match the table above**, and to change species you only change the trait in brackets.
+
+| Step | How to write it for "increasing milk yield in dairy cattle" |
+| :--- | :--- |
+| **1 Select** | Choose the **highest-yielding cows** from the herd, together with a bull **whose female relatives yield a lot** (milk yield is a sex-limited trait, so a bull's own milk potential cannot be seen – you can only judge it from his **daughters / female line**, which is why you pick a bull with high-yielding female relatives rather than simply the "best-looking" bull) |
+| **2 Cross** | **Mate** the selected cows with the selected bull to produce the next generation (in practice **artificial insemination** is used – see the supplement in 20.4 – so that one good bull can serve very many cows) |
+| **3 Select the offspring** | Once the daughters **enter lactation**, **measure their actual yield** and keep only the **highest** yielders as the parents for the next round; cull the low yielders |
+| **4 Repeat over many generations** | Repeat steps 1–3 every generation. **Why many generations are needed**: a high yield in one generation may be due to a **good environment** (feed, management) rather than to genes; only by selecting **repeatedly over many generations** are the "high-yield" **alleles** progressively concentrated, so that the **average** yield of the herd rises reliably |
+
+- **The cost you must also mention** (otherwise the answer is incomplete): selecting only for yield over a long period → **genetic diversity falls** → the herd adapts less well to new pressures such as **disease or heat stress**; and yield is often **negatively correlated** with other traits (disease resistance, fertility), so pushing yield alone brings fertility problems. **This is exactly what separates selective breeding from natural selection** (see 18.3.5).
+- **How to transfer it to another context**: replace "milk yield" with the trait given in the question (protein content of wheat, egg number in laying hens, docile temperament in dogs) – the four-step skeleton is **unchanged**; if the trait is **sex-limited** (expressed in only one sex, e.g. milk or eggs), step 1 must add "judge it from the **female line / close relatives**" – that is where `apply` questions most often lose the mark.
+
+</details>
+
 ### 18.3.5 🔹 自然选择与人工选择的区别（Supplement）
 
 | 特征 | 自然选择 | 人工（选择性）选择 |
@@ -253,6 +523,21 @@
 | **结果** | 种群变得更适应其自然环境 | 生物体可能具有对人类有用的特征，但在野外不一定有利 |
 
 ---
+
+<details markdown="1">
+<summary>English version — 18.3.5</summary>
+
+| Feature | Natural Selection | Artificial (Selective) Selection |
+|---------|-------------------|----------------------------------|
+| **Who selects?** | The **environment** (nature) | **Humans** |
+| **Selection pressure** | Predators, climate, food availability, disease | Human preference for certain traits |
+| **Survival criteria** | Best adapted to the environment | Possession of desirable features (from a human perspective) |
+| **Speed** | Usually slow (many generations) | Can be relatively fast (humans actively breed selected individuals) |
+| **Outcome** | Populations become better adapted to their natural environment | Organisms may have traits useful to humans but not necessarily beneficial in the wild |
+
+---
+
+</details>
 
 ## 附录 A 知识框架速览
 

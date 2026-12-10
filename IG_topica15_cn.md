@@ -30,6 +30,25 @@
 
 药物通过干扰细胞正常的生化途径发挥作用。大多数医用药物旨在靶向病原体或病变细胞中的特定过程，而不伤害健康的人体细胞。
 
+<details markdown="1">
+<summary>English version — 15.1.1</summary>
+
+A **drug** is any substance taken into the body that **modifies or affects chemical reactions** in the body.
+
+The only exam point is **how to use the definition** – any substance that is *taken into the body* and *modifies or affects chemical reactions* is a drug, and "legal or not / medical use or not" is **not** the test.
+
+**What each part of the definition is there to rule out (learn it through this logic and the sentence will not come out mangled)**:
+
+| Keyword | What it rules out | Example |
+| :--- | :--- | :--- |
+| **taken into the body** | substances used **outside** the body | alcohol rubbed on the skin is not a "drug" in this sense; alcohol swallowed is |
+| **modifies or affects chemical reactions** | substances that do nothing inside the body | a bulking agent or colouring in a tablet does nothing on its own |
+| **any substance** | the idea that only tablets count | alcohol, nicotine and caffeine are all drugs |
+
+Drugs work by interfering with normal biochemical pathways in cells. Most medicinal drugs are designed to target specific processes in pathogens or diseased cells without harming healthy body cells.
+
+</details>
+
 ### 15.1.2 抗生素——它们是什么及如何发挥作用
 
 **抗生素** 是能杀死细菌或抑制其生长的药物。它们用于治疗 **细菌感染**。
@@ -51,6 +70,30 @@
 >
 > ⚠ **MRSA 不是一种疾病，不能填在"代表疾病"这一列**：MRSA 是**金黄色葡萄球菌（*Staphylococcus aureus*）的一个耐药菌株**（见 15.1.4 与附录 B 词汇表），它**引起的**才是感染（如伤口感染、败血症）。把它当"疾病名"写进表格，与词汇表的定义自相矛盾。
 
+<details markdown="1">
+<summary>English version — 15.1.2</summary>
+
+**Antibiotics** are drugs that kill bacteria or prevent their growth. They are used to treat **bacterial infections**.
+
+**Key point – antibiotics do NOT kill viruses (Core 4):**
+- **Antibiotics kill bacteria but do not affect viruses.**
+- So antibiotics are useless against viral infections; using them for a virus counts as "unnecessary use" and makes resistance worse (see 15.1.4).
+
+**15.1.2.1 Bacterial vs viral diseases**
+
+Whether an antibiotic works depends on the **type of pathogen**, not on the symptoms:
+
+| Aspect | Bacterial disease | Viral disease |
+| :--- | :--- | :--- |
+| **Examples** | Cholera, tuberculosis, salmonella food poisoning | Influenza, HIV, measles, the common cold |
+| **Do antibiotics work?** | **Yes** (provided the strain is not resistant) | **No** |
+
+> ⚠ Cholera is caused by a **bacterium** (*Vibrio cholerae*) – see **Topic 10, 10.1.9**. Do not mistake it for a virus just because it is a water‑borne infectious disease. Of the pathogens named above, only cholera (10.1.9), MRSA (15.1.4) and HIV (16.6) are named in the syllabus; the other disease names are (Beyond syllabus) examples.
+>
+> ⚠ **MRSA is not a disease and must not be entered in the "examples of disease" column**: MRSA is a **resistant strain of *Staphylococcus aureus*** (see 15.1.4 and the glossary in Appendix B); what it **causes** are infections (wound infections, septicaemia). Listing it as a disease contradicts the glossary's own definition.
+
+</details>
+
 ### 15.1.3 抗生素耐药性
 
 **什么是抗生素耐药性？**
@@ -68,6 +111,27 @@
 - 曾经对某些细菌有效的抗生素变得 **效果变差或完全无效**。
 - 这使得细菌感染 **更难治疗**，导致病程延长、医疗费用增加，以及原本可治愈的感染致死风险上升。
 - 诸如 **MRSA**（耐甲氧西林金黄色葡萄球菌）等耐药菌株，现已成为全球范围内的严重问题。
+
+<details markdown="1">
+<summary>English version — 15.1.3</summary>
+
+**What is antibiotic resistance?**
+- Some bacteria have **resistance** to certain antibiotics, meaning that the antibiotic no longer kills them or stops their growth.
+- Resistance occurs because of **genetic variation** within a population of bacteria. A few bacteria may already possess random **mutations** that make them less susceptible to a particular antibiotic.
+
+**How antibiotic resistance develops:**
+1. **The variation already exists**: a few individuals in the population already carry random mutations that make them **insensitive** to the antibiotic (antibiotics do not "create" resistance).
+2. **The antibiotic is the selecting agent**: sensitive individuals are killed or inhibited, the **insensitive ones survive** and reproduce (passing the resistance allele to their offspring by binary fission).
+3. **The population changes**: the **proportion** of resistant individuals rises generation by generation, until the population is dominated by resistant strains.
+
+> This is the classic example of **natural selection**, with the antibiotic as the selecting agent. The full five-step chain (variation exists / many offspring / struggle for existence / differential survival and reproduction / change in allele frequency) has its own section in **Topic 18 → 18.3.3**, which is the single complete version; this section keeps only the antibiotic-resistance application rather than maintaining a second copy.
+
+**Consequences of antibiotic resistance:**
+- Antibiotics that were once effective against certain bacteria become **less effective or completely ineffective**.
+- This makes bacterial infections **harder to treat**, leading to longer illnesses, higher healthcare costs, and a greater risk of death from previously curable infections.
+- Resistant strains of bacteria, such as **MRSA** (methicillin‑resistant *Staphylococcus aureus*), are now a serious problem worldwide.
+
+</details>
 
 ### 15.1.4 限制耐药菌的产生 (Limiting the development of resistant bacteria)（Supplement）
 
@@ -102,6 +166,42 @@
 
 ---
 
+<details markdown="1">
+<summary>English version — 15.1.4</summary>
+
+The development and spread of antibiotic resistance can be slowed by **using antibiotics only when essential**.
+
+**The command word is *Explain*: "every use applies selection pressure, so use less" is an assertion with no process and no result, and it earns no explanation marks. The full chain is**:
+
+1. **Starting point**: within a bacterial population there are **already** a few individuals carrying random mutations that make them **insensitive** to the antibiotic – the resistance alleles exist **before** the drug is used (antibiotics do not "create" resistance).
+2. **Using the drug = applying selection pressure**: the antibiotic kills or inhibits the **sensitive** individuals; the **insensitive ones survive**, and because their competitors have gone, the **nutrients and space are theirs**.
+3. **Reproduction → rising proportion**: the survivors multiply by binary fission and pass the resistance allele to their offspring → the **proportion of resistant individuals** in the population rises sharply, i.e. a resistant strain has emerged.
+4. **Spread**: these resistant bacteria spread between people, inside hospitals and through the environment (e.g. **MRSA**).
+5. **How "only when essential" breaks the chain**: where antibiotics are **not essential** (viral infections, mild self-limiting infections, agricultural growth promotion) **no drug is used** → **no selection pressure** → the resistant individuals never get "the reproductive advantage of having no competitors" → resistant strains **appear and spread more slowly**.
+6. **Result (this must be stated)**: existing antibiotics stay effective for longer and treatable bacterial infections do not become untreatable.
+
+> One-sentence skeleton (state this first, then add the detail from 1–4): **resistant individuals already exist → the drug kills their competitors → they multiply → the population becomes mainly resistant; using fewer unnecessary doses denies them that advantage → resistance spreads more slowly → antibiotics remain useful for longer.**
+
+**Ways to limit development of antibiotic resistance:**
+1. **Only take antibiotics when prescribed** by a doctor for a bacterial infection. Do not take antibiotics for viral infections (e.g. colds, flu).
+2. **Take the full prescribed course** (**Beyond syllabus | mark scheme not yet verified**: 15.1 contains no such statement, but past mark schemes commonly use it, so it is kept with the wording below) – if you stop as soon as symptoms improve, bacteria are still alive (the **individuals relatively less sensitive to the drug are the ones most likely to survive**); they keep multiplying → the infection **returns**, and in the returning population the **proportion of resistant individuals is higher**. Two cautions: ① do **not** write "to make sure all the bacteria are killed" – the bacteria in the body are never all killed (the normal flora alone rules that out) and it cannot explain why resistance rises; ② phrase it as "**take the full prescribed course**", not "you must finish every tablet".
+3. **Use antibiotics only when a doctor prescribes them** – never for a viral infection (unnecessary use makes resistance worse).
+
+**Example — MRSA:**
+- MRSA is a strain of the bacterium *Staphylococcus aureus* that has become resistant to multiple antibiotics, including methicillin and often others.
+
+| Key Exam Point | Explanation |
+| :--- | :--- |
+| Antibiotics kill bacteria, not viruses | Because antibiotics target structures (e.g. cell wall) that viruses do not have |
+| Resistance is caused by random mutations | Bacteria with mutations that confer resistance survive and reproduce when exposed to antibiotics |
+| Resistance is an example of natural selection | The antibiotic is the selective agent – it kills susceptible bacteria, leaving resistant ones to thrive |
+| Completing the course is essential | Stopping early → bacteria are still alive (the less sensitive individuals are the ones most likely to survive) → they keep multiplying → the infection returns, with a higher proportion of resistant individuals |
+| MRSA is a well‑known resistant strain | MRSA stands for methicillin‑resistant *Staphylococcus aureus* |
+
+---
+
+</details>
+
 ### 15.1.5 🔹 数据题：用药前后细菌种群的变化（Paper 4 常见）
 
 | 读图步骤 | 要写什么 |
@@ -116,6 +216,23 @@
 - *Describe the change in the number of bacteria between 0 and 8 hours.* → 必须**引用数值 + 单位 + 趋势词**（"fell from 5.0 × 10⁶ to 0.8 × 10⁶ cm⁻³, then rose again"），只写 "decreased then increased" 拿不到描述分。
 - *Explain why the proportion of resistant bacteria increased.* → 变异在先（个别细菌本来就有耐药基因）→ 抗生素杀死敏感菌 → 耐药菌存活并繁殖、把耐药基因传给后代 → 比例逐代上升。
 
+<details markdown="1">
+<summary>English version — 15.1.5</summary>
+
+| Step | What to write |
+|:---|:---|
+| ① Check the y-axis | Is it "total bacteria" or "proportion of resistant bacteria"? The two can move in opposite directions |
+| ② Find the treatment point | The stem usually marks "antibiotic added" with an arrow: numbers fall sharply there while the resistant proportion rises |
+| ③ Describe in phases | Before: slow rise (log phase). Just after: sharp fall (susceptible bacteria killed). Then: resistant bacteria survive, reproduce, numbers recover — but the **resistant proportion is far higher** |
+| ④ One-line conclusion | The antibiotic **selected** individuals that were already resistant; it did not "induce" resistance |
+
+**Two typical questions**:
+
+- *Describe the change in the number of bacteria between 0 and 8 hours.* → quote **figures + units + trend words** ("fell from 5.0 × 10⁶ to 0.8 × 10⁶ cm⁻³, then rose again"); "decreased then increased" earns nothing for description.
+- *Explain why the proportion of resistant bacteria increased.* → variation comes first (a few bacteria already carry a resistance gene) → the antibiotic kills the susceptible ones → resistant bacteria survive, reproduce and pass the gene on → the proportion rises from generation to generation.
+
+</details>
+
 ### 15.1.6 ⛔ OUT OF SYLLABUS · 常见情境素材（heroin / alcohol / tobacco）
 
 > ⛔ **OUT OF SYLLABUS**：现行 CAIE 0610（2026–2028）15.1 只有 5 条条文（drug 的定义、抗生素用于细菌感染、耐药性、抗生素对病毒无效、限制耐药菌）。**heroin / alcohol / tobacco 的具体影响不在这些条文内**，只可能作为**题干情境**出现（例如"某患者使用 heroin 后……"）。
@@ -123,6 +240,17 @@
 > - **不要背**：成瘾机制、戒断症状、对各器官的损害——这些是教材与其它考试局的常见内容，不是 0610 当前条文。
 > - **要会做**：把它当作"drug = 摄入体内并改变或影响体内化学反应的物质"的一个**例子**来识别（这是 15.1.1 的考点）。
 > - **若题干给了具体信息**：按题干信息作答，不额外发挥。
+
+<details markdown="1">
+<summary>English version — 15.1.6</summary>
+
+> ⛔ **OUT OF SYLLABUS**: the current CAIE 0610 (2026–2028) 15.1 has only five statements (definition of a drug; antibiotics for bacterial infections; resistance; antibiotics do not affect viruses; limiting resistance). **The specific effects of heroin, alcohol and tobacco are not among them** — they can only appear as **context in a question stem**.
+>
+> - **Do not memorise** addiction mechanisms, withdrawal symptoms or organ-by-organ damage: these are textbook and other-board material, not current 0610 statements.
+> - **Do be able to** recognise such a substance as an **example** of "a drug = any substance taken into the body that modifies or affects chemical reactions in the body" (the 15.1.1 point).
+> - **If the stem supplies information**, answer from the stem and add nothing.
+
+</details>
 
 ## 附录 B 词汇表 (Glossary)
 
@@ -163,6 +291,23 @@
 > 本文档依据 CAIE 0610 (2026–2028) 考纲逐条编写；不在考纲内的内容已标注（超纲拓展）。
 
 ---
+
+<details markdown="1">
+<summary>English version — Command words — how deep each syllabus verb wants you to go</summary>
+
+| Command word (as used in 15.1) | What it asks for | Where it lands in this topic | Typical mark loser |
+| :--- | :--- | :--- | :--- |
+| **Describe** | what it is / how it is used, with the defining keywords | a drug = a substance taken into the body that modifies or affects chemical reactions; antibiotics for **bacterial** infections | definition missing "taken into the body" or "modifies chemical reactions" |
+| **State** | one fact, no explanation | some bacteria are resistant, which reduces the effectiveness of antibiotics; antibiotics kill bacteria but do not affect viruses | turning a "state" into an essay and omitting the two facts themselves |
+| **Explain** | the full chain "selection pressure → survival → reproduction → rising proportion → spread", plus the **result** | why using antibiotics only when essential limits resistant bacteria such as MRSA | "using fewer antibiotics reduces resistance" with no mechanism and no result |
+
+---
+
+> Written against the CAIE 0610 (2026–2028) syllabus section by section; content outside the syllabus is labelled *(Beyond syllabus)*.
+
+---
+
+</details>
 
 ## 附录 D 如何使用本资料 (How to use these notes)
 
