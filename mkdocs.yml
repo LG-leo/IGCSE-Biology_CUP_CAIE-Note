@@ -15,6 +15,7 @@ use_directory_urls: true
 exclude_docs: |
   ALIGN_*.md
   SITE.md
+  QP_FREQUENCY.md
 
 theme:
   name: material
