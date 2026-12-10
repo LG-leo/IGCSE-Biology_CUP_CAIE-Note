@@ -33,6 +33,9 @@ jobs:
         run: python tools/build_docs.py
 
       - name: Build site with MkDocs
+        env:
+          # mkdocs-material 的 EOL 横幅（2027-05-05）不是错误，别让它污染日志
+          NO_MKDOCS_2_WARNING: "1"
         run: mkdocs build --strict
 
       - name: Deploy to gh-pages branch

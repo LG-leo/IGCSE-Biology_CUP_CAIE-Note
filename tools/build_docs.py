@@ -50,9 +50,9 @@ IMG_MAP = {
 # 只收对考生有用的；docs/ALIGN_*.md、docs/SITE.md（仓库维护）与
 # IGCSE Biology Note_BETA.md（2023–2025 旧版、仅覆盖 T1–T2）刻意不发布。
 EXTRA = [
-    ("syllabus_whole.md",
-     "syllabus.md", "考纲原文 · 61 小节 (Syllabus statements)",
-     "CAIE 0610（2026–2028）Subject content 全文转录：21 个 Topic、61 个小节，Core 与 Supplement 条文逐条编号。"),
+    ("syllabus_CAIE_26~28.md",
+     "syllabus.md", "考纲结构索引 · 61 小节 (Syllabus map)",
+     "CAIE 0610（2026–2028）21 个 Topic / 61 个小节的编号、标题、页码与条目数量；只列结构，不复制官方条文原文。"),
     ("IGCSE_Biology_0610_P2_vs_P4_Question_Types.md",
      "question-types-p2-p4.md", "Paper 2 / Paper 4 题型清单（21 章）",
      "按章列出 Paper 2（选择题）怎么问、Paper 4（结构化）要写出什么；据 2026–2028 考纲逐条推导，非真题转录。"),
@@ -144,9 +144,14 @@ def stage(target: Path, title: str, description: str, body: str) -> None:
     target.write_text(fm + body, encoding="utf-8")
 
 
-def stage_extras() -> int:
-    """把 EXTRA 里的资料搬进 docs/extra/，注入 front matter。"""
-    n = 0
+def stage_extras() -> list:
+    """把 EXTRA 里的资料搬进 docs/extra/，注入 front matter。
+
+    返回**真正生成**的条目列表 —— nav 与首页只应引用这个列表：
+    源文件缺失时（例如未入库的文件在 CI 里不存在）绝不留下死链接，
+    否则 mkdocs --strict 会直接失败。
+    """
+    done = []
     for src, rel, title, desc in EXTRA:
         path = ROOT / src
         if not path.exists():
@@ -159,8 +164,8 @@ def stage_extras() -> int:
             title.replace('"', "'"), desc.replace('"', "'"))
         target.write_text(fm + "\n".join(body).strip() + "\n", encoding="utf-8")
         print("  staged %-52s -> docs/extra/%s" % (src[:52], rel))
-        n += 1
-    return n
+        done.append((rel, title))
+    return done
 
 
 def main() -> int:
@@ -209,9 +214,9 @@ def main() -> int:
             stage(DOCS / rel, title, desc or parsed["title"], parsed["body"])
             print("  staged %-22s -> docs/%s" % (entry[lang], rel.as_posix()))
 
-    write_index(pages)
-    stage_extras()
-    write_nav(pages)
+    extras = stage_extras()
+    write_index(pages, extras)
+    write_nav(pages, extras)
 
     src_images = ROOT / "images"
     if src_images.is_dir():
@@ -227,7 +232,7 @@ def main() -> int:
 
 
 # --------------------------------------------------------------------------- index
-def write_index(pages: dict) -> None:
+def write_index(pages: dict, extras: list) -> None:
     SITE = "IGCSE Biology 0610"
     cn_cards, en_cards = [], []
     for entry in TOPICS:
@@ -241,6 +246,19 @@ def write_index(pages: dict) -> None:
             "-   __Topic %d · %s__\n\n    ---\n\n    %s\n\n    [English notes](en/topic%d.md){ .md-button } · [中文](cn/topic%d.md)\n"
             % (n, en["title"], summary_of(en, "en") or "—", n, n))
 
+    CARD_DESC = {
+        "syllabus.md": "21 个 Topic / 61 个小节的编号与标题，正文所有 `N.x` 都以它为准。",
+        "question-types-p2-p4.md": "每章一张表：选择题怎么问、结构题要写出什么。",
+        "qp-frequency.md": "2020–2025 真题统计：哪章常考、哪几章常一起考。",
+        "ao2-cross-topic.md": "单点考点按 Topic 汇总 + 60 组跨章组合。",
+        "questions-t8-t14-t20.md": "12 道结构化例题、118 分，逐条给评分点。",
+        "questions-t8-t14-t20-short.md": "同一范围的另一套练习：20 题 / 70 分。",
+        "question-types-t8-t14-t20.md": "八个 Topic 的 P2/P4 题型速查，已标注超纲条目。",
+    }
+    extra_cards = "\n".join(
+        "-   __%s__\n\n    ---\n\n    %s\n\n    [打开](extra/%s){{ .md-button }}\n"
+        % (title, CARD_DESC.get(rel, "补充资料。"), rel)
+        for rel, title in extras)
     body = f"""---
 title: "{SITE} 笔记 · 21 个 Topic 直达"
 description: "CAIE IGCSE Biology 0610 (2026–2028) 笔记：21 个 Topic，中英双语 42 份文档，按考纲编号组织，点开即读。"
@@ -274,54 +292,7 @@ hide:
 
 <div class="grid cards" markdown>
 
--   __考纲原文 · 61 小节__
-
-    ---
-
-    Core 与 Supplement 条文逐条编号，正文所有 `N.x` 小节都以它为准。
-
-    [打开](extra/syllabus.md){{ .md-button }}
-
--   __Paper 2 / Paper 4 题型清单（21 章）__
-
-    ---
-
-    每章一张表：选择题怎么问、结构题要写出什么（据考纲推导，非真题转录）。
-
-    [打开](extra/question-types-p2-p4.md){{ .md-button }}
-
--   __Paper 4 主题出现率实测（36 卷）__
-
-    ---
-
-    2020–2025 真题统计：哪章常考、哪几章常一起考。
-
-    [打开](extra/qp-frequency.md){{ .md-button }}
-
--   __AO2 考点与跨章组合__
-
-    ---
-
-    单点考点按 Topic 汇总 + 60 组跨章组合。
-
-    [打开](extra/ao2-cross-topic.md){{ .md-button }}
-
--   __例题 + 评分标准（Topic 8 / 14–20）__
-
-    ---
-
-    12 道结构化例题、118 分，逐条给评分点；另有精简版 20 题。
-
-    [打开](extra/questions-t8-t14-t20.md){{ .md-button }}
-
--   __常见题型速查（Topic 8 / 14–20）__
-
-    ---
-
-    八个 Topic 的 P2/P4 题型速查，已标注超纲条目。
-
-    [打开](extra/question-types-t8-t14-t20.md){{ .md-button }}
-
+{extra_cards}
 </div>
 
 ## 这套笔记怎么组织
@@ -354,7 +325,7 @@ hide:
 
 
 # --------------------------------------------------------------------------- nav
-def write_nav(pages: dict) -> None:
+def write_nav(pages: dict, extras: list) -> None:
     lines = ["nav:", "  - 首页 / Home: index.md"]
     for lang, label in (("cn", "中文笔记 (Chinese)"), ("en", "English Notes")):
         lines.append("  - %s:" % label)
@@ -362,9 +333,10 @@ def write_nav(pages: dict) -> None:
             n = entry["n"]
             title = pages[(lang, n)]["title"]
             lines.append('      - "Topic %d · %s": %s/topic%d.md' % (n, title, lang, n))
-    lines.append("  - 考纲与资料 / Syllabus & Resources:")
-    for _src, rel, title, _desc in EXTRA:
-        lines.append('      - "%s": extra/%s' % (title, rel))
+    if extras:
+        lines.append("  - 考纲与资料 / Syllabus & Resources:")
+        for rel, title in extras:
+            lines.append('      - "%s": extra/%s' % (title, rel))
     nav_block = "\n".join(lines) + "\n"
 
     text = MKDOCS.read_text(encoding="utf-8")
