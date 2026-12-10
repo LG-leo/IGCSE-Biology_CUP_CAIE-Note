@@ -55,6 +55,13 @@ The syllabus qualifier in 8.1.2 is “**non-woody dicotyledonous plants**”. Th
 | **Large vacuole** | Maintains osmotic gradient for water entry |
 | **High solute concentration** | Keeps water potential low → water enters by osmosis |
 
+> **🔍 Recognising a root hair cell in a diagram (the image part of P2 and of P4 "identify and state the function")**
+>
+> 1. **Position**: on the **outermost layer (epidermis)** of the root, projecting **outwards towards the soil**; they occur in a band just behind the root tip (the mature zone), not on the root cap.
+> 2. **Shape**: the cell **itself is drawn out into a long tubular projection** (it is not a hair growing out of the cell); no chloroplasts, thin wall.
+> 3. **Neighbours**: the outer side touches soil particles and air spaces, the inner side touches cortex cells; a **large vacuole** fills most of the cell with the cytoplasm against the wall.
+> 4. **Three things it is confused with**: ① an **ordinary epidermal cell** — short, no projection; ② a **root cap cell** — at the very tip, loosely arranged and shed; ③ a **fungal hypha** — branched, no large vacuole, not a plant cell.
+
 ### 8.2.2 Water absorption
 
 - **Mechanism**: Osmosis
@@ -180,6 +187,7 @@ If the question asks for a rate per minute: 0.45 mm s⁻¹ × 60 = **27 mm min�
 
 **A three-sentence template for describing a trend (one marking point each)**
 1. **Overall direction**: As … increases, the rate of transpiration **increases / decreases**. (state the direction first)
+   - If the curve rises **monotonically but less steeply each time**, add **"the increase is broadly progressive — a positive correlation, not a strict proportion"** (correlation ≠ proportionality; this sentence itself earns a description mark in Paper 4)
 2. **Quote the data with units**: It rises **from 0.30 mm s⁻¹ to 0.70 mm s⁻¹** as the fan setting goes from 0 to 2. (numbers + unit are compulsory)
 3. **Mechanism**: This is because … , so … (link the cause back to sentence 1)
 > If the curve **plateaus**, rewrite sentence 3 as: Above … the rate **levels off** because … is no longer limiting (e.g. the leaf is cooled, or water loss is so fast that the stomata close).
@@ -358,3 +366,25 @@ The same organ can change its role:
 > These notes contain **only** Cambridge IGCSE Biology 0610 syllabus content for Topic 8. Material that is not in the syllabus (companion cells, ATP loading mechanism, apoplast/symplast pathways, xerophytes) is **not used**. The **ringing experiment** is likewise **not included** – it is not part of 8.4 Translocation.
 
 > This document covers all IGCSE Biology Topic 8 content for the 2026–2028 syllabus. Detailed explanations and model answers are included.
+
+---
+
+## Appendix C Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Function of xylem vs phloem | State: xylem = water, mineral ions, support; phloem = sucrose and amino acids |
+| Position of xylem and phloem in a section | Identify them in sections of roots, stems and leaves of non-woody dicots |
+| (S) Xylem vessel structure | (S) Relate structure to function: lignin thick walls, no contents, no cross walls |
+| Identify a root hair cell | Identify and state function of root hair cells; large surface area increases uptake |
+| Path of water | Outline: root hair cells → root cortex → xylem → mesophyll cells |
+| Stain / dye experiment | Investigate the pathway of water using a stain |
+| Define transpiration | Describe as loss of water vapour from leaves; evaporation from mesophyll, diffusion through stomata |
+| Effect of temperature, wind on transpiration | Investigate and describe effects of temperature and wind speed |
+| (S) Role of air spaces, stomata | (S) Explain water loss in terms of internal surface area and size/number of stomata |
+| (S) Transpiration pull | (S) Explain upward movement of water in xylem: transpiration pull; cohesion between water molecules |
+| (S) Effect of humidity, temperature, wind | (S) Explain effects on transpiration rate |
+| (S) Why plants wilt | (S) Explain how and why wilting occurs |
+| (S) Translocation | (S) Describe translocation of sucrose and amino acids from sources to sinks; define source and sink; explain a part acting as both at different times |

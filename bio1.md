@@ -90,6 +90,8 @@ If you want to go through a real paper, tell me the code (e.g. 0610/42/M/J/23) a
 
 **Q2.** State two effects of heroin on the body or society. **[2]**
 
+> ⛔ **OUT OF SYLLABUS**：heroin 的具体影响不在 CAIE 0610（2026–2028）15.1 的 5 条条文内，本题仅作**情境练习**；现行考纲 15.1 只考 drug 定义、抗生素用途、耐药性、抗生素对病毒无效、限制耐药菌。
+
 **Mark scheme (any two):** ✓ addiction/dependence ✓ withdrawal symptoms ✓ crime to fund the habit ✓ risk of infection (HIV) from shared needles ✓ slows brain/reactions
 
 ---

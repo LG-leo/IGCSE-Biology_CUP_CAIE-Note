@@ -318,3 +318,24 @@ Clause **1.3.3 (Core)** asks you to classify using the features in 1.3.1 and 1.3
 ---
 
 > This document covers the IGCSE Biology Topic 1 content for the 2026–2028 syllabus. Breathing mechanics (the diaphragm) are covered in **Topic 11**. For cross‑topic links (e.g., Topic 2 cell structure), see the other notes.
+
+---
+
+## Appendix C Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Which characteristic (movement, respiration, sensitivity, growth, reproduction, excretion, nutrition) a scenario shows | State or define each of the 7 characteristics |
+| Pick the correct definition of a species | Describe a species as organisms that reproduce to give fertile offspring |
+| Choose the correctly written binomial name | Describe the binomial system (genus + species); write a name correctly |
+| Use a dichotomous key to name an organism | Construct or complete a dichotomous key from a table of features |
+| Which feature places an organism in plants or animals | State features used to place organisms in kingdoms |
+| Match an organism to a vertebrate class | Features of mammals, birds, reptiles, amphibians, fish |
+| Match an organism to an arthropod group (leg and body-part counts) | Features of myriapods, insects, arachnids, crustaceans |
+| Classify an unfamiliar organism | Classify using given features and justify |
+| (S) Match features to the five kingdoms (animal, plant, fungus, prokaryote, protoctist) | (S) State features of all five kingdoms |
+| (S) Identify ferns, monocots, dicots from features | (S) State features of ferns and flowering plants (mono/dicots) |
+| (S) Features of a virus | (S) State virus features: protein coat and genetic material |
+| (S) Which two organisms are most closely related from DNA data | (S) Explain classification reflects evolutionary relationships; more similar DNA base sequences = more recent common ancestor |

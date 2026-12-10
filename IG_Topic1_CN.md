@@ -367,3 +367,24 @@ MRS GREN 中的每一个过程本质上是代谢的具体体现。下表给出�
 2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。  
 4. **跨 Topic 联系**：Topic 1 常与 **Topic 2 (细胞结构)** 结合出题（如解释呼吸为什么是生命特征时必须提到 "occurs in mitochondria"），需结合跨 Topic 复习资料。
+
+---
+
+## 附录 E Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Which characteristic (movement, respiration, sensitivity, growth, reproduction, excretion, nutrition) a scenario shows | State or define each of the 7 characteristics |
+| Pick the correct definition of a species | Describe a species as organisms that reproduce to give fertile offspring |
+| Choose the correctly written binomial name | Describe the binomial system (genus + species); write a name correctly |
+| Use a dichotomous key to name an organism | Construct or complete a dichotomous key from a table of features |
+| Which feature places an organism in plants or animals | State features used to place organisms in kingdoms |
+| Match an organism to a vertebrate class | Features of mammals, birds, reptiles, amphibians, fish |
+| Match an organism to an arthropod group (leg and body-part counts) | Features of myriapods, insects, arachnids, crustaceans |
+| Classify an unfamiliar organism | Classify using given features and justify |
+| (S) Match features to the five kingdoms (animal, plant, fungus, prokaryote, protoctist) | (S) State features of all five kingdoms |
+| (S) Identify ferns, monocots, dicots from features | (S) State features of ferns and flowering plants (mono/dicots) |
+| (S) Features of a virus | (S) State virus features: protein coat and genetic material |
+| (S) Which two organisms are most closely related from DNA data | (S) Explain classification reflects evolutionary relationships; more similar DNA base sequences = more recent common ancestor |

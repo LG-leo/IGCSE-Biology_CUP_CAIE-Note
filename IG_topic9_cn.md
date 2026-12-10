@@ -413,3 +413,33 @@
 ---
 
 > 本文档覆盖 IGCSE Biology Topic 9 全部考纲内容，按 CAIE 0610 (2026–2028) 考纲逐条对照。其中 **血清、爬行动物三腔心** 已明确标注为超纲拓展，仅供理解，不属 0610（2026–2028）考点。如需其他 Topic 笔记，请参考相应专题。
+
+---
+
+## 附录 D Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| What the circulatory system includes | Describe: vessels, a pump and valves for one-way flow |
+| (S) Single vs double circulation | (S) Describe a fish's single and a mammal's double circulation; explain advantages of double circulation |
+| Label the heart | Identify wall, septum, ventricles, atria, valves, coronary arteries |
+| (S) Atrioventricular vs semilunar valves | (S) Identify them in diagrams |
+| Arteries away, veins towards the heart | State direction of blood flow in arteries and veins |
+| (S) Wall thickness of ventricles/atria | (S) Explain relative muscle thickness of left vs right ventricle, and atria vs ventricles |
+| (S) Importance of septum | (S) Explain separating oxygenated and deoxygenated blood |
+| (S) Sequence of heart contraction | (S) Describe heart function: atria and ventricles contracting, action of valves |
+| How heart activity is monitored | State ECG, pulse rate, sounds of valves closing |
+| Effect of exercise on heart rate | Investigate and describe; (S) explain |
+| Coronary heart disease | Describe blockage of coronary arteries; risk factors (diet, lack of exercise, stress, smoking, genetics, age, sex) |
+| Reducing CHD risk | Discuss roles of diet and exercise |
+| Artery vs vein vs capillary | Describe wall thickness, lumen, valves; state functions of capillaries |
+| (S) Why structure suits pressure | (S) Explain artery and vein structure related to blood pressure; capillary structure and function |
+| Name a main vessel | Identify vena cava, aorta, pulmonary artery, pulmonary vein, renal artery and vein |
+| (S) Liver vessels | (S) Identify hepatic artery, hepatic veins, hepatic portal vein |
+| Components of blood | List red cells, white cells, platelets, plasma |
+| Identify blood cells in an image | Identify red and white cells; (S) lymphocytes and phagocytes |
+| Function of each component | State: red cells transport oxygen (haemoglobin); white cells phagocytosis and antibody production; platelets clotting; plasma transport |
+| Role of clotting | State: preventing blood loss and entry of pathogens |
+| (S) Clotting process | (S) Describe fibrinogen → fibrin mesh |

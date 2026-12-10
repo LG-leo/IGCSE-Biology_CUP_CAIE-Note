@@ -357,3 +357,27 @@ Topic 3由三个核心部分组成，它们在考纲中对应的知识点如下�
 2. **Paper 4 (理论题)**：重点复习 **附录 C 备考建议 (答题模板)**。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：Topic 3是实验题高频考点——透析袋实验（渗透，见 **3.2.3.1**）、马铃薯条质量变化实验（渗透，见 **3.2.3.2**）、琼脂块扩散实验（见 **3.1.4**）、红细胞在不同水势溶液中的变化（见 **3.2.4.2**）。熟悉实验设计、变量控制、对照、重复取平均和结果解释。
+
+---
+
+## 附录 E Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Is this diffusion, osmosis or active transport | Define each process and give examples |
+| Direction of movement from a concentration diagram | Describe diffusion as net movement down a gradient due to random movement |
+| Energy source for diffusion | State that the energy comes from kinetic energy of molecules |
+| Effect of surface area, temperature, gradient or distance on diffusion | Investigate and describe factors affecting diffusion; interpret data |
+| Importance of diffusion of gases and solutes | Describe importance in organisms |
+| Role of water as a solvent | Describe water as a solvent in digestion, excretion and transport |
+| Dialysis tubing result | Investigate osmosis: describe and explain changes in mass/length; % change; plot a graph |
+| Plant tissue in different solutions | Describe effects on plant tissue; read the point of no change from a graph |
+| Plants supported by turgor | State plants are supported by water pressure on the cell wall |
+| (S) Water potential direction of movement | (S) Define osmosis using water potential and partially permeable membrane |
+| (S) Turgid, flaccid, plasmolysed cells | (S) Explain using turgor pressure, turgid, flaccid, plasmolysis |
+| (S) Importance of osmosis in water uptake and loss | (S) Explain role of water potential and osmosis in organisms |
+| Active transport: against gradient, uses energy | Describe active transport using energy from respiration |
+| (S) Protein carriers; ion uptake by root hairs | (S) Explain importance of active transport; role of carrier proteins |
+| Surface area to volume ratio of blocks | Calculate SA:V (a maths requirement) and relate it to diffusion rate |

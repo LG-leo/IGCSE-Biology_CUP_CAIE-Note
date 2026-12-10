@@ -33,7 +33,7 @@
 | Paper 2 | Paper 4 |
 | --- | --- |
 | Antibiotics work on bacteria, not viruses | **Explain** how antibiotic resistance develops (as natural selection) |
-| Effects of heroin, alcohol or nicotine | **State or describe** the effects of heroin or alcohol on the body and on society |
+| ⛔ OUT OF SYLLABUS · Effects of heroin, alcohol or nicotine | ⛔ OUT OF SYLLABUS · **State or describe** their effects (not in the 2026–2028 syllabus; stem context only) |
 | Why an antibiotic course should be completed | How to reduce resistance (use only when needed, finish the course) |
 |  | Data on a bacterial population before and after antibiotics |
 
@@ -46,7 +46,7 @@
 | Conditions needed for germination | **Design an experiment** on germination, with variables and controls |
 | Function of the placenta or amniotic fluid | Placenta structure and function, and how the bloods stay separate |
 | Menstrual cycle graph | **Menstrual cycle graph:** hormone levels, ovulation, uterine lining (S: FSH, LH, oestrogen, progesterone) |
-| Contraception methods | Methods of contraception and how they work |
+| ⛔ OUT OF SYLLABUS · Contraception methods | ⛔ OUT OF SYLLABUS · How the methods work (not in the 2026–2028 syllabus) |
 | How HIV is transmitted | HIV/AIDS: how it spreads, how it affects immunity, how to prevent it |
 |  | Asexual vs sexual reproduction (advantages and disadvantages) |
 
@@ -59,7 +59,7 @@
 | Mitosis vs meiosis | **Codominance:** blood groups (I^A, I^B, i) |
 | Base pairing in DNA | Sex determination (XX / XY) |
 | Which person is heterozygous? | **Test cross** to find an unknown genotype (S) |
-|  | Sickle cell: why heterozygous carriers survive in malarial areas |
+| ⛔ OUT OF SYLLABUS · Sickle cell heterozygote advantage | ⛔ OUT OF SYLLABUS · Why heterozygous carriers survive in malarial areas (not in the 2026–2028 syllabus) |
 |  | DNA, genes and protein synthesis (S) |
 |  | Causes and effects of mutation |
 
@@ -71,7 +71,7 @@
 | Order of steps in natural selection | Selective breeding: describe the steps |
 | Adaptive features of an organism | **Suggest adaptations** of an unfamiliar organism to its environment |
 | Selective breeding vs natural selection | Graph or histogram of variation, and what causes it |
-|  | Antibiotic resistance and sickle cell used as natural selection examples |
+| Antibiotic resistance as a natural-selection example | ⛔ OUT OF SYLLABUS · Sickle cell as a second example (not in the 2026–2028 syllabus) |
 
 ## Topic 19: Organisms and their environment
 

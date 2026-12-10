@@ -274,3 +274,21 @@
 2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **跨 Topic 联系**：Topic 2 常与 **Topic 3 (Movement into and out of cells)** 和 **Topic 4 (Biological molecules)** 结合出题（如透析袋实验中的细胞膜渗透作用），需结合跨 Topic 复习资料。
+
+---
+
+## 附录 D Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Identify plant, animal or bacterial cell from a diagram | Label plant, animal and bacterial cells |
+| Match a structure to its function | Describe the function of each structure (cell wall, membrane, nucleus, cytoplasm, chloroplast, ribosome, mitochondrion, vacuole; bacteria: circular DNA, plasmid) |
+| Which structure is found in plant but not animal cells | Compare plant and animal cells (and bacterial) in a table |
+| State that new cells come from existing cells | State that new cells are made by division of existing cells |
+| Specialised cell and its function | Specialised cells: ciliated, root hair, palisade mesophyll, neurone, red blood cell, sperm, egg; state or explain adaptation |
+| Order of levels of organisation | Define/describe cell, tissue, organ, organ system, organism with examples |
+| Calculate magnification or actual size | Magnification = image size / actual size; calculate in mm |
+| (S) Convert mm and µm | (S) Convert units in a magnification calculation |
+| Read a scale bar | Measure a drawing or photomicrograph with a ruler |

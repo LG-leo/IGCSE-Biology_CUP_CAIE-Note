@@ -678,3 +678,35 @@ Pg             ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄▄▄▄███�
 | **Investigate** | 写出 **实验设计**：自变量、因变量、控制变量、对照、预期结果 | 影响种子萌发的环境条件（16.3 **Core 8**，见 16.3.6.1–16.3.6.3） | 只写"需要水、氧、适宜温度"——那是 `state` 的答案，`investigate` 要的是 **怎么检验** |
 
 **一句话总则**：`state / identify` 是"**点**"，`describe` 是"**线**"，`explain` 是"**因果链**"，`discuss / distinguish` 是"**两条线并列**"，`investigate` 是"**一张实验设计表**"。看到动词先决定写"点/线/链/并列/表"，再动笔。
+
+---
+
+## 附录 F Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Identify asexual reproduction | Describe: one parent, genetically identical offspring; identify examples |
+| (S) Pros/cons of asexual reproduction | (S) Discuss for wild populations and crop production |
+| Sexual reproduction definition | Describe fusion of nuclei of two gametes to form a zygote; offspring genetically different |
+| (S) Haploid vs diploid | (S) State gamete nuclei are haploid, zygote nucleus diploid |
+| (S) Pros/cons of sexual reproduction | (S) Discuss for wild populations and crop production |
+| Label an insect-pollinated flower | Identify and draw sepals, petals, stamens, filaments, anthers, carpels, style, stigma, ovary, ovules; state functions |
+| Wind-pollinated flower | Identify and describe anthers and stigmas; structural adaptations of insect vs wind-pollinated flowers |
+| Pollen grains | Distinguish insect and wind pollen grains |
+| Pollination vs fertilisation | Describe pollination as transfer from anther to stigma; fertilisation when a pollen nucleus fuses with a nucleus in an ovule |
+| (S) Self vs cross-pollination | (S) Describe each; discuss effects on variation, response to change, reliance on pollinators |
+| (S) Pollen tube | (S) Describe its growth and entry into the ovule |
+| Germination conditions | Investigate: water, oxygen, suitable temperature |
+| Label male and female reproductive systems | Testes, scrotum, sperm ducts, prostate, urethra, penis; ovaries, oviducts, uterus, cervix, vagina; state functions |
+| Fertilisation in humans | Describe fusion of sperm and egg nuclei |
+| Sperm and egg adaptations | Sperm: flagellum, mitochondria, acrosome enzymes; egg: energy stores, jelly coat changing at fertilisation |
+| Compare gametes | Size, structure, motility, numbers |
+| Early development | Zygote → embryo (ball of cells) implants in the uterus lining |
+| Fetal structures | Umbilical cord, placenta, amniotic sac and fluid: identify and state functions |
+| (S) Placenta | (S) Exchange of nutrients, gases and excretory products; some pathogens and toxins cross |
+| Puberty | Describe testosterone and oestrogen and secondary sexual characteristics |
+| Menstrual cycle | Describe changes in the ovaries and uterus lining |
+| (S) Cycle hormones | (S) Sites of oestrogen and progesterone production; roles of FSH, LH, progesterone, oestrogen in the cycle and pregnancy |
+| STIs and HIV | Describe an STI; HIV causes an STI and may lead to AIDS; HIV transmission; how STI spread is controlled |

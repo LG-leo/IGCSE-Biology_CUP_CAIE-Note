@@ -265,3 +265,21 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 ---
 
 > This document covers **all** IGCSE Biology Topic 2 content for the 2026–2028 syllabus. For other topics, refer to the respective notes.
+
+---
+
+## Appendix C Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Identify plant, animal or bacterial cell from a diagram | Label plant, animal and bacterial cells |
+| Match a structure to its function | Describe the function of each structure (cell wall, membrane, nucleus, cytoplasm, chloroplast, ribosome, mitochondrion, vacuole; bacteria: circular DNA, plasmid) |
+| Which structure is found in plant but not animal cells | Compare plant and animal cells (and bacterial) in a table |
+| State that new cells come from existing cells | State that new cells are made by division of existing cells |
+| Specialised cell and its function | Specialised cells: ciliated, root hair, palisade mesophyll, neurone, red blood cell, sperm, egg; state or explain adaptation |
+| Order of levels of organisation | Define/describe cell, tissue, organ, organ system, organism with examples |
+| Calculate magnification or actual size | Magnification = image size / actual size; calculate in mm |
+| (S) Convert mm and µm | (S) Convert units in a magnification calculation |
+| Read a scale bar | Measure a drawing or photomicrograph with a ruler |

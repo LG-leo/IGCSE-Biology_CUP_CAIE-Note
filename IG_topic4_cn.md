@@ -163,6 +163,31 @@
 
 ---
 
+#### 4.1.2.8 读检测结果表 → 推断样品含什么（P2 匹配 / P4 推断）
+
+单点题只考"哪个试剂变什么色"，但 Paper 4 常给一张**多行结果表**，要你反推"这是哪种食物 / 含哪些营养素"。判据只有一条：**阳性格子必须能对应上，阴性格子不能自相矛盾**。
+
+| 样品 | 碘液 (starch) | Benedict's (reducing sugar) | Biuret (protein) | 乙醇乳化 (fat) | DCPIP (vitamin C) |
+|:---|:---|:---|:---|:---|:---|
+| A | 蓝黑 | 砖红 | 紫 | 无乳白层 | 蓝色不退 |
+| B | 棕黄 | 蓝 | 紫 | 乳白层 | 蓝色褪去 |
+| C | 蓝黑 | 蓝 | 紫 | 无乳白层 | 蓝色褪去 |
+| D | 棕黄 | 砖红 | 蓝 | 无乳白层 | 蓝色退去 |
+
+**推理链（照这个顺序写，不会漏分）**
+
+1. **阳性在前**：A = 淀粉 + 还原糖 + 蛋白质；B = 蛋白质 + 脂肪 + 维生素 C；C = 淀粉 + 蛋白质 + 维生素 C；D = 还原糖 + 维生素 C。
+2. **再用"阴性"排除**：B 的碘液棕黄 → 不含淀粉；D 的 Biuret 蓝 → 不含蛋白质。
+3. **落到食物名**：A ≈ 马铃薯/面包（淀粉 + 少量还原糖 + 微量蛋白）；D ≈ 水果汁（还原糖 + 维生素 C，无淀粉无蛋白）。
+4. **一句结论**：样品 X 含有 …，不含 …（把阳性与阴性都写出来）。
+
+**四个常见陷阱**
+
+- **Benedict's 必须水浴加热**：只说"加试剂"没写加热，步骤分丢掉；砖红色是**氧化亚铜沉淀**，不是"变红"。
+- **Biuret 是"蓝→紫"**，不是"变蓝"；本来阴性就是蓝色，写成"变蓝表示有蛋白质"直接反向。
+- **碘液阳性是蓝黑/深蓝**，不是"紫色"（紫色是 Biuret 的阳性）；棕黄/橙黄是阴性（碘液本色）。
+- **DCPIP 褪色 = 有维生素 C**，褪色越快/量越少表示含量越高；"蓝色更深"表示**不含**。
+
 ### 4.1.3 碳水化合物 (Carbohydrates)
 
 #### 4.1.3.1 条文涉及的糖类分子
@@ -299,3 +324,18 @@
 2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：Topic 4是食物测试的高频考点区——Benedict’s测试（必须加热）、碘液测试（不需加热）、双缩脲测试（蛋白质→紫色）、乙醇乳化测试（脂肪→乳白色）、DCPIP测试（维生素C→褪色）。熟悉每种测试的试剂、步骤、阳性结果和常见错误。
+
+---
+
+## 附录 D Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Elements in carbohydrates, fats, proteins | List the elements in each |
+| Which small molecules make which large molecule | State: starch, glycogen, cellulose from glucose; proteins from amino acids; fats and oils from fatty acids and glycerol |
+| Positive result colour of a test | Describe each food test: iodine (starch), Benedict's (reducing sugars), biuret (protein), ethanol emulsion (fats/oils), DCPIP (vitamin C) |
+| Match a test to a nutrient | Interpret a table of test results and identify the food |
+| (S) DNA diagram: identify features | (S) Describe DNA: two strands, double helix, bases, bonds between pairs |
+| (S) Base pairing | (S) A pairs with T, C with G; complete a complementary strand |

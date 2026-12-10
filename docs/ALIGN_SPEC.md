@@ -99,9 +99,31 @@
 | 含义 | 允许写法 | 禁止写法 |
 |---|---|---|
 | 官方 Supplement | `（Supplement）` / `(Supplement)` | `（补充内容）`、`(supplementary knowledge)` |
-| 考纲之外 | `（超纲拓展）` / `(Beyond syllabus)` | `(Extended)`、`(A-Level)`、`**Extended**` |
+| 考纲之外（行内） | `（超纲拓展）` / `(Beyond syllabus)` | `(Extended)`、`(A-Level)`、`**Extended**` |
+| 考纲之外（整节/整块） | 标题前缀 `⛔ OUT OF SYLLABUS ·` + 首行 blockquote `> ⛔ **OUT OF SYLLABUS**：…` | 只写「拓展」「补充」「了解即可」，不说明是否在考纲内 |
 
 > `Extended` 在 0610 里不是一级内容分层（只有 Core / Supplement 两极），把 `Extended` 当级别名会让考生误判。
+
+### 5.4 题型附录（2026-12 新增，21 个 Topic 全量）
+
+每个 Topic 末尾增加一个附录，把 `IGCSE_Biology_0610_P2_vs_P4_Question_Types.md` 里该章的
+`| Paper 2 | Paper 4 |` 表原样并入正文，标题固定为：
+
+- CN：`## 附录 X Paper 2 / Paper 4 常见问法 (Question types by paper)`
+- EN：`## Appendix X Question types by paper (Paper 2 / Paper 4)`
+
+约束：
+
+1. **逐字复制**清单数据行，不翻译、不改写、不合并（答案措辞是评分标准语域，翻译会失真）；
+   表头改成 `Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点）`。
+2. 附录字母按 §5.1 的连续性取「该文件下一个未用字母」；**CN 与 EN 独立编号，不要求同字母**。
+3. 引言必须写明口径：来源是「按考纲逐条推导的问法地图，不是真题转录」，并给出
+   **`(S)` = Supplement（仅 Extended）** 的图例——21 个文件全部已加，漏写即视为该附录不合格。
+4. 该附录**承载考点**（不是元信息），因此 CN/EN **都必须有**，与 §5.2 的「如何使用本资料」不同。
+5. 只允许在文件末尾追加；不得插到正文中间，也不得因此重排既有附录字母。
+
+> 与考纲的关系：附录内容属 Paper 2/Paper 4 的**问法层面**，不改变 H2 骨架（`## 附录 X` 不是
+> `N.x`，`check_structure.py` 的白名单判定只看 `N.x` 形式的 H2）。
 
 ## 6. 内容改动的允许范围（2026-12 更新）
 

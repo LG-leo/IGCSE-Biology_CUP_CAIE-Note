@@ -127,7 +127,7 @@
 |------|---------|
 | 1 | **含硝酸盐 / 磷酸盐的肥料随雨水淋洗进入水体** — 肥料（或未经处理的污水）被雨水冲入河流 / 湖泊，硝酸盐、磷酸盐等离子的可用性增加 |
 | 2 | **藻类大量繁殖（藻华）** — 藻类和浮游植物迅速增殖，覆盖水面 |
-| 3 | **藻类覆盖水面遮光 → 水下植物死亡** — 水面被藻类遮住，水下（沉水）植物得不到光，光合作用停止而死亡（**超纲拓展**） |
+| 3 | **藻类覆盖水面遮光 → 水下植物死亡** — 水面被藻类遮住，水下（沉水）植物得不到光，光合作用停止而死亡（**官方 6 条未列；教材与多数 mark scheme 接受，建议写上**） |
 | 4 | **分解者大量繁殖并分解死亡的有机体** — 藻类与水下植物死亡后，细菌、真菌等分解者以它们为食并大量增殖 |
 | 5 | **分解者进行有氧呼吸，消耗溶解氧** — 分解过程消耗水中大量溶解氧 |
 | 6 | **溶解氧下降** — 水中氧气水平急剧下降 |
@@ -138,9 +138,15 @@
 > ⚠️ **编号与"必写条数"的统一口径（全文只有这一套，附录 B / 附录 G 都按它）**
 >
 > - **官方必写 = 6 条**（20.3 Supplement 4）：① 硝酸盐和其他离子可用性增加 → ② 生产者生长增加 → ③ 生产者死亡后 **分解增加** → ④ 分解者 **有氧呼吸** 增加 → ⑤ **溶解氧减少** → ⑥ **需要溶解氧的生物死亡**。
-> - 本表的 **7 步编号** 是为了把"遮光"这一条常见教材补充也放进去；它在表中的编号是 **第 3 步**，性质是 **（超纲拓展）**，**可写可不写**。
-> - **对照关系（照这个记，两边就不会打架）**：官方①=表1　官方②=表2　**官方③=表4**　**官方④=表5**　**官方⑤=表6**　**官方⑥=表7**；**表3（遮光）没有对应的官方条目，是选写项**。
-> - 所以：**答题写 6 条（表 1、2、4、5、6、7）就能拿满；表 3 写了不扣分、不写也不失分**。
+> - 本表的 **7 步编号** 是为了把"遮光"这一条常见教材步骤也放进去；它在表中的编号是 **第 3 步**。官方 6 条列表未列此步，但教材与**多数 mark scheme 接受**——**建议写上**（写了不扣分；遇到接受该步的评分标准还能多拿 1 分）。
+> - **对照关系（照这个记，两边就不会打架）**：官方①=表1　官方②=表2　**官方③=表4**　**官方④=表5**　**官方⑤=表6**　**官方⑥=表7**；**表3（遮光）没有对应的官方条目，属"可写且推荐写"项**。
+> - 所以：**只写官方 6 条（表 1、2、4、5、6、7）即可拿满；表 3 写上不扣分、更保险**。
+
+**富营养化的三个常考后果（教材补充，写上有分）**
+
+- **生物多样性 / 物种多样性下降**：藻华改变群落结构，耐受性差的物种先消失 → 水生生物多样性降低。
+- **藻华可能产生毒素**：部分藻类（如蓝细菌 cyanobacteria）释放毒素，直接毒死鱼类与其他水生动物，并可沿食物链传递。
+- **遮光致死（第 3 步）**：官方 6 条未列，但教材与多数评分标准接受，**写上不扣分**。
 
 ### 20.3.3 🔹 不可生物降解塑料 (Non-biodegradable Plastics)
 
@@ -165,7 +171,7 @@
 **自然温室效应 vs 增强温室效应：**
 
 - **自然温室效应 (natural greenhouse effect)**：上面 3 步是**自然过程**。没有它，地球平均气温会低得多，生命难以维持；它**不是**人类造成的。
-- **增强温室效应 (enhanced greenhouse effect)**：人类活动（燃烧化石燃料、森林砍伐、农业）**增加**了 CO₂ 和 CH₄ 的浓度 → 第 3 步吸收并再辐射的红外辐射**更多** → 大气升温**超出自然水平** → 全球变暖 → **气候变化**（极端天气、海平面上升、栖息地丧失）。
+- **增强温室效应 (enhanced greenhouse effect)**：人类活动（燃烧化石燃料、森林砍伐、农业）**增加**了 CO₂ 和 CH₄ 的浓度 → 第 3 步吸收并再辐射的红外辐射**更多** → 大气升温**超出自然水平** → 全球变暖 → **气候变化**（**冰川与极地冰盖融化 → 海平面上升 → 沿海栖息地被淹没**；极端天气增多；物种分布范围改变）。
 
 ### 20.3.5 🔹 生物富集与生物放大 (Bioaccumulation)（超纲拓展）
 
@@ -307,7 +313,7 @@
 | 题型 | 真题关键词 | 答题模板 (按评分标准) |
 | :--- | :--- | :--- |
 | **森林砍伐的影响** | Explain the undesirable effects of deforestation. | **Reduced biodiversity**: loss of habitats for many species, leading to extinction. **Loss of soil**: tree roots hold soil together; without them, soil is easily eroded by rain and wind. **Flooding**: less water absorbed by trees and soil, increased surface runoff leads to flooding. **Increase in atmospheric CO₂**: fewer trees for photosynthesis and burning/rotting trees release CO₂. |
-| **富营养化过程 (6 分题；7 步编号)** | Explain the process of eutrophication. | **编号与正文 20.3.2 完全一致；官方必写 6 条 = 第 1、2、4、5、6、7 步：** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. **（第 3 步 "Algae block light → underwater plants die" 是超纲拓展，可写可不写，不影响得分。）** |
+| **富营养化过程 (6 分题；7 步编号)** | Explain the process of eutrophication. | **编号与正文 20.3.2 完全一致；官方必写 6 条 = 第 1、2、4、5、6、7 步：** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. **（第 3 步 "Algae block light → underwater plants die" 不在官方 6 条内，但教材与多数 mark scheme 接受——建议写；不写不失分。）** |
 | **温室效应增强** | Explain the enhanced greenhouse effect and how it leads to climate change. | Human activities (burning fossil fuels, deforestation, agriculture) release greenhouse gases (CO₂, methane). These gases trap infrared (thermal) radiation in the atmosphere. This causes the enhanced greenhouse effect, leading to global warming and climate change (rising sea levels, extreme weather). |
 | **可持续森林管理** | Describe how forests can be conserved sustainably. | **Education**: teaching the importance of forests and sustainable use. **Protected areas**: establishing national parks and reserves. **Quotas**: limiting the amount of timber harvested. **Replanting**: planting new trees to replace those cut down. |
 | **可持续渔业管理** | Describe how fish stocks can be conserved sustainably. | **Education**: educating fishermen about sustainable practices. **Closed seasons**: banning fishing during breeding seasons. **Protected areas**: creating marine protected areas. **Controlled net types and mesh size**: using nets that allow small/young fish to escape. **Quotas**: setting limits on total catch. **Monitoring**: regularly assessing fish populations. |
@@ -422,3 +428,31 @@
 | **Outline** | 只给 **要点骨架** | 选择性育种如何经过许多世代改良作物与家畜（20.1 **Core 1(e)**） | 把 `outline` 写成大段散文 |
 
 **一句话总则**：`state` 给 **词**，`describe` 给 **链**，`explain` 给 **因果**，`discuss` 给 **两面 + 取舍**，`outline` 给 **骨架**。看到 `explain` 就先数"这条链有几环"，再逐环写；少一环就少一分。
+
+---
+
+## 附录 I Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| How food production increased | Describe machinery, chemical fertilisers, insecticides, herbicides, selective breeding |
+| Monoculture | Advantages and disadvantages |
+| Intensive livestock production | Advantages and disadvantages |
+| Define biodiversity | Describe as number of species in an area |
+| Causes of habitat destruction | Housing, crop and livestock land, resource extraction, pollution |
+| Human impact on food webs | State negative impact via altering chains and webs |
+| Deforestation | Explain: reduced biodiversity, extinction, soil loss, flooding, more atmospheric CO2 |
+| Sewage and fertiliser | Describe effects on aquatic ecosystems |
+| (S) Eutrophication | (S) Explain: more nitrate and ions, more producer growth, more decomposition, more aerobic respiration by decomposers, less dissolved oxygen, death of oxygen-needing organisms |
+| Plastics | Describe effects in aquatic and terrestrial ecosystems |
+| Methane and CO2 | Describe sources and effects: enhanced greenhouse effect and climate change |
+| Sustainable resource | Describe as produced as fast as it is removed; forests and fish stocks |
+| Why species become endangered | Climate change, habitat destruction, hunting, overharvesting, pollution, introduced species |
+| Conserving endangered species | Monitoring and protection, education, captive breeding, seed banks |
+| (S) Conserving forests | (S) Education, protected areas, quotas, replanting |
+| (S) Conserving fish stocks | (S) Education, closed seasons, protected areas, net types and mesh size, quotas, monitoring |
+| (S) Reasons for conservation | (S) Biodiversity, reduce extinction, protect ecosystems, ecosystem functions |
+| (S) AI and IVF | (S) Describe use in captive breeding |
+| (S) Small populations | (S) Explain risks of reduced genetic variation |

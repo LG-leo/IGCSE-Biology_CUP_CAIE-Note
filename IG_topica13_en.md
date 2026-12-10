@@ -284,3 +284,19 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 ---
 
 > This document covers all IGCSE Biology Topic 13 content for the 2026–2028 syllabus. For other topics, please refer to the corresponding notes.
+
+---
+
+## Appendix C Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Which organ excretes CO2 / urea | State CO2 excreted by the lungs; kidneys excrete urea, excess water and ions |
+| Label the urinary system | Identify kidneys, ureters, bladder, urethra |
+| (S) Kidney section | (S) Identify cortex and medulla |
+| (S) Nephron | (S) Outline: glomerulus filtration; reabsorption of all glucose, some ions, most water; urine contains urea, excess water and ions |
+| (S) Liver and amino acids | (S) Describe assimilation of amino acids into proteins; urea formed in the liver |
+| (S) Deamination | (S) Describe removal of the nitrogen-containing part to form urea |
+| (S) Why excrete urea | (S) Explain importance of excretion: toxicity of urea |

@@ -420,3 +420,33 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 ---
 
 > This document covers all IGCSE Biology Topic 9 content for the 2026–2028 syllabus. It includes plasma vs serum, the pump function of the heart, reptile heart structure, detailed advantages of double circulation, coronary arteries, the complete mechanism of heart sounds, integrated explanation of vessel structure and pressure, valves, renal and hepatic vessels, and more. For other topics, please refer to the corresponding notes.
+
+---
+
+## Appendix C Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| What the circulatory system includes | Describe: vessels, a pump and valves for one-way flow |
+| (S) Single vs double circulation | (S) Describe a fish's single and a mammal's double circulation; explain advantages of double circulation |
+| Label the heart | Identify wall, septum, ventricles, atria, valves, coronary arteries |
+| (S) Atrioventricular vs semilunar valves | (S) Identify them in diagrams |
+| Arteries away, veins towards the heart | State direction of blood flow in arteries and veins |
+| (S) Wall thickness of ventricles/atria | (S) Explain relative muscle thickness of left vs right ventricle, and atria vs ventricles |
+| (S) Importance of septum | (S) Explain separating oxygenated and deoxygenated blood |
+| (S) Sequence of heart contraction | (S) Describe heart function: atria and ventricles contracting, action of valves |
+| How heart activity is monitored | State ECG, pulse rate, sounds of valves closing |
+| Effect of exercise on heart rate | Investigate and describe; (S) explain |
+| Coronary heart disease | Describe blockage of coronary arteries; risk factors (diet, lack of exercise, stress, smoking, genetics, age, sex) |
+| Reducing CHD risk | Discuss roles of diet and exercise |
+| Artery vs vein vs capillary | Describe wall thickness, lumen, valves; state functions of capillaries |
+| (S) Why structure suits pressure | (S) Explain artery and vein structure related to blood pressure; capillary structure and function |
+| Name a main vessel | Identify vena cava, aorta, pulmonary artery, pulmonary vein, renal artery and vein |
+| (S) Liver vessels | (S) Identify hepatic artery, hepatic veins, hepatic portal vein |
+| Components of blood | List red cells, white cells, platelets, plasma |
+| Identify blood cells in an image | Identify red and white cells; (S) lymphocytes and phagocytes |
+| Function of each component | State: red cells transport oxygen (haemoglobin); white cells phagocytosis and antibody production; platelets clotting; plasma transport |
+| Role of clotting | State: preventing blood loss and entry of pathogens |
+| (S) Clotting process | (S) Describe fibrinogen → fibrin mesh |

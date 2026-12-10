@@ -110,6 +110,25 @@
     - 活性位点失去互补形状（变性），底物无法再结合。
 - **曲线形状**：“速率‑pH” 图呈钟形。曲线在两侧均会下降，因为极端的酸性和碱性条件都可导致变性。与温度只在高温侧变性不同，pH 变性可在酸、碱两个极端发生。
 
+#### 5.1.3.3 画/补酶活性曲线（sketch 与 predict 的判分点）
+
+Paper 4 的 *sketch the curve* 不是"画个大概形状"就给分，**四个点必须都在**：
+
+| 判分点 | 画成什么样 |
+|:---|:---|
+| ① 起点 | 从**低温端、接近 0 但略高于 0** 处起（不要从高处起，也不要留一段贴轴） |
+| ② 上升段 | 随温度升高**加速上升**（近似指数），因为分子动能增大、有效碰撞增多 |
+| ③ 峰值位置 | 落在**最适温度**（人体酶约 37 °C）；峰顶**圆钝**，不是尖角 |
+| ④ 下降段 | 过峰后**陡降**，最终贴近 x 轴（酶完全变性、活性为 0），**不会**在高温端回升 |
+
+**三条常考变体**
+
+1. **同一图上画两条**（如 20 °C 与 40 °C 的同一酶）：两条**形状相同**，低温那条**峰更低、更靠左**；比较时只比峰高与峰位，不要改形状。
+2. **pH 曲线**：钟形，最适 pH 处最高；两侧下降同样要**陡**（pH 改变破坏离子键/氢键 → 活性位点形状改变 → 变性）。
+3. **给数据"补全"曲线**：先标数据点，再连**平滑曲线**（不画折线、不连成直角）。
+
+**为什么"峰前升得慢、峰后掉得陡"**：低温只是让分子运动变慢，是**可逆**的（升温后活性恢复）；高温先破坏氢键/离子键，再让蛋白质**变性**，是**不可逆**的。把这一句写进 Explain，才是"形状背后的机制"分。
+
 ### 5.1.4 探究酶活性（实验思路） (Investigating enzyme activity)
 
 考纲要求**“探究并描述温度和 pH 变化对酶活性的影响”**。（考纲 Core 5）这意味着你需要能够设计合理的实验方案，并说明变量。
@@ -336,3 +355,22 @@
 2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：Topic 5是实验题高频考点——温度对淀粉酶活性的影响（用碘液测试淀粉消失时间）、pH对酶活性的影响（用缓冲液控制pH）。熟悉实验设计、变量控制（温度、pH、浓度、体积）、结果解释和安全注意事项（水浴锅烫伤风险）。**实验部分的写法集中在 5.1.4.2（淀粉酶+碘液法）、5.1.4.3（测速方法）、5.1.4.4（速率算例）、5.1.4.5（对照三例）、5.1.4.6（误差与改进）、5.1.4.7（滤纸片法）**。
+
+---
+
+## 附录 E Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Definition of catalyst / enzyme | Describe a catalyst and enzymes as biological catalysts (proteins) |
+| Why enzymes matter | Describe why enzymes are needed for reaction rates to sustain life |
+| Lock and key diagram | Describe active site shape complementary to substrate; products formed |
+| (S) Enzyme-substrate complex | (S) Explain using active site, enzyme-substrate complex, substrate, product |
+| (S) Why an enzyme is specific | (S) Explain specificity by complementary shape and fit |
+| Read optimum temperature or pH from a graph | Investigate and describe effect of temperature and pH; optimum and denaturation |
+| Predict a graph shape | Sketch or predict curves |
+| (S) Why rate rises then falls with temperature | (S) Explain with kinetic energy, shape and fit, effective collisions, denaturation |
+| (S) Effect of pH | (S) Explain in terms of shape and fit and denaturation |
+| Rate from graph / time taken | Calculate rate; describe and explain data |

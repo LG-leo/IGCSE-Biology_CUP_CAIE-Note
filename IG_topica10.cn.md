@@ -250,3 +250,23 @@
 ---
 
 > 本文档依据 CAIE 0610 (2026–2028) 考纲逐条编写：正文与附录 D 的题目均落在 10.1 的 Core 与 Supplement 条款范围内，**没有**需要标注为「（超纲拓展）」的必学内容。
+
+---
+
+## 附录 F Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Pathogen vs transmissible disease | Describe each |
+| Route of transmission | State: direct contact (blood and body fluids), indirect (surfaces, food, animals, air) |
+| Body defences | Describe skin, nose hairs, mucus, stomach acid, white blood cells |
+| Control measures | Explain importance of clean water, hygienic food preparation, personal hygiene, waste disposal, sewage treatment |
+| (S) Active immunity | (S) Describe active immunity as antibody production in the body |
+| (S) Antigen and antibody | (S) State each pathogen has specific antigens; antibodies are proteins with complementary shape that bind antigens and destroy or mark pathogens |
+| (S) Gained by infection or vaccination | (S) Explain active immunity gained after infection or by vaccination |
+| (S) Vaccination | (S) Outline: weakened pathogens/antigens, immune response by lymphocytes, memory cells give long-term immunity; explain role in controlling spread |
+| (S) Passive immunity | (S) Explain: short-term, antibodies from another individual (placenta, breast milk), no memory cells |
+| (S) Breast-feeding | (S) Explain importance for passive immunity in infants |
+| (S) Cholera | (S) Describe: bacterium in contaminated water; explain toxin → chloride ions secreted → osmosis of water into gut → diarrhoea, dehydration, ion loss |

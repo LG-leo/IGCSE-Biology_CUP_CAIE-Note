@@ -440,6 +440,17 @@ Aa × aa → ½ Aa（显性）: ½ aa（隐性）= 1 : 1
 
 **共显性在这里如何体现：**Iᴬ 与 Iᴮ 之间**没有显隐性关系**，杂合子 IᴬIᴮ 的两个等位基因**各自完整表达**——红细胞表面同时出现 A 抗原和 B 抗原，所以表现型是 AB 型。这既不是"Iᴬ 压过 Iᴮ"，也不是"混出一个中间型抗原"，而是两条指令各做各的、结果并存。反过来看 Iᴬ 与 i、Iᴮ 与 i 的关系：i 不产生任何抗原，杂合时血型完全由那条能产生抗原的等位基因决定（Iᴬi → A 型，Iᴮi → B 型），所以 Iᴬ、Iᴮ 对 i 都是**显性**。
 
+**示例 3（共显性 · 四型齐出）：Iᴬi（A 型） × Iᴮi（B 型）**
+
+| 配子 | Iᴬ | i |
+|:---|:---|:---|
+| **Iᴮ** | IᴬIᴮ（AB 型） | Iᴮi（B 型） |
+| **i** | Iᴬi（A 型） | ii（O 型） |
+
+- 表现型比 **1 AB : 1 A : 1 B : 1 O**，四种各占 **25%**；**O 型概率 = 1/4 = 25%**。
+- **为什么这一例必须单独记**：只有当**两个亲本都带 i** 时才会出现 O 型。示例 2 的 AB 型 × O 型只出 A、B 两型，**O 型永远不会出现**——这两个例子正是 Paper 4 最爱放在一起的对照。
+- **反推题**：题干说"一个 A 型父亲与一个 B 型母亲生出 O 型孩子"，可直接反推双亲基因型必为 **Iᴬi × Iᴮi**（各带一个 i）；若还问"再生一个 O 型孩子的概率"，答 1/4。
+
 **多等位基因 (multiple alleles) 说明**
 
 - ABO 血型基因在**群体中**有 **3 个**等位基因：**Iᴬ、Iᴮ、i**。考纲 17.4 Supplement 15 写作 **I^A、I^B、I^O**，其中 **I^O 与 i 完全等价**（都表示"不产生 A 抗原、也不产生 B 抗原"），本笔记统一用 i。
@@ -488,3 +499,30 @@ Inheritance (遗传)
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：遗传图谱 (pedigree) 分析、庞尼特方格 (Punnett square) 构建、概率计算是高频考点。单因子杂交 (monohybrid cross) 一律按 **17.4.5.4 的 7 步模板** 写（全文只此一套步数）：**① 亲本表现型 → ② 亲本基因型 → ③ 配子（每种配子及其比例）→ ④ Punnett 方格 → ⑤ 子代基因型及比例 → ⑥ 子代表现型及比例 → ⑦ 概率**。其中 **③ 配子行** 最常被漏写，但它才是"比例从哪来"的唯一交代。
 5. **跨 Topic 联系**：Topic 17 常与 **Topic 18 (Variation and selection)**（自然选择、变异来源）结合出题。
+
+---
+
+## 附录 C Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Chromosome, gene, allele terms | State chromosomes are DNA with genes; define gene (length of DNA coding for a protein) and allele |
+| Sex determination | Describe XX/XY inheritance; use in a genetic diagram |
+| (S) Gene → protein | (S) Base sequence determines amino acid sequence; amino acid order gives protein shape |
+| (S) DNA controls cells | (S) Explain DNA controls proteins (enzymes, membrane carriers, receptors) |
+| (S) Making a protein | (S) Explain: gene stays in nucleus, mRNA copy, moves to cytoplasm, ribosome assembles amino acids |
+| (S) Gene expression | (S) Explain most cells have the same genes but only express some |
+| (S) Haploid and diploid | (S) Describe each; 23 pairs of chromosomes in human diploid cells |
+| Mitosis | Describe: nuclear division giving genetically identical cells; roles in growth, repair, replacement, asexual reproduction |
+| (S) Chromosome copying | (S) Replication before mitosis; copies separate, keeping chromosome number |
+| (S) Stem cells | (S) Describe unspecialised cells dividing by mitosis that can become specialised |
+| Meiosis | State it makes gametes; (S) describe as reduction division giving genetically different cells |
+| Terms: genotype, phenotype, homozygous, heterozygous, dominant, recessive | Describe each; pure-breeding |
+| Predict the result of a cross | Complete a genetic diagram; Punnett square; ratios limited to 1:1 and 3:1 |
+| Pedigree | Interpret a pedigree for a given characteristic |
+| (S) Test cross | (S) Explain how to identify an unknown genotype |
+| (S) Codominance | (S) Describe; use in crosses |
+| (S) ABO blood groups | (S) Explain with alleles IA, IB, Io |
+| (S) Sex-linkage | (S) Describe sex-linked characteristics; red-green colour blindness; use in crosses |

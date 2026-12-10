@@ -301,3 +301,29 @@
 2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：食物测试（Benedict’s、碘液、双缩脲、乙醇乳化）见 **Topic 4 → 4.1.2**；本章实验题多为“解释胆汁的乳化作用 / 解释小肠的适应特征”，熟悉实验设计、变量控制、结果解释即可。
+
+---
+
+## 附录 E Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| What is a balanced diet | Describe a balanced diet |
+| Source and importance of a nutrient | State sources and importance of carbohydrates, fats, proteins, vitamins C and D, calcium, iron, fibre, water |
+| Cause of scurvy or rickets | State the causes of scurvy and rickets |
+| Label the digestive system | Identify mouth, oesophagus, stomach, small intestine (duodenum, ileum), large intestine (colon, rectum, anus), salivary glands, pancreas, liver, gall bladder |
+| Match process to definition | Define ingestion, digestion, absorption, assimilation, egestion |
+| Physical vs chemical digestion | Describe physical digestion; why it increases surface area for enzymes |
+| Types and functions of teeth | Identify incisors, canines, premolars, molars; give functions |
+| Tooth structure | Describe enamel, dentine, pulp, nerves, blood vessels, cement |
+| Role of the stomach | Describe the stomach's role in physical digestion |
+| Chemical digestion definition | Describe chemical digestion: large insoluble to small soluble molecules |
+| Enzyme / substrate / product table | Amylase (starch → sugars), protease (protein → amino acids), lipase (fats → fatty acids + glycerol); where secreted and where they act |
+| Role of hydrochloric acid | Kill microorganisms; give acidic pH for enzymes |
+| (S) Starch digestion | (S) Amylase → maltose; maltase → glucose on the small intestine lining |
+| (S) Protein digestion | (S) Pepsin (acid, stomach) and trypsin (alkaline, small intestine) |
+| (S) Bile | (S) Outline bile emulsifying fats to increase surface area; explain bile as alkaline, neutralising stomach acid |
+| Where nutrients are absorbed | State small intestine absorbs nutrients; most water is absorbed there, some in the colon |
+| (S) Villus adaptation | (S) Explain villi and microvilli increasing surface area; describe villus structure; roles of capillaries and lacteals |

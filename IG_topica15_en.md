@@ -102,6 +102,28 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 
 ---
 
+### 15.1.5 🔹 Data question: the bacterial population before and after an antibiotic (common in Paper 4)
+
+| Step | What to write |
+|:---|:---|
+| ① Check the y-axis | Is it "total bacteria" or "proportion of resistant bacteria"? The two can move in opposite directions |
+| ② Find the treatment point | The stem usually marks "antibiotic added" with an arrow: numbers fall sharply there while the resistant proportion rises |
+| ③ Describe in phases | Before: slow rise (log phase). Just after: sharp fall (susceptible bacteria killed). Then: resistant bacteria survive, reproduce, numbers recover — but the **resistant proportion is far higher** |
+| ④ One-line conclusion | The antibiotic **selected** individuals that were already resistant; it did not "induce" resistance |
+
+**Two typical questions**:
+
+- *Describe the change in the number of bacteria between 0 and 8 hours.* → quote **figures + units + trend words** ("fell from 5.0 × 10⁶ to 0.8 × 10⁶ cm⁻³, then rose again"); "decreased then increased" earns nothing for description.
+- *Explain why the proportion of resistant bacteria increased.* → variation comes first (a few bacteria already carry a resistance gene) → the antibiotic kills the susceptible ones → resistant bacteria survive, reproduce and pass the gene on → the proportion rises from generation to generation.
+
+### 15.1.6 ⛔ OUT OF SYLLABUS · Context material (heroin / alcohol / tobacco)
+
+> ⛔ **OUT OF SYLLABUS**: the current CAIE 0610 (2026–2028) 15.1 has only five statements (definition of a drug; antibiotics for bacterial infections; resistance; antibiotics do not affect viruses; limiting resistance). **The specific effects of heroin, alcohol and tobacco are not among them** — they can only appear as **context in a question stem**.
+>
+> - **Do not memorise** addiction mechanisms, withdrawal symptoms or organ-by-organ damage: these are textbook and other-board material, not current 0610 statements.
+> - **Do be able to** recognise such a substance as an **example** of "a drug = any substance taken into the body that modifies or affects chemical reactions in the body" (the 15.1.1 point).
+> - **If the stem supplies information**, answer from the stem and add nothing.
+
 ## Appendix B Glossary
 
 | Term | Definition |
@@ -139,3 +161,17 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 ---
 
 > Written against the CAIE 0610 (2026–2028) syllabus section by section; content outside the syllabus is labelled *(Beyond syllabus)*.
+
+---
+
+## Appendix D Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Definition of a drug | Describe a drug as any substance taken into the body that modifies or affects chemical reactions |
+| Use of antibiotics | Describe use for bacterial infections |
+| Antibiotics and viruses | State antibiotics kill bacteria but do not affect viruses |
+| Resistance | State some bacteria are resistant, reducing effectiveness |
+| (S) Limiting resistance | (S) Explain how using antibiotics only when essential limits resistant bacteria such as MRSA |

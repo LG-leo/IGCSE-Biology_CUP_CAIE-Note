@@ -292,3 +292,29 @@ A single villus contains:
 ---
 
 > Written against the CAIE 0610 (2026–2028) syllabus section by section; content outside the syllabus is labelled *(Beyond syllabus)*.
+
+---
+
+## Appendix D Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| What is a balanced diet | Describe a balanced diet |
+| Source and importance of a nutrient | State sources and importance of carbohydrates, fats, proteins, vitamins C and D, calcium, iron, fibre, water |
+| Cause of scurvy or rickets | State the causes of scurvy and rickets |
+| Label the digestive system | Identify mouth, oesophagus, stomach, small intestine (duodenum, ileum), large intestine (colon, rectum, anus), salivary glands, pancreas, liver, gall bladder |
+| Match process to definition | Define ingestion, digestion, absorption, assimilation, egestion |
+| Physical vs chemical digestion | Describe physical digestion; why it increases surface area for enzymes |
+| Types and functions of teeth | Identify incisors, canines, premolars, molars; give functions |
+| Tooth structure | Describe enamel, dentine, pulp, nerves, blood vessels, cement |
+| Role of the stomach | Describe the stomach's role in physical digestion |
+| Chemical digestion definition | Describe chemical digestion: large insoluble to small soluble molecules |
+| Enzyme / substrate / product table | Amylase (starch → sugars), protease (protein → amino acids), lipase (fats → fatty acids + glycerol); where secreted and where they act |
+| Role of hydrochloric acid | Kill microorganisms; give acidic pH for enzymes |
+| (S) Starch digestion | (S) Amylase → maltose; maltase → glucose on the small intestine lining |
+| (S) Protein digestion | (S) Pepsin (acid, stomach) and trypsin (alkaline, small intestine) |
+| (S) Bile | (S) Outline bile emulsifying fats to increase surface area; explain bile as alkaline, neutralising stomach acid |
+| Where nutrients are absorbed | State small intestine absorbs nutrients; most water is absorbed there, some in the colon |
+| (S) Villus adaptation | (S) Explain villi and microvilli increasing surface area; describe villus structure; roles of capillaries and lacteals |

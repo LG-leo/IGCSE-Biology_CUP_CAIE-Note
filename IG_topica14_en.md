@@ -480,3 +480,37 @@ A **tropism** is a directional growth response of a plant, in which the directio
 ---
 
 > Written against the CAIE 0610 (2026–2028) syllabus section by section; content outside the syllabus is labelled *(Beyond syllabus)*.
+
+---
+
+## Appendix D Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Parts of the nervous system | Describe CNS (brain, spinal cord) and PNS; role in coordination and regulation |
+| Neurone type | Identify sensory, relay, motor neurones; state impulses are electrical |
+| Order of a reflex arc | Describe: receptor, sensory neurone, relay neurone, motor neurone, effector |
+| Reflex vs voluntary | Describe a reflex as automatic and rapid; effectors are muscles and glands |
+| (S) Synapse | (S) Describe structure (vesicles, neurotransmitter, gap, receptor proteins); events at a synapse; one-way travel |
+| Sense organs | Describe receptor cells responding to light, sound, touch, temperature, chemicals |
+| Label the eye | Identify cornea, iris, pupil, lens, retina, optic nerve, blind spot; state each function |
+| Pupil reflex | Explain pupil reflex (changes in light intensity and pupil diameter) |
+| (S) Pupil reflex muscles | (S) Antagonistic circular and radial muscles |
+| (S) Accommodation | (S) Explain near and distant viewing: ciliary muscles, suspensory ligaments, lens shape, refraction |
+| (S) Rods and cones, fovea | (S) Describe distribution; rods for night vision, three types of cones for colour; fovea function |
+| Define hormone | Describe: made by a gland, carried in blood, acts on target organs |
+| Glands and hormones | Adrenal glands (adrenaline), pancreas (insulin), testes (testosterone), ovaries (oestrogen) |
+| Effects of adrenaline | Describe: increased breathing rate, heart rate, pupil diameter |
+| Nervous vs hormonal control | Compare speed of action and duration of effect |
+| (S) Glucagon; adrenaline and glucose | (S) State glucagon is secreted by the pancreas; adrenaline increases blood glucose and heart rate |
+| Define homeostasis | Describe maintenance of a constant internal environment |
+| Insulin | State insulin decreases blood glucose |
+| (S) Negative feedback | (S) Explain with reference to a set point |
+| (S) Blood glucose control | (S) Describe role of the liver, insulin and glucagon |
+| (S) Type 1 diabetes | (S) Outline treatment |
+| (S) Skin diagram | (S) Identify hairs, hair erector muscles, sweat glands, receptors, sensory neurones, blood vessels, fatty tissue |
+| (S) Temperature control | (S) Describe insulation, sweating, shivering, role of the brain, vasodilation and vasoconstriction |
+| Define gravitropism and phototropism | Describe responses in shoots and roots; investigate |
+| (S) Auxin | (S) Explain chemical control: made in shoot tip, diffuses, unequally distributed by light and gravity, stimulates cell elongation |

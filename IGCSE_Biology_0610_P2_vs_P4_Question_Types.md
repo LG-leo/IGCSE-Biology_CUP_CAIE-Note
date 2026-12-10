@@ -448,4 +448,10 @@ Diffusion, osmosis, food tests, enzyme rates, indicators (hydrogencarbonate, lit
 
 ## Not in the current syllabus (may appear as context only)
 
-Heroin, alcohol, tobacco and smoking effects; contraception methods; dialysis and kidney transplant; reaction-time investigations; malaria and sickle-cell as taught content; herd immunity; kwashiorkor and energy requirement tables; tooth decay; peristalsis; yoghurt and Lactobacillus; Type 2 diabetes.
+> **2026-12 修订（本清单的一处纠错）**：`herd immunity` 已从本清单**移除**——它虽不是考纲里的
+> 具名术语，但 10.1 Supplement 12 要求 "Explain the role of vaccination in controlling the spread
+> of disease"，群体免疫正是这条要求的机制解释，属**要写**的内容。
+> 另：`dialysis`、`smoking`、`alcohol` 三词在考纲里出现但语义不同（= dialysis tubing 渗析袋 /
+> 冠心病风险因素 / 发酵产物），用关键词 grep 判"是否超纲"时不要被这三个词误伤。
+
+Heroin, alcohol, tobacco and smoking effects; contraception methods; dialysis and kidney transplant; reaction-time investigations; malaria and sickle-cell as taught content; kwashiorkor and energy requirement tables; tooth decay; peristalsis; yoghurt and Lactobacillus; Type 2 diabetes.

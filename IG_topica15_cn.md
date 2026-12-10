@@ -102,6 +102,28 @@
 
 ---
 
+### 15.1.5 🔹 数据题：用药前后细菌种群的变化（Paper 4 常见）
+
+| 读图步骤 | 要写什么 |
+|:---|:---|
+| ① 看纵轴 | 是"细菌总数"还是"耐药菌所占比例"？两者趋势可以相反 |
+| ② 找用药时点 | 题干通常用箭头标出"加入抗生素"：箭头处总数骤降，而耐药比例上升 |
+| ③ 分段描述 | 加药前：缓慢上升（对数生长期）；加药后：总数骤降（敏感菌被杀）；随后：耐药菌存活、繁殖，总数回升，但**耐药比例显著升高** |
+| ④ 一句话结论 | 抗生素**选择**了本来就存在的耐药个体，不是"诱导细菌产生耐药性" |
+
+**两个典型问法**：
+
+- *Describe the change in the number of bacteria between 0 and 8 hours.* → 必须**引用数值 + 单位 + 趋势词**（"fell from 5.0 × 10⁶ to 0.8 × 10⁶ cm⁻³, then rose again"），只写 "decreased then increased" 拿不到描述分。
+- *Explain why the proportion of resistant bacteria increased.* → 变异在先（个别细菌本来就有耐药基因）→ 抗生素杀死敏感菌 → 耐药菌存活并繁殖、把耐药基因传给后代 → 比例逐代上升。
+
+### 15.1.6 ⛔ OUT OF SYLLABUS · 常见情境素材（heroin / alcohol / tobacco）
+
+> ⛔ **OUT OF SYLLABUS**：现行 CAIE 0610（2026–2028）15.1 只有 5 条条文（drug 的定义、抗生素用于细菌感染、耐药性、抗生素对病毒无效、限制耐药菌）。**heroin / alcohol / tobacco 的具体影响不在这些条文内**，只可能作为**题干情境**出现（例如"某患者使用 heroin 后……"）。
+>
+> - **不要背**：成瘾机制、戒断症状、对各器官的损害——这些是教材与其它考试局的常见内容，不是 0610 当前条文。
+> - **要会做**：把它当作"drug = 摄入体内并改变或影响体内化学反应的物质"的一个**例子**来识别（这是 15.1.1 的考点）。
+> - **若题干给了具体信息**：按题干信息作答，不额外发挥。
+
 ## 附录 B 词汇表 (Glossary)
 
 | 术语 | 定义 |
@@ -148,3 +170,17 @@
 2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **跨 Topic 联系**：Topic 15 常与 **Topic 18 (Variation and selection)** 结合出题（抗生素耐药性是自然选择的经典例子）。
+
+---
+
+## 附录 E Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Definition of a drug | Describe a drug as any substance taken into the body that modifies or affects chemical reactions |
+| Use of antibiotics | Describe use for bacterial infections |
+| Antibiotics and viruses | State antibiotics kill bacteria but do not affect viruses |
+| Resistance | State some bacteria are resistant, reducing effectiveness |
+| (S) Limiting resistance | (S) Explain how using antibiotics only when essential limits resistant bacteria such as MRSA |

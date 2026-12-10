@@ -291,3 +291,19 @@
 2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **跨 Topic 联系**：Topic 13 常与 **Topic 7 (Human nutrition)**、**Topic 9 (Transport in animals)**、**Topic 12 (Respiration)** 结合出题。
+
+---
+
+## 附录 D Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Which organ excretes CO2 / urea | State CO2 excreted by the lungs; kidneys excrete urea, excess water and ions |
+| Label the urinary system | Identify kidneys, ureters, bladder, urethra |
+| (S) Kidney section | (S) Identify cortex and medulla |
+| (S) Nephron | (S) Outline: glomerulus filtration; reabsorption of all glucose, some ions, most water; urine contains urea, excess water and ions |
+| (S) Liver and amino acids | (S) Describe assimilation of amino acids into proteins; urea formed in the liver |
+| (S) Deamination | (S) Describe removal of the nitrogen-containing part to form urea |
+| (S) Why excrete urea | (S) Explain importance of excretion: toxicity of urea |

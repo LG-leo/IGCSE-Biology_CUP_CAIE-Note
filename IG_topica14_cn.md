@@ -489,3 +489,37 @@
 2. **Paper 4 (理论题)**：重点复习 **附录 C 常见考试错误与纠正**（本 Topic 暂无独立答题模板节）。按评分标准写出 **关键词链**，用 "explain" 时给出 **原因 → 结果** 因果链。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **跨 Topic 联系**：Topic 14 常与 **Topic 5 (Enzymes)**、**Topic 9 (Transport in animals)**、**Topic 12 (Respiration)** 结合出题（如运动时心率/呼吸率变化、肾上腺素作用）。
+
+---
+
+## 附录 E Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Parts of the nervous system | Describe CNS (brain, spinal cord) and PNS; role in coordination and regulation |
+| Neurone type | Identify sensory, relay, motor neurones; state impulses are electrical |
+| Order of a reflex arc | Describe: receptor, sensory neurone, relay neurone, motor neurone, effector |
+| Reflex vs voluntary | Describe a reflex as automatic and rapid; effectors are muscles and glands |
+| (S) Synapse | (S) Describe structure (vesicles, neurotransmitter, gap, receptor proteins); events at a synapse; one-way travel |
+| Sense organs | Describe receptor cells responding to light, sound, touch, temperature, chemicals |
+| Label the eye | Identify cornea, iris, pupil, lens, retina, optic nerve, blind spot; state each function |
+| Pupil reflex | Explain pupil reflex (changes in light intensity and pupil diameter) |
+| (S) Pupil reflex muscles | (S) Antagonistic circular and radial muscles |
+| (S) Accommodation | (S) Explain near and distant viewing: ciliary muscles, suspensory ligaments, lens shape, refraction |
+| (S) Rods and cones, fovea | (S) Describe distribution; rods for night vision, three types of cones for colour; fovea function |
+| Define hormone | Describe: made by a gland, carried in blood, acts on target organs |
+| Glands and hormones | Adrenal glands (adrenaline), pancreas (insulin), testes (testosterone), ovaries (oestrogen) |
+| Effects of adrenaline | Describe: increased breathing rate, heart rate, pupil diameter |
+| Nervous vs hormonal control | Compare speed of action and duration of effect |
+| (S) Glucagon; adrenaline and glucose | (S) State glucagon is secreted by the pancreas; adrenaline increases blood glucose and heart rate |
+| Define homeostasis | Describe maintenance of a constant internal environment |
+| Insulin | State insulin decreases blood glucose |
+| (S) Negative feedback | (S) Explain with reference to a set point |
+| (S) Blood glucose control | (S) Describe role of the liver, insulin and glucagon |
+| (S) Type 1 diabetes | (S) Outline treatment |
+| (S) Skin diagram | (S) Identify hairs, hair erector muscles, sweat glands, receptors, sensory neurones, blood vessels, fatty tissue |
+| (S) Temperature control | (S) Describe insulation, sweating, shivering, role of the brain, vasodilation and vasoconstriction |
+| Define gravitropism and phototropism | Describe responses in shoots and roots; investigate |
+| (S) Auxin | (S) Explain chemical control: made in shoot tip, diffuses, unequally distributed by light and gravity, stimulates cell elongation |

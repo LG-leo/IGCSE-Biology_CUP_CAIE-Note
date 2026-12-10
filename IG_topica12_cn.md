@@ -302,3 +302,23 @@
 - 写「酶被高温杀死」→ 应写 **denatured（变性）**，且 **不可逆**。
 - 写「无氧呼吸与有氧呼吸释放的能量一样多」→ 无氧呼吸**少得多**，因为葡萄糖没有被彻底分解。
 - 把「呼吸作用增强」写成「呼吸加快」→ 前者是细胞内的化学反应，后者是通气动作。
+
+---
+
+## 附录 C Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Uses of energy | State: muscle contraction, protein synthesis, cell division, active transport, growth, nerve impulses, constant body temperature |
+| Definition of aerobic respiration | Describe aerobic respiration as using oxygen to break down nutrients and release energy |
+| Aerobic word equation | glucose + oxygen → carbon dioxide + water |
+| (S) Balanced equation | (S) C6H12O6 + 6O2 → 6CO2 + 6H2O |
+| Definition of anaerobic respiration | Describe breakdown without oxygen |
+| Energy released: aerobic vs anaerobic | State anaerobic releases much less energy per glucose |
+| Yeast or muscle equation | Yeast: glucose → alcohol + carbon dioxide; muscles: glucose → lactic acid |
+| (S) Balanced anaerobic equation | (S) C6H12O6 → 2C2H5OH + 2CO2 |
+| (S) Oxygen debt | (S) State lactic acid builds up causing an oxygen debt |
+| (S) Recovery after exercise | (S) Outline: fast heart rate carries lactic acid to the liver; deeper, faster breathing supplies oxygen; aerobic respiration of lactic acid in the liver |
+| Effect of temperature on yeast | Investigate and describe the effect of temperature on respiration in yeast |

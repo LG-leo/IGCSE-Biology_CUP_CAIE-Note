@@ -272,3 +272,24 @@
 2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：Topic 6是实验题高频考点——光合作用实验（水生植物气泡计数、碘液淀粉测试、去淀粉处理、碳酸氢盐指示剂颜色变化）。熟悉实验设计、变量控制（光强、CO₂浓度、温度）、结果解释和安全注意事项（乙醇易燃，使用水浴加热）。
+
+---
+
+## 附录 D Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Photosynthesis word equation | State word equation (carbon dioxide + water → glucose + oxygen, light and chlorophyll) |
+| (S) Balanced equation | (S) 6CO2 + 6H2O → C6H12O6 + 6O2 |
+| Where chlorophyll is found | State chlorophyll is a green pigment in chloroplasts and transfers light energy to chemical energy |
+| Fate of glucose | Outline: starch store, cellulose for cell walls, respiration, sucrose in phloem, nectar |
+| Why nitrate / magnesium is needed | Explain: nitrate for amino acids, magnesium for chlorophyll |
+| Experiment needing chlorophyll, light or CO2 | Investigate need for chlorophyll, light and CO2 with controls (e.g. starch test on a leaf) |
+| Effect of light, CO2 or temperature on rate | Investigate and describe effects on rate of photosynthesis |
+| Hydrogencarbonate indicator colour in light/dark | Describe gas exchange in an aquatic plant using indicator solution |
+| (S) Which factor is limiting | (S) Identify and explain limiting factors in different conditions (graphs, plateau) |
+| Label a leaf section | Identify leaf structures: cuticle, epidermis, palisade, spongy mesophyll, air spaces, guard cells, stomata, vascular bundle, xylem, phloem, chloroplasts |
+| Why leaves are broad and thin | Explain large surface area and thinness as adaptations |
+| Adaptation of a leaf layer | Explain how each listed structure adapts the leaf for photosynthesis |

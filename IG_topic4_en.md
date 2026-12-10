@@ -168,6 +168,31 @@ The five points below explain where the colour comes from, to help you remember 
 
 ---
 
+#### 4.1.2.8 Reading a results table — deducing what a sample contains (P2 matching / P4 deduction)
+
+Single-point questions only ask "which reagent turns what colour", but Paper 4 often gives a **multi-row results table** and asks you to work back to the food or the nutrients. The rule is simple: **every positive cell must be explained, and the negative cells must not contradict it**.
+
+| Sample | Iodine (starch) | Benedict's (reducing sugar) | Biuret (protein) | Ethanol emulsion (fat) | DCPIP (vitamin C) |
+|:---|:---|:---|:---|:---|:---|
+| A | blue-black | brick red | purple | no white layer | stays blue |
+| B | brown/yellow | blue | purple | white emulsion | decolourised |
+| C | blue-black | blue | purple | no white layer | decolourised |
+| D | brown/yellow | brick red | blue | no white layer | decolourised |
+
+**Reasoning chain (write it in this order and you cannot lose the marks)**
+
+1. **Positives first**: A = starch + reducing sugar + protein; B = protein + fat + vitamin C; C = starch + protein + vitamin C; D = reducing sugar + vitamin C.
+2. **Then use the negatives to exclude**: B's brown/yellow iodine ⇒ no starch; D's blue Biuret ⇒ no protein.
+3. **Name the food**: A ≈ potato or bread (starch, a little reducing sugar, traces of protein); D ≈ fruit juice (reducing sugar + vitamin C, no starch, no protein).
+4. **One-line conclusion**: sample X contains … and does not contain … (state both the positives and the negatives).
+
+**Four classic traps**
+
+- **Benedict's must be heated in a water bath**; omitting the heating loses the method mark. The brick-red colour is **copper(I) oxide precipitate**, not just "turns red".
+- **Biuret goes blue → purple**, it does not "turn blue": blue is the negative result, so writing "blue means protein" is exactly backwards.
+- **Iodine positive is blue-black**, not purple (purple belongs to Biuret); brown/yellow is negative (the iodine's own colour).
+- **DCPIP decolourised = vitamin C present** (faster decolourisation / less sample = more vitamin C); staying blue means **absent**.
+
 ### 4.1.3 Carbohydrates
 
 #### 4.1.3.1 Sugars named in the statements
@@ -298,3 +323,18 @@ The five points below explain where the colour comes from, to help you remember 
 ---
 
 > This document covers **all** IGCSE Biology Topic 4 content for the 2026–2028 syllabus. It also includes the high‑frequency **monosaccharide/disaccharide/polysaccharide** classification that appears in past papers. For other topics, please refer to the respective notes.
+
+---
+
+## Appendix C Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Elements in carbohydrates, fats, proteins | List the elements in each |
+| Which small molecules make which large molecule | State: starch, glycogen, cellulose from glucose; proteins from amino acids; fats and oils from fatty acids and glycerol |
+| Positive result colour of a test | Describe each food test: iodine (starch), Benedict's (reducing sugars), biuret (protein), ethanol emulsion (fats/oils), DCPIP (vitamin C) |
+| Match a test to a nutrient | Interpret a table of test results and identify the food |
+| (S) DNA diagram: identify features | (S) Describe DNA: two strands, double helix, bases, bonds between pairs |
+| (S) Base pairing | (S) A pairs with T, C with G; complete a complementary strand |

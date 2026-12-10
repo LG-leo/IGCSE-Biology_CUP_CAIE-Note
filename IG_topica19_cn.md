@@ -239,6 +239,28 @@
 
 ---
 
+#### 19.2.5.4 能量传递效率怎么算（Paper 4 计算题模板）
+
+**公式**（分子分母必须是**同一种能量口径**，通常 kJ m⁻² yr⁻¹）：
+
+    energy transfer efficiency = (energy in the next trophic level ÷ energy in this trophic level) × 100%
+
+**算例**：生产者 5000 kJ m⁻² yr⁻¹，初级消费者 600 kJ m⁻² yr⁻¹
+→ 600 ÷ 5000 × 100% = **12.0%**（保留 1 位小数；答案必须带 %）
+
+| 题目怎么问 | 怎么算 |
+|:---|:---|
+| 求传递效率 | 下一级 ÷ 本级 × 100% |
+| 已知效率，求下一级能拿到多少 | 本级能量 × 效率 |
+| 已知下一级能量与效率，反推本级 | 下一级 ÷ 效率 |
+
+**四条必错点**：
+
+1. 用**个体数或生物量**代替能量（三者不可混算，数量金字塔/生物量金字塔的数字不能拿来算效率）；
+2. 忘记 **×100%**，把 0.12 或 "12" 当答案；
+3. 上下级**单位不统一**（kJ 与 J、m⁻² 与 m⁻³、yr⁻¹ 与 day⁻¹ 混用）；
+4. 把"摄入量"当"同化量"——粪便、排泄物里未被同化的那部分能量**没有**进入下一营养级，分子要用同化量。
+
 ## 19.3 养分循环 (Nutrient cycles)
 
 ### 19.3.1 🔹 碳循环 (Carbon Cycle) — 核心
@@ -367,6 +389,28 @@
 
 ---
 
+### 19.4.5 ⛔ OUT OF SYLLABUS · 取样方法（quadrat / belt transect / capture-recapture）
+
+> ⛔ **OUT OF SYLLABUS**：CAIE 0610（2026–2028）考纲 19.4 的 6 条 Core + 3 条 Supplement 里**没有**样方、样带、标志重捕（对 `syllabus_whole.md` 全文检索 quadrat / transect / sampling / capture-recapture 均 0 命中）。本节仅作**拓展**与"题目给出这种情境时怎么答"的准备，**不要当必背考点**。
+
+**① 样方 quadrat（估计种群密度）**
+
+- **随机取样**：把区域画成网格，用随机数选坐标，避免"专挑长得好/好走的地方"。
+- 计数 → **密度 = 各样方平均个体数 × (总面积 ÷ 样方面积)**，单位 个 m⁻²。
+- 样方大小看对象：草本 0.25–1 m²，灌木 4–25 m²；压线的个体只计"左边和下边"，避免重复计数。
+
+**② 样带 belt transect（看沿梯度的分布）**
+
+- 拉一条基线，沿基线每隔固定距离放样方，记录物种与数量 → 得到"离某个因素的距离 vs 数量"的关系（例如离树荫越远，苔藓越少）。
+
+**③ 标志重捕 capture-recapture（估计种群大小）**
+
+- 捕 n₁ 只 → 标记 → 放回 → 充分混匀 → 再捕 n₂ 只，其中 m 只有标记。
+- 估计总数 **N = (n₁ × n₂) ÷ m**。
+- **三个假设**（写出来才拿满分）：① 标记不影响存活与被捕；② 标记个体与未标记个体充分混合；③ 期间没有迁入、迁出、出生与死亡。
+
+**④ 与考纲的关系**：考纲只要求"识别影响种群增长率的因素"（19.4 Core 4）与"解读种群增长曲线"（19.4 Core 5–6）。取样方法是**方法学延伸**；若 Paper 4 的题干直接给出取样数据，按题干定义作答即可。
+
 ## 附录 A 知识框架速览
 
 ```
@@ -442,3 +486,28 @@
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：Topic 19常结合**种群调查（样方法）**、**食物网分析**、**碳/氮循环图表分析**出题。熟悉实验设计、变量控制、结果解释。
 5. **跨 Topic 联系**：Topic 19 常与 **Topic 20 (Human influences on ecosystems)** 结合出题（如富营养化、温室效应、生物多样性保护）。
+
+---
+
+## 附录 E Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Energy source | State the Sun is the main energy input |
+| Energy flow | Describe flow through organisms and eventual transfer to the environment |
+| Food chain / web | Construct and interpret; describe a food chain as energy transfer starting with a producer |
+| Definitions | Producer, consumer (primary to quaternary), herbivore, carnivore, decomposer, trophic level |
+| Effect of removing an organism | Use chains/webs to describe effects of overharvesting and introduced species |
+| Pyramids of numbers and biomass | Draw, describe, interpret; discuss advantage of biomass over numbers |
+| (S) Pyramid of energy | (S) Draw, describe, interpret; discuss advantages over number and biomass |
+| (S) Efficiency of energy transfer | (S) Explain why transfer is inefficient; why chains rarely exceed five trophic levels |
+| (S) Crops vs livestock | (S) Explain why eating crop plants is more energy efficient than eating livestock fed on crops |
+| Carbon cycle | Describe: photosynthesis, respiration, feeding, decomposition, fossil fuels, combustion |
+| (S) Nitrogen cycle | (S) Describe: decomposition to ammonium, nitrification, fixation (lightning, bacteria), nitrate uptake, protein synthesis, feeding, deamination, denitrification |
+| (S) Microorganisms in nitrogen cycle | (S) State roles: decomposition, nitrification, fixation, denitrification |
+| Population, community, ecosystem | Describe each |
+| Population growth factors | Food supply, competition, predation, disease |
+| Sigmoid growth curve | Identify lag, exponential, stationary, death phases; interpret graphs |
+| (S) Explain each phase | (S) Explain using limiting factors |

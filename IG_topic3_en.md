@@ -328,3 +328,27 @@ Syllabus 3.2 Core 5 requires you to “investigate and describe the effects on p
 | **Describe** | Say what it is and how it happens, in order; no reasons | "Describe diffusion as…" → net movement, down a concentration gradient, as a result of random movement | "from high to low concentration" (no *net*, no *random movement*) |
 | **Investigate** | A procedure you could follow + variables table + control + repeats | dialysis tubing (3.2.3.1), potato strips (3.2.3.2), agar blocks (3.1.4) | Conclusion only, with no method |
 | **Explain** | A causal chain, layer by layer | "Explain the effects on plant cells of immersing them in solutions of different concentrations" → water potential difference → direction of net water movement → change in turgor → turgid / flaccid / plasmolysed | Describing the state without comparing water potentials |
+
+---
+
+## Appendix D Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Is this diffusion, osmosis or active transport | Define each process and give examples |
+| Direction of movement from a concentration diagram | Describe diffusion as net movement down a gradient due to random movement |
+| Energy source for diffusion | State that the energy comes from kinetic energy of molecules |
+| Effect of surface area, temperature, gradient or distance on diffusion | Investigate and describe factors affecting diffusion; interpret data |
+| Importance of diffusion of gases and solutes | Describe importance in organisms |
+| Role of water as a solvent | Describe water as a solvent in digestion, excretion and transport |
+| Dialysis tubing result | Investigate osmosis: describe and explain changes in mass/length; % change; plot a graph |
+| Plant tissue in different solutions | Describe effects on plant tissue; read the point of no change from a graph |
+| Plants supported by turgor | State plants are supported by water pressure on the cell wall |
+| (S) Water potential direction of movement | (S) Define osmosis using water potential and partially permeable membrane |
+| (S) Turgid, flaccid, plasmolysed cells | (S) Explain using turgor pressure, turgid, flaccid, plasmolysis |
+| (S) Importance of osmosis in water uptake and loss | (S) Explain role of water potential and osmosis in organisms |
+| Active transport: against gradient, uses energy | Describe active transport using energy from respiration |
+| (S) Protein carriers; ion uptake by root hairs | (S) Explain importance of active transport; role of carrier proteins |
+| Surface area to volume ratio of blocks | Calculate SA:V (a maths requirement) and relate it to diffusion rate |

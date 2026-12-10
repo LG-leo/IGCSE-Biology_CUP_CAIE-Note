@@ -356,3 +356,24 @@
 | **Interpret** | 读图/读信息 → **提炼结论**，并说明依据 | 从图像或其它信息中看出某物种的适应性特征（18.2 **Core 2**） | 把图上的形态 **重复一遍**（"它有厚毛"）而没有说"这帮助它在 X 环境中做 Y" |
 
 **一句话总则**：`state` 给 **词**，`describe` 给 **链**，`explain` 给 **因果**，`outline` 给 **骨架**，`apply` 给 **套用**，`investigate` 给 **设计 + 结果**，`interpret` 给 **结论 + 依据**。
+
+---
+
+## 附录 G Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Define variation | Describe differences between individuals of a species |
+| Continuous vs discontinuous | State examples (body length and mass; ABO, pea shape and colour); causes (genes only vs genes + environment); investigate; histogram vs bar chart |
+| Mutation | Describe mutation as genetic change and the source of new alleles; ionising radiation and some chemicals increase the rate |
+| (S) Gene mutation | (S) Describe as a random change in the DNA base sequence |
+| (S) Sources of genetic variation | (S) Mutation, meiosis, random mating, random fertilisation |
+| Adaptive feature | Describe as an inherited feature helping survival and reproduction; interpret images of a species |
+| (S) Hydrophytes and xerophytes | (S) Explain their adaptive features |
+| Natural selection | Describe: variation, many offspring, struggle for survival, better adapted survive and breed, pass on alleles |
+| Selective breeding | Describe selection by humans, crossing, selecting offspring; outline over many generations; apply to a given context |
+| (S) Adaptation | (S) Describe as the process by which populations become better suited over generations |
+| (S) Antibiotic resistance | (S) Describe development of resistant bacteria as natural selection |
+| (S) Natural vs artificial selection | (S) Outline differences |

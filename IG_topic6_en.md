@@ -264,3 +264,24 @@ The leaf is the main organ of photosynthesis. Its structure is highly specialise
 ---
 
 > This document provides a **detailed explanation** of Topic 6, covering all syllabus points and structure‑function relationships. It is suitable for systematic learning and exam preparation.
+
+---
+
+## Appendix C Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Photosynthesis word equation | State word equation (carbon dioxide + water → glucose + oxygen, light and chlorophyll) |
+| (S) Balanced equation | (S) 6CO2 + 6H2O → C6H12O6 + 6O2 |
+| Where chlorophyll is found | State chlorophyll is a green pigment in chloroplasts and transfers light energy to chemical energy |
+| Fate of glucose | Outline: starch store, cellulose for cell walls, respiration, sucrose in phloem, nectar |
+| Why nitrate / magnesium is needed | Explain: nitrate for amino acids, magnesium for chlorophyll |
+| Experiment needing chlorophyll, light or CO2 | Investigate need for chlorophyll, light and CO2 with controls (e.g. starch test on a leaf) |
+| Effect of light, CO2 or temperature on rate | Investigate and describe effects on rate of photosynthesis |
+| Hydrogencarbonate indicator colour in light/dark | Describe gas exchange in an aquatic plant using indicator solution |
+| (S) Which factor is limiting | (S) Identify and explain limiting factors in different conditions (graphs, plateau) |
+| Label a leaf section | Identify leaf structures: cuticle, epidermis, palisade, spongy mesophyll, air spaces, guard cells, stomata, vascular bundle, xylem, phloem, chloroplasts |
+| Why leaves are broad and thin | Explain large surface area and thinness as adaptations |
+| Adaptation of a leaf layer | Explain how each listed structure adapts the leaf for photosynthesis |

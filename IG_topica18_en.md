@@ -333,3 +333,24 @@ Variation and Selection
 | **Interpret** | Read the diagram or information → **draw a conclusion**, and state the evidence | Recognising a species' adaptive features from an image or other information (18.2 **Core 2**) | Repeating the shapes in the picture ("it has thick fur") without saying "this helps it do X in environment Y" |
 
 **The one-line rule**: `state` = a **word**, `describe` = a **chain of points**, `explain` = **cause and effect**, `outline` = a **skeleton**, `apply` = **transfer to the new case**, `investigate` = **design + results**, `interpret` = **conclusion + evidence**.
+
+---
+
+## Appendix E Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Define variation | Describe differences between individuals of a species |
+| Continuous vs discontinuous | State examples (body length and mass; ABO, pea shape and colour); causes (genes only vs genes + environment); investigate; histogram vs bar chart |
+| Mutation | Describe mutation as genetic change and the source of new alleles; ionising radiation and some chemicals increase the rate |
+| (S) Gene mutation | (S) Describe as a random change in the DNA base sequence |
+| (S) Sources of genetic variation | (S) Mutation, meiosis, random mating, random fertilisation |
+| Adaptive feature | Describe as an inherited feature helping survival and reproduction; interpret images of a species |
+| (S) Hydrophytes and xerophytes | (S) Explain their adaptive features |
+| Natural selection | Describe: variation, many offspring, struggle for survival, better adapted survive and breed, pass on alleles |
+| Selective breeding | Describe selection by humans, crossing, selecting offspring; outline over many generations; apply to a given context |
+| (S) Adaptation | (S) Describe as the process by which populations become better suited over generations |
+| (S) Antibiotic resistance | (S) Describe development of resistant bacteria as natural selection |
+| (S) Natural vs artificial selection | (S) Outline differences |

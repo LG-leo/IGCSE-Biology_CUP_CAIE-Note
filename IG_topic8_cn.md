@@ -54,6 +54,13 @@
 | Large vacuole / 大液泡 | Maintains osmotic gradient / 维持渗透梯度 |
 | High solute concentration / 高溶质浓度 | Keeps water potential low → water enters by osmosis / 保持低水势→水通过渗透进入 |
 
+> **🔍 在图上认出根毛细胞（P2 图像题 / P4 "identify and state the function" 的识图部分）**
+>
+> 1. **位置**：在根的**最外层（表皮）**，向**土壤方向向外伸出**；成片出现在根尖稍后的成熟区，不在根冠。
+> 2. **形状**：细胞**本身被拉长成细管状突起**（不是另外长出来的一根毛）；无叶绿体、细胞壁薄。
+> 3. **相邻关系**：外侧贴着土壤颗粒与空隙，内侧与皮层细胞相邻；内部有**大液泡**，细胞质贴壁。
+> 4. **最容易混淆的三种**：① **普通表皮细胞**——短、无突起；② **根冠细胞**——在根尖最前端、排列松散会脱落；③ **真菌菌丝**——有分枝、无大液泡、不是植物细胞。
+
 ### 8.2.2 水分吸收 (Water absorption)
 **Osmosis** — water moves from soil (high water concentration) into root hair cell (low water concentration). No energy needed. / **渗透作用** — 水从土壤（高水浓度）进入根毛细胞（低水浓度）。无需能量。
 
@@ -165,6 +172,7 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 
 **描述趋势的三句式（照着填，三句各占一个得分点）**
 1. **总体方向**：As … increases, the rate of transpiration **increases / decreases**. （先给方向）
+   - 若曲线**单调上升但增幅逐渐变小**，加一句 **"the increase is broadly progressive — a positive correlation, not a strict proportion"**（正相关 ≠ 成正比；这句本身就是 Paper 4 的描述分）
 2. **取数并带单位**：It rises **from 0.30 mm s⁻¹ to 0.70 mm s⁻¹** when the fan setting goes from 0 to 2. （必须引数据 + 单位）
 3. **机制**：This is because … , so …（把原因链接到第 1 句的结论上）
 > 若曲线出现**平台**，第 3 句改为：Above … the rate **levels off** because … is no longer limiting（例如叶被吹冷、或失水过快使气孔关闭）。
@@ -336,3 +344,25 @@ rate = 135 mm ÷ 300 s = **0.45 mm s⁻¹**（读作 0.45 毫米每秒）
 | 源与库的定义 + 例子 / Source vs sink definitions + examples | **Supplement**（8.4 S2） |
 | 韧皮部运输蔗糖 + 氨基酸 = translocation / Translocation | **Supplement**（8.4 S1） |
 | 同一器官在不同时期可兼作源与库 / The same organ may be source or sink at different times | **Supplement**（8.4 S3） |
+
+---
+
+## 附录 C Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Function of xylem vs phloem | State: xylem = water, mineral ions, support; phloem = sucrose and amino acids |
+| Position of xylem and phloem in a section | Identify them in sections of roots, stems and leaves of non-woody dicots |
+| (S) Xylem vessel structure | (S) Relate structure to function: lignin thick walls, no contents, no cross walls |
+| Identify a root hair cell | Identify and state function of root hair cells; large surface area increases uptake |
+| Path of water | Outline: root hair cells → root cortex → xylem → mesophyll cells |
+| Stain / dye experiment | Investigate the pathway of water using a stain |
+| Define transpiration | Describe as loss of water vapour from leaves; evaporation from mesophyll, diffusion through stomata |
+| Effect of temperature, wind on transpiration | Investigate and describe effects of temperature and wind speed |
+| (S) Role of air spaces, stomata | (S) Explain water loss in terms of internal surface area and size/number of stomata |
+| (S) Transpiration pull | (S) Explain upward movement of water in xylem: transpiration pull; cohesion between water molecules |
+| (S) Effect of humidity, temperature, wind | (S) Explain effects on transpiration rate |
+| (S) Why plants wilt | (S) Explain how and why wilting occurs |
+| (S) Translocation | (S) Describe translocation of sucrose and amino acids from sources to sinks; define source and sink; explain a part acting as both at different times |

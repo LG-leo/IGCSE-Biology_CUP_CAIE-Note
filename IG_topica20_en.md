@@ -122,7 +122,7 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 |------|-------------|
 | 1 | **Nitrate- and phosphate-containing fertiliser is washed into the water by rain** — fertiliser (or untreated sewage) is carried into rivers/lakes, so the availability of nitrate and other ions increases |
 | 2 | **Algae grow rapidly (algal bloom)** — algae and phytoplankton multiply quickly and cover the water surface |
-| 3 | **Algae cover the surface and block light → underwater plants die** — submerged plants receive no light, so photosynthesis stops and they die (**Beyond syllabus**) |
+| 3 | **Algae cover the surface and block light → underwater plants die** — submerged plants receive no light, so photosynthesis stops and they die (**not in the official 6-point list; accepted by textbooks and most mark schemes — write it**) |
 | 4 | **Decomposers multiply and break down the dead organic matter** — bacteria and fungi feed on the dead algae and plants and increase in number |
 | 5 | **Decomposers respire aerobically, using up dissolved oxygen** — decomposition consumes large amounts of dissolved oxygen |
 | 6 | **Dissolved oxygen decreases** — oxygen levels in the water drop dramatically |
@@ -133,9 +133,15 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 > ⚠️ **One single convention for numbering and for "how many points to write" (Appendix B and the single-point question section both follow it)**
 >
 > - **Officially required = 6 points** (20.3 Supplement 4): ① increased availability of nitrate and other ions → ② increased growth of producers → ③ increased **decomposition** after death of producers → ④ increased **aerobic respiration** by decomposers → ⑤ **reduction** in dissolved oxygen → ⑥ **death** of organisms requiring dissolved oxygen.
-> - The **7-step numbering** in this table exists so that the common textbook addition (shading) also has a place; in the table it is **step 3**, it is marked **(Beyond syllabus)** and is **optional**.
-> - **The mapping (learn it this way and the two sets never collide)**: official ①=table 1　official ②=table 2　**official ③=table 4**　**official ④=table 5**　**official ⑤=table 6**　**official ⑥=table 7**; **table step 3 (shading) has no official counterpart and is optional**.
-> - So: **writing 6 points (table steps 1, 2, 4, 5, 6, 7) earns full marks; step 3 neither gains nor loses marks.**
+> - The **7-step numbering** in this table exists so that the common textbook step (shading) also has a place; in the table it is **step 3**. The official 6-point list does not include it, but **textbooks and most mark schemes accept it — write it** (it cannot lose you a mark, and some schemes award one for it).
+> - **The mapping (learn it this way and the two sets never collide)**: official ①=table 1　official ②=table 2　**official ③=table 4**　**official ④=table 5**　**official ⑤=table 6**　**official ⑥=table 7**; **table step 3 (shading) has no official counterpart but is expected rather than optional**.
+> - So: **the official 6 points (table steps 1, 2, 4, 5, 6, 7) alone earn full marks; writing step 3 as well costs nothing and is safer.**
+
+**Three commonly examined consequences (textbook additions — write them)**
+
+- **Loss of biodiversity / species diversity**: a bloom changes community structure, and the less tolerant species disappear first → aquatic biodiversity falls.
+- **Algal blooms may release toxins**: some algae (e.g. cyanobacteria) produce toxins that kill fish and other aquatic animals directly, and can be passed along the food chain.
+- **Shading (step 3)**: not in the official 6 points, but accepted by textbooks and most mark schemes — **writing it cannot lose you a mark**.
 
 ### 20.3.3 🔹 Non-biodegradable Plastics
 
@@ -160,7 +166,7 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 **Natural greenhouse effect vs enhanced greenhouse effect:**
 
 - **Natural greenhouse effect**: steps 1-3 above are a **natural** process. Without it the Earth's average temperature would be far lower and life would be difficult to sustain; it is **not** caused by humans.
-- **Enhanced greenhouse effect**: human activities (burning fossil fuels, deforestation, agriculture) have **increased the concentration** of CO₂ and CH₄ → more infrared radiation is absorbed and re-radiated in step 3 → the atmosphere warms **beyond the natural level** → global warming → **climate change** (extreme weather, rising sea levels, habitat loss).
+- **Enhanced greenhouse effect**: human activities (burning fossil fuels, deforestation, agriculture) have **increased the concentration** of CO₂ and CH₄ → more infrared radiation is absorbed and re-radiated in step 3 → the atmosphere warms **beyond the natural level** → global warming → **climate change** (**melting glaciers and polar ice caps → rising sea levels → coastal habitats flooded**; more extreme weather; shifts in species ranges).
 
 ### 20.3.5 🔹 Bioaccumulation (生物富集与生物放大) (Beyond syllabus)
 
@@ -302,7 +308,7 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | Question type | Question keyword | Answer template (according to the mark scheme) |
 | :--- | :--- | :--- |
 | **Effects of deforestation** | Explain the undesirable effects of deforestation. | **Reduced biodiversity**: loss of habitats for many species, leading to extinction. **Loss of soil**: tree roots hold soil together; without them, soil is easily eroded by rain and wind. **Flooding**: less water absorbed by trees and soil, increased surface runoff leads to flooding. **Increase in atmospheric CO₂**: fewer trees for photosynthesis and burning/rotting trees release CO₂. |
-| **The process of eutrophication (6-mark question; 7-step numbering)** | Explain the process of eutrophication. | **Numbered exactly as in §20.3.2; the 6 officially required points are steps 1, 2, 4, 5, 6 and 7:** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. **(Step 3 "algae block light → underwater plants die" is Beyond syllabus – optional, neither gains nor loses marks.)** |
+| **The process of eutrophication (6-mark question; 7-step numbering)** | Explain the process of eutrophication. | **Numbered exactly as in §20.3.2; the 6 officially required points are steps 1, 2, 4, 5, 6 and 7:** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. **(Step 3 "algae block light → underwater plants die" is not in the official 6 points, but textbooks and most mark schemes accept it — write it; omitting it does not lose a mark.)** |
 | **Enhanced greenhouse effect** | Explain the enhanced greenhouse effect and how it leads to climate change. | Human activities (burning fossil fuels, deforestation, agriculture) release greenhouse gases (CO₂, methane). These gases trap infrared (thermal) radiation in the atmosphere. This causes the enhanced greenhouse effect, leading to global warming and climate change (rising sea levels, extreme weather). |
 | **Sustainable forest management** | Describe how forests can be conserved sustainably. | **Education**: teaching the importance of forests and sustainable use. **Protected areas**: establishing national parks and reserves. **Quotas**: limiting the amount of timber harvested. **Replanting**: planting new trees to replace those cut down. |
 | **Sustainable management of fish stocks** | Describe how fish stocks can be conserved sustainably. | **Education**: educating fishermen about sustainable practices. **Closed seasons**: banning fishing during breeding seasons. **Protected areas**: creating marine protected areas. **Controlled net types and mesh size**: using nets that allow small/young fish to escape. **Quotas**: setting limits on total catch. **Monitoring**: regularly assessing fish populations. |
@@ -394,3 +400,31 @@ Human Influences on Ecosystems
 | **Outline** | Give only the **skeleton of the points** | How selective breeding over many generations improves crops and livestock (20.1 **Core 1(e)**) | Writing `outline` as a long paragraph |
 
 **The one-line rule**: `state` = a **word**, `describe` = a **chain**, `explain` = **cause and effect**, `discuss` = **both sides + trade-off**, `outline` = a **skeleton**. When you see `explain`, first count how many links the chain has, then write them one by one – one missing link, one missing mark.
+
+---
+
+## Appendix G Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| How food production increased | Describe machinery, chemical fertilisers, insecticides, herbicides, selective breeding |
+| Monoculture | Advantages and disadvantages |
+| Intensive livestock production | Advantages and disadvantages |
+| Define biodiversity | Describe as number of species in an area |
+| Causes of habitat destruction | Housing, crop and livestock land, resource extraction, pollution |
+| Human impact on food webs | State negative impact via altering chains and webs |
+| Deforestation | Explain: reduced biodiversity, extinction, soil loss, flooding, more atmospheric CO2 |
+| Sewage and fertiliser | Describe effects on aquatic ecosystems |
+| (S) Eutrophication | (S) Explain: more nitrate and ions, more producer growth, more decomposition, more aerobic respiration by decomposers, less dissolved oxygen, death of oxygen-needing organisms |
+| Plastics | Describe effects in aquatic and terrestrial ecosystems |
+| Methane and CO2 | Describe sources and effects: enhanced greenhouse effect and climate change |
+| Sustainable resource | Describe as produced as fast as it is removed; forests and fish stocks |
+| Why species become endangered | Climate change, habitat destruction, hunting, overharvesting, pollution, introduced species |
+| Conserving endangered species | Monitoring and protection, education, captive breeding, seed banks |
+| (S) Conserving forests | (S) Education, protected areas, quotas, replanting |
+| (S) Conserving fish stocks | (S) Education, closed seasons, protected areas, net types and mesh size, quotas, monitoring |
+| (S) Reasons for conservation | (S) Biodiversity, reduce extinction, protect ecosystems, ecosystem functions |
+| (S) AI and IVF | (S) Describe use in captive breeding |
+| (S) Small populations | (S) Explain risks of reduced genetic variation |

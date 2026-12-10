@@ -393,3 +393,22 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 ---
 
 > This document covers all IGCSE Biology Topic 11 content for the 2026–2028 syllabus (gas exchange only); cholera is covered in Topic 10 (10.1.9). For other topics, please refer to the corresponding notes.
+
+---
+
+## Appendix E Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Features of gas exchange surfaces | Describe: large surface area, thin surface, good blood supply, good ventilation |
+| Label the breathing system | Identify lungs, diaphragm, ribs, intercostal muscles, larynx, trachea, bronchi, bronchioles, alveoli, capillaries |
+| (S) Internal and external intercostals | (S) Identify in diagrams |
+| (S) Function of cartilage in trachea | (S) State the function |
+| Limewater test | Investigate inspired vs expired air using limewater |
+| Inspired vs expired air table | Describe differences in oxygen, carbon dioxide, water vapour; (S) explain the differences |
+| (S) Ventilation mechanism | (S) Explain ribs, intercostal muscles and diaphragm causing volume and pressure changes in the thorax |
+| Effect of exercise on breathing | Investigate and describe effect on rate and depth |
+| (S) Why breathing rate rises | (S) Explain: increased CO2 in blood detected by the brain → faster, deeper breathing |
+| (S) Protection of the airway | (S) Explain role of goblet cells, mucus and ciliated cells |

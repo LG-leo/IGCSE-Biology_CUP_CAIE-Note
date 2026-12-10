@@ -115,6 +115,25 @@ _pH is also a very common examination topic, often compared with temperature._
     - The active site loses its complementary shape (denatures), and the substrate can no longer fit.
 - **Graph shape**: The "rate vs. pH" graph is bell‑shaped. The curve rises to a peak at the optimum pH and then falls off on both sides as the enzyme denatures at extremes of acidity or alkalinity. Unlike temperature, where denaturation is only at high temperatures, pH denaturation can occur at both extremes of the scale.
 
+#### 5.1.3.3 Drawing / completing an enzyme-activity curve (the marking points for *sketch* and *predict*)
+
+*Sketch the curve* in Paper 4 is not "draw something roughly that shape" — **all four features** earn marks:
+
+| Marking point | What the curve must show |
+|:---|:---|
+| ① Start | begins at the **low-temperature end, near 0 but just above it** (not from a high value, and not flat along the axis) |
+| ② Rising limb | rises **increasingly steeply** with temperature (roughly exponential) as kinetic energy and successful collisions increase |
+| ③ Peak | sits at the **optimum** (≈ 37 °C for human enzymes); the top is **rounded**, not a sharp spike |
+| ④ Falling limb | after the peak it falls **steeply** and approaches zero on the x-axis (complete denaturation) — it **never** rises again |
+
+**Three variants that are examined**
+
+1. **Two curves on one grid** (e.g. the same enzyme at 20 °C and 40 °C): **same shape**, but the colder curve has a **lower peak, further left**; compare peak height and position, never change the shape.
+2. **pH curve**: bell-shaped with the maximum at the optimum pH; both limbs fall **steeply** (pH changes break ionic bonds/hydrogen bonds → active-site shape changes → denaturation).
+3. **"Complete the curve" from data**: plot the points, then join them with a **smooth curve** (not straight segments, not right angles).
+
+**Why it rises slowly but falls steeply**: low temperature only slows the molecules down — it is **reversible** (activity returns on warming); high temperature breaks hydrogen and ionic bonds and **denatures** the protein — **irreversible**. Writing this sentence in an *Explain* answer earns the mechanism mark behind the shape.
+
 ### 5.1.4 Investigating Enzyme Activity (Practical Considerations)
 
 The syllabus requires you to **"investigate and describe the effect of changes in temperature and pH on enzyme activity"** . (Syllabus Core 5) This means you need to be able to suggest a suitable investigation and explain the variables.
@@ -334,3 +353,22 @@ The practical write‑ups for this topic are in 5.1.4.2 (amylase + iodine method
 ---
 
 > Written against the CAIE 0610 (2026–2028) syllabus section by section; content outside the syllabus is labelled *(Beyond syllabus)*.
+
+---
+
+## Appendix D Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Definition of catalyst / enzyme | Describe a catalyst and enzymes as biological catalysts (proteins) |
+| Why enzymes matter | Describe why enzymes are needed for reaction rates to sustain life |
+| Lock and key diagram | Describe active site shape complementary to substrate; products formed |
+| (S) Enzyme-substrate complex | (S) Explain using active site, enzyme-substrate complex, substrate, product |
+| (S) Why an enzyme is specific | (S) Explain specificity by complementary shape and fit |
+| Read optimum temperature or pH from a graph | Investigate and describe effect of temperature and pH; optimum and denaturation |
+| Predict a graph shape | Sketch or predict curves |
+| (S) Why rate rises then falls with temperature | (S) Explain with kinetic energy, shape and fit, effective collisions, denaturation |
+| (S) Effect of pH | (S) Explain in terms of shape and fit and denaturation |
+| Rate from graph / time taken | Calculate rate; describe and explain data |

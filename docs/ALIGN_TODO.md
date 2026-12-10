@@ -223,3 +223,54 @@
 ### I.4 教训
 
 这轮 20 项裁定里 **6 项是我上一轮判错的**（H.2 全表）。共同点：**只 grep 了本 Topic 的条文**，没查"这条内容是否锚在别的 Topic"。以后判"超纲"前，除了本 Topic 的 `sed` 区间，必须对全文 `grep` 关键词一次。
+
+---
+
+## J. 题型清单并入正文（2026-12）
+
+来源：用户提供的 4 份清单
+`IGCSE_Biology_0610_P2_vs_P4_Question_Types.md`（F1，285 行）、
+`IGCSE_Biology_Topics_8_14-20_..._Mark_Scheme.md`（F2，47 小题）、
+`bio1.md`（F3，20 题）、`IGCSE Biology (0610) Extended Frequently Asked...md`（F4，8 章速查）。
+核查口径与结论见当轮报告：349 条条目 → 覆盖 309 / 部分 23 / 缺失 17（其中 6 条为清单自带的超纲内容）。
+
+### J.1 21 个 Topic 各增一个题型附录（已完成）
+
+- 标题：CN `## 附录 X Paper 2 / Paper 4 常见问法 (Question types by paper)`；
+  EN `## Appendix X Question types by paper (Paper 2 / Paper 4)`。
+- 内容为 F1 对应章表格**逐字复制**（含 `(S)` 标记），只换表头；引言统一给出 `(S)` = Supplement 图例。
+- 字母按各文件下一个未用字母（CN/EN 独立），未重排既有附录。规范见 `docs/ALIGN_SPEC.md` §5.4。
+
+### J.2 定向补写（7 个 Topic，CN+EN 同步）
+
+| Topic | 补写内容 | 位置 |
+|---|---|---|
+| 4 | 读多行检测结果表 → 推断样品含什么（含 4 样品 × 5 试验表 + 4 条陷阱） | `4.1.2.8` |
+| 5 | 画/补酶活性曲线的 4 个判分点 + 3 种变体 + 峰前峰后不对称的机制 | `5.1.3.3` |
+| 8 | 根毛细胞「在图上认出」四段式判据；趋势描述补 `positive correlation ≠ 成正比` | `8.2.1` / `8.3.5.3` |
+| 15 | 数据题：用药前后细菌种群变化（读图 4 步 + 两种问法）；`15.1.6` OUT OF SYLLABUS 情境块 | `15.1.5` / `15.1.6` |
+| 17 | 示例 3：`Iᴬi × Iᴮi → AB/A/B/O`，O 型 25%，含反推题 | `17.4.5.4` 后 |
+| 19 | 能量传递效率计算模板（三种问法 + 四条必错点）；`19.4.5` OUT OF SYLLABUS 取样方法（quadrat / belt transect / capture-recapture） | `19.2.5.4` / `19.4.5` |
+| 20 | 富营养化三个常考后果（biodiversity↓、algal bloom 产毒素、遮光）；全球变暖补 ice melt 链条 | `20.3.2` / `20.3.4` |
+
+### J.3 三处口径裁定（本轮）
+
+1. **「藻类遮光 → 沉水植物死亡」不再标超纲**。`20.3` 改为「官方 6 条未列，但教材与多数 mark scheme 接受——建议写上」。
+   理由：官方 `20.3 Supplement 4` 用 *limited to* 列 6 条，但 *limited to* 是教学范围限定，不是评分清单；
+   写上去不扣分，遇上接受该步的评分标准还能多拿 1 分。**成本 0、收益非负，就该写。**
+2. **`herd immunity` 从 F1 的超纲清单里移除**（F1:451 加修订说明）。它是 10.1 S12
+   "Explain the role of vaccination in controlling the spread of disease" 的机制解释，属要写内容。
+3. **F2 算术错已修**：Topic 17 标题 `[18 marks]` → `[16 marks]`（9 个小题实为 16 分），卷首 120 → 118。
+
+### J.4 清单文件本身的超纲残留（已标注，未删除内容）
+
+F3 `bio1.md:93` 的 heroin 题、F4 T15 的 heroin/alcohol/nicotine 行、F4 T16 的避孕行、
+F4 T17/T18 的 sickle-cell 行，均已加 `⛔ OUT OF SYLLABUS`（§5.3 新增的整块标注形式）。
+这些源自 2023–2025 前后教材/其它考试局内容，不是 0610（2026–2028）条文。
+
+### J.5 仍未做（挂账）
+
+- **B 类技能类缺口**：命令词总表、数学与数据技能（%/ratio/mean/mode/换算/SA:V/gradient/内插外推）、
+  生物绘图规范、CO₂–温度双变量读图、考试形式与 AO 权重——建议集中放 `IG_biology_AO2.md`
+  （该文件名含 AO2 但全文 0 处 AO 内容，属命名与内容错位）。
+- T17 突变（T18 有、T17 无互链）、T15 的 infection-control 未单列，优先级低。

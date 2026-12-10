@@ -287,3 +287,23 @@ The following comparison table is essential for clearly distinguishing between t
 - Writing 'the enzyme is killed by high temperature' → write **denatured** (and **irreversible**).
 - Writing "anaerobic and aerobic respiration release the same amount of energy" → anaerobic releases **far less**, because glucose is not broken down completely.
 - Confusing 'respiration increases' with 'breathing gets faster' → the first is a chemical reaction in cells, the second is ventilation.
+
+---
+
+## Appendix B Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Uses of energy | State: muscle contraction, protein synthesis, cell division, active transport, growth, nerve impulses, constant body temperature |
+| Definition of aerobic respiration | Describe aerobic respiration as using oxygen to break down nutrients and release energy |
+| Aerobic word equation | glucose + oxygen → carbon dioxide + water |
+| (S) Balanced equation | (S) C6H12O6 + 6O2 → 6CO2 + 6H2O |
+| Definition of anaerobic respiration | Describe breakdown without oxygen |
+| Energy released: aerobic vs anaerobic | State anaerobic releases much less energy per glucose |
+| Yeast or muscle equation | Yeast: glucose → alcohol + carbon dioxide; muscles: glucose → lactic acid |
+| (S) Balanced anaerobic equation | (S) C6H12O6 → 2C2H5OH + 2CO2 |
+| (S) Oxygen debt | (S) State lactic acid builds up causing an oxygen debt |
+| (S) Recovery after exercise | (S) Outline: fast heart rate carries lactic acid to the liver; deeper, faster breathing supplies oxygen; aerobic respiration of lactic acid in the liver |
+| Effect of temperature on yeast | Investigate and describe the effect of temperature on respiration in yeast |

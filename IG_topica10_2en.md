@@ -244,3 +244,23 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 | What is a transmissible disease? | A disease in which the pathogen can be passed from one host to another |
 
 ---
+
+---
+
+## Appendix E Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Pathogen vs transmissible disease | Describe each |
+| Route of transmission | State: direct contact (blood and body fluids), indirect (surfaces, food, animals, air) |
+| Body defences | Describe skin, nose hairs, mucus, stomach acid, white blood cells |
+| Control measures | Explain importance of clean water, hygienic food preparation, personal hygiene, waste disposal, sewage treatment |
+| (S) Active immunity | (S) Describe active immunity as antibody production in the body |
+| (S) Antigen and antibody | (S) State each pathogen has specific antigens; antibodies are proteins with complementary shape that bind antigens and destroy or mark pathogens |
+| (S) Gained by infection or vaccination | (S) Explain active immunity gained after infection or by vaccination |
+| (S) Vaccination | (S) Outline: weakened pathogens/antigens, immune response by lymphocytes, memory cells give long-term immunity; explain role in controlling spread |
+| (S) Passive immunity | (S) Explain: short-term, antibodies from another individual (placenta, breast milk), no memory cells |
+| (S) Breast-feeding | (S) Explain importance for passive immunity in infants |
+| (S) Cholera | (S) Describe: bacterium in contaminated water; explain toxin → chloride ions secreted → osmosis of water into gut → diarrhoea, dehydration, ion loss |

@@ -220,6 +220,28 @@ Reasons for energy loss between trophic levels – **five in total** (miss one a
 
 ---
 
+#### 19.2.5.4 Calculating energy transfer efficiency (Paper 4 calculation template)
+
+**Formula** (numerator and denominator must use the **same energy basis**, normally kJ m⁻² yr⁻¹):
+
+    energy transfer efficiency = (energy in the next trophic level ÷ energy in this trophic level) × 100%
+
+**Worked example**: producers 5000 kJ m⁻² yr⁻¹, primary consumers 600 kJ m⁻² yr⁻¹
+→ 600 ÷ 5000 × 100% = **12.0%** (1 d.p.; the answer must carry the % sign)
+
+| How the question asks it | What to do |
+|:---|:---|
+| Find the efficiency | next ÷ this × 100% |
+| Given the efficiency, find what the next level gets | this level's energy × efficiency |
+| Given the next level's energy and the efficiency, work back | next ÷ efficiency |
+
+**Four ways to lose the mark**:
+
+1. Using **numbers or biomass** instead of energy (the three pyramids are not interchangeable);
+2. Forgetting **×100%**, leaving 0.12 or "12" as the answer;
+3. Mixing **units** (kJ vs J, m⁻² vs m⁻³, yr⁻¹ vs day⁻¹);
+4. Using "intake" instead of "assimilated" energy — the energy in faeces and urine never enters the next trophic level.
+
 ## 19.3 Nutrient cycles
 
 ### 19.3.1 🔹 Carbon Cycle — Core
@@ -348,6 +370,28 @@ Population Size
 
 ---
 
+### 19.4.5 ⛔ OUT OF SYLLABUS · Sampling methods (quadrat / belt transect / capture-recapture)
+
+> ⛔ **OUT OF SYLLABUS**: the six Core and three Supplement statements of 19.4 in the CAIE 0610 (2026–2028) syllabus contain **no** quadrats, transects or capture-recapture (searching `syllabus_whole.md` for quadrat / transect / sampling / capture-recapture returns 0 hits). This section is **extension only** — it tells you how to answer if a question hands you such data; **do not learn it as a required point**.
+
+**① Quadrat (estimating population density)**
+
+- **Random sampling**: divide the area into a grid, pick coordinates with random numbers — never "sample where the plants look best".
+- Count → **density = mean per quadrat × (total area ÷ quadrat area)**, in individuals m⁻².
+- Quadrat size depends on the organism: 0.25–1 m² for herbs, 4–25 m² for shrubs; count edge individuals only on the left and bottom edges to avoid double counting.
+
+**② Belt transect (distribution along a gradient)**
+
+- Run a baseline, place quadrats at fixed intervals along it, and record species and counts → this gives "distance from factor X vs abundance" (e.g. fewer mosses further from shade).
+
+**③ Capture-recapture (estimating population size)**
+
+- Catch n₁, mark, release, allow to mix, then catch n₂ of which m are marked.
+- Estimated total **N = (n₁ × n₂) ÷ m**.
+- **Three assumptions** (state them for full marks): ① marking does not affect survival or catchability; ② marked and unmarked individuals mix thoroughly; ③ no immigration, emigration, births or deaths in between.
+
+**④ Link to the syllabus**: the syllabus only requires the factors affecting population growth (19.4 Core 4) and interpreting population growth curves (19.4 Core 5–6). Sampling is a **methodological extension**; if a Paper 4 question supplies sampling data, answer from the stem.
+
 ## Appendix A Quick overview
 
 ```
@@ -413,3 +457,28 @@ Organisms and Their Environment
 | Name the phase of the population growth curve where the population grows rapidly. | Exponential (log) phase. |
 | Name the phase of the population growth curve where the population size reaches the carrying capacity. | Stationary phase. |
 | State one factor that can limit population growth. | Food supply / disease / predation / competition. |
+
+---
+
+## Appendix D Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Energy source | State the Sun is the main energy input |
+| Energy flow | Describe flow through organisms and eventual transfer to the environment |
+| Food chain / web | Construct and interpret; describe a food chain as energy transfer starting with a producer |
+| Definitions | Producer, consumer (primary to quaternary), herbivore, carnivore, decomposer, trophic level |
+| Effect of removing an organism | Use chains/webs to describe effects of overharvesting and introduced species |
+| Pyramids of numbers and biomass | Draw, describe, interpret; discuss advantage of biomass over numbers |
+| (S) Pyramid of energy | (S) Draw, describe, interpret; discuss advantages over number and biomass |
+| (S) Efficiency of energy transfer | (S) Explain why transfer is inefficient; why chains rarely exceed five trophic levels |
+| (S) Crops vs livestock | (S) Explain why eating crop plants is more energy efficient than eating livestock fed on crops |
+| Carbon cycle | Describe: photosynthesis, respiration, feeding, decomposition, fossil fuels, combustion |
+| (S) Nitrogen cycle | (S) Describe: decomposition to ammonium, nitrification, fixation (lightning, bacteria), nitrate uptake, protein synthesis, feeding, deamination, denitrification |
+| (S) Microorganisms in nitrogen cycle | (S) State roles: decomposition, nitrification, fixation, denitrification |
+| Population, community, ecosystem | Describe each |
+| Population growth factors | Food supply, competition, predation, disease |
+| Sigmoid growth curve | Identify lag, exponential, stationary, death phases; interpret graphs |
+| (S) Explain each phase | (S) Explain using limiting factors |

@@ -667,3 +667,35 @@ The spread of STIs can be controlled through:
 | **Investigate** | Give the **experimental design**: independent variable, dependent variable, controlled variables, control group, expected results | Environmental conditions affecting seed germination (16.3 **Core 8**; see 16.3.6.1–16.3.6.3) | Writing "water, oxygen and a suitable temperature are needed" – that is the `state` answer; `investigate` asks **how you would test it** |
 
 **The one-line rule**: `state / identify` = a **point**; `describe` = a **line**; `explain` = a **causal chain**; `discuss / distinguish` = **two lines side by side**; `investigate` = **an experimental design table**. Read the verb, decide which of these five shapes is wanted, then write.
+
+---
+
+## Appendix E Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Identify asexual reproduction | Describe: one parent, genetically identical offspring; identify examples |
+| (S) Pros/cons of asexual reproduction | (S) Discuss for wild populations and crop production |
+| Sexual reproduction definition | Describe fusion of nuclei of two gametes to form a zygote; offspring genetically different |
+| (S) Haploid vs diploid | (S) State gamete nuclei are haploid, zygote nucleus diploid |
+| (S) Pros/cons of sexual reproduction | (S) Discuss for wild populations and crop production |
+| Label an insect-pollinated flower | Identify and draw sepals, petals, stamens, filaments, anthers, carpels, style, stigma, ovary, ovules; state functions |
+| Wind-pollinated flower | Identify and describe anthers and stigmas; structural adaptations of insect vs wind-pollinated flowers |
+| Pollen grains | Distinguish insect and wind pollen grains |
+| Pollination vs fertilisation | Describe pollination as transfer from anther to stigma; fertilisation when a pollen nucleus fuses with a nucleus in an ovule |
+| (S) Self vs cross-pollination | (S) Describe each; discuss effects on variation, response to change, reliance on pollinators |
+| (S) Pollen tube | (S) Describe its growth and entry into the ovule |
+| Germination conditions | Investigate: water, oxygen, suitable temperature |
+| Label male and female reproductive systems | Testes, scrotum, sperm ducts, prostate, urethra, penis; ovaries, oviducts, uterus, cervix, vagina; state functions |
+| Fertilisation in humans | Describe fusion of sperm and egg nuclei |
+| Sperm and egg adaptations | Sperm: flagellum, mitochondria, acrosome enzymes; egg: energy stores, jelly coat changing at fertilisation |
+| Compare gametes | Size, structure, motility, numbers |
+| Early development | Zygote → embryo (ball of cells) implants in the uterus lining |
+| Fetal structures | Umbilical cord, placenta, amniotic sac and fluid: identify and state functions |
+| (S) Placenta | (S) Exchange of nutrients, gases and excretory products; some pathogens and toxins cross |
+| Puberty | Describe testosterone and oestrogen and secondary sexual characteristics |
+| Menstrual cycle | Describe changes in the ovaries and uterus lining |
+| (S) Cycle hormones | (S) Sites of oestrogen and progesterone production; roles of FSH, LH, progesterone, oestrogen in the cycle and pregnancy |
+| STIs and HIV | Describe an STI; HIV causes an STI and may lead to AIDS; HIV transmission; how STI spread is controlled |

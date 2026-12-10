@@ -335,3 +335,25 @@ Biotechnology and Genetic Modification
 *   **Fermenter** 发酵罐: A vessel used to grow microorganisms on a large scale under controlled conditions.
 *   **Pectinase** 果胶酶: An enzyme that breaks down pectin, used in fruit juice production to release more juice and make it clearer.
 *   **Lactase** 乳糖酶: An enzyme that breaks down lactose into glucose and galactose, used to produce lactose-free milk.
+
+---
+
+## Appendix D Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Why bacteria are used | State rapid reproduction and ability to make complex molecules |
+| (S) Bacteria and ethics, plasmids | (S) Discuss few ethical concerns and presence of plasmids |
+| Yeast and ethanol | Describe anaerobic respiration in yeast for biofuel production |
+| Yeast in bread | Describe the role of anaerobic respiration in bread-making |
+| Pectinase | Describe use in fruit juice production |
+| Biological washing powders | Investigate and describe the use of enzymes |
+| (S) Lactase | (S) Explain use to produce lactose-free milk |
+| (S) Fermenters | (S) Describe large-scale production of insulin, penicillin, mycoprotein |
+| (S) Fermenter conditions | (S) Explain control of temperature, pH, oxygen, nutrient supply, waste products |
+| Define genetic modification | Describe changing genetic material by removing, changing or inserting genes |
+| Examples of GM | Outline: human genes in bacteria for human proteins; herbicide resistance; insect resistance; improved nutrition in crops |
+| (S) Steps of genetic modification | (S) Outline: restriction enzymes (sticky ends), cut plasmid, ligase to make recombinant plasmid, insert into bacteria, multiply, gene expressed |
+| (S) Pros/cons of GM crops | (S) Discuss advantages and disadvantages for crops such as soya, maize, rice |

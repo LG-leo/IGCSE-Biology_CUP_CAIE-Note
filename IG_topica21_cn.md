@@ -362,3 +362,25 @@ DNA 连接酶连接 → 重组质粒
 | `0610/42/M/J/21` | Paper 4 理论题 | Q5 | 细菌二分裂（图解题）、质粒如何被切割、细菌用于生物技术的理由 |
 | `0610/42/M/J/25` | Paper 4 理论题 | Q3 | GM 玉米：基因转移、为何先培育多代、GM 作物的优势 |
 | `0610/43/M/J/25` | Paper 4 理论题 | Q5 | 青霉素生产与发酵罐条件、面包与生物燃料所用微生物 |
+
+---
+
+## 附录 E Paper 2 / Paper 4 常见问法 (Question types by paper)
+
+> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
+| Why bacteria are used | State rapid reproduction and ability to make complex molecules |
+| (S) Bacteria and ethics, plasmids | (S) Discuss few ethical concerns and presence of plasmids |
+| Yeast and ethanol | Describe anaerobic respiration in yeast for biofuel production |
+| Yeast in bread | Describe the role of anaerobic respiration in bread-making |
+| Pectinase | Describe use in fruit juice production |
+| Biological washing powders | Investigate and describe the use of enzymes |
+| (S) Lactase | (S) Explain use to produce lactose-free milk |
+| (S) Fermenters | (S) Describe large-scale production of insulin, penicillin, mycoprotein |
+| (S) Fermenter conditions | (S) Explain control of temperature, pH, oxygen, nutrient supply, waste products |
+| Define genetic modification | Describe changing genetic material by removing, changing or inserting genes |
+| Examples of GM | Outline: human genes in bacteria for human proteins; herbicide resistance; insect resistance; improved nutrition in crops |
+| (S) Steps of genetic modification | (S) Outline: restriction enzymes (sticky ends), cut plasmid, ligase to make recombinant plasmid, insert into bacteria, multiply, gene expressed |
+| (S) Pros/cons of GM crops | (S) Discuss advantages and disadvantages for crops such as soya, maize, rice |

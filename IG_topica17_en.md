@@ -440,6 +440,17 @@ Symbols: Iᴬ = A antigen, Iᴮ = B antigen, i = no A or B antigen (equivalent t
 
 **How codominance shows up here:** there is **no dominance relationship** between Iᴬ and Iᴮ, so in the heterozygote IᴬIᴮ both alleles are **expressed in full** — the red cells carry A antigen and B antigen at the same time, giving phenotype AB. This is neither "Iᴬ overriding Iᴮ" nor "a blended intermediate antigen": two separate instructions are each carried out, and both results coexist. Contrast the Iᴬ / i and Iᴮ / i pairs: i produces no antigen at all, so in a heterozygote the blood group is decided entirely by the allele that does produce antigen (Iᴬi → type A, Iᴮi → type B). That is why Iᴬ and Iᴮ are both **dominant** to i.
 
+**Example 3 (codominance, all four phenotypes): Iᴬi (type A) × Iᴮi (type B)**
+
+| Gametes | Iᴬ | i |
+|:---|:---|:---|
+| **Iᴮ** | IᴬIᴮ (type AB) | Iᴮi (type B) |
+| **i** | Iᴬi (type A) | ii (type O) |
+
+- Phenotypic ratio **1 AB : 1 A : 1 B : 1 O** — each **25%**; **P(type O) = 1/4 = 25%**.
+- **Why this example is worth memorising**: type O offspring appear **only when both parents carry i**. Example 2 (AB × O) produces only A and B — **type O can never appear** — and Paper 4 loves to set the two side by side.
+- **Reverse question**: "an A-type father and a B-type mother have an O-type child" ⇒ both parents must be **Iᴬi × Iᴮi** (each carrying one i); the chance of another O-type child is 1/4.
+
 **Multiple alleles**
 
 - In the **population** the ABO gene has **3** alleles: **Iᴬ, Iᴮ, i**. The syllabus (17.4 Supplement 15) writes them **I^A, I^B, I^O**, where **I^O is exactly equivalent to i** (both mean "produces neither A nor B antigen"); these notes use i throughout.
@@ -475,3 +486,30 @@ Inheritance
     ├── Codominance → ABO blood groups
     └── Sex linkage → Red-green colour blindness
 ```
+
+---
+
+## Appendix B Question types by paper (Paper 2 / Paper 4)
+
+> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
+| Chromosome, gene, allele terms | State chromosomes are DNA with genes; define gene (length of DNA coding for a protein) and allele |
+| Sex determination | Describe XX/XY inheritance; use in a genetic diagram |
+| (S) Gene → protein | (S) Base sequence determines amino acid sequence; amino acid order gives protein shape |
+| (S) DNA controls cells | (S) Explain DNA controls proteins (enzymes, membrane carriers, receptors) |
+| (S) Making a protein | (S) Explain: gene stays in nucleus, mRNA copy, moves to cytoplasm, ribosome assembles amino acids |
+| (S) Gene expression | (S) Explain most cells have the same genes but only express some |
+| (S) Haploid and diploid | (S) Describe each; 23 pairs of chromosomes in human diploid cells |
+| Mitosis | Describe: nuclear division giving genetically identical cells; roles in growth, repair, replacement, asexual reproduction |
+| (S) Chromosome copying | (S) Replication before mitosis; copies separate, keeping chromosome number |
+| (S) Stem cells | (S) Describe unspecialised cells dividing by mitosis that can become specialised |
+| Meiosis | State it makes gametes; (S) describe as reduction division giving genetically different cells |
+| Terms: genotype, phenotype, homozygous, heterozygous, dominant, recessive | Describe each; pure-breeding |
+| Predict the result of a cross | Complete a genetic diagram; Punnett square; ratios limited to 1:1 and 3:1 |
+| Pedigree | Interpret a pedigree for a given characteristic |
+| (S) Test cross | (S) Explain how to identify an unknown genotype |
+| (S) Codominance | (S) Describe; use in crosses |
+| (S) ABO blood groups | (S) Explain with alleles IA, IB, Io |
+| (S) Sex-linkage | (S) Describe sex-linked characteristics; red-green colour blindness; use in crosses |

@@ -1,7 +1,7 @@
 # IGCSE Biology (0610) Extended — Questions with Mark Scheme
 
 **Topics:** 8, 14–20  
-**Total:** 120 marks  
+**Total:** 118 marks (the eight topic headers sum to 120; Topic 17 actually contains 16 marks — corrected 2026-12)  
 **Level:** Extended  
 **Format:** Each mark scheme is placed immediately beneath its question or sub-question.
 
@@ -232,7 +232,7 @@ The drawing should show recognisable flower structure and labels should point to
 
 ---
 
-## Topic 17 — Inheritance [18 marks]
+## Topic 17 — Inheritance [16 marks]
 
 ### 7. Genetic inheritance
 
