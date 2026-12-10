@@ -28,6 +28,28 @@
 - **没有细胞内容物（无细胞质、无细胞核）** → 管腔中空，水流动时**没有阻力**。
 - **细胞端壁消失、首尾相接** → 许多细胞连成**一根长而连续的空心管**，水从根到叶一路无阻。
 
+<details markdown="1">
+<summary>English version — 8.1.1</summary>
+
+**Xylem vs phloem**
+
+| Feature | Xylem | Phloem |
+|:---|:---|:---|
+| **Function** | Transports water and mineral ions; provides mechanical support | Transports sucrose and amino acids (translocation) |
+| **Direction of transport** | Upward only (roots → stem → leaves) | Bidirectional (source → sink) |
+| **Cell type** | Dead cells (no cytoplasm, no nucleus when mature) | Living cells |
+| **Cell wall** | Thickened with lignin | — |
+| **End walls** | Absent — forms a continuous tube | — |
+
+**Relating structure to function (Syllabus 8.1 Supplement 3)** — state what each feature *does*, not just that it exists:
+
+- **Thick walls containing lignin** → lignin is strong and waterproof, so ① the wall resists the **tension** of the transpiration pull without collapsing sideways, and ② water cannot leak out through the side walls, so it travels along the lumen.
+  - **How does water get out of the vessel then?** The wall has thin, un-lignified patches called **pits**, and mesophyll cells take water through them. So “lignin is waterproof” and “mesophyll cells take water from the xylem” do not contradict each other: lignin seals the side walls, and the pits are the designed exits.
+- **No cell contents** → the lumen is empty (no cytoplasm, no nucleus), so water flows through with **no resistance**.
+- **Cells joined end to end with no cross walls** → the cells form one **long, continuous, hollow tube**, so water can travel from root to leaf without meeting a barrier.
+
+</details>
+
 ### 8.1.2 横切面位置 (Position in cross-sections)
 
 官方 8.1.2 的限定语是「**non-woody dicotyledonous plants**」（**非木质（草本）双子叶植物**）。下表只适用于这类植物的**根、茎、叶**横切面——木本植物茎会因次生生长改变排列，不在本条要求内。答题时若要写前提，就照抄这个限定语。
@@ -37,6 +59,19 @@
 | **Root / 根** | Centre (star shape) / 中心（星形） | Between xylem arms / 木质部臂之间 |
 | **Stem / 茎** | Inner side of vascular bundle / 维管束内侧 | Outer side of vascular bundle / 维管束外侧 |
 | **Leaf / 叶** | Upper side of vein / 叶脉上方 | Lower side of vein / 叶脉下方 |
+
+<details markdown="1">
+<summary>English version — 8.1.2</summary>
+
+The syllabus qualifier in 8.1.2 is “**non-woody dicotyledonous plants**”. The table below applies only to sections of the **root, stem and leaf** of such plants – a woody stem changes its arrangement through secondary growth and is outside this statement.
+
+| Organ | Xylem position | Phloem position |
+|:---|:---|:---|
+| **Root** | Centre — star shape (radiating arms) | Between the arms of xylem |
+| **Stem** | Inner side of vascular bundle (near pith) | Outer side of vascular bundle (near epidermis) |
+| **Leaf** | Upper side of vein | Lower side of vein |
+
+</details>
 
 ---
 
