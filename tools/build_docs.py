@@ -46,6 +46,33 @@ IMG_MAP = {
         "../assets/images/t07-digestive.png",
 }
 
+# 站点额外收录的"非 21 章正文"资料：源文件 → docs/extra/ 下的文件名。
+# 只收对考生有用的；docs/ALIGN_*.md、docs/SITE.md（仓库维护）与
+# IGCSE Biology Note_BETA.md（2023–2025 旧版、仅覆盖 T1–T2）刻意不发布。
+EXTRA = [
+    ("syllabus_whole.md",
+     "syllabus.md", "考纲原文 · 61 小节 (Syllabus statements)",
+     "CAIE 0610（2026–2028）Subject content 全文转录：21 个 Topic、61 个小节，Core 与 Supplement 条文逐条编号。"),
+    ("IGCSE_Biology_0610_P2_vs_P4_Question_Types.md",
+     "question-types-p2-p4.md", "Paper 2 / Paper 4 题型清单（21 章）",
+     "按章列出 Paper 2（选择题）怎么问、Paper 4（结构化）要写出什么；据 2026–2028 考纲逐条推导，非真题转录。"),
+    ("IGCSE_Biology_Topics_8_14-20_Questions_with_Mark_Scheme.md",
+     "questions-t8-t14-t20.md", "例题 + 评分标准 · Topic 8 / 14–20",
+     "12 道结构化例题（47 小问、118 分），逐条给出评分点；自撰 CAIE 风格题目，非官方真题。"),
+    ("bio1.md",
+     "questions-t8-t14-t20-short.md", "例题 + 评分标准 · 精简版",
+     "同一范围的另一套练习（20 题 / 70 分），含常见误判纠正与考试技巧。"),
+    ("IGCSE Biology (0610) Extended Frequently Asked Question Types, Topics 8 and 14-2.md",
+     "question-types-t8-t14-t20.md", "常见题型速查 · Topic 8 / 14–20",
+     "八个 Topic 的 P2/P4 题型速查表；已标注其中的超纲条目（OUT OF SYLLABUS）。"),
+    ("IG_biology_AO2.md",
+     "ao2-cross-topic.md", "AO2 考点与跨章组合",
+     "单点考点按 Topic 汇总 + 60 组跨章组合（哪两章/三章常被一起考、长什么样）。"),
+    ("docs/QP_FREQUENCY.md",
+     "qp-frequency.md", "Paper 4 主题出现率实测（36 卷）",
+     "2020–2025 共 36 份 Paper 4 的真题统计：每章出现率、AO2 跨章比例与高频组合。方法与局限写在文内。"),
+]
+
 MAX_DESCRIPTION = 160
 MD_NOISE = re.compile(r"[*_`>#\[\]]")
 
@@ -117,6 +144,25 @@ def stage(target: Path, title: str, description: str, body: str) -> None:
     target.write_text(fm + body, encoding="utf-8")
 
 
+def stage_extras() -> int:
+    """把 EXTRA 里的资料搬进 docs/extra/，注入 front matter。"""
+    n = 0
+    for src, rel, title, desc in EXTRA:
+        path = ROOT / src
+        if not path.exists():
+            print("  ! 缺少资料文件 %s" % src, file=sys.stderr)
+            continue
+        body = [ln for ln in path.read_text(encoding="utf-8").split("\n") if not CREDIT_RE.match(ln)]
+        target = DOCS / "extra" / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        fm = '---\ntitle: "%s"\ndescription: "%s"\n---\n\n' % (
+            title.replace('"', "'"), desc.replace('"', "'"))
+        target.write_text(fm + "\n".join(body).strip() + "\n", encoding="utf-8")
+        print("  staged %-52s -> docs/extra/%s" % (src[:52], rel))
+        n += 1
+    return n
+
+
 def main() -> int:
     problems: list[str] = []
     pages = {}   # (lang, n) -> (title, summary)
@@ -164,6 +210,7 @@ def main() -> int:
             print("  staged %-22s -> docs/%s" % (entry[lang], rel.as_posix()))
 
     write_index(pages)
+    stage_extras()
     write_nav(pages)
 
     src_images = ROOT / "images"
@@ -223,6 +270,60 @@ hide:
 {chr(10).join(en_cards)}
 </div>
 
+## 考纲与资料
+
+<div class="grid cards" markdown>
+
+-   __考纲原文 · 61 小节__
+
+    ---
+
+    Core 与 Supplement 条文逐条编号，正文所有 `N.x` 小节都以它为准。
+
+    [打开](extra/syllabus.md){{ .md-button }}
+
+-   __Paper 2 / Paper 4 题型清单（21 章）__
+
+    ---
+
+    每章一张表：选择题怎么问、结构题要写出什么（据考纲推导，非真题转录）。
+
+    [打开](extra/question-types-p2-p4.md){{ .md-button }}
+
+-   __Paper 4 主题出现率实测（36 卷）__
+
+    ---
+
+    2020–2025 真题统计：哪章常考、哪几章常一起考。
+
+    [打开](extra/qp-frequency.md){{ .md-button }}
+
+-   __AO2 考点与跨章组合__
+
+    ---
+
+    单点考点按 Topic 汇总 + 60 组跨章组合。
+
+    [打开](extra/ao2-cross-topic.md){{ .md-button }}
+
+-   __例题 + 评分标准（Topic 8 / 14–20）__
+
+    ---
+
+    12 道结构化例题、118 分，逐条给评分点；另有精简版 20 题。
+
+    [打开](extra/questions-t8-t14-t20.md){{ .md-button }}
+
+-   __常见题型速查（Topic 8 / 14–20）__
+
+    ---
+
+    八个 Topic 的 P2/P4 题型速查，已标注超纲条目。
+
+    [打开](extra/question-types-t8-t14-t20.md){{ .md-button }}
+
+</div>
+
 ## 这套笔记怎么组织
 
 - **标题即考纲**：每份文档的二级标题就是官方小节号（`1.1` … `21.4`），21 个 Topic 共 61 个小节，
@@ -261,6 +362,9 @@ def write_nav(pages: dict) -> None:
             n = entry["n"]
             title = pages[(lang, n)]["title"]
             lines.append('      - "Topic %d · %s": %s/topic%d.md' % (n, title, lang, n))
+    lines.append("  - 考纲与资料 / Syllabus & Resources:")
+    for _src, rel, title, _desc in EXTRA:
+        lines.append('      - "%s": extra/%s' % (title, rel))
     nav_block = "\n".join(lines) + "\n"
 
     text = MKDOCS.read_text(encoding="utf-8")

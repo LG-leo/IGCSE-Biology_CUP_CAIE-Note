@@ -125,4 +125,12 @@ nav:
       - "Topic 19 · Organisms and their environment": en/topic19.md
       - "Topic 20 · Human influences on ecosystems": en/topic20.md
       - "Topic 21 · Biotechnology and genetic modification": en/topic21.md
+  - 考纲与资料 / Syllabus & Resources:
+      - "考纲原文 · 61 小节 (Syllabus statements)": extra/syllabus.md
+      - "Paper 2 / Paper 4 题型清单（21 章）": extra/question-types-p2-p4.md
+      - "例题 + 评分标准 · Topic 8 / 14–20": extra/questions-t8-t14-t20.md
+      - "例题 + 评分标准 · 精简版": extra/questions-t8-t14-t20-short.md
+      - "常见题型速查 · Topic 8 / 14–20": extra/question-types-t8-t14-t20.md
+      - "AO2 考点与跨章组合": extra/ao2-cross-topic.md
+      - "Paper 4 主题出现率实测（36 卷）": extra/qp-frequency.md
 # <<< nav

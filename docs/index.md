@@ -361,6 +361,60 @@ hide:
 
 </div>
 
+## 考纲与资料
+
+<div class="grid cards" markdown>
+
+-   __考纲原文 · 61 小节__
+
+    ---
+
+    Core 与 Supplement 条文逐条编号，正文所有 `N.x` 小节都以它为准。
+
+    [打开](extra/syllabus.md){ .md-button }
+
+-   __Paper 2 / Paper 4 题型清单（21 章）__
+
+    ---
+
+    每章一张表：选择题怎么问、结构题要写出什么（据考纲推导，非真题转录）。
+
+    [打开](extra/question-types-p2-p4.md){ .md-button }
+
+-   __Paper 4 主题出现率实测（36 卷）__
+
+    ---
+
+    2020–2025 真题统计：哪章常考、哪几章常一起考。
+
+    [打开](extra/qp-frequency.md){ .md-button }
+
+-   __AO2 考点与跨章组合__
+
+    ---
+
+    单点考点按 Topic 汇总 + 60 组跨章组合。
+
+    [打开](extra/ao2-cross-topic.md){ .md-button }
+
+-   __例题 + 评分标准（Topic 8 / 14–20）__
+
+    ---
+
+    12 道结构化例题、118 分，逐条给评分点；另有精简版 20 题。
+
+    [打开](extra/questions-t8-t14-t20.md){ .md-button }
+
+-   __常见题型速查（Topic 8 / 14–20）__
+
+    ---
+
+    八个 Topic 的 P2/P4 题型速查，已标注超纲条目。
+
+    [打开](extra/question-types-t8-t14-t20.md){ .md-button }
+
+</div>
+
 ## 这套笔记怎么组织
 
 - **标题即考纲**：每份文档的二级标题就是官方小节号（`1.1` … `21.4`），21 个 Topic 共 61 个小节，

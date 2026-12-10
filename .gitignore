@@ -13,3 +13,4 @@ site/
 # 旧版自建站点的产物目录（已废弃，防误提交）
 _site/
 .site-build/
+docs/extra/
