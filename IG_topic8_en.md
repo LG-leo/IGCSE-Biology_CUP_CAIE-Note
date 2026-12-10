@@ -24,8 +24,11 @@
 | **Associated cells** | None | None required at IGCSE |
 
 **Relating structure to function (Syllabus 8.1 Supplement 3)** – state what each feature *does*, not just that it exists:
-- **Thick walls containing lignin** → lignin is strong and waterproof, so ① the wall resists the **tension (suction)** of the transpiration pull without collapsing sideways, and ② water cannot leak out through the side walls, so it travels along the lumen.
-  - **How does water get out of the vessel then?** The wall has thin, un-lignified patches called **pits**, and mesophyll cells take water through them. So “lignin is waterproof” and “mesophyll cells take water from the xylem” do not contradict each other: lignin seals the side walls, and the pits are the designed exits.
+- **Thick walls containing lignin** → lignin is strong and **almost impermeable to water**. Keep its two jobs separate:
+  - **Strength**: it stops the vessel **collapsing inwards** under the **tension (suction)** of the transpiration pull.
+  - **Sealing**: it stops water **leaking sideways** through the wall, so the water being pulled up stays in the lumen and reaches the leaf.
+  - Water travels **along** the lumen because the cells form one **long, continuous, hollow tube** (8.1 S3c) — **not** because the wall is sealed. Being waterproof explains *retention*, not *direction*.
+  - **How does water get out of the vessel then?** Through thin, un-lignified patches called **pits**, which is where mesophyll cells take water from. “Impermeable side walls” and “mesophyll cells take water from the xylem” do not contradict each other: the wall is sealed **except at the pits**, and the pits are the exits.
 - **No cell contents** → the lumen is empty (no cytoplasm, no nucleus), so water flows through with **no resistance**.
 - **Cells joined end to end with no cross walls** → the cells form one **long, continuous, hollow tube**, so water can travel from root to leaf without meeting a barrier.
 

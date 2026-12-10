@@ -23,8 +23,11 @@
 | **End walls / 端壁** | Absent (continuous tube) / 无端壁（连续管状） | — |
 
 **木质部结构 → 功能（考纲 8.1 Supplement 3）**：不只写出特征，还要说清它“有什么用”：
-- **细胞壁加厚并含木质素 (lignin)** → 木质素坚固且防水：① 让管壁**抵抗蒸腾拉力产生的张力**而不塌陷；② 防止水从侧壁渗漏，使水只能沿管腔向上走。
-  - **那叶肉细胞怎么从木质部取水？** 管壁上留有未木质化的薄区——**纹孔 (pits)**。水从纹孔出管、进入叶肉细胞，所以「木质素防水」与「叶肉从木质部吸水」并不矛盾：木质素封的是侧壁，纹孔是留好的出口。
+- **细胞壁加厚并含木质素 (lignin)** → 木质素**坚固**、且**几乎不透水**。这两个作用要分开说，别混成一句：
+  - **强度**：抵抗蒸腾拉力产生的**张力**，管壁不会**向内塌陷**（MS 常见得分点 `support` / `prevents collapse`）。
+  - **密封**：防止水**从侧壁横向渗漏**，被拉上来的水留在管腔里、一路送到叶片。
+  - 水**沿**管腔走，是因为细胞连成一根**长而连续的空心管**（8.1 S3(c)），**不是**因为壁"封死了"。防水解释的是**留得住**，不是**往哪走**。
+  - **那叶肉细胞怎么取水？** 管壁上有未木质化的薄区——**纹孔 (pits)**。所以「侧壁不透水」与「叶肉从木质部吸水」并不矛盾：壁是**除纹孔之外**密封的，纹孔就是留好的出口。
 - **没有细胞内容物（无细胞质、无细胞核）** → 管腔中空，水流动时**没有阻力**。
 - **细胞端壁消失、首尾相接** → 许多细胞连成**一根长而连续的空心管**，水从根到叶一路无阻。
 
@@ -43,8 +46,11 @@
 
 **Relating structure to function (Syllabus 8.1 Supplement 3)** — state what each feature *does*, not just that it exists:
 
-- **Thick walls containing lignin** → lignin is strong and waterproof, so ① the wall resists the **tension** of the transpiration pull without collapsing sideways, and ② water cannot leak out through the side walls, so it travels along the lumen.
-  - **How does water get out of the vessel then?** The wall has thin, un-lignified patches called **pits**, and mesophyll cells take water through them. So “lignin is waterproof” and “mesophyll cells take water from the xylem” do not contradict each other: lignin seals the side walls, and the pits are the designed exits.
+- **Thick walls containing lignin** → lignin is strong and **almost impermeable to water**. Keep its two jobs separate:
+  - **Strength**: it stops the vessel **collapsing inwards** under the **tension (suction)** of the transpiration pull.
+  - **Sealing**: it stops water **leaking sideways** through the wall, so the water being pulled up stays in the lumen and reaches the leaf.
+  - Water travels **along** the lumen because the cells form one **long, continuous, hollow tube** (8.1 S3c) — **not** because the wall is sealed. Being waterproof explains *retention*, not *direction*.
+  - **How does water get out of the vessel then?** Through thin, un-lignified patches called **pits**, which is where mesophyll cells take water from. “Impermeable side walls” and “mesophyll cells take water from the xylem” do not contradict each other: the wall is sealed **except at the pits**, and the pits are the exits.
 - **No cell contents** → the lumen is empty (no cytoplasm, no nucleus), so water flows through with **no resistance**.
 - **Cells joined end to end with no cross walls** → the cells form one **long, continuous, hollow tube**, so water can travel from root to leaf without meeting a barrier.
 
