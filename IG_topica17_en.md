@@ -80,7 +80,10 @@ The syllabus (17.1 Supplement 8) lists **six** items. They must be written **one
 | Layer | Content | How to read it |
 | :--- | :--- | :--- |
 | ① | A diploid cell contains **two sets** of chromosomes | "Set" is the **counting unit**: one set = one complete basic complement (n = 23 in humans) |
-| ② | **There is a pair of each type of chromosome** – the two **homologous chromosomes** have the same shape, size and gene loci and come one from each parent | This is what "set" actually **means** – not 46 chromosomes in two arbitrary heaps, but **paired type by type**: chromosome 1 with chromosome 1, chromosome 2 with chromosome 2 … and X with X (female) or X with Y (male) |
+| ② | **There is a pair of each type of chromosome** – the two **homologous chromosomes** have the same shape, size and gene loci and come one from
+> **0610 用词 / 0610 wording**：考纲 17.1.12 的原文是 **"there is a pair of each type of chromosome"**，不用 **homologous** 这个词（36 份 P4 卷 0 次）。用 homologous 理解没问题，答题最好照抄考纲那句话。
+> The syllabus wording is *a pair of each type of chromosome*; the word **homologous** never appears in the syllabus or in the 36 Paper 4 papers (2020–2025).
+ each parent | This is what "set" actually **means** – not 46 chromosomes in two arbitrary heaps, but **paired type by type**: chromosome 1 with chromosome 1, chromosome 2 with chromosome 2 … and X with X (female) or X with Y (male) |
 | ③ | A human diploid cell has **23 pairs = 46 chromosomes** | The direct consequence of ②: 23 types × 2 of each |
 
 > **Why "there is a pair of each type" must be written**: saying only "two sets" or only "23 pairs" skips the pairing, and **homologous chromosomes being paired** is exactly what allows them to separate two-by-two in meiosis and halve the chromosome number (17.3). Writing "there is a pair of each type of chromosome" is closer to the syllabus wording than "two sets".
@@ -263,7 +266,10 @@ The official requirement (17.4 Core 10) is **Interpret pedigree diagrams for the
 | :--- | :--- | :--- |
 | Both parents unaffected, but **some** offspring affected | The characteristic is **recessive** | If it were dominant, every affected individual would have at least one affected parent, so two unaffected parents could not produce an affected child. This combination is only possible if the recessive allele is carried by parents who look normal (autosomal case: Aa × Aa → aa; sex-linked case: the mother is a carrier, because a son's X comes only from his mother): the recessive allele can hide inside a phenotypically normal carrier |
 | **Both parents affected**, but **some** offspring unaffected | The characteristic is **dominant** | If it were recessive, affected parents would both be homozygous aa, their gametes would all carry a, and every child would be affected. Since an unaffected child appears, both parents must be heterozygous Aa and the unaffected child is aa |
-| The **sex distribution of affected individuals is strongly skewed** (far more males than females) | The characteristic is probably **X-linked recessive** | A male has only one X chromosome, so a recessive allele on that X is expressed immediately. A female has two X chromosomes and must carry the allele on both. The same recessive allele therefore needs "one copy" in a male but "two copies" in a female, so affected males greatly outnumber affected females |
+| The **sex distribution of affected individuals is strongly skewed** (far more males than females) | The characteristic is probably **X-linked recessive**
+> **0610 用词 / 0610 wording**：考纲 17.4.16 用的是 **sex-linked characteristic**，例子是 **red-green colour blindness**；**X-linked** 是教材说法，36 份 P4 卷（2020–2025）0 次出现。答题写 sex-linked。
+> The syllabus uses **sex-linked characteristic** (example: red-green colour blindness); **X-linked** never appears in the syllabus or in the 36 Paper 4 papers (2020–2025).
+ | A male has only one X chromosome, so a recessive allele on that X is expressed immediately. A female has two X chromosomes and must carry the allele on both. The same recessive allele therefore needs "one copy" in a male but "two copies" in a female, so affected males greatly outnumber affected females |
 
 > Rule 3 is **supporting evidence, not a law**: in a small family the sex ratio can be skewed by chance, and X-linked dominant or autosomal recessive characteristics can also differ between the sexes. With only 2–3 affected individuals, treat it as one strand of evidence and check it against rules 1 and 2.
 

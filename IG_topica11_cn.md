@@ -491,6 +491,9 @@ minute ventilation (dm³ min⁻¹) = breathing rate (breaths min⁻¹) × tidal 
 | :--- | :--- |
 | **Rate increases** | number of breaths per minute goes up |
 | **Depth increases** | tidal volume (amount per breath) increases |
+> **0610 用词 / 0610 wording**：考纲 11.1.5 与 11.1.10 只写 **rate and depth of breathing**；**tidal volume**（潮气量）是教材术语，考纲与 36 份 P4 卷（2020–2025）都未出现。答题写 "the volume of air moved per breath (depth)" 更稳。
+> The syllabus only says *rate and depth of breathing*; the label **tidal volume** never appears in the syllabus or in the 36 Paper 4 papers (2020–2025).
+
 | **Recovery period lengthens** | after exercise the rate and depth of breathing do not fall immediately – **several minutes** are needed before they return to resting values; the harder the exercise, the longer the recovery period |
 
 **11.1.8.2 Mechanism (Supplement – Paper 4 essential)**
