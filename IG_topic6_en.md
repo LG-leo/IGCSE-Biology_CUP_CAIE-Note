@@ -93,7 +93,7 @@
 
 **Controls – proving the need for light, chlorophyll and carbon dioxide (Syllabus Core 7)**
 
-Before any of these experiments the plant must be **destarched**: keep it in darkness for 48 hours so that the starch already present is used up. A blue‑black result then proves that **new** starch was made during the experiment.
+Before any of these experiments the plant must be **kept in the dark for 48 hours** so that the starch already present is used up. A blue‑black result then proves that **new** starch was made during the experiment. (Textbooks call this “destarching”; 0610 papers do not use the word.)
 
 | Condition tested | Experimental set‑up (independent variable) | Control | Expected result | Conclusion |
 |---|---|---|---|---|

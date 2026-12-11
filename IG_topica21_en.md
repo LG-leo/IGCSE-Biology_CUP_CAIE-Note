@@ -91,6 +91,9 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 ### 21.2.5 🔹 Use of Lactase to Produce Lactose-free Milk (Supplement)
 
 - **Lactase** hydrolyses lactose (the sugar in milk, a **disaccharide**) into **glucose** and **galactose**, two **monosaccharides**.
+
+> **0610 用词 / 0610 wording**：4.1 只说 *starch / glycogen / cellulose from glucose* 与 *amylase breaks starch down to simple reducing sugars*，不用 **mono- / di- / polysaccharide**；36 份 P4 卷同样不用。/ Statement 4.1 uses “from glucose” and “simple reducing sugars”; mono- / di- / polysaccharide never appear in the syllabus or in the 36 Paper 4 papers.
+
 - Use: to produce **lactose-free milk** for people who are **lactose intolerant**.
 
 **The full causal chain you need for “Explain the use of lactase”** (the command word in 21.2 Supplement 5 is **Explain**, so “it breaks lactose into glucose and galactose” on its own earns no explanation marks):
@@ -283,7 +286,10 @@ Biotechnology and Genetic Modification
 *   **Steps** (these are the six steps (a)–(f) of 21.3.3 – do not compress them into four):
     1.  **(a) Isolation of the human gene**: **restriction enzymes** cut the target gene out of the donor DNA, producing **sticky ends**.
     2.  **(b) Cutting the plasmid**: the **same (identical) restriction enzyme** cuts open the bacterial **plasmid**, producing **complementary sticky ends**.
-    3.  **(c) Ligation**: **DNA ligase** forms **phosphodiester bonds**, joining the gene to the plasmid backbone to form a **recombinant plasmid**.
+    3.  **(c) Ligation**: **DNA ligase** forms **phosphodiester bonds**
+> **0610 用词 / 0610 wording**：考纲 21.3.3(c) 只要求 *insertion of human DNA into plasmid DNA using DNA ligase to form a recombinant plasmid*；**phosphodiester bond** 属分子层面细节，考纲与 36 份 P4 卷（2020–2025）都未出现。
+> Syllabus 21.3.3(c) only requires *using DNA ligase to form a recombinant plasmid*; **phosphodiester bond** never appears in the syllabus or in the 36 Paper 4 papers (2020–2025).
+, joining the gene to the plasmid backbone to form a **recombinant plasmid**.
     4.  **(d) Transformation**: the recombinant plasmid is inserted into a recipient cell (e.g. a bacterium).
     5.  **(e) Multiplication**: bacteria containing the recombinant plasmid multiply by **binary fission**, and the plasmid is copied with them.
     6.  **(f) Expression**: the recipient cell expresses the target gene and produces the required product (e.g. human insulin).

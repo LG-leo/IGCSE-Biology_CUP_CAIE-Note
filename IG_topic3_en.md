@@ -135,7 +135,7 @@ Syllabus 3.1 Core 5 requires you to “investigate the factors that influence di
 - **Using dialysis tubing (Visking tubing)**: This is a partially permeable membrane. When a sucrose solution is placed inside the tubing and pure water outside, water moves into the tubing by osmosis, causing the volume (and mass or liquid level) to increase.
 - **Effects on plant tissues in different solutions**:
   - **High water potential (pure water or very dilute solution)**: Water enters the cells. They swell and become **turgid** (firm). The pressure of the cell contents against the cell wall is called **turgor pressure**.
-  - **Isotonic solution (same concentration as the cell sap)**: there is **no net movement** of water, so the cell keeps the volume it already had. Note: “isotonic” is **not** the definition of *flaccid* – a turgid cell does not become flaccid merely because the outside solution is isotonic.
+  - **A solution with the same water potential as the cell sap** (textbooks say “isotonic”; 0610 papers do not use that word): there is **no net movement** of water, so the cell keeps the volume it already had. Note: “same water potential” is **not** the definition of *flaccid* – a turgid cell does not become flaccid merely because the outside solution is isotonic.
   - **Low water potential (concentrated solution)**: water leaves the cells → the vacuole shrinks → **turgor pressure falls and the cell is no longer firm: the cell is flaccid** (the criterion is “water lost + turgor fallen”, not “at equilibrium”). With further water loss the cell membrane pulls away from the cell wall – this is **plasmolysis** – and the plant wilts.
 
 #### 3.2.3.1 Dialysis Tubing (Visking Tubing) Experiment: Protocol and Variables Table
@@ -219,7 +219,7 @@ Syllabus 3.2 Core 5 requires you to “investigate and describe the effects on p
 
 **Reading the curve: the zero point (the concentration with the same water potential as the cell sap)**:
 - The point where the curve **crosses the x-axis (% change in mass = 0)** is the sucrose concentration at which there is no net movement of water.
-- At that concentration the water potential outside equals the water potential of the potato cell sap – i.e. **the sucrose concentration that has the same water potential as the cell sap** (the zero point / isotonic concentration).
+- At that concentration the water potential outside equals the water potential of the potato cell sap – i.e. **the sucrose concentration that has the same water potential as the cell sap** (the zero point — the concentration with the same water potential as the cell sap).
 - The cell sap concentration varies with variety, storage time and the part of the tuber sampled, so **this crossing point must be read from the experimental curve and must not be memorised as a fixed number** (as a sanity check, different potatoes usually fall in the 0.2–0.5 mol dm⁻³ range).
 - (Supplement) The more concentrated the cell sap → the lower its water potential → the higher the zero point concentration.
 
@@ -255,11 +255,11 @@ Syllabus 3.2 Core 5 requires you to “investigate and describe the effects on p
 - **In a solution of high water potential (e.g. pure water)**:
   - Water enters by osmosis, causing the cell to swell.
   - The cell membrane can withstand only limited tension: once it is stretched beyond that limit it tears, and with no cell wall to resist the pressure the cell eventually **bursts (lysis)**.
-  - (Beyond syllabus) This is why intravenous fluids must be **isotonic** with blood plasma (e.g. 0.9% NaCl).
+  - (Beyond syllabus) This is why intravenous fluids must have the **same water potential as blood plasma** (e.g. 0.9% NaCl).
 - **In a solution of low water potential (e.g. concentrated salt solution)**:
   - Water leaves the cell by osmosis.
   - The cell shrinks and shrivels (the term **crenation** is Beyond syllabus).
-- **Homeostasis**: Animal cells (including human cells) must be bathed in an **isotonic** solution to maintain their normal shape and function, with no net gain or loss of water.
+- **Homeostasis**: Animal cells (including human cells) must be bathed in a solution with the **same water potential as the cytoplasm** to maintain their normal shape and function, with no net gain or loss of water.
 
 **The four layers in one chain: answer every osmosis question in this order**
 

@@ -125,22 +125,27 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 
 ## 1.3 Features of organisms
 
-> **Numbering map**: the H3 numbers below are internal to these notes and are **not identical** to the syllabus clause numbers. To look a point up in the syllabus: 1.3.1 Five Kingdoms = clause **1.3.4**; 1.3.2 Viruses = clause **1.3.7**; 1.3.3 Plant Groups = clause **1.3.5**; 1.3.4 Vertebrates + 1.3.5 Arthropods together = clause **1.3.2**; 1.3.6 Classify practice = the two Classify clauses **1.3.3 and 1.3.6**; the features for clause 1.3.1 (placing animals and plants into kingdoms) are the Animalia and Plantae rows of the 1.3.1 table.
+> **Numbering map**: the H3 numbers below are internal to these notes and are **not identical** to the syllabus clause numbers. To look a point up in the syllabus: 1.3.1 Five Kingdoms = clause **1.3.4**; 1.3.2 Viruses = clause **1.3.7**; 1.3.3 Plant Groups = clause **1.3.5**; 1.3.4 Vertebrates + 1.3.5 Arthropods together = clause **1.3.2**; 1.3.6 Classify practice = the two Classify clauses **1.3.3 and 1.3.6**; the features for clause 1.3.1 (placing animals and plants into kingdoms) are the animal kingdom and plant kingdom rows of the 1.3.1 table.
 
 ### 1.3.1 Five Kingdoms (Supplement)
 
 | Kingdom | Nuclear membrane (eukaryote / prokaryote) | Cell wall material | Nutrition | Other key features | Examples |
 |:---|:---|:---|:---|:---|:---|
-| **Animalia** | present (eukaryote) | **none** | **heterotrophic** (ingestion, internal digestion) | multicellular, mostly move | human, insect, fish |
-| **Plantae** | present (eukaryote) | **cellulose** | **autotrophic** (photosynthesis) | multicellular | moss, fern, flowering plant |
+| **Animal kingdom** | present (eukaryote) | **none** | **heterotrophic** (ingestion, internal digestion) | multicellular, mostly move | human, insect, fish |
+| **Plant kingdom** | present (eukaryote) | **cellulose** | **autotrophic** (photosynthesis) | multicellular | moss, fern, flowering plant |
 | **Fungi** | present (eukaryote) | **chitin** | **saprotrophic** (secretes enzymes, digests outside, then absorbs) | multicellular (except yeast) | mushroom, mould, yeast |
-| **Prokaryotae** | **absent** (circular DNA free in cytoplasm, no membrane‑bound organelles) | present (not cellulose or chitin; peptidoglycan, Beyond syllabus) | autotrophic or heterotrophic | unicellular | bacteria, archaea |
-| **Protoctista** | present (eukaryote) | present in some, absent in others | some autotrophic, some heterotrophic | mostly unicellular | Amoeba, Paramecium, algae |
+| **Prokaryote** | **absent** (circular DNA free in cytoplasm, no membrane‑bound organelles) | present (not cellulose or chitin; peptidoglycan, Beyond syllabus) | autotrophic or heterotrophic | unicellular | bacteria, archaea |
+| **Protoctist** | present (eukaryote) | present in some, absent in others | some autotrophic, some heterotrophic | mostly unicellular | Amoeba, Paramecium, algae |
+
+> **0610 (2026–2028) kingdom names**: the syllabus lists *animal, plant, fungus, prokaryote, protoctist* — the old Latin forms (Animalia / Plantae / Protoctista / Prokaryotae) are no longer used. On the paper the names appear as **kingdom Prokaryote**, **kingdom Protoctist**, **kingdom Fungi**.
+
+> **0610 用词 / 0610 wording**：考纲与 36 份 P4 评分标准（2020–2025）都不用 **autotrophic / heterotrophic** 这两个词——植物写 *photosynthesis*，动物写 *feeds on other organisms*。读懂即可，答题用后者。/ The syllabus and all 36 Paper 4 mark schemes describe these as *photosynthesis* and *feeding on other organisms*; the words autotrophic / heterotrophic never appear.
+
 
 **The three axes** (to place any organism in a kingdom, ask three questions in order):
-1. **Is there a nuclear membrane?** No → **Prokaryotae**; yes → go on.
-2. **Is there a cell wall, and what is it made of?** None → most likely **Animalia** (or unicellular with a nucleus → Protoctista); **cellulose** → **Plantae**; **chitin** → **Fungi**.
-3. **What is the nutrition?** Photosynthetic autotroph → Plantae; saprotrophic (digests outside, then absorbs) → Fungi; heterotrophic ingestion → Animalia; unicellular and can be either → Protoctista.
+1. **Is there a nuclear membrane?** No → **Prokaryote**; yes → go on.
+2. **Is there a cell wall, and what is it made of?** None → most likely **Animal kingdom** (or unicellular with a nucleus → protoctist); **cellulose** → **Plant kingdom**; **chitin** → **Fungi**.
+3. **What is the nutrition?** Photosynthetic autotroph → plant kingdom; saprotrophic (digests outside, then absorbs) → Fungi; heterotrophic ingestion → animal kingdom; unicellular and can be either → protoctist.
 
 > These three axes are exactly the "main features used to place all organisms into one of the five kingdoms" required by clause 1.3.4: given an unfamiliar organism ("unicellular, has a nuclear membrane, has a cell wall, no chloroplasts"), work through ①→②→③ and eliminate.
 
@@ -267,9 +272,9 @@ Clause **1.3.3 (Core)** asks you to classify using the features in 1.3.1 and 1.3
 | bat | vertebrate – mammal | has a backbone (→ vertebrate); hair on the body; gives birth to live young and feeds them milk from mammary glands; breathes with lungs | 1.3.3 (Core) |
 | spider | arthropod – arachnid | exoskeleton, segmented body, jointed legs (→ arthropod); **4 pairs of legs**; **no antennae**; body in cephalothorax + abdomen | 1.3.3 (Core) |
 | butterfly | arthropod – insect | **3 pairs of legs** attached to the thorax; body in head, thorax and abdomen; 2 pairs of wings; 1 pair of antennae | 1.3.3 (Core) |
-| yeast | kingdom Fungi | cell wall of **chitin**; saprotrophic; unicellular **but has a nuclear membrane** → not Prokaryotae | 1.3.6 (Supplement) |
-| fern | kingdom Plantae – fern | cellulose cell wall, photosynthetic autotroph (→ Plantae); **reproduces by spores, no seeds**; no cotyledons, no flowers → not a flowering plant | 1.3.6 (Supplement) |
-| maize | kingdom Plantae – flowering plant – monocotyledon | has seeds and flowers (→ flowering plant); **1 cotyledon**; parallel veins; fibrous roots; floral parts in **multiples of 3** | 1.3.6 (Supplement) |
+| yeast | kingdom Fungi | cell wall of **chitin**; saprotrophic; unicellular **but has a nuclear membrane** → not a prokaryote | 1.3.6 (Supplement) |
+| fern | plant kingdom – fern | cellulose cell wall, photosynthetic autotroph (→ plant kingdom); **reproduces by spores, no seeds**; no cotyledons, no flowers → not a flowering plant | 1.3.6 (Supplement) |
+| maize | plant kingdom – flowering plant – monocotyledon | has seeds and flowers (→ flowering plant); **1 cotyledon**; parallel veins; fibrous roots; floral parts in **multiples of 3** | 1.3.6 (Supplement) |
 
 > **The criterion outranks the name**: writing only "a bat is a mammal" usually scores nothing – you must give observable features such as "hair + gives birth to live young and feeds milk". Conversely, with an unfamiliar organism, work through the three axes of 1.3.1 and then the leg number / antennae / body regions of 1.3.2, and only name the group at the end.
 

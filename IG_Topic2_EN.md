@@ -61,7 +61,7 @@
 
 ### 2.1.2 Bacterial cell
 
-Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryotes (animals, plants, fungi).
+Bacteria belong to kingdom **Prokaryote**. Their structure differs from eukaryotes (animals, plants, fungi).
 
 | Structure | Function | Notes |
 |:---|:---|:---|
@@ -232,13 +232,13 @@ Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryo
 |:---|:---|:---|
 | All plant cells have chloroplasts | Only green parts (e.g. leaves) have chloroplasts – root cells have none | 2.1 |
 | Bacteria have a true nucleus | Bacteria are prokaryotes – no nuclear membrane, DNA free in cytoplasm | 2.1.2 |
-| All cell walls have the same composition | Plant cell wall = cellulose; bacterial cell wall = peptidoglycan | 2.1.1 & 2.1.2 |
+| All cell walls have the same composition | Plant cell wall = cellulose; bacterial cell wall = peptidoglycan (Beyond syllabus) | 2.1.1 & 2.1.2 |
 | Animal cells have a cell wall | ❌ Animal cells do not have a cell wall | 2.1 |
 | Mitochondria are the site of photosynthesis | Mitochondria = **aerobic respiration**; chloroplasts = photosynthesis | 2.1 |
 | Ribosomes have a membrane | Ribosomes are non‑membranous | 2.1 |
 | Red blood cells have a nucleus | Mature mammalian red blood cells have **no nucleus** | 2.1 |
 | Plants store energy as glycogen | Plants store **starch**; animals store **glycogen** | 2.1 |
-| Sieve tube elements have a nucleus | Mature sieve tube elements have no nucleus – they are supported by companion cells | 2.1.5 |
+| Sieve tube elements have a nucleus | Mature sieve tube elements have no nucleus – they are supported by companion cells. **⛔ 筛管不在 2026–2028 考纲 2.1 的细胞结构清单内**（清单只到 cell wall / cell membrane / nucleus / cytoplasm / chloroplasts / ribosomes / mitochondria / vacuoles；筛管属 Topic 8 的 Supplement，且 8.1 只要求木质部结构） | — (Beyond syllabus) |
 | Electron microscopes can observe living cells | Electron microscopes require fixed, dehydrated specimens – **cannot observe living cells** | 2.2 |
 | mm and µm can be mixed in one formula | **1 mm = 1000 µm**; image size and actual size must be in the same unit, otherwise the answer is out by 1000 | 2.2 |
 | Total magnification = objective + eyepiece | The lenses act in series, so the magnifications are **multiplied** (eyepiece × objective); magnification has no unit | 2.2 |

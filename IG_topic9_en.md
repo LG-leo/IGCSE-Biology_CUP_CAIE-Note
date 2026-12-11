@@ -121,6 +121,9 @@ Two heart sounds are produced during each cardiac cycle:
 **Mechanism**: When valves close, the sudden deceleration or change in blood flow direction causes vibrations of the valves and adjacent vessel walls. These vibrations are transmitted to the chest wall and heard with a stethoscope. **Heart murmurs** (abnormal sounds) often indicate valve incompetence (leakage) or stenosis (narrowing).
 
 #### 9.2.2.1 how the heart beats: cardiac cycle
+> **⛔ 范围提示 / Scope note**：把心脏周期拆成四期（等容收缩 → 射血 → 等容舒张 → 充盈）属于 A Level 内容，2026–2028 考纲 9.2.10 只要求「心房与心室肌肉收缩 + 瓣膜作用」，36 份 P4 卷（2020–2025）中 **isovolumetric** 一次未出现。看懂有益，答题只需写「ventricle contracts → AV valves close → pressure rises → semilunar valves open → blood leaves」。
+> Splitting the cardiac cycle into four phases (isovolumetric contraction → ejection → isovolumetric relaxation → filling) is A Level. Syllabus 9.2.10 only requires contraction of the atrial and ventricular muscle plus the action of the valves; "isovolumetric" never appears in the 36 Paper 4 papers (2020–2025).
+
 The cardiac cycle is the sequence of events in one complete heartbeat. It has **four stages** (often summarised as the two main phases, systole and diastole – but note that ventricular contraction itself has two stages, isovolumetric contraction and ejection, distinguished by which valve is open):
 
 | Phase | What happens | Valve movements | Sound |
@@ -411,6 +414,9 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 - [ ] Distinguish between plasma and serum (serum is beyond syllabus)
 - [ ] Describe the adaptations and functions of red blood cells, phagocytes, lymphocytes and platelets
 - [ ] Explain that haemoglobin binds O₂ **reversibly** in the lungs (forming oxyhaemoglobin) and **dissociates** to release O₂ in low-O₂ tissues (9.4 Core 3(a))
+
+> **0610 用词 / 0610 wording**：卷面写 **haemoglobin + oxygen**（如 `oxygen combines with haemoglobin`），**oxyhaemoglobin** 在 36 份 P4 卷（2020–2025）中 0 次出现。/ The mark schemes write haemoglobin + oxygen; **oxyhaemoglobin** never appears in the 36 Paper 4 papers (2020–2025).
+
 - [ ] List risk factors for coronary heart disease and ways to reduce risk
 - [ ] Identify renal artery, renal vein, hepatic artery, hepatic portal vein, hepatic vein
 - [ ] Describe the clotting process (fibrinogen → fibrin)

@@ -245,6 +245,9 @@
 
 * **Reducing sugars**: the **monosaccharides** (glucose, fructose, galactose) and the disaccharides **maltose** and **lactose** have free **aldehyde or ketone groups**, so they reduce Cu²⁺ in Benedict's solution to **Cu⁺**, and Cu⁺ then forms an **insoluble red copper(I) oxide (Cu₂O) precipitate** – that is the "brick‑red precipitate" you see (the formula and equation are Beyond syllabus; what you need is that **the red precipitate is Cu₂O**, not "the sugar turning red") – these are the reducing sugars.
 
+> **0610 用词 / 0610 wording**：4.1 只说 *starch / glycogen / cellulose from glucose* 与 *amylase breaks starch down to simple reducing sugars*，不用 **mono- / di- / polysaccharide**；36 份 P4 卷同样不用。/ Statement 4.1 uses “from glucose” and “simple reducing sugars”; mono- / di- / polysaccharide never appear in the syllabus or in the 36 Paper 4 papers.
+
+
 * **Non-reducing sugars**: **sucrose** has no free aldehyde or ketone group and does not react with Benedict's solution directly; it must first be hydrolysed with dilute acid into **glucose + fructose** (both reducing sugars) and neutralised before it gives a positive result. (Note: sucrase also hydrolyses sucrose to glucose + fructose, and lactase hydrolyses lactose to glucose + galactose – neither is “broken down into glucose” only.)
 
 * Common mistake: forgetting to hydrolyse sucrose before testing, leading to a false negative.

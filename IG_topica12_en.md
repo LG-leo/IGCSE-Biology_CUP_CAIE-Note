@@ -59,6 +59,9 @@ The ATP produced by respiration is used in the following seven essential energy�
 #### 12.1.2.7 Maintenance of a constant body temperature
 
 - Mammals and birds are **endotherms**. A significant proportion of the energy released by respiration in organs such as muscles and the liver is given off as heat.
+
+> **0610 用词 / 0610 wording**：考纲要的是 *maintenance of a constant body temperature*（insulation / sweating / shivering / vasodilation），**endotherm / endothermic** 一词考纲与 36 份 P4 卷都未出现。/ The syllabus asks for maintenance of a constant body temperature; the word endotherm is not used there or in the 36 Paper 4 papers (2020–2025).
+
 - This heat is used to maintain the core body temperature at around 37°C, thereby ensuring that the body’s enzymes always work at their optimum temperature. This stable, highly efficient metabolic environment makes complex life activities possible.
 
 ### 12.1.3 Effect of temperature on respiration in yeast

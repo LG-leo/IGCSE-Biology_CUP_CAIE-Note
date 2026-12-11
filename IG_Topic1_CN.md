@@ -283,29 +283,31 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 
 ## 1.3 生物的主要类群 (Features of organisms)
 
-> **编号对照**：本节 H3 编号是本文内部编号，与考纲条文号**不完全等同**，对回考纲时按下表：1.3.1 五界＝条文 **1.3.4**；1.3.2 病毒＝条文 **1.3.7**；1.3.3 植物类群＝条文 **1.3.5**；1.3.4 脊椎动物与 1.3.5 节肢动物合起来＝条文 **1.3.2**；1.3.6 分类实操＝条文 **1.3.3 与 1.3.6** 两条 Classify 条文；条文 1.3.1（动物与植物入界）的判据见 1.3.1 表中 Animalia / Plantae 两行。
+> **编号对照**：本节 H3 编号是本文内部编号，与考纲条文号**不完全等同**，对回考纲时按下表：1.3.1 五界＝条文 **1.3.4**；1.3.2 病毒＝条文 **1.3.7**；1.3.3 植物类群＝条文 **1.3.5**；1.3.4 脊椎动物与 1.3.5 节肢动物合起来＝条文 **1.3.2**；1.3.6 分类实操＝条文 **1.3.3 与 1.3.6** 两条 Classify 条文；条文 1.3.1（动物与植物入界）的判据见 1.3.1 表中 animal kingdom / plant kingdom 两行。
 
 ### 1.3.1 五界系统 (Five Kingdoms)（Supplement）
 
 | 界 | 核膜（真核/原核） | 细胞壁成分 | 营养方式 | 其它主要特征 | 例子 |
 |:---|:---|:---|:---|:---|:---|
-| **Animalia** | 有（真核） | **无细胞壁** | **heterotrophic**（摄食、胞内消化） | multicellular, mostly move | human, insect, fish |
-| **Plantae** | 有（真核） | **cellulose** | **autotrophic**（photosynthesis） | multicellular | moss, fern, flowering plant |
+| **Animal kingdom** | 有（真核） | **无细胞壁** | **heterotrophic**（摄食、胞内消化） | multicellular, mostly move | human, insect, fish |
+| **Plant kingdom** | 有（真核） | **cellulose** | **autotrophic**（photosynthesis） | multicellular | moss, fern, flowering plant |
 | **Fungi** | 有（真核） | **chitin** | **saprotrophic**（分泌酶、胞外消化后吸收） | multicellular (except yeast) | mushroom, mould, yeast |
-| **Prokaryotae** | **无核膜**（circular DNA 游离，no membrane‑bound organelles） | 有（不是纤维素/几丁质；肽聚糖，超纲拓展） | 自养或异养都有 | unicellular | bacteria, archaea |
-| **Protoctista** | 有（真核） | 有的有、有的无 | 有的自养、有的异养 | mostly unicellular | Amoeba, Paramecium, algae |
+| **Prokaryote** | **无核膜**（circular DNA 游离，no membrane‑bound organelles） | 有（不是纤维素/几丁质；肽聚糖，超纲拓展） | 自养或异养都有 | unicellular | bacteria, archaea |
+| **Protoctist** | 有（真核） | 有的有、有的无 | 有的自养、有的异养 | mostly unicellular | Amoeba, Paramecium, algae |
+
+> **0610（2026–2028）的界名**：考纲原文是 *animal / plant / fungus / prokaryote / protoctist*，旧拉丁名（Animalia / Plantae / Protoctista / Prokaryotae）已不用。卷面写法为 **kingdom Prokaryote**、**kingdom Protoctist**、**kingdom Fungi**。
 
 **三条分界轴（把任何生物放进某一界，依次问三句）**：
-1. **有核膜吗？** 无 → **Prokaryotae**；有 → 继续。
-2. **有细胞壁吗？成分是什么？** 无 → 多半是 **Animalia**（或单细胞、有核 → Protoctista）；**cellulose** → **Plantae**；**chitin** → **Fungi**。
-3. **营养方式？** 光合自养 → Plantae；胞外消化后吸收（saprotrophic）→ Fungi；摄食（heterotrophic）→ Animalia；单细胞、可自养也可异养 → Protoctista。
+1. **有核膜吗？** 无 → **Prokaryote**；有 → 继续。
+2. **有细胞壁吗？成分是什么？** 无 → 多半是 **Animal kingdom**（或单细胞、有核 → protoctist）；**cellulose** → **Plant kingdom**；**chitin** → **Fungi**。
+3. **营养方式？** 光合自养 → plant kingdom；胞外消化后吸收（saprotrophic）→ Fungi；摄食（heterotrophic）→ animal kingdom；单细胞、可自养也可异养 → protoctist。
 
 > 这三条轴就是条文 1.3.4 要的 "main features used to place all organisms into one of the five kingdoms"：考试给一个陌生生物（如"单细胞、有核膜、有细胞壁、无叶绿体"），就按①②③ 逐句排除。
 
 **重要辨析（Paper 2 高频陷阱）**：
 - 题目问 "Which feature is common to all members of the animal kingdom?" 高分答案是 **"heterotrophic"**（没有细胞壁、能够运动等并非所有动物共有，但所有动物都是异养的）。
 - "Which kingdom has members with cell walls made of chitin?" → **Fungi**。
-- "Which kingdom has members that are prokaryotic?" → **Prokaryotae**。
+- "Which kingdom has members that are prokaryotic?" → **Prokaryote**。
 - 有机体可以属于多个界？**No**，每个物种只能属于一个界。
 
 <details markdown="1">
@@ -313,16 +315,21 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 
 | Kingdom | Nuclear membrane (eukaryote / prokaryote) | Cell wall material | Nutrition | Other key features | Examples |
 |:---|:---|:---|:---|:---|:---|
-| **Animalia** | present (eukaryote) | **none** | **heterotrophic** (ingestion, internal digestion) | multicellular, mostly move | human, insect, fish |
-| **Plantae** | present (eukaryote) | **cellulose** | **autotrophic** (photosynthesis) | multicellular | moss, fern, flowering plant |
+| **Animal kingdom** | present (eukaryote) | **none** | **heterotrophic** (ingestion, internal digestion) | multicellular, mostly move | human, insect, fish |
+| **Plant kingdom** | present (eukaryote) | **cellulose** | **autotrophic** (photosynthesis) | multicellular | moss, fern, flowering plant |
 | **Fungi** | present (eukaryote) | **chitin** | **saprotrophic** (secretes enzymes, digests outside, then absorbs) | multicellular (except yeast) | mushroom, mould, yeast |
-| **Prokaryotae** | **absent** (circular DNA free in cytoplasm, no membrane‑bound organelles) | present (not cellulose or chitin; peptidoglycan, Beyond syllabus) | autotrophic or heterotrophic | unicellular | bacteria, archaea |
-| **Protoctista** | present (eukaryote) | present in some, absent in others | some autotrophic, some heterotrophic | mostly unicellular | Amoeba, Paramecium, algae |
+| **Prokaryote** | **absent** (circular DNA free in cytoplasm, no membrane‑bound organelles) | present (not cellulose or chitin; peptidoglycan, Beyond syllabus) | autotrophic or heterotrophic | unicellular | bacteria, archaea |
+| **Protoctist** | present (eukaryote) | present in some, absent in others | some autotrophic, some heterotrophic | mostly unicellular | Amoeba, Paramecium, algae |
+
+> **0610 (2026–2028) kingdom names**: the syllabus lists *animal, plant, fungus, prokaryote, protoctist* — the old Latin forms (Animalia / Plantae / Protoctista / Prokaryotae) are no longer used. On the paper the names appear as **kingdom Prokaryote**, **kingdom Protoctist**, **kingdom Fungi**.
+
+> **0610 用词 / 0610 wording**：考纲与 36 份 P4 评分标准（2020–2025）都不用 **autotrophic / heterotrophic** 这两个词——植物写 *photosynthesis*，动物写 *feeds on other organisms*。读懂即可，答题用后者。/ The syllabus and all 36 Paper 4 mark schemes describe these as *photosynthesis* and *feeding on other organisms*; the words autotrophic / heterotrophic never appear.
+
 
 **The three axes** (to place any organism in a kingdom, ask three questions in order):
-1. **Is there a nuclear membrane?** No → **Prokaryotae**; yes → go on.
-2. **Is there a cell wall, and what is it made of?** None → most likely **Animalia** (or unicellular with a nucleus → Protoctista); **cellulose** → **Plantae**; **chitin** → **Fungi**.
-3. **What is the nutrition?** Photosynthetic autotroph → Plantae; saprotrophic (digests outside, then absorbs) → Fungi; heterotrophic ingestion → Animalia; unicellular and can be either → Protoctista.
+1. **Is there a nuclear membrane?** No → **Prokaryote**; yes → go on.
+2. **Is there a cell wall, and what is it made of?** None → most likely **Animal kingdom** (or unicellular with a nucleus → protoctist); **cellulose** → **Plant kingdom**; **chitin** → **Fungi**.
+3. **What is the nutrition?** Photosynthetic autotroph → plant kingdom; saprotrophic (digests outside, then absorbs) → Fungi; heterotrophic ingestion → animal kingdom; unicellular and can be either → protoctist.
 
 > These three axes are exactly the "main features used to place all organisms into one of the five kingdoms" required by clause 1.3.4: given an unfamiliar organism ("unicellular, has a nuclear membrane, has a cell wall, no chloroplasts"), work through ①→②→③ and eliminate.
 
@@ -589,7 +596,7 @@ The key below is meant to separate **ant / spider / crab / centipede**, but two 
 | 蝙蝠 (bat) | 脊椎动物·哺乳类 | 有脊柱（→ 脊椎动物）；体表有毛；胎生并用乳腺分泌的乳汁喂养幼体；肺呼吸 | 1.3.3（Core） |
 | 蜘蛛 (spider) | 节肢动物·蛛形纲 | 外骨骼、分节身体、关节足（→ 节肢动物）；**4 对足**；**无触角**；体分头胸部与腹部 | 1.3.3（Core） |
 | 蝴蝶 (butterfly) | 节肢动物·昆虫纲 | **3 对足**且着生于胸部；体分头、胸、腹；2 对翅；1 对触角 | 1.3.3（Core） |
-| 酵母 (yeast) | 真菌界 | 有细胞壁（**几丁质**）；saprotrophic；单细胞但**有核膜** → 不是 Prokaryotae | 1.3.6（Supplement） |
+| 酵母 (yeast) | 真菌界 | 有细胞壁（**几丁质**）；saprotrophic；单细胞但**有核膜** → 不是 prokaryote | 1.3.6（Supplement） |
 | 蕨 (fern) | 植物界·蕨类 | 细胞壁含纤维素、光合自养（→ 植物界）；**用孢子繁殖、无种子**；无子叶、无花 → 不是开花植物 | 1.3.6（Supplement） |
 | 玉米 (maize) | 植物界·开花植物·单子叶 | 有种子与花（→ 开花植物）；**子叶 1 片**；叶脉平行；须根系；花部为 **3 的倍数** | 1.3.6（Supplement） |
 
@@ -607,9 +614,9 @@ Clause **1.3.3 (Core)** asks you to classify using the features in 1.3.1 and 1.3
 | bat | vertebrate – mammal | has a backbone (→ vertebrate); hair on the body; gives birth to live young and feeds them milk from mammary glands; breathes with lungs | 1.3.3 (Core) |
 | spider | arthropod – arachnid | exoskeleton, segmented body, jointed legs (→ arthropod); **4 pairs of legs**; **no antennae**; body in cephalothorax + abdomen | 1.3.3 (Core) |
 | butterfly | arthropod – insect | **3 pairs of legs** attached to the thorax; body in head, thorax and abdomen; 2 pairs of wings; 1 pair of antennae | 1.3.3 (Core) |
-| yeast | kingdom Fungi | cell wall of **chitin**; saprotrophic; unicellular **but has a nuclear membrane** → not Prokaryotae | 1.3.6 (Supplement) |
-| fern | kingdom Plantae – fern | cellulose cell wall, photosynthetic autotroph (→ Plantae); **reproduces by spores, no seeds**; no cotyledons, no flowers → not a flowering plant | 1.3.6 (Supplement) |
-| maize | kingdom Plantae – flowering plant – monocotyledon | has seeds and flowers (→ flowering plant); **1 cotyledon**; parallel veins; fibrous roots; floral parts in **multiples of 3** | 1.3.6 (Supplement) |
+| yeast | kingdom Fungi | cell wall of **chitin**; saprotrophic; unicellular **but has a nuclear membrane** → not a prokaryote | 1.3.6 (Supplement) |
+| fern | plant kingdom – fern | cellulose cell wall, photosynthetic autotroph (→ plant kingdom); **reproduces by spores, no seeds**; no cotyledons, no flowers → not a flowering plant | 1.3.6 (Supplement) |
+| maize | plant kingdom – flowering plant – monocotyledon | has seeds and flowers (→ flowering plant); **1 cotyledon**; parallel veins; fibrous roots; floral parts in **multiples of 3** | 1.3.6 (Supplement) |
 
 > **The criterion outranks the name**: writing only "a bat is a mammal" usually scores nothing – you must give observable features such as "hair + gives birth to live young and feeds milk". Conversely, with an unfamiliar organism, work through the three axes of 1.3.1 and then the leg number / antennae / body regions of 1.3.2, and only name the group at the end.
 

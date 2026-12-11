@@ -105,7 +105,7 @@
 
 ### 2.1.2 细菌细胞 (Bacterial cell)
 
-细菌属于 **Prokaryotae** 界，其结构区别于真核生物（动植物、真菌）。
+细菌属于 **Prokaryote** 界，其结构区别于真核生物（动植物、真菌）。
 
 | 结构 | 功能 | 说明 |
 |:---|:---|:---|
@@ -142,7 +142,7 @@
 <details markdown="1">
 <summary>English version — 2.1.2</summary>
 
-Bacteria belong to kingdom **Prokaryotae**. Their structure differs from eukaryotes (animals, plants, fungi).
+Bacteria belong to kingdom **Prokaryote**. Their structure differs from eukaryotes (animals, plants, fungi).
 
 | Structure | Function | Notes |
 |:---|:---|:---|
