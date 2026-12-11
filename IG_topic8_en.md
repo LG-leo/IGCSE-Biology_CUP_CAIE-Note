@@ -20,7 +20,7 @@
 | **Direction of transport** | Upward only (roots → stem → leaves) | Bidirectional (source → sink) |
 | **Cell type** | Dead cells (no cytoplasm, no nucleus when mature) | Living cells |
 | **Cell wall** | Thickened with lignin | — |
-| **End walls** | Absent — forms a continuous tube | — |
+| **End walls** | Absent — cells join end to end into one continuous tube (occasional Supplement credit, MS 2/36) | Sieve plates (**not seen in 0610 papers**, MS 0/36 — contrast only) |
 | **Associated cells** | None | None required at IGCSE |
 
 **Relating structure to function (Syllabus 8.1 Supplement 3)** – state what each feature *does*, not just that it exists:
@@ -120,9 +120,10 @@ How water moves upward in the xylem:
 | Step | What happens |
 |:---|:---|
 | 1 | Water **evaporates** from the surfaces of the mesophyll cells into the air spaces |
-| 2 | Evaporation creates a **negative pressure (tension)** at the top of the water column — a **transpiration pull** draws the water upward |
-| 3 | **Cohesion** (attraction between water molecules) holds the column together so it does not break, and the pull is transmitted down the xylem |
-| 4 | Result: a continuous upward flow of water = the **transpiration stream** |
+| 2 | Loss of water from the leaf lowers the **water potential / hydrostatic pressure** at the top of the xylem |
+| 3 | This creates a **negative pressure (tension)** = the **transpiration pull** |
+| 4 | **Cohesion** (attraction between water molecules) holds the column together so the pull is transmitted down the xylem |
+| 5 | Result: a continuous upward flow = the **transpiration stream** (the xylem is one continuous hollow tube, 8.1 S3c) |
 
 > **Key term**: **Cohesion** = attraction between water molecules
 

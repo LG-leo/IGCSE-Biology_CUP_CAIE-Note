@@ -20,7 +20,7 @@
 | **Direction / 方向** | Upward only (roots → leaves) / 仅向上（根→叶） | Bidirectional (source → sink) / 双向（源→库） |
 | **Cell type / 细胞类型** | Dead cells, no cytoplasm / 死细胞，无细胞质 | Living cells / 活细胞 |
 | **Cell wall / 细胞壁** | Thickened with lignin / 木质素加厚 | — |
-| **End walls / 端壁** | Absent (continuous tube) / 无端壁（连续管状） | — |
+| **End walls / 端壁** | Absent — 无端壁，细胞首尾相接成一整根连续管道（补充得分点，MS 2/36） | Sieve plates / 筛板（0610 卷面未出现过，MS 0/36，仅作对照） |
 
 **木质部结构 → 功能（考纲 8.1 Supplement 3）**：不只写出特征，还要说清它“有什么用”：
 - **细胞壁加厚并含木质素 (lignin)** → 木质素**坚固**、且**几乎不透水**。这两个作用要分开说，别混成一句：
@@ -42,7 +42,7 @@
 | **Direction of transport** | Upward only (roots → stem → leaves) | Bidirectional (source → sink) |
 | **Cell type** | Dead cells (no cytoplasm, no nucleus when mature) | Living cells |
 | **Cell wall** | Thickened with lignin | — |
-| **End walls** | Absent — forms a continuous tube | — |
+| **End walls** | Absent — cells join end to end into one continuous tube (occasional Supplement credit, MS 2/36) | Sieve plates (**not seen in 0610 papers**, MS 0/36 — contrast only) |
 
 **Relating structure to function (Syllabus 8.1 Supplement 3)** — state what each feature *does*, not just that it exists:
 
@@ -230,12 +230,15 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 
 | Step / 步骤 | Explanation / 解释 |
 |:---|:---|
-| 1 | Water **evaporates** from the surfaces of the mesophyll cells into the air spaces / 水从**叶肉细胞表面蒸发**进入气室 |
-| 2 | Evaporation creates a **negative pressure (tension)** at the top of the water column — a **transpiration pull** draws the water upward / 蒸发在水柱顶端形成**负压（张力）**，即**蒸腾拉力**把水向上拉 |
-| 3 | **Cohesion** (attraction between water molecules) holds the column together so it does not break, and the pull is transmitted down the xylem / **内聚力**（水分子间的吸引）使水柱不断裂，拉力得以沿木质部向下传递 |
-| 4 | Result: a continuous upward flow of water = the **transpiration stream** / 结果：水持续向上流动 = **蒸腾流** |
+| 1 | 水从**叶肉细胞表面蒸发**进入气室 / water **evaporates** from the surfaces of the mesophyll cells into the air spaces |
+| 2 | 叶片失水 → 木质部顶端**水势 / 静水压下降** / loss of water from the leaf lowers the **water potential / hydrostatic pressure** at the top of the xylem |
+| 3 | 由此产生**负压（张力 tension）** = **蒸腾拉力 transpiration pull**，把水柱向上拉 / this creates a **negative pressure (tension)** = the **transpiration pull** |
+| 4 | **内聚力 Cohesion**（水分子彼此吸引）使水柱不断裂，拉力得以沿木质部向下传递 / **cohesion** holds the column together so the pull is transmitted down the xylem |
+| 5 | 结果：连续的向上水流 = **蒸腾流 transpiration stream**；木质部是一根连续的中空管，整条水柱才拉得动（8.1 S3c） / result: a continuous upward flow = the **transpiration stream**; the xylem is one continuous hollow tube, which is why the whole column can be pulled up (8.1 S3c) |
 
 > **Key word: Cohesion** = water molecules attracting each other / 水分子之间的吸引力
+
+> **答题口径**：0610 的给分词是 **water potential / hydrostatic pressure 下降**（`0610_s23_ms_43` Q2(b)：`transpiration pull; a column of water; forces of attraction / cohesion; continuous (empty) tube; loss of water from leaf reduces water potential / hydrostatic pressure`）。别把第 2 步跳过、直接从「蒸发」跳到「张力」，那一分就没了。
 
 ---
 
@@ -247,9 +250,10 @@ How water moves upward in the xylem:
 | Step | What happens |
 |:---|:---|
 | 1 | Water **evaporates** from the surfaces of the mesophyll cells into the air spaces |
-| 2 | Evaporation creates a **negative pressure (tension)** at the top of the water column — a **transpiration pull** draws the water upward |
-| 3 | **Cohesion** (attraction between water molecules) holds the column together so it does not break, and the pull is transmitted down the xylem |
-| 4 | Result: a continuous upward flow of water = the **transpiration stream** |
+| 2 | Loss of water from the leaf lowers the **water potential / hydrostatic pressure** at the top of the xylem |
+| 3 | This creates a **negative pressure (tension)** = the **transpiration pull** |
+| 4 | **Cohesion** (attraction between water molecules) holds the column together so the pull is transmitted down the xylem |
+| 5 | Result: a continuous upward flow = the **transpiration stream** (the xylem is one continuous hollow tube, 8.1 S3c) |
 
 > **Key term**: **Cohesion** = attraction between water molecules
 
