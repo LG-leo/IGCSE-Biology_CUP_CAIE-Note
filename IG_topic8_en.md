@@ -115,19 +115,16 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 
 ### 8.3.3 Cohesion-tension theory (Supplement)
 
-This explains how water moves upward in xylem:
+How water moves upward in the xylem:
 
 | Step | What happens |
 |:---|:---|
-| 1 | Water evaporates from the **surfaces of the mesophyll cells** into the air spaces (transpiration) |
-| 2 | Mesophyll cells lose water → their water concentration drops → they absorb water from xylem vessels |
-| 3 | **How the tension arises**: the top of the water column is "pulled" away by evaporation, so a **negative pressure (tension)** develops inside the xylem — this is the direct cause of the upward pull |
-| 4 | **Cohesion** (water molecules stick to each other) keeps the water column continuous — it does not break |
-| 5 | Tension is transmitted all the way down to the roots |
-| 6 | Water enters xylem from root hair cells by osmosis, replacing the water lost |
-| 7 | Result: continuous upward movement of water = **transpiration stream** |
+| 1 | Water **evaporates** from the surfaces of the mesophyll cells into the air spaces |
+| 2 | Evaporation creates a **negative pressure (tension)** at the top of the water column — a **transpiration pull** draws the water upward |
+| 3 | **Cohesion** (attraction between water molecules) holds the column together so it does not break, and the pull is transmitted down the xylem |
+| 4 | Result: a continuous upward flow of water = the **transpiration stream** |
 
-> **Key term**: **Cohesion** = attraction between water molecules (hydrogen bonds — but you don't need this term at IGCSE)
+> **Key term**: **Cohesion** = attraction between water molecules
 
 ---
 

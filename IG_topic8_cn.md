@@ -226,15 +226,14 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 
 ### 8.3.3 内聚力-张力理论 (Cohesion-tension theory)（Supplement）
 
+水如何沿木质部上升：
+
 | Step / 步骤 | Explanation / 解释 |
 |:---|:---|
-| 1 | Water evaporates from the **surfaces of the mesophyll cells** into the air spaces / 水从**叶肉细胞的表面**蒸发进入气室 |
-| 2 | Mesophyll cells lose water → water potential falls → they draw water from the end of the xylem / 叶肉细胞失水→水势下降→从木质部末端吸水 |
-| 3 | **张力是怎么产生的**：水柱顶端的水分子被蒸发「拉走」 → 木质部内形成**负压（张力 tension）**，这就是水柱被向上拉的直接原因 / the top of the water column is pulled upward, creating a **negative pressure (tension)** inside the xylem |
-| 4 | **Cohesion**（水分子彼此吸引）keeps the column continuous and unbroken, so tension is transmitted along it / **内聚力**使水柱连续不断裂，张力得以沿水柱向下传递 |
-| 5 | Tension is transmitted all the way down to the roots / 张力一直传到根部 |
-| 6 | Root hair cells absorb water by osmosis into the xylem, replacing what was lost / 根毛细胞**渗透吸水**进入木质部，补充失去的水 |
-| 7 | Result: continuous upward movement = **transpiration stream** / 结果：水沿木质部持续向上 = **蒸腾流** |
+| 1 | Water **evaporates** from the surfaces of the mesophyll cells into the air spaces / 水从**叶肉细胞表面蒸发**进入气室 |
+| 2 | Evaporation creates a **negative pressure (tension)** at the top of the water column — a **transpiration pull** draws the water upward / 蒸发在水柱顶端形成**负压（张力）**，即**蒸腾拉力**把水向上拉 |
+| 3 | **Cohesion** (attraction between water molecules) holds the column together so it does not break, and the pull is transmitted down the xylem / **内聚力**（水分子间的吸引）使水柱不断裂，拉力得以沿木质部向下传递 |
+| 4 | Result: a continuous upward flow of water = the **transpiration stream** / 结果：水持续向上流动 = **蒸腾流** |
 
 > **Key word: Cohesion** = water molecules attracting each other / 水分子之间的吸引力
 
@@ -243,19 +242,16 @@ Soil → root hair cell → root cortex → xylem (root) → xylem (stem) → xy
 <details markdown="1">
 <summary>English version — 8.3.3</summary>
 
-This explains how water moves upward in xylem:
+How water moves upward in the xylem:
 
 | Step | What happens |
 |:---|:---|
-| 1 | Water evaporates from the **surfaces of the mesophyll cells** into the air spaces (transpiration) |
-| 2 | Mesophyll cells lose water → their water concentration drops → they absorb water from xylem vessels |
-| 3 | **How the tension arises**: the top of the water column is "pulled" away by evaporation, so a **negative pressure (tension)** develops inside the xylem — this is the direct cause of the upward pull |
-| 4 | **Cohesion** (water molecules stick to each other) keeps the water column continuous — it does not break |
-| 5 | Tension is transmitted all the way down to the roots |
-| 6 | Water enters xylem from root hair cells by osmosis, replacing the water lost |
-| 7 | Result: continuous upward movement of water = **transpiration stream** |
+| 1 | Water **evaporates** from the surfaces of the mesophyll cells into the air spaces |
+| 2 | Evaporation creates a **negative pressure (tension)** at the top of the water column — a **transpiration pull** draws the water upward |
+| 3 | **Cohesion** (attraction between water molecules) holds the column together so it does not break, and the pull is transmitted down the xylem |
+| 4 | Result: a continuous upward flow of water = the **transpiration stream** |
 
-> **Key term**: **Cohesion** = attraction between water molecules (hydrogen bonds — but you don't need this term at IGCSE)
+> **Key term**: **Cohesion** = attraction between water molecules
 
 ---
 
