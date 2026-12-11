@@ -257,8 +257,8 @@ If the question asks for a rate per minute: 0.45 mm s⁻¹ × 60 = **27 mm min�
 |:---|:---|
 | **Definition** | Drooping of leaves and stems due to excessive water loss |
 | **Cause** | Water loss (transpiration) > water uptake by roots |
-| **Cellular change** | Cells lose water → **loss of turgor pressure** → cells become **flaccid** → the leaf droops. Only with more severe water loss do the cells become **plasmolysed** (the protoplast pulls away from the cell wall). |
-| **Why lost turgor means drooping** | Normally the cell takes up water and swells: the **turgor pressure pushes the protoplast outwards and stretches the cell wall**, which is what holds the leaf up. When water is lost the turgor falls, so **the cell wall is no longer pushed outwards**, the cells become soft, the tissue loses its support, and the petiole and lamina can no longer hold their own weight. |
+| **Cellular change** | Cells lose water → **loss of turgor pressure** → cells become **flaccid** → the leaf droops. Only with more severe water loss do the cells become **plasmolysed** (the cell contents shrink away from the cell wall — the mark scheme words are *plasmolysed* / *flaccid* / *loss of turgor*). |
+| **Why lost turgor means drooping** | Normally the cell takes up water and swells: the **turgor pressure pushes outwards on the cell wall and stretches it**, which is what holds the leaf up. When water is lost the turgor falls, so **the cell wall is no longer pushed outwards**, the cells become soft, the tissue loses its support, and the petiole and lamina can no longer hold their own weight. |
 | **Effect** | Loss of **turgor pressure** → leaf droops |
 | **Consequence** | Stomata may close → reduces further water loss but also reduces photosynthesis |
 
