@@ -29,8 +29,8 @@
 
 - **Yeast** carries out **anaerobic respiration** under **anaerobic conditions**, converting sugar into **ethanol** and **carbon dioxide (CO₂)**.
 - Ethanol can be used as a **biofuel** (e.g. bioethanol, which can be added to petrol as a vehicle fuel).
-- **Why it must be anaerobic**: if oxygen is present the yeast switches to **aerobic respiration** (glucose → carbon dioxide + water) and the **ethanol yield falls sharply, often to zero**, so the vessel must be **sealed from air** (see 21.2.6.1).
-- **Industrial chain (Beyond syllabus – for context)**: raw material (sugar-cane juice, molasses, or maize starch first broken down to sugar) → sterilise to prevent contamination → anaerobic fermentation → **distillation** (fermentation stops at roughly 10–15% ethanol because the yeast is inhibited by its own product, so the ethanol must be distilled off) → blended with petrol (e.g. E10). Ethanol counts as "renewable" because the crop fixed CO₂ by photosynthesis while it grew.
+- **Compare with aerobic respiration:** yeast produces ethanol and carbon dioxide during anaerobic respiration. Complete aerobic respiration produces carbon dioxide and water.
+- **Industrial context:** yeast produces ethanol from sugars. Distillation can then separate the ethanol. The syllabus focus is anaerobic respiration and the use of ethanol as a fuel.
 
 > Word equation: **glucose → ethanol + carbon dioxide (+ energy)**.
 > The wording in the 12.3 Core 3 statement is `glucose → alcohol + carbon dioxide` and it contains **no energy term**; the "(+ energy)" only reminds you that energy is released, and omitting it is not wrong.
@@ -58,8 +58,8 @@
 - **Advantages**:
   - Work effectively at **lower temperatures** → saves energy and money
   - Effectively remove **organic stains**
-- **Why they work at low temperature**: enzymes are **catalysts** – they **lower the activation energy** of the hydrolysis of protein/fat/starch, so no high temperature is needed. Traditional powders rely on bleach and surfactants working at high temperature, so they need much hotter water.
-- **Limits and warnings** (the part of "describe the use" that loses marks): ① above about 45 ℃ the enzymes denature; ② **proteases hydrolyse protein fibres such as wool and silk**, so the powder must not be used on wool or silk; ③ enzymes can **cause skin allergies** in hand-washing; ④ using the powder with chlorine bleach inactivates the enzymes.
+- **Lower-temperature washing:** suitable enzymes can break down stains at lower temperatures, which can reduce the energy used to heat water.
+- **Practical examples:** excessive heat can denature enzymes. For wool and silk, check whether a product containing protease is suitable for protein fibres.
 
 #### 21.2.4.1 🔹 Investigating washing powders — how to design the experiment
 
@@ -68,7 +68,7 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 **Experimental design (ready to copy into an exam)**:
 
 1. **Cloth squares**: same fabric (e.g. cotton), same size (e.g. 5 cm × 5 cm), cut several and label them.
-2. **Add the stain**: put the **same amount of the same** stain on each square – a protein stain (e.g. 1 cm³ of egg white / milk / blood) **or** a fat stain (e.g. 1 drop of cooking oil) – spread it over an equal area with a glass rod and let it dry.
+2. **Add the stain**: put the **same amount of the same** stain on each square – a protein stain (e.g. 1 cm³ of egg white or milk) **or** a fat stain (e.g. 1 drop of cooking oil) – spread it over an equal area with a glass rod and let it dry.
 3. **Independent variable (choose one)**:
    - **Temperature**: wash in water baths at **20 ℃ / 40 ℃ / 60 ℃**, everything else identical (same brand, same type, same concentration of powder);
    - **Type of powder**: **biological (enzyme) powder vs non-biological powder**, at the same temperature (e.g. 40 ℃) and the same concentration.
@@ -82,11 +82,11 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 | **Dependent** | **Cleanliness**: area of stain remaining (mm²) or grey-scale score (1–5) |
 | **Controlled** | Fabric and size of cloth, type and amount of stain, volume of water, powder concentration, washing time, speed of agitation, pH of the water |
 
-**Why a higher temperature is not better (one sentence you must know)**: enzymes are proteins, and **above about 45 ℃ they start to denature noticeably** – the shape of the active site is destroyed so the substrate no longer fits and the cleaning power **falls**. That is why "high temperature does not work", and why biological powders are advertised as working below 40 ℃. The poorer result at 60 ℃ is the evidence of denaturation.
+**Why excessively high temperature can reduce cleaning:** denaturation changes the active site so less substrate binds. Use the question data to judge how well the powder works at each temperature.
 
-**How to write the conclusion**: between 20 and 40 ℃ cleaning improves as temperature rises, with the optimum usually **between 35 and 40 ℃** (it varies between products); **above about 45 ℃** denaturation starts to dominate, and at 60 ℃ the enzyme powder's performance **drops clearly** (rapid loss of activity). **Do not write the same temperature as both the optimum and the onset of denaturation**: activity is highest *at* the optimum, and denaturation only takes over *beyond* it. At the same temperature, the biological powder removes **protein / fat** stains better than the non-biological powder, but has **no advantage against stains such as mud** that are neither protein nor fat – a demonstration of enzyme **specificity**.
+**How to write the conclusion:** identify the tested temperature that leaves the least stain and quote values when comparing results. Denaturation may explain a fall in effectiveness at higher temperatures.
 
-**Why use "enzyme vs no enzyme" as the control**: it isolates the contribution of the enzyme – the two sets differ in nothing else, so any difference in cleaning must be due to the enzyme.
+**How to test the enzyme’s contribution:** compare otherwise identical mixtures with and without the enzyme. Different commercial products can be compared for performance, but ingredients other than enzymes may also affect the result.
 
 ### 21.2.5 🔹 Use of Lactase to Produce Lactose-free Milk (Supplement)
 
@@ -96,7 +96,7 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 
 - Use: to produce **lactose-free milk** for people who are **lactose intolerant**.
 
-**The full causal chain you need for “Explain the use of lactase”** (the command word in 21.2 Supplement 5 is **Explain**, so “it breaks lactose into glucose and galactose” on its own earns no explanation marks):
+**Background on lactose intolerance.** The exam explanation links lactase breaking lactose into glucose and galactose to producing lactose-free milk.
 
 1. **Where the problem lies**: people who are lactose intolerant produce **too little lactase** in the epithelium of the small intestine → the lactose in milk **cannot be hydrolysed and cannot be absorbed directly** (a disaccharide must be split into monosaccharides before absorption).
 2. **What happens if it is not broken down**: lactose stays in the gut → ① it **draws water into the gut** by osmosis → diarrhoea; ② it is **fermented by bacteria in the large intestine** → gas → bloating, wind, abdominal pain.
@@ -169,14 +169,14 @@ Using **bacterial production of a human protein** as an example:
 | **(a) Isolation of the human gene** | Use **restriction enzymes** to cut the DNA containing the human target gene, forming **sticky ends** |
 | **(b) Cutting of bacterial plasmid DNA** | Use the **same restriction enzymes** to cut the bacterial plasmid DNA, forming **complementary sticky ends** |
 | **(c) Insertion of human DNA** | Use **DNA ligase** to join the human DNA into the bacterial plasmid DNA, forming a **recombinant plasmid** |
-| **(d) Insertion of recombinant plasmids into bacteria** | The recombinant plasmid is introduced into bacterial cells (**specific details are not required**; in practice this is often done by treating the bacteria with CaCl₂ to make the wall more permeable, followed by a brief heat shock – beyond syllabus) |
+| **(d) Insertion of recombinant plasmids into bacteria** | The recombinant plasmids are introduced into bacteria. |
 | **(e) Multiplication of bacteria** | Bacteria containing the recombinant plasmid multiply by **binary fission**, producing many copies of the plasmid |
 | **(f) Expression of the human gene** | Bacteria express the human gene and **produce the human protein** (e.g. insulin) |
 
-**Two "why" points you must be able to explain (Paper 4 asks exactly these)**:
+**Distinguish the two enzymes.**
 
-1. **Why the *same* restriction enzyme must be used**: a restriction enzyme recognises one specific base sequence and cuts it in a fixed way. Cutting both the human DNA and the plasmid with the same enzyme therefore produces **sticky ends with the same base sequence** – the two ends are **complementary** and pair by **hydrogen bonds**. With two different enzymes the overhangs would not match and could not be joined.
-2. **What DNA ligase actually joins**: hydrogen bonds only hold the two fragments together temporarily; ligase makes the join permanent by forming **phosphodiester bonds** between adjacent nucleotides, so the sugar–phosphate backbones become one continuous strand.
+1. **Why use the same restriction enzyme?** The two DNA fragments have **complementary sticky ends** that can pair.
+2. **DNA ligase** joins the DNA fragments to form a recombinant plasmid.
 
 **Process Summary:**
 
@@ -189,15 +189,9 @@ Joined by DNA ligase → recombinant plasmid
 Inserted into bacteria → bacteria multiply → human protein produced
 ```
 
-#### 21.3.3.1 🔹 (Cross-topic synthesis · an application of 17.4) Why GM crops are bred for several generations first
+#### 21.3.3.1 Why GM crops are tested over several generations
 
-> **Scope note**: the 21.3 statements do not list "breeding for several generations" – Supplement 3 is `limited to` the (a)–(f) process of making a human protein in bacteria, and Supplement 4 covers only advantages and disadvantages. This section links **17.4 monohybrid inheritance** (homozygous/heterozygous, segregation on selfing) to the **GM crops of 21.3.2**; it is cross-topic reasoning, not 21.3 content, so answer it in 17.4 terminology.
-
-- In the first generation (T₀) the inserted gene is usually only **heterozygous**, so several generations of selfing/crossing and selection are needed to obtain a **homozygous** line, in which the gene is **inherited stably** and no longer segregates in later offspring.
-- The inserted gene lands at a **random position** in the chromosomes, so **expression differs greatly** between lines — some lines hardly express it, or it becomes **silenced (gene silencing) (Beyond syllabus)**; breeding over several generations with testing **removes these non-expressing lines**.
-- Only a line that has been selected over many generations and whose offspring are **uniform in phenotype** can be **released commercially** — otherwise the crop grown from the seed would vary in height and resistance, and yield could not be guaranteed.
-
-> Three marking points: **homozygous → stable → uniform** (stable inheritance, stable expression, uniform phenotype).
+In 0610/42 M/J/25 Q3(b)(ii), credit was given for checking whether offspring inherit and express the desired trait, whether yield and quality are suitable, whether the crop grows in the intended conditions, and whether it has unintended effects. The question asks what researchers can check before release.
 
 ### 21.3.4 🔹 Advantages and Disadvantages of Genetically Modified Crops (Supplement)
 
@@ -210,20 +204,19 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 | **Increased yield** | Pest and herbicide resistance → less competition from insects and weeds → more photosynthetic product goes into the grain → **therefore the yield per hectare is higher** |
 | **Reduced pesticide use** | The crop is itself insect-resistant → fewer sprays → less pesticide running into water and soil → **therefore less harm to aquatic life and non-target insects, and less residue in food** |
 | **Improved nutritional value** | Genes for β-carotene synthesis are inserted → vitamin A precursors accumulate in the grain → **therefore populations living mainly on rice suffer less vitamin A deficiency (night blindness, weaker immunity)** |
-| **Increased stress tolerance (Beyond syllabus)** | Drought- or salt-tolerance genes → the crop can grow on marginal land → **therefore the area of usable farmland increases** |
+| **Increased stress tolerance (application example)** | Drought- or salt-tolerance genes → the crop can grow on marginal land → **therefore the area of usable farmland increases** |
 | **Lower production costs** | Less pesticide and less labour → **therefore the cost per unit of produce falls** |
 | **Addressing food shortages** | Higher yield per hectare → the same area feeds more people → **therefore pressure on food supply is reduced** |
 
 | Disadvantage | Development: why it is a disadvantage → therefore… |
 |------------|---------------|
-| **Unknown long-term health effects** | Data on populations eating GM food over many years are still limited → **therefore long-term chronic risks cannot be ruled out** (the uncertainty is itself the disadvantage) |
 | **Possible allergic reactions** | The inserted gene comes from another species → the protein it codes for may be a **new allergen** → **therefore some people may react allergically** |
 | **Gene flow to wild relatives** | Pollen spreads to wild relatives → the hybrids inherit the resistance gene → **therefore "superweeds" appear that are hard to kill with herbicide** |
 | **Reduced biodiversity** | Large areas are planted with a single variety → the genetic background in the field is uniform → **therefore a new pest or disease could destroy the whole crop at once** |
 | **Ethical concerns** | Some people regard moving genes between species as "unnatural", or object that life is being "engineered" without consent → **therefore public opposition and regulatory disputes arise** |
-| **Corporate control of seed supply** | Seed is usually patented and often sold as high-yielding seed that cannot be saved → **therefore farmers must buy seed every season and smallholders' costs rise** |
+| **Seed costs** | Some GM seeds can cost more, or may need to be bought again for the next crop. |
 
-**How to score full marks on a 4-mark "Discuss"**: ① give both sides (advantages only = at most half marks); ② give a **mechanism plus consequence** for each point, not a slogan; ③ finish with a **balanced judgement**, e.g. `GM crops clearly raise yield and cut pesticide use, but gene flow and seed monopolies are real risks that need regulation – so whether to grow them depends on the crop and on local management capacity.`
+**Discussion questions:** give relevant advantages and disadvantages when both are requested. In 0610/43 O/N/24 Q6(c), either side could earn up to three of the four marks.
 
 ---
 
@@ -238,7 +231,7 @@ Biotechnology and Genetic Modification
 │   ├── Yeast anaerobic respiration → ethanol (biofuels)
 │   ├── Yeast anaerobic respiration → CO₂ (bread-making)
 │   ├── Pectinase → higher juice yield, clearer juice
-│   ├── Biological washing powders → proteases, lipases; investigation: 20/40/60 ℃ or enzyme vs non-enzyme powder, compare cleanliness
+│   ├── Biological washing powders → proteases, lipases; investigation: several temperatures or enzyme vs non-enzyme powder, compare cleanliness
 │   ├── Lactase → lactose-free milk (Supplement)
 │   ├── Fermenters → control temperature, pH, oxygen, nutrients, waste
 │   │   └── How: water jacket + probe, stirrer + sterile air, pH probe + acid/alkali, fresh medium, batch harvest
@@ -269,14 +262,14 @@ Biotechnology and Genetic Modification
     *   **Answer points**: under anaerobic conditions yeast respires anaerobically using sugar, producing carbon dioxide gas, which makes the dough rise.
 *   **Fruit juice production**:
     *   **Keywords**: Pectinase, break down pectin, cell walls, clear juice.
-    *   **Answer points**: pectinase breaks down pectin (a component of plant cell walls), so the cell walls break down; this releases more juice and produces clearer juice.
+    *   **Answer points**: pectinase breaks down pectin (a component of plant cell walls), making the fruit easier to press; this releases more juice and produces clearer juice.
 *   **Biofuels**:
     *   **Keywords**: Yeast, anaerobic respiration, glucose → ethanol + carbon dioxide (+ energy). The official wording in 12.3 uses "alcohol".
     *   **Answer points**: yeast respires anaerobically, breaking glucose down into ethanol and carbon dioxide; the ethanol can be used as a biofuel.
 *   **Biological washing powders**:
-    *   **Keywords**: Enzymes (protease, lipase), break down stains, lower temperatures; investigation: same cloth, same stain, vary temperature (20/40/60 ℃) or enzyme vs non-enzyme powder, compare cleanliness.
+    *   **Keywords**: Enzymes (protease, lipase), break down stains, lower temperatures; investigation: same cloth, same stain, vary temperature (several temperatures) or enzyme vs non-enzyme powder, compare cleanliness.
     *   **Answer points**: proteases and lipases break down protein and fat stains and work effectively at lower temperatures, saving energy and protecting fabrics.
-    *   **Investigation points** (21.2 Core 4): identical cloth squares + the same amount of the same stain → change the temperature (20/40/60 ℃) or swap the enzyme powder for a non-enzyme powder → keep everything else the same (water volume, concentration, time, agitation, cloth) → compare cleanliness by remaining stain area or a grey-scale score; **above about 45 ℃ the enzymes denature**, so the 60 ℃ set is actually worse.
+    *   **Investigation points**: use the same cloth and stain, vary either temperature or detergent, measure the remaining stain and repeat. Interpret the results using the data.
 *   **Lactose intolerance**:
     *   **Keywords**: Lactase, break down lactose, glucose and galactose.
     *   **Answer points**: lactase breaks down the lactose in milk into glucose and galactose and is used to produce lactose-free milk.
@@ -286,17 +279,14 @@ Biotechnology and Genetic Modification
 *   **Steps** (these are the six steps (a)–(f) of 21.3.3 – do not compress them into four):
     1.  **(a) Isolation of the human gene**: **restriction enzymes** cut the target gene out of the donor DNA, producing **sticky ends**.
     2.  **(b) Cutting the plasmid**: the **same (identical) restriction enzyme** cuts open the bacterial **plasmid**, producing **complementary sticky ends**.
-    3.  **(c) Ligation**: **DNA ligase** forms **phosphodiester bonds**
-> **0610 用词 / 0610 wording**：考纲 21.3.3(c) 只要求 *insertion of human DNA into plasmid DNA using DNA ligase to form a recombinant plasmid*；**phosphodiester bond** 属分子层面细节，考纲与 36 份 P4 卷（2020–2025）都未出现。
-> Syllabus 21.3.3(c) only requires *using DNA ligase to form a recombinant plasmid*; **phosphodiester bond** never appears in the syllabus or in the 36 Paper 4 papers (2020–2025).
-, joining the gene to the plasmid backbone to form a **recombinant plasmid**.
+    3.  **(c) Ligation**: **DNA ligase** joins the gene to the plasmid DNA to form a recombinant plasmid.
     4.  **(d) Transformation**: the recombinant plasmid is inserted into a recipient cell (e.g. a bacterium).
     5.  **(e) Multiplication**: bacteria containing the recombinant plasmid multiply by **binary fission**, and the plasmid is copied with them.
     6.  **(f) Expression**: the recipient cell expresses the target gene and produces the required product (e.g. human insulin).
 *   **Key concepts**: vector (plasmid), restriction enzyme, DNA ligase, sticky ends, recombinant DNA.
 *   **Applications of GM crops**:
     *   **Keywords**: herbicide resistance, pest resistance (e.g. Bt toxin), increased yield, improved nutritional qualities (e.g. Golden Rice).
-    *   **Answer points**: resistance to herbicides, resistance to pests, increased yield, improved nutritional quality (e.g. Golden Rice contains more vitamin A).
+    *   **Answer points**: resistance to herbicides, resistance to pests, increased yield, improved nutritional quality (e.g. Golden Rice contains beta-carotene, a vitamin A precursor).
 *   **Advantages of bacteria in genetic engineering**:
     *   **Keywords**: contain plasmids, rapid reproduction.
     *   **Answer points**: they contain plasmids (ideal vectors), reproduce rapidly, and raise few ethical concerns.
@@ -363,3 +353,14 @@ Biotechnology and Genetic Modification
 | Examples of GM | Outline: human genes in bacteria for human proteins; herbicide resistance; insect resistance; improved nutrition in crops |
 | (S) Steps of genetic modification | (S) Outline: restriction enzymes (sticky ends), cut plasmid, ligase to make recombinant plasmid, insert into bacteria, multiply, gene expressed |
 | (S) Pros/cons of GM crops | (S) Discuss advantages and disadvantages for crops such as soya, maize, rice |
+
+## Appendix E Past-paper practice
+
+| Topic | Question |
+|---|---|
+| Enzymes in washing powder | 0610/22 M/J/26 Q39 |
+| Pectinase | 0610/21 O/N/25 Q39 |
+| Lactase and enzyme activity | 0610/41 M/J/24 Q4(a) |
+| Production of penicillin and fermenter controls | 0610/43 M/J/25 Q5(c) |
+| Role of enzymes, reasons for using bacteria and GM crop trade-offs | 0610/43 O/N/24 Q6(b)–(c) |
+| Testing GM crops over several generations | 0610/42 M/J/25 Q3(b)(ii) |

@@ -2,7 +2,7 @@
 
 > **🔬 完整学习笔记（覆盖 Core & Supplement，匹配 2026–2028 考纲）**
 
-> 本文档基于 CAIE 最新考纲及官方评分标准整理。内容包括循环系统、心脏结构与功能、血管、血液成分、免疫与凝血、冠心病、双循环的优势、血浆与血清、肾血管、爬行动物心脏、瓣膜与压力关系等全部必考点。每个概念均给出 **标准定义**、**关键词**、**结构‑功能联系**、**常见例子** 和 **考试陷阱**，可直接用于 Paper 2 和 Paper 4 备考。
+> 本文档基于 CAIE 最新考纲及官方评分标准整理。内容包括循环系统、心脏结构与功能、血管、血液成分、免疫与凝血、冠心病、双循环的优势、血浆与血清、肾血管、爬行动物心脏、瓣膜与压力关系等考点和拓展解释。每个概念均给出 **标准定义**、**关键词**、**结构‑功能联系**、**常见例子** 和 **考试陷阱**，可直接用于 Paper 2 和 Paper 4 备考。
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -82,9 +82,9 @@
 - 血液流经鳃部毛细血管时 **压力损失大**（毛细血管阻力大、路径长），离开鳃后血压已很低，故全身血流速度慢
 
 #### 9.1.3.2 爬行动物的心脏（三腔心）（超纲拓展）
-- 心脏由 **三腔** 组成：2 个心房 + 1 个心室
+- 大多数爬行动物的心脏由 **三腔** 组成：2 个心房 + 1 个心室
 - 心室虽有部分分隔，但含氧血和缺氧血在心室中仍有一定混合
-- 介于鱼类（两腔）和哺乳动物（四腔）之间的过渡类型
+- 例如大多数蜥蜴和龟。鳄类有四腔心。
 - 官方 0610（2026–2028）9.1 Supplement 只有"鱼类单循环／哺乳动物双循环／双循环优势"三条，**本条不在考纲内**
 
 #### 9.1.3.3 哺乳动物的双循环 (Double Circulation)
@@ -99,7 +99,7 @@
 | :--- | :--- |
 | 全身血压更高 | 左心室**单独**为体循环加压，而且血液在到达组织**之前**不必再穿越另一套毛细血管（鱼类做不到这一点，见 9.1.3.1）→ 到达组织的压力高 → 组织灌流充足 |
 | 血流速度更快 | 左心室与组织之间的**压力差大、路径短** → 血液更快到达远端组织 → 循环时间缩短 |
-| **肺循环压力低 → 不损伤肺毛细血管** | 右心室只需把血泵到**紧邻**的肺，压力低；肺毛细血管壁只有**单层内皮**，低压使它不被撑破、也不会把过多液体滤进肺泡（否则肺内积液，气体交换膜变厚）→ 气体交换膜保持薄而干，扩散快 |
+| **肺循环压力低 → 不损伤肺毛细血管** | 右心室只需把血泵到**紧邻**的肺，压力低；肺毛细血管壁只有**单层内皮**，低压使它不被撑破、也不会把过多液体滤进肺泡（否则肺内积液，气体交换膜变厚）→ 气体交换膜保持薄且不过度积液，同时表面保持湿润，扩散快 |
 | 氧气输送效率更高 | 氧合血与缺氧血由**室间隔**完全分开 → 体循环血中的氧分压始终较高 → 组织内外氧浓度梯度大 → 扩散进细胞的氧多 |
 | 满足高代谢率需求 | 哺乳动物为恒温动物，耗氧量大；上面「高压高速 + 高氧分压 + 肺内低压」三者合起来，才能支撑高代谢率 |
 
@@ -117,9 +117,9 @@
 - Blood pressure drops after passing through gill capillaries, leading to slower flow
 
 **9.1.3.2 Reptilian heart (three-chambered) (Beyond syllabus)**
-- Heart has **three chambers**: 2 atria + 1 ventricle
+- Most reptiles have **three chambers**: 2 atria + 1 ventricle
 - The ventricle is partially divided, but some mixing of oxygenated and deoxygenated blood still occurs
-- Transitional type between fish (two chambers) and mammals (four chambers)
+- Most lizards and turtles fit this description. Crocodilians have four-chambered hearts.
 - Not in the 0610 (2026–2028) syllabus: 9.1 Supplement lists only single circulation in fish, double circulation in mammals and the advantages of double circulation. Kept for background only.
 
 **9.1.3.3 Double circulation in mammals**
@@ -135,7 +135,7 @@
 | :--- | :--- |
 | Higher systemic blood pressure | The left ventricle pressurises the systemic circuit **on its own**, and the blood reaches the tissues **without** passing through a second set of capillaries first (which fish cannot manage – see 9.1.3.1) → high pressure at the tissues → good perfusion |
 | Faster blood flow | The **pressure difference** between the left ventricle and the tissues is large and the route is short → blood reaches distant tissues sooner → circulation time is shorter |
-| **Low pulmonary pressure → lung capillaries are not damaged** | The right ventricle only pumps to the **adjacent** lungs, so the pressure is low; lung capillary walls are a **single layer of endothelium**, and low pressure keeps them from bursting and prevents excessive fluid being filtered into the alveoli (which would make the gas exchange surface thick and wet) → the exchange surface stays thin and dry, so diffusion is fast |
+| **Low pulmonary pressure → lung capillaries are not damaged** | The right ventricle only pumps to the **adjacent** lungs, so the pressure is low; lung capillary walls are a **single layer of endothelium**, and low pressure keeps them from bursting and prevents excessive fluid being filtered into the alveoli (which would make the gas exchange surface thick and wet) → the exchange surface stays thin and moist, so diffusion is fast |
 | More efficient oxygen delivery | Oxygenated and deoxygenated blood are kept apart by the **septum** → the oxygen partial pressure in the systemic blood stays high → a large oxygen concentration gradient between blood and tissue → more oxygen diffuses into cells |
 | Supports high metabolic rate | Mammals are endothermic with a high oxygen demand; only the combination of "high pressure and fast flow + high oxygen partial pressure + low pulmonary pressure" can support such a metabolic rate |
 
@@ -455,15 +455,15 @@ Part of heart muscle dies (irreversible)
 - 心率随 **运动强度上升而升高**：轻度运动小幅上升，剧烈运动时可达静息值的 2–3 倍。
 - 运动停止后心率 **不会立刻回落**，需要一个 **恢复期** 才逐渐降到静息水平；运动越剧烈，恢复所需时间越长。
 
-#### 9.2.6.3 机制解释（Supplement 11，⭐ 必背因果链）
+#### 9.2.6.3 机制解释（Supplement 11）
 
 1. 运动中的肌肉 **呼吸作用增强** → 需要更多 O₂ 与葡萄糖，并产生更多 **CO₂**。
 2. CO₂ 扩散进入血液 → 血液中 CO₂ 浓度升高、pH 轻微下降。
-3. 血液中的这一变化被 **检测到**（感受器的具体位置不在 0610 条文内，不必写）→ 神经冲动传到心脏，同时 **肾上腺分泌肾上腺素**。
+3. 运动时，神经调节可以使心率加快，肾上腺也可释放肾上腺素。
 4. 交感神经与肾上腺素共同作用于心肌 → **心率加快、收缩更有力**。
 5. 结果：血液更快地把 **O₂ 与葡萄糖** 送到肌肉，并更快把 **CO₂** 带走 → 供氧与排废速率与肌肉代谢率相匹配。
 
-> **与 Topic 11 的区分**：运动时心率升高（本节，Topic 9）与呼吸频率／深度增加（Topic 11 的 11.1.8）由同一套 CO₂ 信号驱动，但效应器官不同——心脏 vs 膈肌与肋间肌。Paper 4 常把两者放在同一大题中提问。
+> **Paper 4 答题主线**：运动时肌肉收缩需要更多能量 → 有氧呼吸加快 → 心率升高，让血液更快地运送氧气和葡萄糖、带走二氧化碳。肾上腺素可使心率加快，见 0610/43 O/N/25 Q4(b)(i)。血液 CO₂ 增多是 Topic 11 解释呼吸加快、加深的考纲主线。
 
 ---
 
@@ -491,15 +491,15 @@ Part of heart muscle dies (irreversible)
 - Heart rate **rises as the intensity of exercise increases**: light exercise causes a small rise, while vigorous exercise can raise it to 2–3 times the resting value.
 - After exercise stops the heart rate **does not fall immediately**; a **recovery period** is needed before it returns to the resting level, and the more vigorous the exercise, the longer the recovery time.
 
-**9.2.6.3 Explanation of the mechanism (Supplement 11 – essential for Paper 4)**
+**9.2.6.3 Explanation of the mechanism (Supplement 11)**
 
 1. The working muscles **respire faster** → they need more O₂ and glucose and produce more **CO₂**.
 2. CO₂ diffuses into the blood → blood CO₂ concentration rises and pH falls slightly.
-3. This change in the blood is **detected** (the position of the receptors is not in the 0610 statements, so do not name it) → nerve impulses reach the heart, and the **adrenal glands secrete adrenaline**.
+3. During exercise, neural regulation can increase heart rate and the adrenal glands may release adrenaline.
 4. Sympathetic impulses and adrenaline act on cardiac muscle → **heart rate increases and contraction becomes more forceful**.
 5. Result: blood delivers **O₂ and glucose** to the muscles faster and carries **CO₂** away faster, so the rate of supply and removal matches the metabolic rate of the muscles.
 
-> **How this differs from Topic 11**: the rise in heart rate (this section, Topic 9) and the increase in the rate and depth of breathing (11.1.8 in Topic 11) are driven by the same CO₂ signal, but the effector organs are different – the heart versus the diaphragm and intercostal muscles. Paper 4 often examines both in one question.
+> **Paper 4 answer**: Working muscles need more energy for contraction, so aerobic respiration increases. A faster heart rate increases blood flow, delivering oxygen and glucose and removing carbon dioxide faster. Adrenaline increasing heart rate was accepted in 0610/43 O/N/25 Q4(b)(i). Increased blood CO₂ is the syllabus link to faster, deeper breathing in Topic 11.
 
 ---
 
@@ -535,9 +535,7 @@ Part of heart muscle dies (irreversible)
 **血压在血管系统中的变化**：
 - **主动脉** 直接承接左心室高压射血，血压最高。
 - 随着血液流向小动脉、毛细血管，因阻力增加，血压逐渐下降。
-- **静脉** 血压极低，血液容易因重力倒流（尤其是下肢），因此需要 **骨骼肌泵** 和 **呼吸运动** 辅助血液回流，同时 **静脉瓣** 防止倒流。
-  - **骨骼肌泵**：肌肉收缩时**从外面挤压**静脉，把血往心脏方向推；肌肉舒张时静脉重新充盈——但**静脉瓣**阻止血倒流回去，所以每一轮挤压都让血净向前走一段。
-  - **呼吸运动 (respiratory pump)**：**吸气**时膈肌下降、胸腔内压下降而腹腔内压升高 → 腹腔内的大静脉被挤压、胸腔内的大静脉被"抽吸" → 血液向心脏方向流动；**呼气**时压力关系反转，但**静脉瓣**阻止倒流。因此呼吸对回心血量起"泵"的作用（这就是运动时呼吸加深加快有助于回流的原因）。
+- **静脉** 血压极低，血液容易因重力倒流（尤其是下肢），静脉瓣可防止倒流。
 
 **动脉与静脉的主要差异**：
 - 动脉管壁厚、富含弹性纤维和肌肉，能承受高压并维持血流；静脉壁薄、管腔大，容纳较多血液作为“容量血管”。
@@ -574,9 +572,7 @@ Part of heart muscle dies (irreversible)
 **Blood pressure changes along the circulation**:
 - **Aorta** receives high‑pressure ejection from the left ventricle – highest pressure.
 - Pressure gradually decreases as blood flows into smaller arteries and capillaries due to increased resistance.
-- **Veins** have very low pressure, so blood can flow backwards under gravity (especially in the legs). To assist return, the **skeletal muscle pump** and **respiratory movements** help, while **venous valves** prevent backflow.
-  - **Skeletal muscle pump**: when a muscle contracts it **squeezes the vein from outside** and pushes blood towards the heart; when the muscle relaxes the vein refills – but the **venous valves** stop the blood running back, so every squeeze moves the blood a little further forward.
-  - **Respiratory pump**: on **breathing in**, the diaphragm descends, the pressure inside the thorax falls and the pressure inside the abdomen rises → the large abdominal veins are squeezed while the large thoracic veins are “sucked” → blood moves towards the heart; on **breathing out** the pressure relations reverse, but the **venous valves** prevent backflow. Breathing therefore acts as a pump for venous return – which is why breathing deepens and quickens during exercise.
+- **Veins** carry blood at low pressure. **Venous valves** prevent backflow.
 
 **Major differences between arteries and veins**:
 - Arteries have thick walls with abundant elastic fibres and smooth muscle to withstand high pressure and maintain flow; veins have thin walls and large lumens to serve as capacitance vessels.

@@ -1,8 +1,8 @@
 # IGCSE Biology 0610 – Topic 9: Transport in animals
 
-> **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
+> **🔬 Complete Study Notes (Core, Supplement, and clearly labelled extensions, 2026–2028 Syllabus)**
 
-> This document is based on the latest CAIE syllabus. It covers the circulatory system, heart structure and function, blood vessels, blood components, immunity and clotting, coronary heart disease, advantages of double circulation, plasma and serum, renal vessels, reptile heart, valves and pressure relationships, and all other essential topics. 
+> This document is based on the latest CAIE syllabus. It covers the circulatory system, heart structure and function, blood vessels, blood components, immunity and clotting, coronary heart disease, advantages of double circulation, plasma and serum, renal vessels, reptile heart, valves and pressure relationships, along with the rest of the syllabus.
 > Each concept includes **standard definitions**, **keywords**, **structure‑function links**, **examples** and **exam traps** – ready for Paper 2 and Paper 4.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -50,9 +50,9 @@
 - Blood pressure drops after passing through gill capillaries, leading to slower flow
 
 #### 9.1.3.2 Reptilian heart (three-chambered) (Beyond syllabus)
-- Heart has **three chambers**: 2 atria + 1 ventricle
+- Most reptiles have **three chambers**: 2 atria + 1 ventricle
 - The ventricle is partially divided, but some mixing of oxygenated and deoxygenated blood still occurs
-- Transitional type between fish (two chambers) and mammals (four chambers)
+- Most lizards and turtles fit this description. Crocodilians have four-chambered hearts.
 - Not in the 0610 (2026–2028) syllabus: 9.1 Supplement lists only single circulation in fish, double circulation in mammals and the advantages of double circulation. Kept for background only.
 
 #### 9.1.3.3 Double circulation in mammals
@@ -68,7 +68,7 @@
 | :--- | :--- |
 | Higher systemic blood pressure | The left ventricle pressurises the systemic circuit **on its own**, and the blood reaches the tissues **without** passing through a second set of capillaries first (which fish cannot manage – see 9.1.3.1) → high pressure at the tissues → good perfusion |
 | Faster blood flow | The **pressure difference** between the left ventricle and the tissues is large and the route is short → blood reaches distant tissues sooner → circulation time is shorter |
-| **Low pulmonary pressure → lung capillaries are not damaged** | The right ventricle only pumps to the **adjacent** lungs, so the pressure is low; lung capillary walls are a **single layer of endothelium**, and low pressure keeps them from bursting and prevents excessive fluid being filtered into the alveoli (which would make the gas exchange surface thick and wet) → the exchange surface stays thin and dry, so diffusion is fast |
+| **Low pulmonary pressure → lung capillaries are not damaged** | The right ventricle only pumps to the **adjacent** lungs, so the pressure is low; lung capillary walls are a **single layer of endothelium**, and low pressure keeps them from bursting and prevents excessive fluid being filtered into the alveoli (which would make the gas exchange surface thick and wet) → the exchange surface stays thin and free from excess fluid while remaining moist, so diffusion is fast |
 | More efficient oxygen delivery | Oxygenated and deoxygenated blood are kept apart by the **septum** → the oxygen partial pressure in the systemic blood stays high → a large oxygen concentration gradient between blood and tissue → more oxygen diffuses into cells |
 | Supports high metabolic rate | Mammals are endothermic with a high oxygen demand; only the combination of "high pressure and fast flow + high oxygen partial pressure + low pulmonary pressure" can support such a metabolic rate |
 
@@ -242,15 +242,15 @@ Part of heart muscle dies (irreversible)
 - Heart rate **rises as the intensity of exercise increases**: light exercise causes a small rise, while vigorous exercise can raise it to 2–3 times the resting value.
 - After exercise stops the heart rate **does not fall immediately**; a **recovery period** is needed before it returns to the resting level, and the more vigorous the exercise, the longer the recovery time.
 
-#### 9.2.6.3 Explanation of the mechanism (Supplement 11 – essential for Paper 4)
+#### 9.2.6.3 Explanation of the mechanism (Supplement 11)
 
 1. The working muscles **respire faster** → they need more O₂ and glucose and produce more **CO₂**.
 2. CO₂ diffuses into the blood → blood CO₂ concentration rises and pH falls slightly.
-3. This change in the blood is **detected** (the position of the receptors is not in the 0610 statements, so do not name it) → nerve impulses reach the heart, and the **adrenal glands secrete adrenaline**.
+3. During exercise, neural regulation can increase heart rate and the adrenal glands may release adrenaline.
 4. Sympathetic impulses and adrenaline act on cardiac muscle → **heart rate increases and contraction becomes more forceful**.
 5. Result: blood delivers **O₂ and glucose** to the muscles faster and carries **CO₂** away faster, so the rate of supply and removal matches the metabolic rate of the muscles.
 
-> **How this differs from Topic 11**: the rise in heart rate (this section, Topic 9) and the increase in the rate and depth of breathing (11.1.8 in Topic 11) are driven by the same CO₂ signal, but the effector organs are different – the heart versus the diaphragm and intercostal muscles. Paper 4 often examines both in one question.
+> **Paper 4 answer**: Working muscles need more energy for contraction, so aerobic respiration increases. A faster heart rate increases blood flow, delivering oxygen and glucose and removing carbon dioxide faster. Adrenaline increasing heart rate was accepted in 0610/43 O/N/25 Q4(b)(i). Increased blood CO₂ is the syllabus link to faster, deeper breathing in Topic 11.
 
 ---
 
@@ -284,9 +284,7 @@ Part of heart muscle dies (irreversible)
 **Blood pressure changes along the circulation**:
 - **Aorta** receives high‑pressure ejection from the left ventricle – highest pressure.
 - Pressure gradually decreases as blood flows into smaller arteries and capillaries due to increased resistance.
-- **Veins** have very low pressure, so blood can flow backwards under gravity (especially in the legs). To assist return, the **skeletal muscle pump** and **respiratory movements** help, while **venous valves** prevent backflow.
-  - **Skeletal muscle pump**: when a muscle contracts it **squeezes the vein from outside** and pushes blood towards the heart; when the muscle relaxes the vein refills – but the **venous valves** stop the blood running back, so every squeeze moves the blood a little further forward.
-  - **Respiratory pump**: on **breathing in**, the diaphragm descends, the pressure inside the thorax falls and the pressure inside the abdomen rises → the large abdominal veins are squeezed while the large thoracic veins are “sucked” → blood moves towards the heart; on **breathing out** the pressure relations reverse, but the **venous valves** prevent backflow. Breathing therefore acts as a pump for venous return – which is why breathing deepens and quickens during exercise.
+- **Veins** have very low pressure, so blood can flow backwards under gravity (especially in the legs). **Venous valves** prevent backflow.
 
 **Major differences between arteries and veins**:
 - Arteries have thick walls with abundant elastic fibres and smooth muscle to withstand high pressure and maintain flow; veins have thin walls and large lumens to serve as capacitance vessels.

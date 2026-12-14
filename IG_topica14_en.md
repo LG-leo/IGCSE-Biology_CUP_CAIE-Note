@@ -67,16 +67,16 @@ A **simple reflex arc** consists of five components in this exact sequence:
 
 **Why are reflex arcs important?** Reflexes are fast because the pathway passes through the spinal cord rather than going all the way to the brain — this saves vital time in dangerous situations. The brain is informed afterwards.
 
-### 14.1.4 The Synapse (Supplement)
+### 14.1.4 The Synapse
 
-A **synapse** is a junction between two neurones. It is the point where one neurone communicates with the next.
+**Core 7**: A **synapse** is a junction between two neurones.
 
-**Structure of a synapse**:
+**Structure of a synapse (Supplement 8):**
 - The end of the first neurone (presynaptic neurone) contains **vesicles** filled with **neurotransmitter molecules** (chemical messengers).
 - There is a narrow gap called the **synaptic gap** (or synaptic cleft) between the two neurones.
 - The membrane of the second neurone (postsynaptic neurone) contains **receptor proteins** that are complementary in shape to the neurotransmitter.
 
-**Events at a synapse — the complete sequence:**
+**Events at a synapse (Supplement 9):**
 1. An electrical **impulse** arrives at the end of the presynaptic neurone.
 2. The impulse **stimulates the release of neurotransmitter molecules** from **vesicles** into the synaptic gap (vesicles fuse with the cell membrane and release their contents by exocytosis).
 3. The neurotransmitter molecules **diffuse across** the narrow synaptic gap.
@@ -84,7 +84,7 @@ A **synapse** is a junction between two neurones. It is the point where one neur
 5. This binding **stimulates a new electrical impulse** in the postsynaptic neurone.
 6. The impulse then travels along this second neurone.
 
-**Why synapses are important — one‑way transmission:**
+**One-way transmission (Supplement 10):**
 - Synapses ensure that impulses travel in **one direction only**.
 - This is because only the presynaptic neurone contains vesicles with neurotransmitter, and only the postsynaptic neurone has the complementary receptor proteins.
 - This one‑way transmission is essential for the nervous system to function as an organised, directional communication network.
@@ -123,7 +123,7 @@ Each receptor cell is specialised to detect one specific type of stimulus. When 
 
 ### 14.2.3 The Pupil Reflex
 
-The **pupil reflex** is an automatic response that controls the amount of light entering the eye by changing the diameter of the pupil. It protects the retina from damage by bright light and helps the eye see optimally in different lighting conditions.
+**Core 4**: The **pupil reflex** is an automatic change in pupil diameter in response to light intensity. In brighter light the pupil constricts, so less light enters the eye. In dimmer light the pupil dilates, so more light enters.
 
 **The pupil reflex in terms of antagonistic muscle action (Supplement)**:
 
@@ -134,7 +134,7 @@ The **pupil reflex** is an automatic response that controls the amount of light 
 
 - The circular and radial muscles in the iris are **antagonistic** — they work in opposite directions to control pupil size.
 - **Why "contraction" changes the aperture (the geometry)**: the **circular** muscle fibres run in concentric rings around the pupil, so when they shorten the ring gets smaller and the aperture narrows; the **radial** muscle fibres run outwards from the edge of the pupil like the spokes of a wheel, so when they shorten they **pull the edge of the pupil outwards** and the aperture widens. The two therefore have opposite effects by construction – which is what "antagonistic" means.
-- **The full reflex pathway (Core 4's *explain* needs it; without it "light → muscle" is a jump with a missing link)**: change in light intensity → **light receptors** in the retina → **sensory neurone** → **coordination centre in the brain** (midbrain) → **motor neurone** → circular or radial muscles of the iris → change in pupil diameter. Note that this reflex is integrated in the **brain**, not the spinal cord (unlike the withdrawal reflex, see 14.1.3).
+- **Extension — where the reflex is coordinated**: light receptors in the retina send impulses to the brain. Signals from the brain reach the muscles of the iris, changing pupil diameter.
 
 ### 14.2.4 Accommodation (Supplement)
 
@@ -160,7 +160,7 @@ The retina contains two types of photoreceptor cells: **rods** and **cones**.
 | :--- | :--- | :--- |
 | **Function** | Detect **light intensity** (black and white vision); greater sensitivity for **night vision** | Detect **colour**; three types absorb light of different colours (red, green, blue) for **colour vision** |
 | **Sensitivity** | **High sensitivity** to dim light | **Lower sensitivity**; require bright light to function |
-| **Distribution** | Found **across the retina** (**almost none at the fovea**), but **the blind spot (where the optic nerve leaves) has no photoreceptors at all** | **Concentrated at the fovea** (the central region of the retina where light is focused for sharpest vision) |
+| **Distribution** | Found **across the retina** (**no rods at the fovea**), but **the blind spot (where the optic nerve leaves) has no photoreceptors at all** | **Concentrated at the fovea** (the central region of the retina where light is focused for sharpest vision) |
 
 **The Fovea (Supplement)**:
 - The fovea is a small depression at the centre of the retina.
@@ -330,7 +330,7 @@ A **tropism** is a directional growth response of a plant, in which the directio
 | Plant Part | Response | Type |
 | :--- | :--- | :--- |
 | **Shoots** | Grow **towards light** | **Positive phototropism** |
-| **Roots** | Grow **away from light** | **Negative phototropism** |
+| **Roots** | May grow **away from light**. The response depends on the species and conditions | **Negative phototropism** |
 
 **Why is phototropism important?** Shoots bend toward light to maximise the light absorbed for **photosynthesis**, enabling the plant to produce more glucose and grow more efficiently.
 
@@ -388,41 +388,41 @@ A **tropism** is a directional growth response of a plant, in which the directio
 - **Expected result**: in the horizontal seedlings the **root bends downwards (towards gravity)** and the **shoot bends upwards (away from gravity)**; the vertical control does not bend.
 - **Conclusion**: the root shows **positive gravitropism** and the shoot shows **negative gravitropism**.
 
+**Alternative control using a clinostat**
+
+Mount initially horizontal seedlings on a board that turns slowly about a horizontal axis. Compare with an identical stationary board. Keep both in darkness or give both even illumination from all directions. As the board rotates, gravity acts on each side in turn, so there is no sustained upper or lower side and little consistent gravitropic bending.
+
+In **0610/41 May/June 2025 Q6(a)**, rotation averaged the effect of gravity across the maize roots. Auxin from root tips was distributed evenly, so the roots elongated without consistent downward bending. When rotation stopped, the roots grew downwards. The question also identifies both **shoot tips and root tips** as sites of auxin production.
+
 > **Exam points**: (1) you must state the independent → dependent variable link, the controlled variables and the control group; "I shone light from one side" alone rarely earns full marks. (2) Keeping the gravitropism set‑up **in the dark** removes phototropism as a confounding factor – a favourite exam point. (3) The conclusion must name which tropism the root and the shoot each show; "it bent" is not enough.
 
-### 14.5.6 Experiment 3: Tip treatments — locating the light-sensitive region
+### 14.5.6 Experiment 3: How the shoot tip contributes to phototropism (extension)
 
-> **The question this experiment answers**: Experiment 1 in 14.5.5 shows only that "a shoot bends towards light"; it **cannot distinguish** "the whole stem senses light" from "only the tip senses light", while 14.5.4 asserts that "auxin is made in the shoot tip". Testing that assertion requires **treating the tip itself** with proper controls.
+> Compare shoots with differently treated tips to test the role of the tip in bending towards light.
 
 **Set-up**: take **3 groups (a 4th untreated group may be added as a blank control) of seedlings of the same vigour**, place them all in a **light-proof box with a single hole on one side**, keep temperature, moisture and duration (e.g. 3–5 days) the same, and **change only the treatment of the shoot tip**.
 
-| Group | Treatment of the tip | Expected result | What this group proves |
+| Group | Treatment of the tip | Expected result | What the result supports |
 | :--- | :--- | :--- | :--- |
-| **1** | **Light-proof foil** (tin/aluminium foil) wrapped over the tip | **Grows straight up, no bending towards the light** | The tip **cannot sense light** → auxin is not redistributed to the shaded side → no bending. Shows that the light-sensitive region is the **shoot tip**, not the whole stem |
-| **2** | **Transparent cap** (glass / clear plastic) over the tip | **Bends towards the light** (as an untreated seedling does) | Light reaches the tip → normal bending. This group **rules out a mechanical effect of covering the tip**: the only difference between groups 1 and 2 is whether the cover is transparent |
-| **3** | **Shoot tip cut off** (remove the top 2–3 mm) | **No bending**, and the shoot hardly elongates any further (only limited elongation of cells already present in the internodes) | Bending needs **auxin**, and auxin is made **only in the shoot tip** → no tip, no source of auxin |
+| **1** | **Light-proof foil** (tin/aluminium foil) wrapped over the tip | **Grows straight up, no bending towards the light** | Light reaching the shoot tip helps trigger bending |
+| **2** | **Transparent cap** (glass / clear plastic) over the tip | **Bends towards the light** (as an untreated seedling does) | Light reaches the tip → normal bending. With caps matched for size and shape, this group helps control for the physical effect of the cover |
+| **3** | **Shoot tip cut off** (remove the top 2–3 mm) | **No bending**, and the shoot hardly elongates any further (only limited elongation of cells already present in the internodes) | An intact tip contributes to the shoot’s normal bending response |
 | **4** (optional blank control) | **No treatment**, one-sided light only | Bends towards the light | Gives the baseline "normal response", so you can judge whether group 2 really matches the normal case |
 
 - **Independent variable**: the treatment of the shoot tip (covered with foil / covered with a clear cap / removed / untreated).
 - **Dependent variable**: whether the shoot bends, the direction of bending, and the angle of bending (quantifiable).
 - **Controlled variables**: species, age and height of the seedlings; direction and intensity of the one-sided light; temperature; water supply; number of days; no light leaks except the hole.
-- **Conclusion**: **the part that senses light and produces auxin is the shoot tip** – the tip both detects the direction of light and is the source of auxin; without either, phototropic bending cannot happen.
+- **Conclusion**: the results support the shoot tip’s role in sensing the direction of light and in the normal bending response. A separate test would be needed to determine where auxin is produced.
 
-> **Exam points**: (1) If asked "why cover a tip with a transparent cap as well?", answer "it is the control for the light-proof foil, ruling out a **mechanical effect of the cover itself**". (2) For group 3 write only "tip removed → no bending", not "the tip was damaged so it cannot grow well" – the point is that there is **no source of auxin**. (3) The one thing that varies between the groups is always "does the tip receive light / does a tip exist"; do not also change the temperature or light intensity.
+> Use caps of similar shape and size so that the transparent cap controls for the physical effect of covering the tip. Compare cut tips with intact tips grown under the same conditions.
 
-### 14.5.7 The "roots" half of Core 3: record root growth in the phototropism experiment
+### 14.5.7 Comparing root and shoot phototropism
 
-> The wording of official 14.5 Core 3 is "Investigate and describe gravitropism and phototropism in **shoots and roots**" – **both shoots and roots**. Experiment 1 in 14.5.5 records only the direction of shoot bending, so the root half of the data is missing and the one-sided-light experiment must record **roots as well**.
+> Core 3 requires investigation of phototropism in both shoots and roots.
 
-- **How to do it**: keep the dark box and one-sided light of Experiment 1, but sandwich the germinating seeds between **two layers of moist filter paper** (pressed against the wall of the dish so the roots can be seen) and make the **initial direction of the roots the same, at right angles to the incoming light**; after 3–5 days **record the angle of both the shoot and the root away from the direction of the light**.
-
-| What is recorded | How to observe it | Expected result |
-| :--- | :--- | :--- |
-| **Shoot** | angle between the shoot axis and the incoming light | **bends towards the light** (positive phototropism) |
-| **Root** | angle between the direction of root growth and the incoming light (positive = away from the light) | grows **away from the light** (negative phototropism); the bend is usually smaller than in the shoot |
-
-- **Conclusion**: on the same seedling the shoot shows **positive phototropism** and the root shows **negative phototropism** – which is exactly why Core 3 says "shoots **and** roots".
-- **Caution (confounding variable)**: roots also respond to gravity. If the seeds are placed so that the root is not horizontal, the gravity effect can outweigh the light effect, so the initial root direction must be standardised; and **gravitropism must still be tested separately in Experiment 2 (kept in the dark)** – the two experiments act as controls for each other, which is how the "light" and "gravity" stimuli are separated.
+- **Set-up and control**: put matched seedlings in two groups on moist filter paper with the roots visible. Give one group side light and the other even light from all directions at comparable intensity. Keep orientation relative to gravity, initial root and shoot directions, moisture, temperature and duration the same in both groups. Starting with the roots vertical and the side light horizontal helps distinguish sideways bending from downward growth.
+- **Measure**: photograph each seedling at the start and at the end. Record the direction and angle of bending from the initial axis separately for roots and shoots. Compare each organ with its counterpart in the even-light group.
+- **Interpret**: an added bend towards the light supports positive phototropism. An added bend away from the light supports negative phototropism. If the roots show no consistent bend, report that observation for the species and conditions tested.
 
 ---
 
@@ -471,7 +471,7 @@ A **tropism** is a directional growth response of a plant, in which the directio
 | Confusing vasodilation and vasoconstriction | **Vasodilation**: arterioles widen → more blood near skin surface → heat lost (when hot). **Vasoconstriction**: arterioles narrow → less blood near skin surface → heat conserved (when cold) |
 | Saying "the brain controls all reflexes" | The **integration site differs**: withdrawal reflexes are integrated in the **spinal cord** (the cortex is only informed afterwards), the pupil reflex in the **brain**, thermoregulation in the **hypothalamus**. What they share is that **no conscious decision by the cortex** is involved – not that they "must pass through the spinal cord" |
 | Saying "hormones travel to a specific organ" | Hormones travel **everywhere in the blood** but only affect target organs that have **complementary receptors** |
-| Confusing rods and cones | **Rods** = dim light, black/white, spread **across the retina (almost none at the fovea, none at all at the blind spot)**. **Cones** = bright light, colour, concentrated at the fovea |
+| Confusing rods and cones | **Rods** = dim light, black/white, spread **across the retina (no rods at the fovea, none at all at the blind spot)**. **Cones** = bright light, colour, concentrated at the fovea |
 | Writing "the ciliary muscles contract to focus on distant objects" | The opposite is true: ciliary muscles **relax** for distant objects and **contract** for near objects |
 | Confusing auxin effects in shoots and roots | In **shoots**, auxin **stimulates** growth (cells elongate more). In **roots**, auxin **inhibits** growth (this root response lies outside the official 14.5 auxin item; background only) |
 | Saying "insulin raises blood sugar" | **Insulin lowers** blood glucose; **glucagon raises** it |
@@ -493,7 +493,8 @@ A **tropism** is a directional growth response of a plant, in which the directio
 | Neurone type | Identify sensory, relay, motor neurones; state impulses are electrical |
 | Order of a reflex arc | Describe: receptor, sensory neurone, relay neurone, motor neurone, effector |
 | Reflex vs voluntary | Describe a reflex as automatic and rapid; effectors are muscles and glands |
-| (S) Synapse | (S) Describe structure (vesicles, neurotransmitter, gap, receptor proteins); events at a synapse; one-way travel |
+| Synapse definition | Describe a synapse as a junction between two neurones |
+| (S) Synaptic transmission | (S) Describe structure (vesicles, neurotransmitter, gap, receptor proteins); events at a synapse; one-way travel |
 | Sense organs | Describe receptor cells responding to light, sound, touch, temperature, chemicals |
 | Label the eye | Identify cornea, iris, pupil, lens, retina, optic nerve, blind spot; state each function |
 | Pupil reflex | Explain pupil reflex (changes in light intensity and pupil diameter) |

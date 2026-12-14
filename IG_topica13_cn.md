@@ -110,7 +110,7 @@
 
 > **在泌尿系统整体图上认出各器官（13.1 识图条文：先按"上下"定位，再看"接管方向"）**
 >
-> - **在图上认出肾 (kidney)**：① 位置——腹腔**背侧（靠后背）**，脊柱两侧各一个，位置比肝和胃更靠后。② 形状——**蚕豆形（一侧凹进去的豆子）**，成人约拳头大小。③ 相邻关系——凹的一侧（肾门）朝向脊柱，肾动脉、肾静脉和输尿管都从这里进出。④ 最容易混淆的是**肾上腺**（贴在肾顶端的帽状小腺体，超纲拓展）与腹腔内的其它腺体：肾的轮廓是**整块豆形器官**，且必定与输尿管相连。
+> - **在图上认出肾 (kidney)**：① 位置——腹腔**背侧（靠后背）**，脊柱两侧各一个，位置比肝和胃更靠后。② 形状——**蚕豆形（一侧凹进去的豆子）**，成人约拳头大小。③ 相邻关系——凹的一侧（肾门）朝向脊柱，肾动脉、肾静脉和输尿管都从这里进出。④ 最容易混淆的是**肾上腺**（贴在肾顶端的帽状小腺体，识图属于 14.3 Core 2(a)）与腹腔内的其它腺体：肾的轮廓是**整块豆形器官**，且必定与输尿管相连。
 > - **在图上认出输尿管 (ureter)**：① 位置——从**肾门**往下**斜向内**延伸到膀胱。② 形状——一条**细长的直管**（比尿道长得多）。③ 相邻关系——**上端连肾、下端连膀胱后壁**。④ 最容易混淆的是**尿道 (urethra)**：输尿管是"肾 → 膀胱"，尿道是"膀胱 → 体外"，判定法是**看它连的是肾还是体外**。
 > - **在图上认出膀胱 (bladder)**：① 位置——盆腔**最低处、正中线**。② 形状——一个**囊状（可膨大的袋）**，上宽下窄呈倒锥形/梨形。③ 相邻关系——上方接着两条输尿管，下方正中接一条尿道。④ 最容易混淆的是子宫（女性图上位于膀胱后方）：膀胱是**中空薄壁囊**，且**必定连着两条输尿管**。
 > - **在图上认出尿道 (urethra)**：① 位置——从膀胱底部**正中向下**通向体外。② 形状——短而直的单根小管（男性较长，穿过阴茎）。③ 相邻关系——**只与膀胱相连**，四周没有别的管道接入。④ 最容易混淆的是输尿管（见上）：口诀"**上接肾 = 输尿管，下通体外 = 尿道**"。
@@ -150,7 +150,7 @@ The urinary system filters blood and produces and excretes urine.
 
 > **Recognising the organs in a diagram of the urinary system (13.1 identify statement: locate top-to-bottom first, then check which tube it joins)**
 >
-> - **Recognising a kidney**: ① position – at the **back (dorsal) of the abdominal cavity**, one either side of the vertebral column, further back than the liver and stomach. ② shape – **bean-shaped** (a bean with one hollowed side), about a fist in size in an adult. ③ neighbours – the hollowed side (hilum) faces the vertebral column, and the renal artery, renal vein and ureter all enter/leave there. ④ most easily confused with the **adrenal gland** (a small cap sitting on top of the kidney – Beyond syllabus) and other abdominal glands: a kidney is a **single solid bean-shaped organ** and it must be continuous with a ureter.
+> - **Recognising a kidney**: ① position – at the **back (dorsal) of the abdominal cavity**, one either side of the vertebral column, further back than the liver and stomach. ② shape – **bean-shaped** (a bean with one hollowed side), about a fist in size in an adult. ③ neighbours – the hollowed side (hilum) faces the vertebral column, and the renal artery, renal vein and ureter all enter/leave there. ④ most easily confused with the **adrenal gland** (a small cap sitting on top of the kidney, assessed in 14.3 Core 2(a)) and other abdominal glands: a kidney is a **single solid bean-shaped organ** and it must be continuous with a ureter.
 > - **Recognising a ureter**: ① position – running **down and slightly inwards** from the hilum of the kidney to the bladder. ② shape – one **long, thin, straight tube** (far longer than the urethra). ③ neighbours – the **upper end joins the kidney, the lower end joins the back of the bladder**. ④ most easily confused with the **urethra**: a ureter runs "kidney → bladder", a urethra runs "bladder → outside", so **check whether it connects to the kidney or leads out of the body**.
 > - **Recognising the bladder**: ① position – **lowest part of the pelvis, on the midline**. ② shape – a **sac (an expandable bag)**, wide at the top and narrowing to an inverted cone/pear. ③ neighbours – two ureters enter at the top, one urethra leaves at the bottom centre. ④ most easily confused with the uterus (which lies behind the bladder in female diagrams): the bladder is a **thin-walled hollow sac** and **always has two ureters entering it**.
 > - **Recognising the urethra**: ① position – running **straight down from the base of the bladder** to the outside. ② shape – a short, straight single tube (longer in males, where it passes through the penis). ③ neighbours – **connected only to the bladder**, with no other tube joining it. ④ most easily confused with a ureter (see above): "**joined to the kidney = ureter, leads outside = urethra**".
@@ -288,19 +288,21 @@ The nephron is the functional unit of the kidney; each kidney contains about one
 | **选择性重吸收** | 肾小管（尤其近曲小管） | 将有用的分子（如葡萄糖）和大部分水重吸收回血液 | 主动运输、渗透等 |
 | **尿液形成** | **全段肾小管**（超滤后滤液在流经各段时逐步形成；最终在 **集合管定型／浓缩**，并汇入肾盂） | 排出废物（尿素、过量物质），调节水平衡 | 滤液成分随各段的重吸收而改变；集合管受 ADH 调节进一步浓缩（**ADH 属超纲拓展**） |
 
+> **识图练习（0610/43，2023 年 5–6 月，图 4.1，Q4(b)）**：血液在肾小球 K 处过滤。肾小管 L 将全部葡萄糖重吸收入 M 所示的毛细血管，部分离子和大部分滤过的水也重吸收回血液。含有尿素、过量水分和过量离子的尿液经集合管 N 流出。
+
 #### 13.1.7.5 血浆、滤液与尿液的成分对比（Paper 4 高频）
 
 > 读表前提（口径必须写清）：左列取 **肾动脉血浆**，即滤过之前的 **血浆 (blood plasma)**；「滤液」取 **肾小囊囊腔** 内刚超滤出的液体；「尿液」取排出体外的终尿。
 >
-> **为什么左列用血浆而不是全血**：真题设问是 "compare **blood plasma**, filtrate and urine"。若把整份全血拿来比，"血细胞"一行在滤液与尿中写"无"，读者会误以为是**超滤把血细胞挡下来了**——而在血浆口径下，**血浆里本来就没有血细胞**，这一行根本不成立。两件事不能混成一件。
+> **按题干区分血浆和全血**：0610/42（2024 年 10–11 月）Q3(a)(i) 对 A 接受 blood 或 plasma。如果题目问的是全血，还应说明血细胞在过滤时留在血液内。
 
 | 成分 | 血浆（肾动脉，滤过前） | 滤液（肾小囊内） | 尿液 |
 | :--- | :--- | :--- | :--- |
 | **蛋白质（大分子）** | 有（血浆蛋白） | **无**（分子太大，不能滤过） | 无 |
 | **葡萄糖** | 有 | 有 | **无**（在近曲小管被 **全部** 重吸收） |
-| **尿素** | 有 | 有 | **浓度显著升高**（尿素 **不被重吸收**，水被重吸收使其浓缩） |
+| **尿素** | 有 | 有 | 浓度通常较高，因为大量滤过的水被重吸收 |
 | **无机盐 / 离子** | 有 | 有 | 可变（按需重吸收，多余部分留下） |
-| **水** | 有 | 大量 | 少量（大部分被重吸收） |
+| **水** | 有 | 有 | 有。滤过的水大部分被重吸收回血液 |
 
 > **如果题目给的是 whole blood（全血）**：血细胞**同样**不出现在滤液与尿中，理由一样——**体积太大，通不过肾小球毛细血管壁与鲍曼氏囊壁**。答题前先看清题目写的是 **blood plasma** 还是 **whole blood**，再决定要不要提血细胞。
 
@@ -308,9 +310,11 @@ The nephron is the functional unit of the kidney; each kidney contains about one
 
 1. **蛋白质不出现在滤液里**，因为蛋白质分子太大，不能通过肾小球毛细血管壁和鲍曼氏囊壁；在**全血**口径下血细胞也一样（体积更大，更过不去）。
 2. **健康人尿中无葡萄糖**，因为近曲小管把滤液中的葡萄糖 **全部** 主动重吸收回血液；因此 **尿糖阳性（尿检 glucose 阳性）提示血糖过高，常见于糖尿病**。
-3. **尿素不被重吸收**，而水被大量重吸收，所以尿中尿素 **浓度远高于** 血浆（滤液被浓缩，尿素被"留下"）。
+3. **尿素随尿排出**。滤过的水大部分被重吸收，留在肾小管内的尿素通常因此变得更浓。
 
-> 机制只要求理解到「主动重吸收 / 渗透」这一层，官方 13.1 Supplement 5(c) 明确写了 *details of these processes are not required*。
+> **区分总量和百分比（0610/42，2024 年 10–11 月，Q3(a)）**：表 3.1 中，A、B 的水占 **90%**，尿液 C 的水占 **94%**。重吸收后剩下的液体体积更小，即使剩下的水量减少，水占该液体的百分比仍可升高。数据题按题给数值作答。
+
+> **13.1 Supplement 5** 要求概述哪些物质被滤过、哪些被重吸收，以及尿液的成分。运输机制有助于理解过程，可在相关题目中作为补充。
 
 ---
 
@@ -372,19 +376,21 @@ In selective reabsorption, **all glucose**, **most water** and **some ions** are
 | **Selective reabsorption** | Renal tubules (especially PCT) | Reabsorb useful molecules (e.g., glucose) and most water back into blood | active transport, osmosis, etc. |
 | **Urine formation** | **Along the whole tubule** (the filtrate gradually becomes urine as it passes each region; it is finally **finalised/concentrated in the collecting duct**, then drains into the renal pelvis) | Excrete waste (urea, excess substances), regulate water balance | filtrate composition changes with reabsorption in each region; ADH further concentrates the urine in the collecting duct (**ADH is beyond syllabus**) |
 
+> **Diagram practice (0610/43 May/June 2023, Fig. 4.1, Q4(b))**: blood is filtered in glomerulus K. The tubule at L reabsorbs all the glucose and returns it to the blood in the capillaries at M. Some ions and most of the filtered water also return to the blood. Urine containing urea, excess water and excess ions flows through collecting duct N.
+
 **13.1.7.5 Composition of Blood Plasma, Filtrate and Urine (common Paper 4 question)**
 
 > How to read the table (state the basis explicitly): the left-hand column is **blood plasma** in the **renal artery**, i.e. before filtration; "filtrate" is the fluid just formed inside the **capsular space** of Bowman’s capsule; "urine" is the final urine leaving the body.
 >
-> **Why plasma rather than whole blood**: the question asked in the exam is "compare **blood plasma**, filtrate and urine". If you compare whole blood instead, writing "blood cells: absent" for the filtrate and urine suggests that **ultrafiltration held the cells back** – but plasma contains no cells in the first place, so that row cannot exist in a plasma comparison. Keep the two ideas apart.
+> **Follow the question’s labels**: 0610/42 Oct/Nov 2024 Q3(a)(i) accepted either blood or plasma for fluid A. If a question asks about whole blood, include that blood cells are retained during filtration.
 
 | Component | Blood plasma (renal artery, before filtration) | Filtrate (in Bowman’s capsule) | Urine |
 | :--- | :--- | :--- | :--- |
 | **Proteins (large molecules)** | present (plasma proteins) | **absent** (molecules too large to be filtered out) | absent |
 | **Glucose** | present | present | **absent** (**all** of it is reabsorbed in the PCT) |
-| **Urea** | present | present | **concentration much higher** (urea is **not** reabsorbed, while water is, so it becomes concentrated) |
+| **Urea** | present | present | usually at a higher concentration because much of the filtered water is reabsorbed |
 | **Mineral salts / ions** | present | present | variable (reabsorbed according to need; the excess is left behind) |
-| **Water** | present | large amount | small amount (most of it is reabsorbed) |
+| **Water** | present | present | present. Most of the filtered water returns to the blood |
 
 > **If the question says whole blood instead**: blood cells are **also** absent from the filtrate and the urine, for the same reason – **they are too large to pass through the glomerular capillary wall and the wall of Bowman’s capsule**. Check whether the question says **blood plasma** or **whole blood** before deciding whether to mention blood cells.
 
@@ -392,9 +398,11 @@ Three conclusions (marked point by point in Paper 4):
 
 1. **Proteins never appear in the filtrate** because protein molecules are too large to pass through the glomerular capillary wall and the wall of Bowman’s capsule; on a **whole-blood** basis the blood cells are held back for the same reason (being even larger).
 2. **Healthy urine contains no glucose** because the PCT reabsorbs **all** of the glucose in the filtrate back into the blood by active transport; so **glucose in the urine (a positive urine test for glucose) indicates a blood glucose concentration that is too high, as in diabetes**.
-3. **Urea is not reabsorbed**, whereas most of the water is, so the **concentration of urea in urine is far higher than in plasma** (the filtrate is concentrated and the urea is "left behind").
+3. **Urea is excreted in urine**. As most of the filtered water is reabsorbed, the urea remaining in the fluid generally becomes more concentrated.
 
-> Only the level "reabsorbed by active transport / by osmosis" is required: Supplement 5(c) states explicitly that *details of these processes are not required*.
+> **Amount and percentage in 0610/42 Oct/Nov 2024 Q3(a)**: water made up **90%** of fluids A and B and **94%** of urine C in Table 3.1. Most of the original filtered water can be reabsorbed even when water accounts for a larger percentage of the smaller volume left. In a data question, use the figures provided.
+
+> **13.1 Supplement 5** requires an outline of what is filtered, reabsorbed and left in the urine. Transport mechanisms can help explain the process and can earn credit when relevant to the question.
 
 ---
 
@@ -465,12 +473,10 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 
 - **移除有毒代谢废物**：尿素、CO₂ 等积累会破坏细胞正常功能。
 
-  **尿素为什么有毒（13.1 条文 9：`limited to` the toxicity of urea——这里是本节的必答 explain 点）**
+  **为什么必须排出尿素（13.1 Supplement 9）**
 
-  - **来源**：肝脏把多余的氨基酸**脱氨 (deamination)** → 生成**尿素**。氨基酸不能储存，多余的必须处理，所以尿素是**持续产生**的。
-  - **为什么有害**：尿素是含氮废物，溶于水后随血液运输，会**进入细胞**并**干扰酶催化的代谢反应**、影响细胞膜的正常功能；浓度越高，干扰越强。
-  - **为什么必须排出**：尿素在体内**不会被重新利用**，若肾不排出，就会在血液中**累积** → 全身细胞的代谢被抑制。
-  - **答题链（A→过程→because→结果）**：`尿素来自肝中氨基酸的脱氨 → 随血液运到肾 → because 尿素对细胞有毒、会干扰酶促反应 → 因此肾必须把它随尿排出，否则在血液中累积并抑制全身细胞的代谢。`
+  - **State，1 分**：写「尿素有毒」或「尿素有害」即可，例如 0610/43（2023 年 5–6 月）Q4(a)(iii)。
+  - **Explain**：若肾脏不排出尿素，尿素会在血液中累积，损害身体的正常功能。
 - **维持稳态**：调节体内水分、盐分和 pH 平衡。
 - **防止渗透压失衡**：排泄多余水和离子以维持细胞正常渗透压。
 - **除 CO₂**：维持血液 pH 稳定（CO₂ 溶于水形成碳酸，影响 pH）。
@@ -482,12 +488,10 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 
 - **Removal of toxic metabolic waste**: accumulation of urea, CO₂ etc. disrupts normal cell function.
 
-  **Why urea is toxic (13.1 statement 9: `limited to` the toxicity of urea – this is the explain point you must be able to write)**
+  **Why urea must be excreted (13.1 Supplement 9)**
 
-  - **Where it comes from**: the liver **deaminates** excess amino acids → **urea** is produced. Amino acids cannot be stored, so the excess must be dealt with and urea is **produced continuously**.
-  - **Why it is harmful**: urea is a nitrogen-containing waste. It dissolves in the blood, **enters cells** and **interferes with enzyme-controlled metabolism**, and affects the normal functioning of cell membranes. The higher the concentration, the greater the interference.
-  - **Why it must be excreted**: urea is **not reused** by the body, so if the kidney does not remove it, it **accumulates** in the blood → metabolism in cells throughout the body is inhibited.
-  - **Answer chain (A → process → because → result)**: `urea is made in the liver by deamination → carried in the blood to the kidney → because urea is toxic and interferes with enzyme-controlled reactions → therefore the kidney must excrete it in urine, otherwise it accumulates in the blood and inhibits metabolism in all cells.`
+  - **State, 1 mark**: urea is toxic or harmful, as in 0610/43 May/June 2023 Q4(a)(iii).
+  - **Explain**: if the kidneys do not remove urea, it builds up in the blood and can harm the body.
 - **Maintaining homeostasis**: regulates body water, salt and pH balance.
 - **Preventing osmotic imbalance**: excretion of excess water and ions maintains normal cell osmotic pressure.
 - **Removing CO₂**: maintains blood pH stability (CO₂ dissolves to form carbonic acid, affecting pH).
@@ -516,7 +520,7 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 | **State** | 一句话给事实 | CO₂ 由肺排出；肾排出尿素、过量水与离子；尿素在肝内生成 | 把 state 写成一段解释，反而漏掉那句事实 |
 | **Describe** | 写出过程或结构的**顺序**与关键词 | 肾单位的结构与尿液形成的三步；脱氨基作用的步骤 | 只写"形成尿"而说不出超滤→重吸收→尿液 |
 | **Outline** | 只给要点骨架，不必每步展开 | 肾单位及其相连血管；尿形成的 (a)(b)(c) | 把 outline 写成一段没有分点的散文 |
-| **Explain** | 每一环都要有"原因 → 结果" | 为什么尿素必须排出（毒性）；为什么蛋白质不出现在滤液中 | 只写"尿素有毒"而不写"如何干扰细胞" |
+| **Explain** | 每一环都要有"原因 → 结果" | 为什么尿素必须排出（毒性）；为什么蛋白质不出现在滤液中 | 遇到 Explain 时漏写尿素累积及其危害 |
 | **Identify (in diagrams)** | 在图上指认并写名称 | 肾、输尿管、膀胱、尿道；皮质与髓质 | 输尿管与尿道混用；皮质/髓质只看颜色不看条纹 |
 
 ---
@@ -529,7 +533,7 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 | **State** | one fact, no explanation | CO₂ excreted via the lungs; kidneys excrete urea, excess water and ions; urea is formed in the liver | turning a "state" into an essay and still omitting the fact |
 | **Describe** | the **sequence**/structure, with the keywords | nephron structure; the three steps of urine formation; the steps of deamination | "urine is formed" with no ultrafiltration → reabsorption → urine |
 | **Outline** | the skeleton of points only | the nephron and its blood vessels; (a)(b)(c) of urine formation | writing an outline as an unbroken paragraph |
-| **Explain** | **cause → consequence**, every link stated | why urea must be excreted (toxicity); why protein is absent from the filtrate | "urea is toxic" with no account of how it harms cells |
+| **Explain** | **cause → consequence**, every link stated | why urea must be excreted (toxicity); why protein is absent from the filtrate | omitting the consequence of urea building up when the question asks for an explanation |
 | **Identify (in diagrams)** | point to it and give the **name** | kidney, ureter, bladder, urethra; cortex and medulla | confusing ureter/urethra; judging cortex/medulla by shade alone, ignoring the striping |
 
 ---

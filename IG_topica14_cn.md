@@ -125,16 +125,16 @@ A **simple reflex arc** consists of five components in this exact sequence:
 
 </details>
 
-### 14.1.4 突触（Supplement）
+### 14.1.4 突触
 
-**突触** 是两个神经元之间的连接点。这是一个神经元与下一个神经元进行通讯的部位。
+**Core 7**：**突触**是两个神经元之间的连接点。
 
-**突触的结构**：
+**突触的结构（Supplement 8）**：
 - 第一个神经元（突触前神经元）的末端含有充满 **神经递质分子**（化学信使）的 **囊泡**。
 - 两个神经元之间存在一个狭窄的间隙，称为 **突触间隙**（或突触裂）。
 - 第二个神经元（突触后神经元）的细胞膜上含有与神经递质形状互补的 **受体蛋白**。
 
-**突触处发生的事件——完整顺序：**
+**突触处发生的事件（Supplement 9）**：
 1. 一个电 **冲动** 到达突触前神经元的末端。
 2. 该冲动 **刺激神经递质分子** 从 **囊泡** 释放进入突触间隙（囊泡与细胞膜融合，通过胞吐作用释放其内容物）。
 3. 神经递质分子 **扩散通过** 狭窄的突触间隙。
@@ -142,7 +142,7 @@ A **simple reflex arc** consists of five components in this exact sequence:
 5. 这种结合 **在突触后神经元中激发了一个新的电冲动**。
 6. 然后，冲动沿这第二个神经元传导下去。
 
-**突触为何重要——单向传导：**
+**突触的单向传导（Supplement 10）**：
 - 突触确保冲动仅沿 **一个方向** 传导。
 - 这是因为只有突触前神经元含有携带神经递质的囊泡，也只有突触后神经元拥有互补的受体蛋白。
 - 这种单向传导对神经系统作为一个有组织、有方向的通讯网络发挥功能至关重要。
@@ -152,14 +152,14 @@ A **simple reflex arc** consists of five components in this exact sequence:
 <details markdown="1">
 <summary>English version — 14.1.4</summary>
 
-A **synapse** is a junction between two neurones. It is the point where one neurone communicates with the next.
+**Core 7**: A **synapse** is a junction between two neurones.
 
-**Structure of a synapse**:
+**Structure of a synapse (Supplement 8):**
 - The end of the first neurone (presynaptic neurone) contains **vesicles** filled with **neurotransmitter molecules** (chemical messengers).
 - There is a narrow gap called the **synaptic gap** (or synaptic cleft) between the two neurones.
 - The membrane of the second neurone (postsynaptic neurone) contains **receptor proteins** that are complementary in shape to the neurotransmitter.
 
-**Events at a synapse — the complete sequence:**
+**Events at a synapse (Supplement 9):**
 1. An electrical **impulse** arrives at the end of the presynaptic neurone.
 2. The impulse **stimulates the release of neurotransmitter molecules** from **vesicles** into the synaptic gap (vesicles fuse with the cell membrane and release their contents by exocytosis).
 3. The neurotransmitter molecules **diffuse across** the narrow synaptic gap.
@@ -167,7 +167,7 @@ A **synapse** is a junction between two neurones. It is the point where one neur
 5. This binding **stimulates a new electrical impulse** in the postsynaptic neurone.
 6. The impulse then travels along this second neurone.
 
-**Why synapses are important — one‑way transmission:**
+**One-way transmission (Supplement 10):**
 - Synapses ensure that impulses travel in **one direction only**.
 - This is because only the presynaptic neurone contains vesicles with neurotransmitter, and only the postsynaptic neurone has the complementary receptor proteins.
 - This one‑way transmission is essential for the nervous system to function as an organised, directional communication network.
@@ -242,7 +242,7 @@ Each receptor cell is specialised to detect one specific type of stimulus. When 
 
 ### 14.2.3 瞳孔反射
 
-**瞳孔反射** 是一种自动反应，通过改变瞳孔直径来控制进入眼内的光量。它保护视网膜免受强光损伤，并帮助眼睛在不同光照条件下获得最佳视觉。
+**Core 4**：**瞳孔反射**是瞳孔直径随光强自动改变的反应。光变强时，瞳孔缩小，进入眼内的光减少。光变弱时，瞳孔扩大，进入眼内的光增加。
 
 **从拮抗肌作用解释瞳孔反射（Supplement）**：
 
@@ -253,12 +253,12 @@ Each receptor cell is specialised to detect one specific type of stimulus. When 
 
 - 虹膜中的环行肌和辐射肌是 **拮抗肌**——它们以相反方向工作以控制瞳孔大小。
 - **几何解释（为什么"收缩"会改变孔径）**：**环行肌**的纤维绕着瞳孔排成一圈圈同心圆，收缩时圈变小 → 孔径随之变小；**辐射肌**的纤维像车轮辐条一样从瞳孔边缘向外放射状排列，收缩时把瞳孔边缘**向外拉** → 孔径变大。两者收缩的效果天然相反，故称拮抗。
-- **完整的反射通路（Core 4 的 explain 需要它，缺了这一环就只是"光强→肌肉"的跳跃）**：光强变化 → 视网膜的**光感受器** → **感觉神经元** → 脑（中脑）内的**协调中枢** → **运动神经元** → 虹膜的环行肌或辐射肌 → 瞳孔直径改变。注意这条反射的整合部位在**脑**，不在脊髓（与缩手反射不同，见 14.1.3）。
+- **拓展：反射的协调部位**。视网膜的光感受器向脑传递神经冲动，脑发出的信号到达虹膜的肌肉，使瞳孔直径改变。
 
 <details markdown="1">
 <summary>English version — 14.2.3</summary>
 
-The **pupil reflex** is an automatic response that controls the amount of light entering the eye by changing the diameter of the pupil. It protects the retina from damage by bright light and helps the eye see optimally in different lighting conditions.
+**Core 4**: The **pupil reflex** is an automatic change in pupil diameter in response to light intensity. In brighter light the pupil constricts, so less light enters the eye. In dimmer light the pupil dilates, so more light enters.
 
 **The pupil reflex in terms of antagonistic muscle action (Supplement)**:
 
@@ -269,7 +269,7 @@ The **pupil reflex** is an automatic response that controls the amount of light 
 
 - The circular and radial muscles in the iris are **antagonistic** — they work in opposite directions to control pupil size.
 - **Why "contraction" changes the aperture (the geometry)**: the **circular** muscle fibres run in concentric rings around the pupil, so when they shorten the ring gets smaller and the aperture narrows; the **radial** muscle fibres run outwards from the edge of the pupil like the spokes of a wheel, so when they shorten they **pull the edge of the pupil outwards** and the aperture widens. The two therefore have opposite effects by construction – which is what "antagonistic" means.
-- **The full reflex pathway (Core 4's *explain* needs it; without it "light → muscle" is a jump with a missing link)**: change in light intensity → **light receptors** in the retina → **sensory neurone** → **coordination centre in the brain** (midbrain) → **motor neurone** → circular or radial muscles of the iris → change in pupil diameter. Note that this reflex is integrated in the **brain**, not the spinal cord (unlike the withdrawal reflex, see 14.1.3).
+- **Extension — where the reflex is coordinated**: light receptors in the retina send impulses to the brain. Signals from the brain reach the muscles of the iris, changing pupil diameter.
 
 </details>
 
@@ -316,7 +316,7 @@ The **pupil reflex** is an automatic response that controls the amount of light 
 | :--- | :--- | :--- |
 | **功能** | 探测 **光强度**（黑白视觉）；对 **夜视** 具有更高的灵敏度 | 探测 **颜色**；三种类型分别吸收不同颜色的光（红、绿、蓝），用于 **色觉** |
 | **灵敏度** | **灵敏度高**，对弱光敏感 | **灵敏度较低**；需明亮光线才能工作 |
-| **分布** | 分布在整个视网膜（**中央凹处几乎没有**），但**盲点（视神经穿出处）没有任何光感受器** | **集中于中央凹**（视网膜中心区域，此处光线聚焦以实现最清晰的视觉） |
+| **分布** | 分布在整个视网膜（**中央凹处没有视杆细胞**），但**盲点（视神经穿出处）没有任何光感受器** | **集中于中央凹**（视网膜中心区域，此处光线聚焦以实现最清晰的视觉） |
 
 **中央凹（Supplement）**：
 - 中央凹是视网膜中心的一个小凹陷。
@@ -335,7 +335,7 @@ The retina contains two types of photoreceptor cells: **rods** and **cones**.
 | :--- | :--- | :--- |
 | **Function** | Detect **light intensity** (black and white vision); greater sensitivity for **night vision** | Detect **colour**; three types absorb light of different colours (red, green, blue) for **colour vision** |
 | **Sensitivity** | **High sensitivity** to dim light | **Lower sensitivity**; require bright light to function |
-| **Distribution** | Found **across the retina** (**almost none at the fovea**), but **the blind spot (where the optic nerve leaves) has no photoreceptors at all** | **Concentrated at the fovea** (the central region of the retina where light is focused for sharpest vision) |
+| **Distribution** | Found **across the retina** (**no rods at the fovea**), but **the blind spot (where the optic nerve leaves) has no photoreceptors at all** | **Concentrated at the fovea** (the central region of the retina where light is focused for sharpest vision) |
 
 **The Fovea (Supplement)**:
 - The fovea is a small depression at the centre of the retina.
@@ -681,7 +681,7 @@ A **tropism** is a directional growth response of a plant, in which the directio
 | 植物部分 | 反应 | 类型 |
 | :--- | :--- | :--- |
 | **茎** | **朝向光** 生长 | **正向光性** |
-| **根** | **背离光** 生长 | **负向光性** |
+| **根** | 可能**背离光源**生长，反应取决于物种与实验条件 | **负向光性** |
 
 **向光性为何重要？** 茎弯向光以最大限度地吸收光用于 **光合作用**，使植物能产生更多葡萄糖并更高效地生长。
 
@@ -693,7 +693,7 @@ A **tropism** is a directional growth response of a plant, in which the directio
 | Plant Part | Response | Type |
 | :--- | :--- | :--- |
 | **Shoots** | Grow **towards light** | **Positive phototropism** |
-| **Roots** | Grow **away from light** | **Negative phototropism** |
+| **Roots** | May grow **away from light**. The response depends on the species and conditions | **Negative phototropism** |
 
 **Why is phototropism important?** Shoots bend toward light to maximise the light absorbed for **photosynthesis**, enabling the plant to produce more glucose and grow more efficiently.
 
@@ -789,6 +789,12 @@ A **tropism** is a directional growth response of a plant, in which the directio
 - **预期结果**：水平放置的幼苗中 **根向下（朝重力）弯曲**、**茎向上（背离重力）弯曲**；垂直放置组不弯曲。
 - **结论**：根表现 **正向地性**，茎表现 **负向地性**。
 
+**用回转器（clinostat）作对照**
+
+将初始水平方向一致的幼苗固定在缓慢绕水平轴转动的板上，另一组使用相同的板并保持静止。两组都置于暗处，或都从各方向均匀照光。板转动时，重力轮流作用于幼苗不同侧，幼苗没有持续固定的上侧或下侧，因此很少出现一致的向地弯曲。
+
+在 **0610/41（2025 年 5–6 月）Q6(a)** 中，转动使重力对玉米根各侧的效应平均，根尖产生的生长素分布均匀，根伸长时没有持续向下弯曲。停止转动后，根向下生长。这道题也明确指出**茎尖和根尖**都能产生生长素。
+
 > **考试要点**：①必须写清「自变量 → 因变量」与「控制变量」，并指出对照组；只写"用单侧光照射"而漏掉对照和变量控制通常拿不到满分。②向地性实验"置于暗处"是为了排除向光性对结果的干扰，属常考点。③结论要落到"根/茎分别表现哪种向性"，不要只写"弯曲了"。
 
 <details markdown="1">
@@ -816,83 +822,77 @@ A **tropism** is a directional growth response of a plant, in which the directio
 - **Expected result**: in the horizontal seedlings the **root bends downwards (towards gravity)** and the **shoot bends upwards (away from gravity)**; the vertical control does not bend.
 - **Conclusion**: the root shows **positive gravitropism** and the shoot shows **negative gravitropism**.
 
+**Alternative control using a clinostat**
+
+Mount initially horizontal seedlings on a board that turns slowly about a horizontal axis. Compare with an identical stationary board. Keep both in darkness or give both even illumination from all directions. As the board rotates, gravity acts on each side in turn, so there is no sustained upper or lower side and little consistent gravitropic bending.
+
+In **0610/41 May/June 2025 Q6(a)**, rotation averaged the effect of gravity across the maize roots. Auxin from root tips was distributed evenly, so the roots elongated without consistent downward bending. When rotation stopped, the roots grew downwards. The question also identifies both **shoot tips and root tips** as sites of auxin production.
+
 > **Exam points**: (1) you must state the independent → dependent variable link, the controlled variables and the control group; "I shone light from one side" alone rarely earns full marks. (2) Keeping the gravitropism set‑up **in the dark** removes phototropism as a confounding factor – a favourite exam point. (3) The conclusion must name which tropism the root and the shoot each show; "it bent" is not enough.
 
 </details>
 
-### 14.5.6 实验三：尖端处理——证明「感光并产生生长素」的部位是茎尖 (Experiment 3: tip treatments)（超纲拓展——条文 14.5 只要求向光性/向地性的方向与解释，不要求尖端切除实验）
+### 14.5.6 实验三：茎尖如何参与向光反应（拓展）
 
-> **这个实验解决的问题**：14.5.5 的实验一只能证明"茎会向光弯曲"，**无法区分**是"整条茎都能感光"还是"只有茎尖能感光"；而 14.5.4 断言"生长素在茎尖产生"。要验证这个断言，必须**直接处理茎尖**并设置对照。
+> 比较不同茎尖处理下的幼苗，探究茎尖在向光弯曲中的作用。
 
 **装置**：取 **3 组（可加第 4 组作空白对照）长势相同的幼苗**，全部放进**只有一侧开孔的暗箱**，温度、水分、处理天数（如 3–5 天）相同，**每次只改变茎尖的处理方式**。
 
-| 组别 | 茎尖处理 | 预期结果 | 这一组在证明什么 |
+| 组别 | 茎尖处理 | 预期结果 | 结果支持什么 |
 | :--- | :--- | :--- | :--- |
-| **1** | 茎尖套 **不透光的箔片**（锡箔／铝箔） | **直立生长，不向光弯曲** | 茎尖**感受不到光** → 生长素不会向背光侧重新分配 → 不弯曲。说明感光部位在**茎尖**，不是整条茎 |
-| **2** | 茎尖套 **透明罩**（玻璃／透明塑料小帽） | **向光弯曲**（与未处理幼苗一致） | 光能照到茎尖 → 正常弯曲。这一组是为了**排除"套东西本身"的机械影响**：组 1 与组 2 的唯一差别就是"透不透光" |
-| **3** | **切去茎尖**（去掉尖端 2–3 mm） | **不弯曲**，且茎几乎不再伸长（只余节间已有细胞的有限伸长） | 弯曲需要**生长素**，而生长素**只在茎尖产生** → 没有茎尖就没有生长素来源 |
+| **1** | 茎尖套 **不透光的箔片**（锡箔／铝箔） | **直立生长，不向光弯曲** | 光照到茎尖有助于触发向光弯曲 |
+| **2** | 茎尖套 **透明罩**（玻璃／透明塑料小帽） | **向光弯曲**（与未处理幼苗一致） | 光能照到茎尖 → 正常弯曲。两组罩子的形状和大小相近时，透明罩组可用于控制遮罩本身的物理影响 |
+| **3** | **切去茎尖**（去掉尖端 2–3 mm） | **不弯曲**，且茎几乎不再伸长（只余节间已有细胞的有限伸长） | 完整的茎尖有助于茎作出正常的弯曲反应 |
 | **4**（可选空白对照） | **不作任何处理**，只给单侧光 | 向光弯曲 | 给出"正常反应"的基准线，用来判断组 2 是否真的与正常情况一致 |
 
 - **自变量**：茎尖的处理方式（遮光／透明／切除／不处理）。
 - **因变量**：茎是否弯曲、弯曲方向、弯曲角度（可量化）。
 - **控制变量**：幼苗的品种、年龄与高度；单侧光的方向与强度；温度；水分；处理天数；除小孔外无漏光。
-- **结论**：**感光并产生生长素的部位是茎尖**——茎尖既能感受光的方向，又是生长素的来源；两者缺一，向光弯曲都不会发生。
+- **结论**：结果支持茎尖参与感受光照方向和触发向光弯曲。要确定哪些部位能产生生长素，需要另做实验。
 
-> **考试要点**：①被问"为什么还要套透明罩"时，答"作为不透光箔的对照，**排除遮盖物本身的机械作用**"；②组 3 只能写"切去尖端 → 不弯曲"，不能写"尖端被破坏所以长不快"——要点是**没有生长素来源**；③这三组之间唯一变化的量始终是"茎尖是否收到光／茎尖是否存在"，不要顺手把温度或光强也一起改。
+> 使用形状和大小相近的罩子，让透明罩组控制遮罩本身的物理影响。将切尖幼苗与相同条件下的完整幼苗进行比较。
 
 <details markdown="1">
 <summary>English version — 14.5.6</summary>
 
-> **The question this experiment answers**: Experiment 1 in 14.5.5 shows only that "a shoot bends towards light"; it **cannot distinguish** "the whole stem senses light" from "only the tip senses light", while 14.5.4 asserts that "auxin is made in the shoot tip". Testing that assertion requires **treating the tip itself** with proper controls.
+> Compare shoots with differently treated tips to test the role of the tip in bending towards light.
 
 **Set-up**: take **3 groups (a 4th untreated group may be added as a blank control) of seedlings of the same vigour**, place them all in a **light-proof box with a single hole on one side**, keep temperature, moisture and duration (e.g. 3–5 days) the same, and **change only the treatment of the shoot tip**.
 
-| Group | Treatment of the tip | Expected result | What this group proves |
+| Group | Treatment of the tip | Expected result | What the result supports |
 | :--- | :--- | :--- | :--- |
-| **1** | **Light-proof foil** (tin/aluminium foil) wrapped over the tip | **Grows straight up, no bending towards the light** | The tip **cannot sense light** → auxin is not redistributed to the shaded side → no bending. Shows that the light-sensitive region is the **shoot tip**, not the whole stem |
-| **2** | **Transparent cap** (glass / clear plastic) over the tip | **Bends towards the light** (as an untreated seedling does) | Light reaches the tip → normal bending. This group **rules out a mechanical effect of covering the tip**: the only difference between groups 1 and 2 is whether the cover is transparent |
-| **3** | **Shoot tip cut off** (remove the top 2–3 mm) | **No bending**, and the shoot hardly elongates any further (only limited elongation of cells already present in the internodes) | Bending needs **auxin**, and auxin is made **only in the shoot tip** → no tip, no source of auxin |
+| **1** | **Light-proof foil** (tin/aluminium foil) wrapped over the tip | **Grows straight up, no bending towards the light** | Light reaching the shoot tip helps trigger bending |
+| **2** | **Transparent cap** (glass / clear plastic) over the tip | **Bends towards the light** (as an untreated seedling does) | Light reaches the tip → normal bending. With caps matched for size and shape, this group helps control for the physical effect of the cover |
+| **3** | **Shoot tip cut off** (remove the top 2–3 mm) | **No bending**, and the shoot hardly elongates any further (only limited elongation of cells already present in the internodes) | An intact tip contributes to the shoot’s normal bending response |
 | **4** (optional blank control) | **No treatment**, one-sided light only | Bends towards the light | Gives the baseline "normal response", so you can judge whether group 2 really matches the normal case |
 
 - **Independent variable**: the treatment of the shoot tip (covered with foil / covered with a clear cap / removed / untreated).
 - **Dependent variable**: whether the shoot bends, the direction of bending, and the angle of bending (quantifiable).
 - **Controlled variables**: species, age and height of the seedlings; direction and intensity of the one-sided light; temperature; water supply; number of days; no light leaks except the hole.
-- **Conclusion**: **the part that senses light and produces auxin is the shoot tip** – the tip both detects the direction of light and is the source of auxin; without either, phototropic bending cannot happen.
+- **Conclusion**: the results support the shoot tip’s role in sensing the direction of light and in the normal bending response. A separate test would be needed to determine where auxin is produced.
 
-> **Exam points**: (1) If asked "why cover a tip with a transparent cap as well?", answer "it is the control for the light-proof foil, ruling out a **mechanical effect of the cover itself**". (2) For group 3 write only "tip removed → no bending", not "the tip was damaged so it cannot grow well" – the point is that there is **no source of auxin**. (3) The one thing that varies between the groups is always "does the tip receive light / does a tip exist"; do not also change the temperature or light intensity.
+> Use caps of similar shape and size so that the transparent cap controls for the physical effect of covering the tip. Compare cut tips with intact tips grown under the same conditions.
 
 </details>
 
-### 14.5.7 Core 3 的「roots」半边：光向性实验中同步记录根的生长方向 (Recording root direction as well)
+### 14.5.7 比较根和茎的向光性 (Comparing root and shoot phototropism)
 
-> 官方 14.5 Core 3 的原文是「Investigate and describe gravitropism and phototropism in **shoots and roots**」——**shoots 和 roots 都要测**。而 14.5.5 的实验一（单侧光）只记录茎的弯曲方向，根的那一半数据是缺的，所以单侧光实验必须**同时记录根**。
+> Core 3 要求探究茎和根的向光性。
 
-- **怎么做**：沿用实验一的暗箱与单侧光装置，把萌发的种子夹在**两层湿滤纸之间**（贴在培养皿壁上，便于观察根），并使**根的初始方向一致、垂直于入射光**；3–5 天后**同时记录茎和根偏离入射光方向的角度**。
-
-| 记录项目 | 观察方法 | 预期结果 |
-| :--- | :--- | :--- |
-| **茎** | 测茎轴与入射光方向的夹角 | **向光弯曲**（正向光性） |
-| **根** | 测根尖生长方向与入射光方向的夹角（以背光为正） | **背离光源**生长（负向光性），弯曲幅度通常比茎小 |
-
-- **结论**：同一株幼苗上，茎表现**正向光性**、根表现**负向光性**——这正是 Core 3 要求"shoots **and** roots"的原因。
-- **注意（混杂变量）**：根同时也受重力影响。若种子摆放使根不是水平方向，重力的效应会盖过光的效应，所以根的初始方向必须统一；而**向地性必须用实验二（全程暗处）单独验证**——两个实验互为对照，才能把"光"和"重力"两个刺激分开。
+- **装置与对照**：将长势相近的幼苗分为两组，放在湿滤纸上，使根可见。一组接受单侧光，另一组接受强度相近的各向均匀照光。两组的重力方向、根和茎的初始朝向、湿度、温度和实验时长保持一致。可让根初始竖直向下、单侧光水平射入，便于区分侧向弯曲和向下生长。
+- **记录**：在实验开始和结束时拍照，分别记录根、茎相对初始生长轴的弯曲方向和角度。将单侧光组的根、茎分别与均匀光组的对应结果比较。
+- **判断**：相对于对照，朝光弯曲支持正向光性，背光弯曲支持负向光性。若根没有出现一致的侧向弯曲，按所用物种和实验条件如实报告。
 
 ---
 
 <details markdown="1">
 <summary>English version — 14.5.7</summary>
 
-> The wording of official 14.5 Core 3 is "Investigate and describe gravitropism and phototropism in **shoots and roots**" – **both shoots and roots**. Experiment 1 in 14.5.5 records only the direction of shoot bending, so the root half of the data is missing and the one-sided-light experiment must record **roots as well**.
+> Core 3 requires investigation of phototropism in both shoots and roots.
 
-- **How to do it**: keep the dark box and one-sided light of Experiment 1, but sandwich the germinating seeds between **two layers of moist filter paper** (pressed against the wall of the dish so the roots can be seen) and make the **initial direction of the roots the same, at right angles to the incoming light**; after 3–5 days **record the angle of both the shoot and the root away from the direction of the light**.
-
-| What is recorded | How to observe it | Expected result |
-| :--- | :--- | :--- |
-| **Shoot** | angle between the shoot axis and the incoming light | **bends towards the light** (positive phototropism) |
-| **Root** | angle between the direction of root growth and the incoming light (positive = away from the light) | grows **away from the light** (negative phototropism); the bend is usually smaller than in the shoot |
-
-- **Conclusion**: on the same seedling the shoot shows **positive phototropism** and the root shows **negative phototropism** – which is exactly why Core 3 says "shoots **and** roots".
-- **Caution (confounding variable)**: roots also respond to gravity. If the seeds are placed so that the root is not horizontal, the gravity effect can outweigh the light effect, so the initial root direction must be standardised; and **gravitropism must still be tested separately in Experiment 2 (kept in the dark)** – the two experiments act as controls for each other, which is how the "light" and "gravity" stimuli are separated.
+- **Set-up and control**: put matched seedlings in two groups on moist filter paper with the roots visible. Give one group side light and the other even light from all directions at comparable intensity. Keep orientation relative to gravity, initial root and shoot directions, moisture, temperature and duration the same in both groups. Starting with the roots vertical and the side light horizontal helps distinguish sideways bending from downward growth.
+- **Measure**: photograph each seedling at the start and at the end. Record the direction and angle of bending from the initial axis separately for roots and shoots. Compare each organ with its counterpart in the even-light group.
+- **Interpret**: an added bend towards the light supports positive phototropism. An added bend away from the light supports negative phototropism. If the roots show no consistent bend, report that observation for the species and conditions tested.
 
 ---
 
@@ -943,7 +943,7 @@ A **tropism** is a directional growth response of a plant, in which the directio
 | 混淆血管舒张和血管收缩 | **血管舒张**：小动脉变宽 → 更多血液靠近皮肤表面 → 散热（热时）。**血管收缩**：小动脉变窄 → 更少血液靠近皮肤表面 → 保温（冷时） |
 | 说“大脑控制所有反射” | 反射弧的**整合部位**可以不同：缩手反射等整合在 **脊髓**（大脑皮层事后才获知）；瞳孔反射整合在 **脑**；体温调节整合在 **下丘脑**。共同点是**不经过大脑皮层的意识决策**，而不是"必须经过脊髓" |
 | 说“激素传播到特定器官” | 激素随血液流遍 **全身**，但仅影响具有 **互补受体** 的靶器官 |
-| 混淆视杆细胞和视锥细胞 | **视杆细胞** = 弱光、黑/白、分布在**整个视网膜（中央凹处几乎没有，盲点处一个也没有）**。**视锥细胞** = 强光、彩色、集中于中央凹 |
+| 混淆视杆细胞和视锥细胞 | **视杆细胞** = 弱光、黑/白、分布在**整个视网膜（中央凹处没有视杆细胞，盲点处一个也没有）**。**视锥细胞** = 强光、彩色、集中于中央凹 |
 | 写“睫状肌收缩以聚焦远处物体” | 事实恰恰相反：视远物时睫状肌 **舒张**，视近物时 **收缩** |
 | 混淆生长素在茎和根中的作用 | 在 **茎** 中，生长素 **促进** 生长（细胞伸长更多）。在 **根** 中，生长素 **抑制** 生长（根的抑制反应超出官方 14.5 生长素条目范围，仅作背景） |
 | 说“胰岛素升高血糖” | **胰岛素降低** 血糖；**胰高血糖素升高** 血糖 |
@@ -974,7 +974,8 @@ A **tropism** is a directional growth response of a plant, in which the directio
 | Neurone type | Identify sensory, relay, motor neurones; state impulses are electrical |
 | Order of a reflex arc | Describe: receptor, sensory neurone, relay neurone, motor neurone, effector |
 | Reflex vs voluntary | Describe a reflex as automatic and rapid; effectors are muscles and glands |
-| (S) Synapse | (S) Describe structure (vesicles, neurotransmitter, gap, receptor proteins); events at a synapse; one-way travel |
+| Synapse definition | Describe a synapse as a junction between two neurones |
+| (S) Synaptic transmission | (S) Describe structure (vesicles, neurotransmitter, gap, receptor proteins); events at a synapse; one-way travel |
 | Sense organs | Describe receptor cells responding to light, sound, touch, temperature, chemicals |
 | Label the eye | Identify cornea, iris, pupil, lens, retina, optic nerve, blind spot; state each function |
 | Pupil reflex | Explain pupil reflex (changes in light intensity and pupil diameter) |

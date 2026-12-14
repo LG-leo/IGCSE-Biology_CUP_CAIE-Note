@@ -20,21 +20,17 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 
 ### 7.1.1 What is a balanced diet?
 - A **balanced diet** is a diet that contains all the essential nutrients — carbohydrates, fats and oils, proteins, vitamins, mineral ions, fibre and water — in the correct **proportions** and amounts to maintain good health.
-- The exact proportions vary depending on **age, sex, activity level and physiological state** (e.g. pregnancy, breastfeeding, growth during childhood and adolescence). **Why they vary (do not just memorise the conclusion)**:
-  - **Activity level ↑** → more work done by contracting muscles → more energy used per unit time → more carbohydrate and fat needed for respiration (an athlete eats far more carbohydrate than a sedentary student).
-  - **Growth (children, adolescents, pregnancy and breastfeeding)** → extra protein and mineral ions are needed to **build new tissue**, plus extra energy, so demand per kilogram of body mass is higher than in an adult.
-  - **Sex** → men usually have a higher proportion of muscle; muscle uses energy even at rest (maintaining membrane potentials — this resting energy use is the **basal metabolic rate, BMR**), so at the same body mass men usually have a slightly higher BMR.
-  - **Age (elderly)** → muscle mass falls → BMR falls → total energy demand falls; but the need for protein, calcium and vitamin D rises (to oppose bone loss).
+- Needs vary with factors such as growth and activity. For example, physical activity increases energy demand.
 
 ### 7.1.2 The seven essential nutrients
 
 | Nutrient | Principal Dietary Sources | Importance / Functions |
 | :--- | :--- | :--- |
 | **Carbohydrates** | Bread, rice, potatoes, pasta, cereals | Provide **energy** for respiration. Starch is the main storage carbohydrate in plants; glycogen is the storage form in animals. Starch is hydrolysed by **amylase** to **simple reducing sugars**, e.g. **maltose** (see 7.4.1 / 7.4.2). |
-| **Fats and oils (lipids)** | Butter, cooking oils, cheese, fatty meat, nuts | Provide **energy** with a high energy density **per unit mass**: about **37 kJ g⁻¹**, against about **17 kJ g⁻¹** for carbohydrates (**beyond syllabus** – the statement only needs "fat releases more energy per gram") (about **2.2 times**); form part of **cell membranes**; provide **thermal insulation**; protect delicate organs (e.g. kidneys); store fat‑soluble vitamins – at IGCSE you only need **vitamin D** here *(vitamins A, E and K are Beyond syllabus; 7.1.2(d) limits vitamins to **C and D**)*. |
+| **Fats and oils (lipids)** | Butter, cooking oils, cheese, fatty meat, nuts | Supply and store energy, provide thermal insulation and form part of cell membranes. |
 | **Proteins** | Meat, fish, eggs, dairy products, beans, lentils, nuts | Needed for **growth and repair** of tissues; used to make enzymes, hormones (e.g. insulin) and haemoglobin. Proteins are broken down into amino acids and reassembled into human proteins. |
 | **Vitamins – Vitamin C** | Fresh fruits and vegetables, especially citrus fruits, peppers, tomatoes | Needed for synthesis of **collagen**, which keeps skin and gums healthy. **Deficiency causes scurvy**: bleeding gums, poor wound healing, weakness. |
-| **Vitamins – Vitamin D** | Oily fish, egg yolk, liver; also made by skin in sunlight | Needed for **absorption of calcium** from the small intestine into the blood. **Deficiency causes rickets** (in children): soft, deformed bones; *and osteomalacia in adults (Beyond syllabus – 7.1.2(d) limits vitamins to C and D; rickets is the required example)*. |
+| **Vitamins – Vitamin D** | Oily fish, egg yolk and liver | Helps calcium absorption in the small intestine. A deficiency can cause **rickets** in children. |
 | **Mineral ions – Calcium** | Milk, cheese, dairy products, green leafy vegetables | Needed for formation of **bones and teeth**; involved in blood clotting and muscle contraction. |
 | **Mineral ions – Iron** | Red meat, liver, green leafy vegetables (e.g. spinach), egg yolk | Needed to make **haemoglobin** in red blood cells. Haemoglobin carries oxygen from the lungs to respiring tissues. **Deficiency causes anaemia**: tiredness, pale skin, shortness of breath. |
 | **Fibre (roughage)** | Wholemeal bread, bran, fruit, vegetables | **Does not provide energy.** It adds bulk to food, helping the muscles of the gut to push it along by peristalsis. Prevents **constipation**. |
@@ -49,7 +45,7 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 | **Calcium deficiency** (钙缺乏) | **Calcium** (often together with too little vitamin D) | Poor development of bones and teeth, easy fractures; slower blood clotting, muscle cramps. Compare with rickets: rickets = too little vitamin D → **reduced calcium absorption**; calcium deficiency = too little calcium in the diet itself |
 | **Anaemia** (贫血) | Iron | Fatigue, pale skin, shortness of breath due to low haemoglobin |
 
-**Why rickets makes bones soft (7.1.3 requires the causes – give the chain)**: lack of vitamin D → less **calcium** absorbed from the small intestine → low blood calcium → **insufficient calcium salts deposited in bone** → the collagen framework cannot be fully mineralised → bone becomes soft → it bends under the body's weight (bowed legs, knocked knees). Children's bones are growing fast, so the symptoms are most obvious in them.
+**Rickets.** A lack of vitamin D reduces calcium absorption, which affects bone development.
 
 ## 7.2 Digestive system
 
@@ -61,7 +57,7 @@ The digestive system consists of the **alimentary canal** (the tube that food pa
 1. **Mouth** – ingestion; physical digestion (chewing / mastication); chemical digestion of starch by salivary amylase.
 2. **Oesophagus** – carries food from mouth to stomach by **peristalsis** (rhythmic, wave‑like contractions of circular and longitudinal muscles).
 3. **Stomach** – physical digestion (churning of muscular walls); chemical digestion of protein by **pepsin** (a protease); hydrochloric acid kills pathogens and provides acidic pH (≈pH 2) for pepsin.
-4. **Small intestine** – consists of the **duodenum** (first part) and the **ileum** (second part).
+4. **Small intestine** – includes the **duodenum** (first part) and the **ileum** (final part).
    - Duodenum: receives **bile** from the liver/gall bladder and **pancreatic juice** from the pancreas; **carries out most of the chemical digestion** – the **final step (maltose → glucose) happens on the membranes of the small‑intestine epithelial cells** (see 7.4.2).
    - Ileum: **absorption** of digested nutrients into the blood and lymph (via villi).
 5. **Large intestine** – consists of the **colon**, **rectum** and **anus**.
@@ -96,8 +92,8 @@ The digestive system consists of the **alimentary canal** (the tube that food pa
 | Process | Definition |
 | :--- | :--- |
 | **Ingestion** | The taking of substances, e.g. food and drink, into the body through the mouth. |
-| **Digestion** | The breakdown of large, insoluble food molecules into small, soluble molecules. This involves both physical and chemical digestion. |
-| **Absorption** | The movement of small food molecules and ions from the intestine into the blood (or lymph). |
+| **Digestion** | The breakdown of food. |
+| **Absorption** | The movement of nutrients from the intestines into the blood. Products of fat digestion can travel via the lymph first. |
 | **Assimilation** | The **uptake and use** of absorbed nutrients by the cells of the body. For example, absorbed amino acids are taken up by muscle cells and used to synthesise human proteins; absorbed glucose is taken up by respiring cells and used to provide energy (via respiration). |
 | **Egestion** | The removal of undigested food from the body as faeces through the anus. (Do not confuse with excretion — excretion is removal of metabolic wastes, e.g. urea, CO₂.) |
 
@@ -170,17 +166,17 @@ A tooth consists of the crown (visible part above the gum) and the root (embedde
 
 **What chemical digestion is (Core 7.4.1)**: the breakdown of **large, insoluble** food molecules into **small, soluble** molecules by **enzymes** (e.g. starch → glucose, protein → amino acids, fat → fatty acids + glycerol). Unlike physical digestion, the molecules themselves **are changed**: chemical bonds are hydrolysed.
 
-**Its role (Core 7.4.2)**: to produce **small molecules that can be absorbed**. Only dissolved small molecules can cross the wall of the small intestine into the blood – large molecules neither dissolve nor pass through a cell membrane, so they must first be cut up by enzymes before absorption (7.5) can happen.
+**Its role (Core 7.4.2)**: to produce **small molecules that can be absorbed**. Digestion makes the products small enough to be absorbed through the intestinal lining.
 
 ### 7.4.1 Core enzymes and their actions
 
-| Enzyme | Where secreted | Where it acts | **Optimum pH** | Substrate | Product(s) |
-| :--- | --- | --- | :--- | :--- | :--- |
-| **Amylase** | Salivary glands; pancreas | Mouth; small intestine (duodenum) | **≈7** (neutral) | Starch | **Simple reducing sugars**, e.g. maltose (a disaccharide; further broken down to glucose by maltase) |
-| **Protease** (general term) | Stomach (pepsin); pancreas (trypsin) | Stomach; small intestine | pepsin **≈2** (acidic); trypsin **≈8** (alkaline) | Protein | Amino acids |
-| **Lipase** | Pancreas | Small intestine (duodenum) | **≈7–8** (slightly alkaline) | Fats and oils (lipids) | Fatty acids and glycerol |
+| Enzyme | Where secreted | Where it acts | Substrate → products |
+|---|---|---|---|
+| **Amylase** | Salivary glands and pancreas | Mouth and small intestine | Starch → simple reducing sugars |
+| **Proteases** | Stomach and pancreas | Stomach and small intestine | Protein → amino acids (final products) |
+| **Lipase** | Pancreas | Small intestine | Fats and oils → fatty acids and glycerol |
 
-> **Core vs Supplement wording**: Core 7.4.3(a) says only that amylase breaks down starch to **simple reducing sugars**; Supplement 7.4.6(a) then names the sugar as **maltose**, which Supplement 7.4.6(b) breaks down to **glucose** on the **membranes of the epithelium lining the small intestine**. So **simple reducing sugars is the umbrella term and maltose is the named example** – knowing only "the product is maltose" without the umbrella term loses marks on a Core‑level question.
+> **Core** uses **simple reducing sugars**. **Supplement** names **maltose** as the product of amylase action and asks for its conversion to glucose by maltase on the membranes of the small-intestine epithelium.
 
 ### 7.4.2 Detailed digestion processes (Supplement)
 
@@ -191,22 +187,18 @@ A tooth consists of the crown (visible part above the gum) and the root (embedde
 **Protein digestion:**
 Proteins are broken down by different proteases in different parts of the gut, each adapted to the local pH:
 - **Pepsin**: secreted in the **stomach**; works optimally in the **acidic** conditions (pH ≈2) of the stomach. It breaks large protein molecules into smaller polypeptides.
-- **Trypsin**: secreted by the **pancreas** and released into the **small intestine**; works optimally in the **alkaline** conditions (pH ≈8) of the small intestine. It continues the breakdown of polypeptides into amino acids.
-
-**Why different proteases?** The stomach is extremely acidic, and an enzyme like trypsin would denature there. Conversely, pepsin would not function in the alkaline small intestine. This illustrates enzyme specificity and adaptation to different environments.
+- **Trypsin**: secreted by the pancreas and released into the small intestine. It breaks down proteins in the alkaline conditions of the small intestine.
 
 ### 7.4.3 The role of hydrochloric acid (HCl)
 Hydrochloric acid is secreted by cells in the stomach wall. Its functions are:
 1. **Kills harmful microorganisms** (pathogens) that may have been ingested with food.
 2. **Provides an acidic pH (≈2)** which is the optimum pH for the protease enzyme **pepsin** to work effectively.
-   - **Why “pH 2” means “pepsin can work” (do not just memorise it)**: an enzyme works because its **active site has a shape complementary to its substrate**. Changing the pH changes the charges on the enzyme molecule, breaking the bonds that hold that shape; the further from the optimum pH, the more deformed the active site becomes, the substrate no longer fits, and the enzyme eventually **denatures**. Pepsin holds its shape, and therefore its complementary active site, best at about pH 2; in a neutral or alkaline medium (e.g. the small intestine) that shape is lost and activity stops – which is exactly why bile must neutralise the acid (7.4.4).
 
 ### 7.4.4 The role of bile in pH regulation (Supplement)
 - As food leaves the stomach, it is mixed with acidic gastric juice.
 - **Bile** (produced by the liver, stored in the gall bladder) is an **alkaline** mixture.
 - When bile enters the duodenum, it **neutralises** the acidic mixture of food and gastric juice.
-- This raises the pH to around 7–8, which is the **optimum pH** for the enzymes that work in the small intestine (e.g. **trypsin**, **lipase**, **amylase** from the pancreas).
-- Without this neutralisation, the small intestine enzymes would denature and digestion would stop.
+- Neutralisation provides a suitable pH for enzymes acting in the small intestine.
 
 ## 7.5 Absorption
 
@@ -220,11 +212,10 @@ The small intestine, especially the ileum, is highly adapted for efficient absor
 
 | Adaptation | How It Increases Absorption |
 | :--- | :--- |
-| **Very long** (approximately 6–7 metres in an adult human) | Provides a large **surface area** for absorption. |
 | **Internal surface area is greatly increased by folds, villi and microvilli** | The inner lining is folded, and each fold is covered with millions of tiny finger‑like projections called **villi** (singular: villus), and each villus cell has even tinier projections called **microvilli** — this gives an enormous total surface area. |
 | **Wall of villus is one cell thick** | Provides a **short diffusion distance** for nutrients to cross into the blood or lymph. |
 | **Dense network of blood capillaries inside each villus** | Absorbed nutrients (e.g. glucose, amino acids, water‑soluble vitamins, minerals) are rapidly carried away by the blood, **maintaining a steep concentration gradient**. |
-| **Lacteal (lymphatic vessel) inside each villus** | Fatty acids and glycerol are **not water-soluble**, so they cannot simply dissolve in blood plasma; inside the epithelial cells they are **recombined (re-esterified) into fat**, which is still insoluble and too large to enter a capillary, so it enters the **lacteal** instead, travels in the lymph and eventually joins the blood. |
+| **Lacteal inside each villus** | Takes up products of fat digestion and carries them away in the lymph, which later joins the blood. |
 
 ### 7.5.3 Structure of a villus (Supplement)
 
@@ -232,8 +223,7 @@ A single villus contains:
 - A **thin outer layer of epithelial cells** (one cell thick) — short diffusion distance for absorbed molecules.
 - **Microvilli** on the surface of each epithelial cell — further increase surface area.
 - A dense network of **blood capillaries** close to the surface — carry away absorbed glucose, amino acids, minerals and water‑soluble vitamins.
-- A **lacteal** (a branch of the lymphatic system) at the centre — absorbs fatty acids and glycerol: being insoluble in water, they are **re-esterified into fat** inside the epithelial cells, and because this fat will not dissolve they cannot enter the capillaries; they enter the lacteal and are carried away in the lymph.
-- **Goblet cells** — secrete mucus to lubricate and protect the intestinal lining. *(The syllabus teaches goblet cells in **11.1 Gas exchange in humans**, not in 7.5 – mentioned here as context only.)*
+- A **lacteal** in the centre takes up products of fat digestion and carries them away in the lymph.
 
 ---
 
@@ -250,12 +240,12 @@ A single villus contains:
 | :--- | :--- |
 | **Balanced diet** | A diet containing all the essential nutrients (carbohydrates, fats, proteins, vitamins, minerals, fibre and water) in the correct proportions and amounts to maintain good health. |
 | **Ingestion** | The taking of substances, e.g. food and drink, into the body through the mouth. |
-| **Digestion** | The breakdown of large, insoluble food molecules into small, soluble molecules (involves both physical and chemical digestion). |
+| **Digestion** | The breakdown of food. |
 | **Physical digestion** | The breakdown of food into smaller pieces without chemical change to the food molecules; increases surface area for enzyme action. |
 | **Chemical digestion** | The breakdown of large, insoluble molecules into small, soluble molecules using enzymes. |
 | **Maltase** | Enzyme located **on the membranes** of the small-intestine epithelium; hydrolyses **maltose** into **glucose** – the last step of starch digestion (Supplement). |
 | **Pepsin** | Protease secreted by the gastric glands; most active in the **acidic** stomach (pH ≈2), breaking proteins down into smaller polypeptides (Supplement). |
-| **Trypsin** | Protease secreted by the pancreas and released into the small intestine; most active in the **alkaline** conditions (pH ≈8), breaking polypeptides down into amino acids (Supplement). |
+| **Trypsin** | Pancreatic protease that breaks down proteins in the alkaline conditions of the small intestine (Supplement). |
 | **Reducing sugar** | A sugar that reduces Benedict's solution (e.g. glucose, maltose). The products of amylase action on starch are **simple reducing sugars**, detectable with Benedict's test (see Topic 4 → 4.1.2). |
 | **Duodenum** | First part of the small intestine; receives **bile** from the gall bladder and **pancreatic juice** from the pancreas – the site of most chemical digestion. |
 | **Ileum** | Later part of the small intestine; **absorbs** digested nutrients through villi and microvilli and is the main site of absorption. |
@@ -283,8 +273,8 @@ A single villus contains:
 - **Villus adaptations**: Be able to identify a villus or lacteal on a diagram and state what is absorbed into each type of vessel (capillary vs. lacteal).
 
 ### Paper 4 (Structured Questions)
-- **Explain the role of bile (5–6 marks)**: State that (1) bile is produced by the liver, stored in the gall bladder and released into the duodenum; (2) it emulsifies fats (breaks large fat droplets into smaller ones) — this is physical digestion; (3) emulsification increases the surface area of fats, allowing lipase to digest them faster; (4) bile is alkaline and neutralises stomach acid; (5) this creates a suitable pH (≈7–8) for the enzymes in the small intestine (trypsin, amylase, lipase).
-- **Describe how the small intestine is adapted for absorption (5–6 marks)**: Mention (1) the small intestine is very long, providing large surface area; (2) the inner lining is folded and has millions of villi with microvilli, enormously increasing surface area; (3) the wall of each villus is one cell thick — short diffusion distance; (4) there is a dense network of blood capillaries in each villus to carry away absorbed products, maintaining a steep concentration gradient; (5) lacteals absorb fats into the lymphatic system.
+- **Bile questions**: For physical digestion, explain smaller droplets, increased surface area and faster lipase action. For pH, explain that alkaline bile neutralises acidic stomach contents entering the duodenum. Answer the part of the role asked for.
+- **Absorption questions**: Villi and microvilli increase the surface area. A one-cell-thick epithelium gives a short distance to cross. Capillaries carry away nutrients such as glucose and amino acids, and lacteals carry away products of fat digestion.
 - **Assimilation definition**: You may be asked to define or explain assimilation. Always mention **"uptake and use of nutrients by cells"** and give a concrete example, such as amino acids being used to build muscle proteins, or glucose being used in respiration.
 - **Starch and protein digestion pathways**: Be prepared to describe the complete sequence for starch (amylase → **simple reducing sugars**, i.e. maltose; maltase → glucose, on the membranes of the small‑intestine epithelial cells) and for protein (pepsin in stomach; trypsin in small intestine). Mention the pH conditions.
 - **Labelling diagrams**: You may be asked to label organs of the digestive system, parts of a tooth, or structures of a villus.

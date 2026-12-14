@@ -71,7 +71,7 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 **Experimental design**
 - **Materials**: yeast suspension + glucose solution (substrate).
 - **Independent variable**: water-bath temperature (e.g. 20 °C, 30 °C, 40 °C, 50 °C, 60 °C).
-- **Dependent variable**: gas produced per unit time – **bubbles per minute**, or volume collected by displacement of water.
+- **Dependent variable**: the rate of CO₂ production, measured as the change in gas volume per unit time with a gas syringe. Bubbles per minute give an estimate if bubble sizes are similar.
 - **Controlled variables**: concentration and volume of yeast suspension, concentration and volume of glucose, reaction time, pH.
 - **Control**: yeast that has been boiled and cooled (enzymes denatured) – expect almost no bubbles.
 
@@ -86,17 +86,16 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 2. After the optimum, use the word **denaturation**; do not say the enzyme is "killed".
 3. "Why use the same volume of yeast suspension each time?" → to keep the **amount of enzyme** the same.
 
-#### 12.1.3.1 Set-up: making it truly anaerobic, and testing the CO₂
+#### 12.1.3.1 Set-up: limiting oxygen entry and testing for CO₂
 
-- **How to exclude oxygen** (without this you are not measuring anaerobic respiration): fill the reaction vessel with yeast suspension + glucose solution and **add a thin layer of oil** (liquid paraffin / cooking oil) on top of the liquid to seal it from the air; flushing the air space with an oxygen-free gas (e.g. nitrogen) works too.
-- **⚠ Simply stoppering the vessel does NOT exclude oxygen**: a stopper only keeps fresh air out – the air already inside the vessel and the oxygen **dissolved in the liquid** are still there, and the yeast will respire aerobically. That is exactly the situation described in 12.1.3.4 ("net gas change ≈ 0"). To attribute the result to anaerobic respiration you must remove the oxygen from **both the liquid and the gas space** (an oil layer is the simplest way).
-- Without the oil layer, the air in the vessel and the dissolved oxygen make the yeast respire **aerobically as well**, so the CO₂ produced has mixed origins and the rate cannot be attributed to anaerobic respiration.
+- **Oil layer**: cover the yeast and glucose mixture with a thin layer of oil to prevent oxygen from entering the solution. Connect the flask to a gas syringe so that the CO₂ produced can still escape into the syringe.
+- **Oxygen already present**: the oil limits entry of new oxygen. Any dissolved oxygen initially present can still be used by the yeast. If the aim is to measure anaerobic respiration from the start, use a mixture with dissolved oxygen removed.
 - **How to test for CO₂**: bubble the gas through **limewater** (calcium hydroxide solution) → it turns **milky / cloudy** (insoluble calcium carbonate forms); or use **hydrogencarbonate indicator** → as CO₂ increases it changes from **red** to **orange** to **yellow**.
-- **A related interference to rule out**: the volume of a gas depends on its temperature (it expands when warmed), so you may only compare "bubbles or volume produced per unit time **at the same temperature**"; never treat readings taken at the same moment in different water baths as a comparison of rates.
+- **Comparing temperatures**: once the mixtures have reached their respective water-bath temperatures, use the same timing procedure and interval for each run. Calculate ΔCO₂ volume ÷ Δtime and keep the gas collection conditions, including the temperature at the syringe, as similar as possible.
 
 #### 12.1.3.2 Equilibration and replicates: reach the set temperature first, then time; 3 repeats per temperature
 
-- **Equilibrate the temperature before timing**: put the vessel of yeast suspension **into the water bath at the set temperature for about 5 minutes** first, and only add the glucose (or start the clock) once the suspension is at that temperature. Otherwise the liquid is not yet at the set temperature at the start, so the measured rate belongs to no particular temperature and cannot be repeated.
+- **Equilibrate before timing**: bring the yeast suspension and glucose solution separately to the set water-bath temperature. Mix them, keep the vessel in the bath and start timing as soon as they are mixed.
 - **Repeat each temperature 3 times and average**: run **3 parallel set-ups** (3 repeats) at every temperature and plot/compare the **mean**. Purpose: to reduce **random error** and stop a single outlier (leaking seal, coalescing bubbles) from ruining the whole curve.
 - If one repeat is far from the other two, **find the cause and repeat the run** – do not simply delete the data that "looks wrong".
 
@@ -106,19 +105,17 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 - **Mark-losing point: writing m instead of min.** `min` is minutes; `m` is metres – `cm³ m⁻¹` is not a rate at all in dimensional terms, and this kind of unit error scores no unit mark in Paper 4/6.
 - If the question asks for "per second", remember **1 min⁻¹ = 1/60 s⁻¹** (you must **divide** by 60, not multiply).
 
-**Worked example (get the arithmetic right before worrying about units)**: at one temperature, **12 cm³** of gas is collected by displacement of water in **30 s**.
+**Past-paper example (0610/42 May/June 2024, Q1(c)(i)–(ii))**: the gas syringe readings in Fig. 1.2 are **11 cm³ at 10 min** and **19 cm³ at 15 min**.
 
-- Rate = 12 cm³ ÷ 30 s = **0.4 cm³ s⁻¹**
-- Per minute: 0.4 × 60 = **24 cm³ min⁻¹** (equivalently 12 ÷ 0.5 min = 24 cm³ min⁻¹)
-- If the question wants bubbles: **9 bubbles** counted in 30 s → 9 × 2 = **18 bubbles min⁻¹**
-- Check back: if a group reports "2 cm³ s⁻¹", then 1 min should give 120 cm³ – if the liquid level in the diagram is nowhere near that, either the unit or the reading is wrong.
+- Mean CO₂ production rate = (19 − 11) ÷ (15 − 10) = **1.6 cm³ min⁻¹**.
+- Q1(c)(i) awards three marks for the graph readings, calculation and unit. Q1(c)(ii) accepts preventing oxygen entry or allowing CO₂ to escape.
 
 #### 12.1.3.4 Methodological warning: net gas change ≈ 0 under aerobic conditions
 
 - When yeast respires **aerobically** on a carbohydrate substrate, the volume of O₂ taken in is **almost equal** to the volume of CO₂ given out: `C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O` (1 glucose uses 6 O₂ and releases 6 CO₂).
-- So **under aerobic conditions the net gas change ≈ 0**: **bubble counting / gas collection by displacement of water does not measure the rate of respiration** when air is present – it shows only "almost no net gas change", and the rate reads as 0 or as noise.
-- Bubble counting works in 12.1.3 only because **12.1.3.1 has already excluded oxygen** – now CO₂ is released but no O₂ is used up, so the bubble count (or gas volume) is proportional to the rate of respiration.
-- To measure the rate of **aerobic** respiration you must use a **respirometer to measure O₂ uptake directly**, not the total gas volume. (Beyond syllabus: the details of a respirometer and the use of an alkali to absorb CO₂ are A-Level content; for 0610 you only need the idea "measure O₂ uptake".)
+- In a closed system, aerobic respiration of glucose can therefore cause little net change in gas volume. A reading near zero can occur even while the yeast is respiring.
+- Under anaerobic conditions, the rate of CO₂ production is an indicator of the rate of yeast respiration. A gas syringe measures volume directly. Bubble counting approximates the trend when bubbles are of similar size.
+- To measure aerobic respiration, for example, use a respirometer to measure oxygen uptake.
 
 #### 12.1.3.5 Methylene blue decolourisation time
 
@@ -251,7 +248,7 @@ When exercise stops, the following three processes occur simultaneously until th
 3. **The liver carries out aerobic respiration of lactic acid**
    - In liver cells, lactic acid is oxidised using oxygen.
    - Some of the lactic acid is completely broken down to **carbon dioxide and water**, releasing energy (some of which is used by the liver, the rest is given off as heat).
-   - **Scope note**: in the 0610 syllabus (12.3 Supplement 7 is `limited to` (a)(b)(c)), this step only needs to reach "**lactic acid is respired aerobically in the liver**"; converting lactic acid back into glucose/glycogen is beyond the syllabus and is not required.
+   - **Syllabus and marking**: 12.3 Supplement 7 specifies aerobic respiration of lactic acid in the liver. In 0610/43 Oct/Nov 2024 Q4(b)(iii), the mark scheme also accepted conversion of lactic acid to glucose for one marking point.
 
 This is why, after a sprint, even though you have stopped running, your heart rate and breathing remain rapid for some time — the body is actively repaying this “oxygen debt”. Only when the lactic acid has been cleared from the blood and all tissues have returned to their resting state can heart rate and breathing return to normal.
 
@@ -282,8 +279,8 @@ The following comparison table is essential for clearly distinguishing between t
 - **Site**: aerobic → **mitochondria**; anaerobic → **cytoplasm**.
 
 ### Paper 4 (Structured Questions)
-- **Yeast temperature investigation (Core 2)**: independent variable (temperature) / dependent variable (bubbles per minute or gas volume) / controlled variables / control (boiled then cooled yeast) / the mechanism of **denaturation** above the optimum / the **rise-then-fall** curve – all are standard mark-scheme points.
-- **Oxygen debt (Supplement 7(a)(b)(c))**: all three steps must appear – ① heart rate stays high (lactic acid transported in the blood to the liver); ② breathing stays deep and fast (supplying oxygen); ③ **aerobic** breakdown of lactic acid in the liver (stop there – converting lactic acid back to glucose/glycogen is beyond the syllabus and should not be added).
+- **Yeast temperature investigation (Core 2)**: link water-bath temperature to the rate of CO₂ production. For planning questions, describe the controls and how you compare rates. When explaining a fall in rate at high temperature, link enzyme denaturation to the change in active-site shape.
+- **Oxygen debt (Supplement 7(a)–(c))**: for a question about recovery, use the points relevant to the question. Continued fast heart rate carries lactic acid in the blood to the liver. Continued deeper, faster breathing supplies oxygen. Lactic acid is respired aerobically in the liver.
 - **Aerobic vs anaerobic comparison**: cover at least oxygen requirement / site / degree of breakdown / end products / energy yield.
 
 ### Common traps

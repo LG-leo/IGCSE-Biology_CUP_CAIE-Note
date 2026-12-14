@@ -108,203 +108,81 @@ Sexual reproduction is a process involving the **fusion of the nuclei of two gam
 
 ### 16.3.1 Structure of an insect-pollinated flower
 
-You must be able to **identify in diagrams and images, and draw** the following structures.
+You must be able to identify these structures in diagrams and images and draw them in a longitudinal section.
 
-**Male reproductive parts (Stamen):**
-
-| Structure | Function |
-| :--- | :--- |
-| **Stamens** (as a whole; one flower has several) | The **male reproductive organ** of the flower; one stamen = **filament + anther**. Function: **produces the pollen grains (male gametes)** and holds the anthers out at the height and position where a pollinator will brush against them, so the pollen is picked up. **The stamens and the carpels are the reproductive organs; the sepals and petals are not** |
-| **Filament** | A stalk that supports and holds up the anther, positioning it where visiting insects will brush against it |
-| **Anther** | Produces and contains **pollen grains** (male gametes). The anther opens (dehisces) when pollen is mature to release the grains  |
-
-**Female reproductive parts (Carpel / Pistil):**
-
-| Structure | Function |
-| :--- | :--- |
-| **Carpels** (as a whole; pistil) | The **female reproductive organ** of the flower; one carpel = **stigma + style + ovary** (with the **ovules inside** the ovary). Function: the stigma **receives and holds the pollen grain** → the style **guides the pollen tube to the ovule** → the ovary **encloses the ovules and becomes the fruit** after fertilisation. The ovules are what the carpel **encloses**, not a component part of the carpel (see "Diagram reference" below) |
-| **Stigma** | A sticky surface at the top of the carpel that **captures and holds pollen grains** during pollination. The stickiness is often due to a sugary secretion  |
-| **Style** | A stalk connecting the stigma to the ovary. It supports the stigma and the **pollen tube grows down through it** from a germinated pollen grain on the stigma  |
-| **Ovary** | The hollow chamber at the base of the carpel containing **ovules**. After fertilisation, the ovary develops into the **fruit**  |
-| **Ovules** | Located inside the ovary. Each ovule contains a female gamete (egg cell nucleus). After fertilisation, each ovule develops into a **seed**  |
-
-**Other structures:**
-
-| Structure | Function |
-| :--- | :--- |
-| **Sepals** | Green, leaf‑like structures that enclose and **protect the developing flower bud** before it opens  |
-| **Petals** | Often **brightly coloured** and sometimes **scented** to attract insect pollinators. They may also have **nectar guides** (patterns visible to insects) to direct pollinators to the nectar and the reproductive structures  |
-| **Nectary** | A gland at the base of the ovary or petals that produces **nectar** – a sugary fluid that rewards visiting insects for pollination |
-
-**Diagram reference**: The male part is the **stamen** (= filament + anther). The female part is the **carpel/pistil** (= stigma + style + ovary); the **ovules lie inside the ovary** and are enclosed by the carpel, so they are **not a component part of the carpel** – they are the next generation (the future seeds), not part of the carpel itself.
-
-**Number relationships (avoids counting errors)**: one flower may have **several stamens** (each = filament + anther) but usually only **one carpel/pistil** (which may contain **several locules, each with several ovules**). So "many pollen grains" or "many ovules" does **not** mean "many stamens/carpels".
-
-**Drawing self-check list (the `draw` half of 16.3 Core 1)**: the syllabus requires you to **draw** the ten structures listed, so on your longitudinal section you must be able to **point to and draw each one** of the following ten – miss any one and the `draw` requirement has not been met:
-
-| # | Structure that must appear | Where / how to draw it |
+| Structure | Where to look or draw | Function |
 | :--- | :--- | :--- |
-| 1 | Sepals | Outermost whorl, green and leaf-like, outside the petals |
-| 2 | Petals | Second whorl, larger and thinner than the sepals |
-| 3 | Stamens | The whorl inside the petals, **around** the carpel (outline of the whole organ) |
-| 4 | Filaments | The slender stalk of each stamen |
-| 5 | Anthers | The sac-like swelling at the tip of each filament (dots inside = pollen grains) |
-| 6 | Carpels | The **very centre** of the flower (outline of the whole organ) |
-| 7 | Style | The slender part between stigma and ovary |
-| 8 | Stigma | The tip of the style, often swollen or branched |
-| 9 | Ovary | The swollen chamber at the base of the carpel |
-| 10 | Ovules | Small circles drawn **inside the cavity of the ovary** |
-
-- Tick each item off as you finish; **the one most often left out is "ovules"** – drawing them outside the ovary, or as a separate organ, is a structural error (the ovules must be **inside** the ovarian cavity).
-- The drawing must show the **enclosure relationships**: sepals ⊃ petals ⊃ stamens and carpel (same whorl does not count as enclosing); ovary ⊃ ovules.
-
-> **Recognising the parts of a flower in a longitudinal section (16.3 identify statement: count the whorls from the outside in, then ask "is this whorl a reproductive organ?")**
->
-> - **Recognising the calyx (sepals)**: ① position – the **outermost whorl**, attached to the outside of the receptacle. ② shape – usually **green and leaf-like**, smaller and thicker. ③ neighbours – **outside** the petals, enclosing the bud (they often fold back beneath the petals once open). ④ most easily confused with the petals: sepals are **usually green with no bright colour**, petals are coloured; in a black-and-white line drawing use the **whorl order** – the outermost whorl is always the calyx.
-> - **Recognising the corolla (petals)**: ① position – the **second whorl**, inside the sepals. ② shape – **usually coloured, larger and thinner**, often with veins or spots (nectar guides). ③ neighbours – supported outside by the sepals and surrounding the stamens and carpel inside. ④ most easily confused with the sepals (see above) and with bracts (Beyond syllabus): check "is it inside the sepals, and does it surround the reproductive organs?".
-> - **Recognising a stamen**: ① position – the whorl just inside the petals, **around** the carpel. ② shape – a **slender filament topped by a swollen anther**, the anther usually drawn as a two-lobed sac containing dots (pollen grains). ③ neighbours – the filament's base sits on the receptacle or petal base and the **anther faces outwards or upwards**, surrounding the carpel; the height varies between species, so never decide by height. ④ most easily confused with the **stigma**: the stigma is **central and its tip is branched or sticky**, the anther is **peripheral and sac-like** – ask "is this the single central one, or one of several around it?".
-> - **Recognising the carpel (pistil)**: ① position – the **very centre** of the flower (one or several). ② shape – four parts from top to bottom: **stigma (sticky tip, often swollen/branched) → style (slender) → ovary (swollen base) → ovules inside the ovary (small spheres)**. ③ neighbours – the stigma sits at the top to **receive pollen**, the ovary at the bottom and **contains the ovules** (drawn as small circles inside the ovarian cavity). ④ most easily confused with the anther (also a "sac at the tip"): **ovary present with small spheres = carpel; only an anther with small dots = stamen**.
+| **Sepals** | Outside the petals in a typical flower | Protect the flower bud |
+| **Petals** | Inside the sepals, around the reproductive parts | Attract insect pollinators |
+| **Stamens** | Each consists of a filament and an anther | Male reproductive parts that produce pollen |
+| **Filaments** | Stalks below the anthers | Support and position the anthers |
+| **Anthers** | At the tips of the filaments | Produce and release pollen grains |
+| **Carpels** | In a typical flower diagram, look for the stigma, style and ovary near the centre | Female reproductive parts that receive pollen and contain ovules |
+| **Style** | Between the stigma and ovary | Supports the stigma and provides a path for the pollen tube |
+| **Stigma** | At the tip of the style | Receives and holds pollen grains |
+| **Ovary** | At the base of the carpel | Contains the ovules |
+| **Ovules** | Inside the ovary | Each contains an egg cell, whose nucleus can fuse with a pollen nucleus |
 
 ### 16.3.2 Wind-pollinated flowers
 
-Wind‑pollinated flowers look very different from insect‑pollinated flowers. You must be able to identify and describe **anthers and stigmas** of a wind‑pollinated flower.
+In diagrams and images, look for two typical features:
 
-**Features of wind‑pollinated flowers:**
-
-| Feature | Description |
-| :--- | :--- |
-| **Petals** | Small, dull‑coloured (often green or brown), or absent – no need to attract insects |
-| **Nectar and scent** | Absent – no reward is offered |
-| **Anthers** | Large, loosely attached, and hang **outside** the flower on long, flexible filaments so that the wind can easily shake out the pollen |
-| **Stigma** | Large, **feathery or brush‑like**, and hangs **outside** the flower to provide a large surface area to catch wind‑blown pollen from the air |
-| **Pollen** | Produced in **huge quantities** because much of it is wasted (it is transported by random wind, not directed by an insect). Pollen grains are **small, light, smooth and dry** so they can be carried easily by the wind |
-
-> **Recognising the anthers and stigmas of a wind-pollinated flower in a diagram (16.3 Core 3: identify and describe the anthers and stigmas of a wind-pollinated flower)**
->
-> Wind-pollinated flowers often have **no perianth worth speaking of** – the drawing shows only a few protruding filaments and feathery structures, which is exactly what makes them easy to confuse with insect-pollinated flowers. There is one test: **are these structures exposed outside the flower and hanging in the wind?**
->
-> - **Recognising the anthers of a wind-pollinated flower**: ① position – **projecting beyond the petals (or perianth)**, hanging in the air, not tucked inside the flower. ② shape – **large and long, often hung like a "T"** (attached at one point near the middle, both ends free), so the slightest breeze swings the whole anther and shakes the pollen out. ③ neighbours – the lower end joins a **long, flexible** filament that bends easily. ④ contrast with insect-pollinated flowers: their anthers are **small, firm and fixed inside the flower**, releasing pollen only when an insect brushes them; wind-pollinated anthers are **large, loosely attached and exposed**, shaken by the wind. ⑤ telling anther from stigma: an anther is a **pollen sac** (granular surface, often with a longitudinal split), a stigma is **feathery/brush-like** with a hairy texture.
-> - **Recognising the stigma of a wind-pollinated flower**: ① position – also **exposed outside the flower**, often higher and larger than the anthers. ② shape – **feathery or brush-like**, obviously **branched, tufted, with a large surface area**. ③ neighbours – carried on top of the style, looking like a small opened brush. ④ contrast with insect-pollinated flowers: their stigma is **small, sticky and enclosed**; a wind-pollinated stigma is **large, dry, feathery and exposed** – "dry" is the key point, because a sticky stigma cannot catch dry pollen blowing past, whereas feathery branches act like a net to **sieve** pollen out of the air.
-> - **One-line test**: **anthers and stigma both exposed outside the flower + feathery stigma = wind-pollinated**; **both enclosed inside the flower + sticky stigma and fixed anthers = insect-pollinated**.
-> - **Do not get the reason wrong**: the large feathery stigma exists to **increase the surface area for catching pollen that is blown past** (wind has no preferred direction, so it cannot be aimed); the exposed anthers exist so that **the wind can shake the pollen out**. Both raise the chance of a **random collision** – neither is about attracting insects. **Wind-pollinated flowers offer no reward, so they attract nothing.**
+- **Anthers** hang outside the flower on long, flexible filaments. Wind shakes them and releases pollen.
+- **Stigmas** are exposed and feathery. Their large surface area helps catch airborne pollen.
 
 ### 16.3.3 Comparing insect-pollinated and wind-pollinated flowers
 
-| Feature | Insect‑Pollinated | Wind‑Pollinated |
+| Feature | Typical insect-pollinated flower | Typical wind-pollinated flower |
 | :--- | :--- | :--- |
-| **Petals** | Large, brightly coloured, often scented, sometimes with nectar guides | Small, green/brown, dull, sometimes absent |
-| **Nectar** | Present – rewards insects | Absent |
-| **Scent** | Often present | Absent |
-| **Anthers** | Firmly attached, positioned inside the flower where insects brush against them | Large, loosely attached, hang outside the flower on long flexible filaments |
-| **Stigma** | Small, sticky, enclosed inside the flower | Large, feathery, hanging outside the flower |
-| **Pollen amount** | Moderate | Very large quantities |
-| **Pollen grains** | Larger, sticky, spiky or sculpted to attach to insects' bodies | Small, light, smooth, dry – easily carried by wind |
-| **Examples** | Rose, sweet pea, foxglove, buttercup, sunflower | Grasses, maize, wheat, oak, birch |
+| **Petals and scent** | Often large, brightly coloured or scented to attract insects | Petals are small and dull or absent, typically with little scent |
+| **Nectar** | Often present and attracts insects | Typically absent |
+| **Anthers** | Held inside the flower where insects brush against them | Hang outside on flexible filaments so wind can shake out pollen |
+| **Stigma** | Sticky and inside the flower, where it collects pollen from insects | Exposed and feathery with a large surface area to catch airborne pollen |
+| **Pollen grains** | Typically larger and sticky or spiky, so they attach to insects | Typically small, light and smooth, so wind carries them easily. Produced in larger quantities |
 
 ### 16.3.4 Pollination
 
-**Pollination** is the transfer of pollen grains from the **anther** (male part) to the **stigma** (female part) of a flower.
+**Pollination (Core)** is the transfer of pollen grains from an **anther** to a **stigma**.
 
-**Self‑pollination (Supplement)**: the transfer of pollen grains from the anther of a flower **to the stigma of the same flower** or to the stigma of **a different flower on the same plant**.
+- **Self-pollination (Supplement)** is the transfer of pollen grains from the anther of a flower to the stigma of the same flower or of another flower on the **same plant**.
+- **Cross-pollination (Supplement)** is the transfer of pollen grains from the anther of a flower to the stigma of a flower on a **different plant of the same species**.
 
-**Cross‑pollination (Supplement)**: the transfer of pollen grains from the anther of a flower **to the stigma of a flower on a different plant of the same species**.
-
-**Comparing self‑pollination and cross‑pollination (Supplement)**:
-
-| Feature | Self‑Pollination | Cross‑Pollination |
+| Effect on a population (Supplement) | Self-pollination | Cross-pollination |
 | :--- | :--- | :--- |
-| **Genetic variation** | Low – offspring are more similar to the parent | High – offspring are genetically different |
-| **Adaptation to environmental change** | Poor – less likely to survive if environment changes | Good – some individuals may have traits suited to new conditions |
-| **Reliance on pollinators** | Low – can occur even in the absence of insects or wind | High – depends on pollinators or wind to transfer pollen between plants |
-| **Colonisation** | Good for isolated populations where pollinators are scarce | Requires proximity to other plants of the same species |
-| **Risk of harmful recessive traits** | Higher – detrimental alleles may accumulate | Lower – harmful alleles can be masked by dominant alleles from the other parent |
-
-**Why self-pollination gives low variation (the mechanism – do not just write "low")**: in self-pollination the **male and female gametes come from the same plant**, and all the body cells of that plant have the same genotype, so the gametes produced by meiosis carry the **same kinds of alleles**; because **no second parent contributes different alleles**, there is **no "reshuffling of different alleles"** at fertilisation, and the offspring receive two alleles of **the same origin** at almost every gene → the offspring are **nearly homozygous**. The higher the homozygosity, the smaller the differences between individuals, so the population has **low variation**.
-
-**Conversely, why cross-pollination gives high variation**: two parents with different genotypes produce gametes carrying **different combinations of alleles** → at fertilisation the offspring combine **two sets of alleles from different sources** (on top of crossing over and the random assortment of homologous chromosomes in meiosis) → the offspring differ from each other and from either parent → **high variation**.
+| **Genetic variation** | Usually lower because pollen and ovules come from the same plant | Usually greater because two plants can contribute different alleles |
+| **Response to environmental change** | With less variation, fewer individuals may have traits that help them survive a change | With more variation, some individuals are more likely to have traits suited to the new conditions |
+| **Reliance on pollinators** | Usually lower, especially if pollen can reach the stigma of the same flower without an insect | Usually greater in insect-pollinated plants because insects must carry pollen between plants. In wind-pollinated plants, wind carries the pollen |
 
 ### 16.3.5 Fertilisation in plants
 
-**Core**: Fertilisation occurs when a **pollen nucleus** (male gamete) fuses with a **nucleus in an ovule** (female gamete).
+**Core.** Fertilisation occurs when a **pollen nucleus fuses with a nucleus in an ovule**.
 
-**Process of fertilisation in plants (Supplement)**:
+**Pollen tube growth and fertilisation (Supplement)**
 
-1. **Pollination** – a pollen grain lands on the stigma.
-2. **Germination** – the pollen grain absorbs sugar solution from the stigma and germinates, producing a **pollen tube**.
-3. **Pollen tube growth** – the pollen tube grows **down the style** towards the ovary. The tube secretes enzymes to digest its way through the style tissue. The pollen tube nucleus stays at the tip, directing growth.
-   - **Why it grows in exactly this direction (it does not grow at random)**: ① **chemotropism** – the ovary/ovule (especially the synergids beside the micropyle) **secretes chemicals** towards the style, setting up a **concentration gradient** from stigma to ovule, and the pollen tube tip grows towards the **increasing** concentration; ② **the only physical route** – the transmitting tissue of the style is a **loose, sugar-rich channel**, and at the ovule end **the micropyle is the only opening**, so the tube cannot enter the ovule anywhere else; following the channel therefore necessarily means growing down the style to the micropyle. **Destroy the style tissue, or block the micropyle, and the tube never reaches the ovule** – which is why both ① and ② are needed.
-4. **Entry into the ovule** – the pollen tube enters the ovary and reaches a tiny opening (the micropyle) at the end of an ovule.
-5. **Fertilisation** – the pollen tube **enters the ovule**; its tip then breaks, releasing the **male nucleus**, which **fuses with the female nucleus** inside the ovule to form a **zygote**.
-6. **Post‑fertilisation changes** – The zygote develops into an **embryo plant** within the seed. The ovule develops into a **seed**. The ovary develops into a **fruit** (which encloses the seeds and aids their dispersal). Other flower parts (sepals, petals, stamens, stigma, style) wither and fall off.
+1. A pollen grain germinates on the stigma and produces a pollen tube.
+2. The pollen tube grows through the style towards the ovary and enters an ovule.
+3. The pollen nucleus travels down the tube and fuses with the egg cell nucleus in the ovule to form a zygote.
 
 ### 16.3.6 Seed germination
 
-Germination is the process by which a seed begins to grow and develop into a new plant. The embryo inside the seed breaks dormancy and resumes growth when conditions are favourable.
-
-The three environmental conditions required for seed germination are **water, oxygen, and a suitable temperature**.
-
-| Condition | Why it is needed |
-| :--- | :--- |
-| **Water** | Needed to **activate enzymes** that break down stored food reserves (starch to glucose) in the cotyledons (seed leaves). Water also allows the seed to swell and the seed coat to split. Water transports dissolved substances within the growing embryo. |
-| **Oxygen** | Needed for **aerobic respiration**, which releases energy (ATP) for cell division and growth. The growing embryo has a very high respiration rate and requires a continuous supply of oxygen. |
-| **Suitable temperature** | A temperature warm enough to provide **optimum conditions for enzymes** involved in respiration and growth. Too cold = enzymes work too slowly; too hot = enzymes denature. Most seeds germinate well at around 20–25°C. |
-
-**Note**: Light is generally **not required** for germination (seeds germinate underground where there is no light). However, some seeds do need light to break dormancy. The syllabus does not require knowledge of light effects.
+Germination is the start of growth from a seed. Seeds need **water, oxygen and a suitable temperature**. Water allows the seed to take up water and begin growing. Oxygen is used in aerobic respiration, which releases energy for growth. A suitable temperature allows enzymes involved in germination to work.
 
 #### 16.3.6.1 Investigating seed germination
 
-> Covers the **investigate** half of official 16.3 item 8, "Investigate and describe the environmental conditions that affect germination of seeds" – the controlled experiments that test the three conditions above.
+Use equal numbers of viable seeds of the same species. Compare each treatment with the control over the same period. Count a seed as germinated when the first root emerges.
 
-**Basic design**: use **4 identical Petri dishes**, each with the **same number of viable, dormant‑broken seeds of the same species and size** (e.g. 10 each), kept in the same room in the same position, with **only one variable changed at a time**.
-
-| Dish | Treatment | Variable changed | Expected result |
-| :--- | :--- | :--- | :--- |
-| **A (control)** | moist cotton wool + plenty of air + room temperature (about 20–25°C) | none (water, oxygen and temperature all suitable) | seeds **germinate** |
-| **B** | **dry** cotton wool (no water) + plenty of air + room temperature | no water | no germination |
-| **C** | moist cotton wool, but water **boiled and then cooled** (removes dissolved oxygen) and **covered with a layer of oil** (excludes air) + room temperature | no oxygen | no germination |
-| **D** | moist cotton wool + plenty of air + **low temperature** (e.g. 4°C fridge) | unsuitable temperature | no germination |
-
-- **Independent variable**: water, oxygen, temperature (only one per comparison).
-- **Dependent variable**: whether the seeds germinate; a quantitative record is the **number of days to first germination** or the **percentage germination**.
-- **Controlled variables**: number, species, size and age of the seeds; size of the dish; amount of cotton wool; light (all kept in the same dark place or under the same light); length of observation (e.g. 7 days).
-- **Why a control is needed**: a single non‑germinating dish does not show which condition caused the failure – only by comparing with **dish A, where water, oxygen and temperature are all suitable**, can you conclude that the missing condition prevented germination.
-- **Conclusion**: germination requires **water, oxygen and a suitable temperature** together; if any one is missing, germination cannot occur.
-
-> **Exam points**: (1) The "boiled water plus oil layer" set‑up in dish C is a favourite diagram question – its purpose is "to remove dissolved oxygen and exclude air, creating oxygen‑free conditions". (2) At least two controlled variables must be stated to earn full marks for variable control. (3) The expected result must be "germinates / does not germinate", not "grows faster / slower".
-
-#### 16.3.6.2 Variant design: a continuous gradient of water volume and the rate of germination
-
-> The A–D dishes above answer only "**is** water **needed**?" (present / absent); they cannot answer "**how much** water gives the fastest germination". That is exactly what 0610/63 O/N 2022 Q2 asks: the effect of different volumes of water on the **rate** of germination. Such a question needs a **continuous gradient design**, not a present/absent control.
-
-**Design**: use **5 identical Petri dishes**, each with **10 viable seeds** of the same batch, size and dormancy-broken state, and add **2 / 4 / 6 / 8 / 10 cm³ of water** respectively (an evenly spaced continuous gradient). **Everything else is identical**: same type and amount of cotton wool (or filter paper), same room and position, room temperature, plenty of air (lids not sealed, no oil layer), the same light conditions, started on the same day and observed at the same time each day.
-
-| Dish | Water added (cm³) | Everything else | What is recorded |
-| :--- | :--- | :--- | :--- |
-| **1** | 2 | identical | number of **newly germinated** seeds each day |
-| **2** | 4 | identical | number of **newly germinated** seeds each day |
-| **3** | 6 | identical | number of **newly germinated** seeds each day |
-| **4** | 8 | identical | number of **newly germinated** seeds each day |
-| **5** | 10 | identical | number of **newly germinated** seeds each day |
-
-- **Independent variable**: volume of water added (cm³) – a **continuous variable**: each group takes one **numerical value**, not "water / no water".
-- **Dependent variable**: the **number of newly germinated seeds per day**, converted to a **cumulative germination percentage**:
-  `cumulative germination (%) = (total seeds germinated in that dish ÷ total number of seeds in that dish) × 100`
-- **Criterion for "germinated"**: count a seed as germinated once the **radicle has broken through the seed coat and emerged by about 2 mm**, using the **same criterion in all 5 dishes** and counting at the **same time each day**. Otherwise the groups use different definitions of "germinated" and the cumulative percentages cannot be compared.
-- **How to plot it**: time (days) on the x-axis, cumulative germination (%) on the y-axis, with **all 5 curves on the same graph**, each labelled with its water volume. **Do not use a bar chart** – time is a continuous variable and a bar chart throws away the "fast / slow" information.
-- **How to read "rate of germination"**: (1) the **slope at the steepest part** of the curve (unit **% day⁻¹**; a larger value means faster); (2) the **number of days to reach 50% germination (T₅₀)** (smaller = faster). A rate must **carry a unit**; "faster"/"slower" alone is not a rate.
-- **Expected result (rises then falls)**: too little water → the seed cannot absorb enough water, the enzymes are not activated and the seed coat does not split → slow or no germination; a moderate volume (e.g. around 6 cm³) → fastest germination; too much water (e.g. 10 cm³) → the seeds are flooded, water pushes the air out and they become **short of oxygen** → aerobic respiration is limited, germination slows and the seeds may even rot.
-- **Controlled variables**: number / species / size / age of the seeds; amount and area of cotton wool or filter paper; size of the dish; whether a lid is used; temperature; light; total number of days; the time of day at which observations are made.
-- **Extra point**: failure caused by too much water is really failure caused by **lack of oxygen** – so this gradient also tests the interaction of the "water" and "oxygen" requirements. In an answer you must separate "not enough water" from "too much water causing oxygen shortage"; do not write "the water was unsuitable" for both.
-
-#### 16.3.6.3 Two different designs: proving a requirement vs finding the optimum
-
-| Question to answer | Design to use | Example in this topic |
+| Group | Conditions | Expected result |
 | :--- | :--- | :--- |
-| "**Is this condition necessary?**" | **Present / absent control**: change one variable only, compare "with" against "without", and compare with the dish where water, oxygen and temperature are all suitable | dishes A–D in 16.3.6.1 (water, oxygen and temperature each "with vs without") |
-| "**How much is best (the optimum)?**" | **Continuous gradient design**: at least 5 groups with evenly spaced values, differing in that one quantity only | 2 / 4 / 6 / 8 / 10 cm³ of water in 16.3.6.2 |
+| **A (control)** | Moist cotton wool, access to air and a suitable temperature | Seeds germinate |
+| **B (no water)** | Dry cotton wool, access to air and the same temperature as A | Little or no germination |
+| **C (reduced oxygen)** | Seeds submerged in water that has been boiled and cooled under a layer of oil, at the same temperature as A | Little or no germination |
+| **D (low temperature)** | Moist cotton wool and access to air, at a lower temperature | Slower germination or fewer seeds germinate in the same time |
 
-- **Why dish D (4 °C) cannot answer "what is the optimum temperature"**: dish D has only two levels ("room temperature" and "4 °C") and its design purpose is a present/absent judgement, so it proves only that **the temperature must be suitable** – it gives no value for the optimum. To find the optimum temperature you need a separate **temperature gradient** (e.g. 10 / 15 / 20 / 25 / 30 / 35 °C, everything else identical, comparing the germination rate in each group) – that is the "find the optimum" design.
-- **One-line summary**: **a present/absent control answers "is it needed?", a gradient design answers "how much is best"**. When the exam question asks about a **rate** or an **optimum**, a present/absent control alone **scores no design marks**.
+Boiling removes much of the dissolved oxygen. The oil limits oxygen re-entering the water. For the oxygen comparison, also use seeds submerged in unboiled, aerated water at the same temperature to check the effect of submersion.
+
+- **Independent variable** — water, oxygen availability or temperature, depending on the comparison.
+- **Dependent variable** — number or percentage of seeds that germinate over the same period.
+- **Control variables** — seed species, number and age, observation period, and the other germination conditions for each comparison.
 
 ---
 
@@ -635,12 +513,10 @@ The spread of STIs can be controlled through:
 | Confusing placenta and umbilical cord | **Placenta** = the exchange organ (nutrients, gases, waste). **Umbilical cord** = the connecting cable. The placenta allows exchange; the umbilical cord carries the foetus's blood to and from it  |
 | Saying the mother's and foetus's blood mix | The blood supplies **do not mix** – they are separated by a thin membrane. Exchange occurs by diffusion across this barrier  |
 | Confusing pollination and fertilisation in plants | **Pollination** = transfer of pollen from anther to stigma. **Fertilisation** = fusion of pollen nucleus with egg nucleus inside ovule. Pollination must happen first |
-| Writing "the flower becomes the fruit" | The **ovary** develops into the fruit. The **ovule** develops into the seed. Other flower parts wither and fall off |
 | Confusing FSH and LH roles | **FSH** = stimulates follicle development + oestrogen production. **LH** = triggers ovulation + stimulates progesterone production |
 | Saying progesterone builds the uterine lining | **Oestrogen** builds the lining (Days 6–13). **Progesterone** maintains the lining (Days 14–28) after ovulation |
 | Saying "the sperm swims to the ovary" | The sperm swims to the **oviduct** (not the ovary) – the egg is in the oviduct when fertilisation occurs |
 | Confusing self‑pollination and cross‑pollination | **Self‑pollination**: same flower or same plant. **Cross‑pollination**: different plant of the same species |
-| Saying seeds need light to germinate | Seeds need **water, oxygen and a suitable temperature**. Light is generally NOT required for germination |
 | Confusing testosterone and oestrogen effects | **Testosterone** = male hormone (testes, sperm, voice, hair, muscles). **Oestrogen** = female hormone (ovaries, breasts, periods, hips) |
 | Saying HIV is the same as AIDS | **HIV** is the virus (cause). **AIDS** is the syndrome (the late‑stage condition of a severely weakened immune system). Not everyone with HIV has AIDS |
 | Saying STIs can only be prevented by condoms | Condoms are very effective, but limiting sexual partners, regular testing, education, and antiretroviral therapy are also important methods |
@@ -658,13 +534,13 @@ The spread of STIs can be controlled through:
 | Command word (syllabus wording) | What it asks you to do | Where it lands in this topic | Typical mark loser |
 | :--- | :--- | :--- | :--- |
 | **State** | One sentence giving a fact, name or number – **no "because" needed** | Gamete nuclei are haploid, the zygote nucleus is diploid (16.2 **Core 1 / Supp 3**); fertilisation = pollen nucleus fusing with a nucleus in the ovule (16.3 **Core 6**); some pathogens and toxins can cross the placenta (16.4 **Supp 10**); HIV is the pathogen that causes an STI and may lead to AIDS (16.6 **Core 2 / Core 3**) | Expanding `state` into a long paragraph and thereby omitting the one factual sentence that had to be there |
-| **Describe** | Give the **sequence / structure** as a chain of key words; no explanation of causes needed | The process of asexual reproduction (16.1 **Core 1**); pollination (16.3 **Core 5**); growth of the pollen tube and its entry into the ovule (16.3 **Supp 12**); changes in the ovary and uterine lining in the menstrual cycle (16.5 **Core 2**); methods of HIV transmission (16.6 **Core 4**) | Writing only the conclusion ("the pollen tube grows in") and dropping the intermediate steps (enzymes digest through the style → entry via the micropyle → tip bursts releasing the male nucleus) |
+| **Describe** | Give the **sequence / structure** as a chain of key words; no explanation of causes needed | The process of asexual reproduction (16.1 **Core 1**); pollination (16.3 **Core 5**); growth of the pollen tube and its entry into the ovule (16.3 **Supp 12**); changes in the ovary and uterine lining in the menstrual cycle (16.5 **Core 2**); methods of HIV transmission (16.6 **Core 4**) | Writing only the conclusion ("the pollen tube grows in") and dropping the intermediate steps (growth through the style → entry into the ovule → fusion of nuclei) |
 | **Explain** | Every link needs a **cause → effect**; drop one link, lose one mark | Adaptive features of sperm and egg cells (16.4 **Core 4 / Core 5**); how hormones control the menstrual cycle and pregnancy (16.5 **Supp 4**); how the spread of STIs is controlled (16.6 **Core 5**) | "It has a flagellum so it can swim" – with no "flagellum beats → generates thrust → sperm moves against the flow → reaches the egg in the oviduct" |
 | **Discuss** | **Both sides**, plus the trade-off or the condition | Advantages and disadvantages of asexual reproduction (16.1 **Supp 3**); of sexual reproduction (16.2 **Supp 4**); effects of self- and cross-pollination on a population (16.3 **Supp 11**) | Only the advantages; or advantages and disadvantages crammed into one sentence so the examiner cannot tell them apart |
 | **Identify (in diagrams and images)** | Point to it on the diagram **and name it**, using the official English term | Parts of an insect-pollinated flower (16.3 **Core 1**); anthers and stigmas of a wind-pollinated flower (16.3 **Core 3**); parts of the male reproductive system (16.4 **Core 1**); of the female reproductive system (16.4 **Core 2**); umbilical cord, placenta, amniotic sac, amniotic fluid (16.4 **Core 8**) | Labelling in Chinese only, or using a colloquial name instead of the official term |
 | **Draw** | Produce a diagram in which **every listed structure can be pointed to** (see the drawing self-check list in 16.3.1) | Longitudinal section of an insect-pollinated flower (16.3 **Core 1**) | Omitting the ovules; drawing the ovules outside the ovary; no enclosure relationships between structures |
 | **Distinguish** | Give the **differences** (usually a paired comparison, 2 or more points) | Pollen grains of insect- vs wind-pollinated flowers (16.3 **Core 4**) | Describing only one side ("insect-pollinated pollen is larger") without the other |
-| **Investigate** | Give the **experimental design**: independent variable, dependent variable, controlled variables, control group, expected results | Environmental conditions affecting seed germination (16.3 **Core 8**; see 16.3.6.1–16.3.6.3) | Writing "water, oxygen and a suitable temperature are needed" – that is the `state` answer; `investigate` asks **how you would test it** |
+| **Investigate** | Give the **experimental design**: independent variable, dependent variable, controlled variables, control group, expected results | Environmental conditions affecting seed germination (16.3 **Core 8**; see 16.3.6.1) | Writing "water, oxygen and a suitable temperature are needed" – that is the `state` answer; `investigate` asks **how you would test it** |
 
 **The one-line rule**: `state / identify` = a **point**; `describe` = a **line**; `explain` = a **causal chain**; `discuss / distinguish` = **two lines side by side**; `investigate` = **an experimental design table**. Read the verb, decide which of these five shapes is wanted, then write.
 

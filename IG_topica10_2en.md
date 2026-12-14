@@ -95,7 +95,7 @@ Vaccination is a method of inducing active immunity without the person suffering
 
 **The vaccination process:**
 1. **Weakened pathogens** or their **antigens** are introduced into the body (via injection or oral drops).
-   - **Why "weakened" is both safe and immunogenic**: a weakened pathogen has **lost its ability to cause disease** (it cannot multiply extensively in the body, and does not produce toxin or its toxin has been removed), but the **shape of its antigens is unchanged** → lymphocytes still recognise it → antibodies and memory cells are still produced. The person therefore does not become ill, yet gains the same immune memory as a real infection.
+   - **How an attenuated vaccine triggers immunity**: attenuation reduces the pathogen’s ability to cause disease. Lymphocytes can still recognise the vaccine antigens, leading to antibody production and the formation of memory cells.
 2. The antigens **stimulate an immune response** by lymphocytes.
 3. Lymphocytes produce **specific antibodies** that are complementary to the antigens.
 4. **Memory cells** are produced that remain in the blood.
@@ -119,7 +119,7 @@ Vaccination is a method of inducing active immunity without the person suffering
 **Key features of passive immunity:**
 - Provides **immediate** but **temporary** protection (antibodies are eventually broken down and not replaced).
 - **Memory cells are NOT produced** — therefore, once the antibodies are broken down, the individual is no longer immune.
-- If the individual encounters the same pathogen again, they will not have any memory cells to mount a quick response and will become ill.
+- The transferred antibodies are gradually broken down. Passive immunisation itself produces no memory cells, so its protection is short-lived.
 
 **Importance of breastfeeding**: Breastfeeding provides essential **passive immunity** to the infant at a time when the infant's own immune system is not yet fully developed.
 - The antibodies in breast milk (mainly **IgA**) are **not absorbed into the blood**; they stay in the **gut and coat its lining**, where they bind pathogens on the spot → so what they protect **directly is the gastrointestinal tract** (gut infections, diarrhoea).
@@ -217,7 +217,7 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 - **Compare active and passive immunity (4–6 marks)**: Cover: (1) source of antibodies (self‑produced vs. from another); (2) speed of protection (slower vs. immediate); (3) duration (long‑term vs. short‑term); (4) memory cells (produced vs. not produced); (5) give examples for each.
 - **Explain the importance of hygiene/clean water/etc. in disease control**: Link each method to its mechanism (e.g. sewage treatment removes pathogens from water before it re‑enters the environment, preventing transmission of water‑borne diseases like cholera).
 - **Data analysis**: You may be given a graph showing primary vs. secondary immune response (antibody concentration over time after first and second exposure). The secondary response is faster, larger, and longer‑lasting — because memory cells are already present from the first exposure.
-- **Labelling diagrams**: You may be asked to identify a phagocyte on a diagram, or identify a lymphocyte producing antibodies, or a memory cell, or antibodies binding to antigens on a pathogen.
+- **Labelling diagrams**: You may be asked to identify a phagocyte on a diagram, or identify a lymphocyte producing antibodies, or antibodies binding to antigens on a pathogen.
 
 ---
 

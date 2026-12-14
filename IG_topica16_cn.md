@@ -206,425 +206,179 @@ Sexual reproduction is a process involving the **fusion of the nuclei of two gam
 
 ### 16.3.1 虫媒花的结构 (Structure of an insect-pollinated flower)
 
-你必须能够在图表和图像中 **识别并绘制** 以下结构。
+你必须能够在图示和图片中识别下列结构，并在纵切图中画出它们。
 
-**雄性生殖部分（雄蕊）：**
-
-| 结构 | 功能 |
-| :--- | :--- |
-| **雄蕊（整体，stamens）** | 花的 **雄性生殖器官**，一枚雄蕊 = **花丝 + 花药**（一朵花常有数枚）。功能：**产生花粉粒（雄配子）**，并把花药支到传粉者会蹭到的高度和位置，使花粉被带走。**雄蕊与心皮才是花的生殖器官，萼片、花瓣不是** |
-| **花丝** | 支撑并托起花药，将其置于来访昆虫会碰到的位置 |
-| **花药** | 产生并含有 **花粉粒**（雄配子）。花粉成熟时花药裂开（开裂）以释放花粉粒 |
-
-**雌性生殖部分（心皮/雌蕊）：**
-
-| 结构 | 功能 |
-| :--- | :--- |
-| **心皮（整体，carpels / pistil）** | 花的 **雌性生殖器官**，一枚心皮 = **柱头 + 花柱 + 子房**（子房 **里面** 装着胚珠）。功能：靠柱头 **接收并黏住花粉粒** → 靠花柱 **把花粉管引到胚珠** → 靠子房在受精后 **包住胚珠并发育为果实**。胚珠是心皮 **包起来的对象**，不是心皮的部件（见下方"图示参考"） |
-| **柱头** | 心皮顶端有粘性的表面，在传粉过程中 **捕获并黏住花粉粒**。其粘性通常来自含糖的分泌物 |
-| **花柱** | 连接柱头和子房的柄。它支撑着柱头，**花粉管** 从柱头上萌发的花粉粒长出后 **向下穿过它** 生长 |
-| **子房** | 心皮基部中空的部分，内含 **胚珠**。受精后，子房发育为 **果实** |
-| **胚珠** | 位于子房内部。每个胚珠含有一个雌配子（卵细胞核）。受精后，每个胚珠发育为一粒 **种子** |
-
-**其他结构：**
-
-| 结构 | 功能 |
-| :--- | :--- |
-| **萼片** | 绿色的叶状结构，在花蕾开放前 **保护发育中的花蕾** |
-| **花瓣** | 通常 **颜色鲜艳**，有时 **有香味**，以吸引昆虫传粉者。它们还可能有 **蜜腺引导图案**（昆虫可见的图案），引导传粉者找到花蜜和生殖结构 |
-| **蜜腺** | 子房或花瓣基部的腺体，产生 **花蜜**——一种含糖液体，作为对来访昆虫传粉的回馈 |
-
-**图示参考**：雄性部分为 **雄蕊**（= 花丝 + 花药）。雌性部分为 **心皮/雌蕊**（= 柱头 + 花柱 + 子房）；**胚珠在子房里面**，被心皮包住，**不属于心皮的组成部件**——它是下一代（种子）的雏形，不是心皮自己的一部分。
-
-**数量关系（避免算错）**：一朵花可以有 **多枚雄蕊**（每枚 = 花丝 + 花药），但通常只有 **一个心皮/雌蕊**（其中可含 **多个子房室、每室多粒胚珠**）。所以"花粉粒多、胚珠多"都不等于"雄蕊/心皮多"。
-
-**绘图自查清单（16.3 Core 1 的 `draw` 要求）**：官方条文要求 **draw** 上列 10 个结构，因此你在花的纵切面图上必须能 **逐个指认并画出** 下列 10 项——缺任何一项，`draw` 这一半就没有完成：
-
-| # | 必须出现的结构 | 画在哪儿 / 怎么画 |
+| 结构 | 识图和绘图位置 | 功能 |
 | :--- | :--- | :--- |
-| 1 | 萼片 (sepals) | 最外一轮，绿色、叶状，包在花瓣外 |
-| 2 | 花瓣 (petals) | 第二轮，比萼片大而薄 |
-| 3 | 雄蕊 (stamens) | 花瓣之内、雌蕊四周的一轮（整体轮廓） |
-| 4 | 花丝 (filaments) | 每一枚雄蕊的细柄 |
-| 5 | 花药 (anthers) | 花丝顶端的囊状膨大（内可点画花粉粒） |
-| 6 | 心皮/雌蕊 (carpels) | 花的正中央（整体轮廓） |
-| 7 | 花柱 (style) | 柱头与子房之间的细长部分 |
-| 8 | 柱头 (stigma) | 花柱顶端，常膨大/分叉 |
-| 9 | 子房 (ovary) | 心皮基部膨大的腔 |
-| 10 | 胚珠 (ovules) | 画在 **子房腔里面** 的小圆 |
-
-- 画完逐项打勾；**最容易漏的是"胚珠"**——把它画到子房外面、或画成独立器官，都是结构性错误（胚珠必须在子房腔 **内**）。
-- 结构之间要能看出 **包含关系**：萼片 ⊃ 花瓣 ⊃ 雄蕊和心皮（同轮不算包含）；子房 ⊃ 胚珠。
-
-> **在花的纵切图上认出各部分（16.3 识图条文：从外往里逐轮数，再判断"这一轮是不是生殖器官"）**
->
-> - **在图上认出花萼（萼片）**：① 位置——花的**最外一轮**，长在花托最外侧。② 形状——通常**绿色、叶状**，较小较厚。③ 相邻关系——在花瓣**之外**，从外侧包住花蕾（开放后常翻卷在花瓣下方）。④ 最容易混淆的是花瓣：萼片**通常绿色、无鲜艳颜色**，花瓣**有颜色**；若图是黑白线描图，看**轮次**——最外那一轮一定是萼片。
-> - **在图上认出花瓣（花冠）**：① 位置——**第二轮**，位于萼片内侧。② 形状——**通常有色、较大较薄**，常有脉纹或斑点（蜜腺引导图案）。③ 相邻关系——外侧被萼片托住，内侧围着雄蕊与雌蕊。④ 最容易混淆的是萼片（见上）与苞片（超纲拓展）：判定看"是否在萼片之内、是否围住生殖器官"。
-> - **在图上认出雄蕊 (stamen)**：① 位置——花瓣之内、雌蕊**周围**的一轮。② 形状——由**细长的花丝 + 顶端膨大的花药**组成，花药常画成"两瓣状"的囊（内有花粉粒小点）。③ 相邻关系——花丝下端插在花托或花瓣基部，**花药朝外或朝上**，围绕在雌蕊四周；高低随种类而异，不要用"高低"判断。④ 最容易混淆的是**雌蕊的柱头**：柱头在**最中央且顶端分叉或有粘液**，花药在**外围**且是"囊状"；判定看"这一个是中央的一个，还是四周的多个"。
-> - **在图上认出雌蕊/心皮 (carpel)**：① 位置——花的**正中央**（一个或数个）。② 形状——自上而下四段：**柱头（顶端常黏、可膨大分叉）→ 花柱（细长）→ 子房（基部膨大）→ 子房内的胚珠（小圆球）**。③ 相邻关系——柱头在最上方**接收花粉**，子房在最下方、**内含胚珠**（胚珠常画成子房腔里的小圆圈）。④ 最容易混淆的是雄蕊的花药（也是"顶端的囊"）：**有子房（内含小圆球）= 雌蕊；只有花药（内含小点）= 雄蕊**。
+| **萼片 (sepals)** | 在典型花的花瓣外侧 | 保护花蕾 |
+| **花瓣 (petals)** | 在萼片内侧，围绕生殖结构 | 吸引传粉昆虫 |
+| **雄蕊 (stamens)** | 每枚由花丝和花药组成 | 花的雄性生殖结构，产生花粉 |
+| **花丝 (filaments)** | 花药下方的细柄 | 支撑花药，使其处在适当位置 |
+| **花药 (anthers)** | 花丝顶端 | 产生并释放花粉粒 |
+| **心皮 (carpels)** | 在典型花的中央附近找柱头、花柱和子房 | 花的雌性生殖结构，接收花粉并容纳胚珠 |
+| **花柱 (style)** | 柱头与子房之间 | 支撑柱头，为花粉管提供生长通道 |
+| **柱头 (stigma)** | 花柱顶端 | 接收并留住花粉粒 |
+| **子房 (ovary)** | 心皮基部 | 容纳胚珠 |
+| **胚珠 (ovules)** | 画在子房内 | 每个胚珠含有卵细胞，其细胞核可与花粉核融合 |
 
 <details markdown="1">
 <summary>English version — 16.3.1</summary>
 
-You must be able to **identify in diagrams and images, and draw** the following structures.
+You must be able to identify these structures in diagrams and images and draw them in a longitudinal section.
 
-**Male reproductive parts (Stamen):**
-
-| Structure | Function |
-| :--- | :--- |
-| **Stamens** (as a whole; one flower has several) | The **male reproductive organ** of the flower; one stamen = **filament + anther**. Function: **produces the pollen grains (male gametes)** and holds the anthers out at the height and position where a pollinator will brush against them, so the pollen is picked up. **The stamens and the carpels are the reproductive organs; the sepals and petals are not** |
-| **Filament** | A stalk that supports and holds up the anther, positioning it where visiting insects will brush against it |
-| **Anther** | Produces and contains **pollen grains** (male gametes). The anther opens (dehisces) when pollen is mature to release the grains  |
-
-**Female reproductive parts (Carpel / Pistil):**
-
-| Structure | Function |
-| :--- | :--- |
-| **Carpels** (as a whole; pistil) | The **female reproductive organ** of the flower; one carpel = **stigma + style + ovary** (with the **ovules inside** the ovary). Function: the stigma **receives and holds the pollen grain** → the style **guides the pollen tube to the ovule** → the ovary **encloses the ovules and becomes the fruit** after fertilisation. The ovules are what the carpel **encloses**, not a component part of the carpel (see "Diagram reference" below) |
-| **Stigma** | A sticky surface at the top of the carpel that **captures and holds pollen grains** during pollination. The stickiness is often due to a sugary secretion  |
-| **Style** | A stalk connecting the stigma to the ovary. It supports the stigma and the **pollen tube grows down through it** from a germinated pollen grain on the stigma  |
-| **Ovary** | The hollow chamber at the base of the carpel containing **ovules**. After fertilisation, the ovary develops into the **fruit**  |
-| **Ovules** | Located inside the ovary. Each ovule contains a female gamete (egg cell nucleus). After fertilisation, each ovule develops into a **seed**  |
-
-**Other structures:**
-
-| Structure | Function |
-| :--- | :--- |
-| **Sepals** | Green, leaf‑like structures that enclose and **protect the developing flower bud** before it opens  |
-| **Petals** | Often **brightly coloured** and sometimes **scented** to attract insect pollinators. They may also have **nectar guides** (patterns visible to insects) to direct pollinators to the nectar and the reproductive structures  |
-| **Nectary** | A gland at the base of the ovary or petals that produces **nectar** – a sugary fluid that rewards visiting insects for pollination |
-
-**Diagram reference**: The male part is the **stamen** (= filament + anther). The female part is the **carpel/pistil** (= stigma + style + ovary); the **ovules lie inside the ovary** and are enclosed by the carpel, so they are **not a component part of the carpel** – they are the next generation (the future seeds), not part of the carpel itself.
-
-**Number relationships (avoids counting errors)**: one flower may have **several stamens** (each = filament + anther) but usually only **one carpel/pistil** (which may contain **several locules, each with several ovules**). So "many pollen grains" or "many ovules" does **not** mean "many stamens/carpels".
-
-**Drawing self-check list (the `draw` half of 16.3 Core 1)**: the syllabus requires you to **draw** the ten structures listed, so on your longitudinal section you must be able to **point to and draw each one** of the following ten – miss any one and the `draw` requirement has not been met:
-
-| # | Structure that must appear | Where / how to draw it |
+| Structure | Where to look or draw | Function |
 | :--- | :--- | :--- |
-| 1 | Sepals | Outermost whorl, green and leaf-like, outside the petals |
-| 2 | Petals | Second whorl, larger and thinner than the sepals |
-| 3 | Stamens | The whorl inside the petals, **around** the carpel (outline of the whole organ) |
-| 4 | Filaments | The slender stalk of each stamen |
-| 5 | Anthers | The sac-like swelling at the tip of each filament (dots inside = pollen grains) |
-| 6 | Carpels | The **very centre** of the flower (outline of the whole organ) |
-| 7 | Style | The slender part between stigma and ovary |
-| 8 | Stigma | The tip of the style, often swollen or branched |
-| 9 | Ovary | The swollen chamber at the base of the carpel |
-| 10 | Ovules | Small circles drawn **inside the cavity of the ovary** |
-
-- Tick each item off as you finish; **the one most often left out is "ovules"** – drawing them outside the ovary, or as a separate organ, is a structural error (the ovules must be **inside** the ovarian cavity).
-- The drawing must show the **enclosure relationships**: sepals ⊃ petals ⊃ stamens and carpel (same whorl does not count as enclosing); ovary ⊃ ovules.
-
-> **Recognising the parts of a flower in a longitudinal section (16.3 identify statement: count the whorls from the outside in, then ask "is this whorl a reproductive organ?")**
->
-> - **Recognising the calyx (sepals)**: ① position – the **outermost whorl**, attached to the outside of the receptacle. ② shape – usually **green and leaf-like**, smaller and thicker. ③ neighbours – **outside** the petals, enclosing the bud (they often fold back beneath the petals once open). ④ most easily confused with the petals: sepals are **usually green with no bright colour**, petals are coloured; in a black-and-white line drawing use the **whorl order** – the outermost whorl is always the calyx.
-> - **Recognising the corolla (petals)**: ① position – the **second whorl**, inside the sepals. ② shape – **usually coloured, larger and thinner**, often with veins or spots (nectar guides). ③ neighbours – supported outside by the sepals and surrounding the stamens and carpel inside. ④ most easily confused with the sepals (see above) and with bracts (Beyond syllabus): check "is it inside the sepals, and does it surround the reproductive organs?".
-> - **Recognising a stamen**: ① position – the whorl just inside the petals, **around** the carpel. ② shape – a **slender filament topped by a swollen anther**, the anther usually drawn as a two-lobed sac containing dots (pollen grains). ③ neighbours – the filament's base sits on the receptacle or petal base and the **anther faces outwards or upwards**, surrounding the carpel; the height varies between species, so never decide by height. ④ most easily confused with the **stigma**: the stigma is **central and its tip is branched or sticky**, the anther is **peripheral and sac-like** – ask "is this the single central one, or one of several around it?".
-> - **Recognising the carpel (pistil)**: ① position – the **very centre** of the flower (one or several). ② shape – four parts from top to bottom: **stigma (sticky tip, often swollen/branched) → style (slender) → ovary (swollen base) → ovules inside the ovary (small spheres)**. ③ neighbours – the stigma sits at the top to **receive pollen**, the ovary at the bottom and **contains the ovules** (drawn as small circles inside the ovarian cavity). ④ most easily confused with the anther (also a "sac at the tip"): **ovary present with small spheres = carpel; only an anther with small dots = stamen**.
+| **Sepals** | Outside the petals in a typical flower | Protect the flower bud |
+| **Petals** | Inside the sepals, around the reproductive parts | Attract insect pollinators |
+| **Stamens** | Each consists of a filament and an anther | Male reproductive parts that produce pollen |
+| **Filaments** | Stalks below the anthers | Support and position the anthers |
+| **Anthers** | At the tips of the filaments | Produce and release pollen grains |
+| **Carpels** | In a typical flower diagram, look for the stigma, style and ovary near the centre | Female reproductive parts that receive pollen and contain ovules |
+| **Style** | Between the stigma and ovary | Supports the stigma and provides a path for the pollen tube |
+| **Stigma** | At the tip of the style | Receives and holds pollen grains |
+| **Ovary** | At the base of the carpel | Contains the ovules |
+| **Ovules** | Inside the ovary | Each contains an egg cell, whose nucleus can fuse with a pollen nucleus |
 
 </details>
 
 ### 16.3.2 风媒花 (Wind-pollinated flowers)
 
-风媒花看起来与虫媒花非常不同。你必须能够识别并描述风媒花的 **花药和柱头**。
+在图示和图片中，留意两项典型特征：
 
-**风媒花的特征：**
-
-| 特征 | 描述 |
-| :--- | :--- |
-| **花瓣** | 小，颜色暗淡（常为绿色或褐色），或缺失——无需吸引昆虫 |
-| **花蜜和气味** | 缺失——不提供任何回报 |
-| **花药** | 大，连接松散，悬挂在 **花外** 的长而灵活的花丝上，以便风能轻易摇散花粉 |
-| **柱头** | 大，呈 **羽毛状或刷状**，悬挂在 **花外**，提供大面积来捕获空气中风媒传播的花粉 |
-| **花粉** | 产量 **极大**，因为大部分被浪费（由随机的风传播，而非由昆虫定向携带）。花粉粒 **小、轻、光滑且干燥**，以便能被风轻易携带 |
-
-> **在风媒花的图上认出花药和柱头（16.3 Core 3：identify and describe the anthers and stigmas of a wind-pollinated flower）**
->
-> 风媒花常常"没有花被"——图上只剩几根伸出来的丝和羽毛状的东西，最容易与虫媒花混淆。判据只有一条：**这对结构是不是"露在花外、悬在风里"**。
->
-> - **认出风媒花的花药 (anthers)**：① 位置——**伸到花瓣（或花被）之外**，悬在空中，不是藏在花心里。② 形状——**大而长、常呈"丁字形"横挂**（花药中部一点连在细丝上，两端自由），因此风一吹就整根摆动、把花粉抖出去。③ 相邻关系——下端连 **细长而柔软的** 花丝，丝长、能大幅度弯摆。④ 与虫媒花对比：虫媒花的花药 **小而结实、固定在花内**，被昆虫蹭到才散粉；风媒花的花药 **大而松、露在花外**，靠风抖散。⑤ 与柱头区分：花药是 **粉囊**（表面常能看出颗粒/纵裂口），柱头是 **羽毛/刷状**、表面呈毛状纹理。
-> - **认出风媒花的柱头 (stigma)**：① 位置——同样 **伸到花外**，常常比花药还高、更大。② 形状——**羽毛状或刷状**，明显 **分枝、成束、表面积大**。③ 相邻关系——连在花柱顶端，整体像一把撑开的小刷子。④ 与虫媒花对比：虫媒花的柱头 **小而黏、藏在花心里**；风媒花的柱头 **大、干、羽毛状、露在花外**——"干"是关键，黏的柱头抓不住随风飘过的干花粉，羽毛状的分枝才能像网一样把花粉 **筛** 下来。
-> - **一句话判据**：**花药和柱头都露在花外 + 柱头羽毛状 = 风媒花**；**两者都藏在花内 + 柱头黏、花药固定 = 虫媒花**。
-> - **答题时别写错归因**：风媒花"柱头大、羽毛状"的原因是 **增加捕获随风飘过的花粉的表面积**（因为风是随机方向，无法瞄准）；"花药悬在花外"的原因是 **让风能摇动花药把花粉抖出**。二者都是"提高随机碰撞的概率"，不是"吸引昆虫"——**风媒花不提供任何回报，所以不吸引**。
+- **花药**由细长、柔软的花丝悬在花外，风吹动花药时会释放花粉。
+- **柱头**露在花外，呈羽毛状。较大的表面积有助于捕捉空气中的花粉。
 
 <details markdown="1">
 <summary>English version — 16.3.2</summary>
 
-Wind‑pollinated flowers look very different from insect‑pollinated flowers. You must be able to identify and describe **anthers and stigmas** of a wind‑pollinated flower.
+In diagrams and images, look for two typical features:
 
-**Features of wind‑pollinated flowers:**
-
-| Feature | Description |
-| :--- | :--- |
-| **Petals** | Small, dull‑coloured (often green or brown), or absent – no need to attract insects |
-| **Nectar and scent** | Absent – no reward is offered |
-| **Anthers** | Large, loosely attached, and hang **outside** the flower on long, flexible filaments so that the wind can easily shake out the pollen |
-| **Stigma** | Large, **feathery or brush‑like**, and hangs **outside** the flower to provide a large surface area to catch wind‑blown pollen from the air |
-| **Pollen** | Produced in **huge quantities** because much of it is wasted (it is transported by random wind, not directed by an insect). Pollen grains are **small, light, smooth and dry** so they can be carried easily by the wind |
-
-> **Recognising the anthers and stigmas of a wind-pollinated flower in a diagram (16.3 Core 3: identify and describe the anthers and stigmas of a wind-pollinated flower)**
->
-> Wind-pollinated flowers often have **no perianth worth speaking of** – the drawing shows only a few protruding filaments and feathery structures, which is exactly what makes them easy to confuse with insect-pollinated flowers. There is one test: **are these structures exposed outside the flower and hanging in the wind?**
->
-> - **Recognising the anthers of a wind-pollinated flower**: ① position – **projecting beyond the petals (or perianth)**, hanging in the air, not tucked inside the flower. ② shape – **large and long, often hung like a "T"** (attached at one point near the middle, both ends free), so the slightest breeze swings the whole anther and shakes the pollen out. ③ neighbours – the lower end joins a **long, flexible** filament that bends easily. ④ contrast with insect-pollinated flowers: their anthers are **small, firm and fixed inside the flower**, releasing pollen only when an insect brushes them; wind-pollinated anthers are **large, loosely attached and exposed**, shaken by the wind. ⑤ telling anther from stigma: an anther is a **pollen sac** (granular surface, often with a longitudinal split), a stigma is **feathery/brush-like** with a hairy texture.
-> - **Recognising the stigma of a wind-pollinated flower**: ① position – also **exposed outside the flower**, often higher and larger than the anthers. ② shape – **feathery or brush-like**, obviously **branched, tufted, with a large surface area**. ③ neighbours – carried on top of the style, looking like a small opened brush. ④ contrast with insect-pollinated flowers: their stigma is **small, sticky and enclosed**; a wind-pollinated stigma is **large, dry, feathery and exposed** – "dry" is the key point, because a sticky stigma cannot catch dry pollen blowing past, whereas feathery branches act like a net to **sieve** pollen out of the air.
-> - **One-line test**: **anthers and stigma both exposed outside the flower + feathery stigma = wind-pollinated**; **both enclosed inside the flower + sticky stigma and fixed anthers = insect-pollinated**.
-> - **Do not get the reason wrong**: the large feathery stigma exists to **increase the surface area for catching pollen that is blown past** (wind has no preferred direction, so it cannot be aimed); the exposed anthers exist so that **the wind can shake the pollen out**. Both raise the chance of a **random collision** – neither is about attracting insects. **Wind-pollinated flowers offer no reward, so they attract nothing.**
+- **Anthers** hang outside the flower on long, flexible filaments. Wind shakes them and releases pollen.
+- **Stigmas** are exposed and feathery. Their large surface area helps catch airborne pollen.
 
 </details>
 
 ### 16.3.3 虫媒花与风媒花的对比 (Comparing insect-pollinated and wind-pollinated flowers)
 
-| 特征 | 虫媒花 | 风媒花 |
+| 特征 | 典型虫媒花 | 典型风媒花 |
 | :--- | :--- | :--- |
-| **花瓣** | 大，颜色鲜艳，常有香味，有时有蜜腺引导图案 | 小，绿色/褐色，暗淡，有时缺失 |
-| **花蜜** | 有——作为对昆虫的回报 | 无 |
-| **气味** | 常有 | 无 |
-| **花药** | 附着牢固，位于花内昆虫会碰到的位置 | 大，连接松散，悬挂在花外长而灵活的花丝上 |
-| **柱头** | 小，有粘性，包裹在花内 | 大，羽毛状，悬挂在花外 |
-| **花粉数量** | 中等 | 极大 |
-| **花粉粒** | 较大，有粘性，带刺或有纹饰以附着在昆虫身上 | 小、轻、光滑、干燥——易被风吹走 |
-| **示例** | 玫瑰、香豌豆、毛地黄、毛茛、向日葵 | 禾草、玉米、小麦、橡树、桦树 |
+| **花瓣与香味** | 花瓣通常大而鲜艳，或有香味，可吸引昆虫 | 花瓣小而暗淡或缺失，通常少有香味 |
+| **花蜜** | 通常有花蜜，可吸引昆虫 | 通常无花蜜 |
+| **花药** | 位于花内，容易被来访昆虫碰到 | 由柔软的花丝悬在花外，风吹动时释放花粉 |
+| **柱头** | 位于花内，有黏性，可留住昆虫带来的花粉 | 露在花外，呈羽毛状，表面积大，可捕捉空气中的花粉 |
+| **花粉粒** | 通常较大，有黏性或带刺，容易附着在昆虫身上 | 通常小、轻、表面光滑，容易随风飘散，产生数量较多 |
 
 <details markdown="1">
 <summary>English version — 16.3.3</summary>
 
-| Feature | Insect‑Pollinated | Wind‑Pollinated |
+| Feature | Typical insect-pollinated flower | Typical wind-pollinated flower |
 | :--- | :--- | :--- |
-| **Petals** | Large, brightly coloured, often scented, sometimes with nectar guides | Small, green/brown, dull, sometimes absent |
-| **Nectar** | Present – rewards insects | Absent |
-| **Scent** | Often present | Absent |
-| **Anthers** | Firmly attached, positioned inside the flower where insects brush against them | Large, loosely attached, hang outside the flower on long flexible filaments |
-| **Stigma** | Small, sticky, enclosed inside the flower | Large, feathery, hanging outside the flower |
-| **Pollen amount** | Moderate | Very large quantities |
-| **Pollen grains** | Larger, sticky, spiky or sculpted to attach to insects' bodies | Small, light, smooth, dry – easily carried by wind |
-| **Examples** | Rose, sweet pea, foxglove, buttercup, sunflower | Grasses, maize, wheat, oak, birch |
+| **Petals and scent** | Often large, brightly coloured or scented to attract insects | Petals are small and dull or absent, typically with little scent |
+| **Nectar** | Often present and attracts insects | Typically absent |
+| **Anthers** | Held inside the flower where insects brush against them | Hang outside on flexible filaments so wind can shake out pollen |
+| **Stigma** | Sticky and inside the flower, where it collects pollen from insects | Exposed and feathery with a large surface area to catch airborne pollen |
+| **Pollen grains** | Typically larger and sticky or spiky, so they attach to insects | Typically small, light and smooth, so wind carries them easily. Produced in larger quantities |
 
 </details>
 
 ### 16.3.4 传粉 (Pollination)
 
-**传粉** 是花粉粒从 **花药**（雄性部分）传递到 **柱头**（雌性部分）的过程。
+**传粉（Core）**是指花粉粒从**花药**转移到**柱头**。
 
-**自花传粉（Supplement）**：花粉粒从一朵花的花药传到 **同一朵花的柱头** 或传到 **同一植株上另一朵花的柱头**。
+- **自花传粉（Supplement）**是指花粉粒从一朵花的花药转移到同一朵花的柱头，或**同一植株**上另一朵花的柱头。
+- **异花传粉（Supplement）**是指花粉粒从一朵花的花药转移到**同种另一株植物**的花的柱头。
 
-**异花传粉（Supplement）**：花粉粒从一朵花的花药传到 **同一物种的不同植株上的一朵花的柱头**。
-
-**自花传粉与异花传粉的比较（Supplement）**：
-
-| 特征 | 自花传粉 | 异花传粉 |
+| 对种群的影响（Supplement） | 自花传粉 | 异花传粉 |
 | :--- | :--- | :--- |
-| **遗传变异** | 低——后代与亲本更相似 | 高——后代基因各不相同 |
-| **对环境变化的适应** | 差——环境变化时存活的可能性较小 | 好——某些个体可能具有适应新条件的性状 |
-| **对传粉者的依赖** | 低——即使在没有昆虫或风的情况下也能发生 | 高——依赖传粉者或风在植株间传递花粉 |
-| **拓殖能力** | 对传粉者稀少的隔离种群有利 | 需要与其他同种植物邻近 |
-| **有害隐性性状的风险** | 较高——有害等位基因可能积累 | 较低——有害等位基因可被来自另一亲本的显性等位基因掩盖 |
-
-**为什么自花传粉的变异低（机制，不要只写"低"）**：自花传粉时，**雌、雄配子来自同一植株**，而同一植株的体细胞基因型相同，**减数分裂产生的雌、雄配子的等位基因种类也就相同**；又因为 **没有第二个亲本提供不同的等位基因**，受精后 **没有"不同等位基因重新组合"这一步**，后代在几乎每个基因上都拿到两份 **相同来源** 的等位基因 → **近乎纯合**。纯合度越高，个体之间的差异越小，所以种群的 **变异低**。
-
-**反过来，异花传粉为什么变异高**：两个亲本的基因型不同 → 它们的配子携带 **不同的等位基因组合** → 受精后子代把 **两套不同来源** 的等位基因组合在一起（再加上减数分裂时的交叉互换与同源染色体的随机分配）→ 子代之间、子代与任一亲本之间都不同 → **变异高**。
+| **遗传变异** | 花粉与胚珠来自同一植株，后代的遗传变异通常较少 | 两株植物可提供不同的等位基因，后代的遗传变异通常较多 |
+| **应对环境变化的能力** | 变异较少，具备有利性状、能在新环境中存活的个体可能较少 | 变异较多，部分个体更有可能具有适合新环境的性状 |
+| **对传粉者的依赖** | 通常较低，尤其是花粉可自行到达同一朵花的柱头时 | 在虫媒植物中通常较高，因为需要昆虫在不同植株间传粉。风媒植物则靠风传粉 |
 
 <details markdown="1">
 <summary>English version — 16.3.4</summary>
 
-**Pollination** is the transfer of pollen grains from the **anther** (male part) to the **stigma** (female part) of a flower.
+**Pollination (Core)** is the transfer of pollen grains from an **anther** to a **stigma**.
 
-**Self‑pollination (Supplement)**: the transfer of pollen grains from the anther of a flower **to the stigma of the same flower** or to the stigma of **a different flower on the same plant**.
+- **Self-pollination (Supplement)** is the transfer of pollen grains from the anther of a flower to the stigma of the same flower or of another flower on the **same plant**.
+- **Cross-pollination (Supplement)** is the transfer of pollen grains from the anther of a flower to the stigma of a flower on a **different plant of the same species**.
 
-**Cross‑pollination (Supplement)**: the transfer of pollen grains from the anther of a flower **to the stigma of a flower on a different plant of the same species**.
-
-**Comparing self‑pollination and cross‑pollination (Supplement)**:
-
-| Feature | Self‑Pollination | Cross‑Pollination |
+| Effect on a population (Supplement) | Self-pollination | Cross-pollination |
 | :--- | :--- | :--- |
-| **Genetic variation** | Low – offspring are more similar to the parent | High – offspring are genetically different |
-| **Adaptation to environmental change** | Poor – less likely to survive if environment changes | Good – some individuals may have traits suited to new conditions |
-| **Reliance on pollinators** | Low – can occur even in the absence of insects or wind | High – depends on pollinators or wind to transfer pollen between plants |
-| **Colonisation** | Good for isolated populations where pollinators are scarce | Requires proximity to other plants of the same species |
-| **Risk of harmful recessive traits** | Higher – detrimental alleles may accumulate | Lower – harmful alleles can be masked by dominant alleles from the other parent |
-
-**Why self-pollination gives low variation (the mechanism – do not just write "low")**: in self-pollination the **male and female gametes come from the same plant**, and all the body cells of that plant have the same genotype, so the gametes produced by meiosis carry the **same kinds of alleles**; because **no second parent contributes different alleles**, there is **no "reshuffling of different alleles"** at fertilisation, and the offspring receive two alleles of **the same origin** at almost every gene → the offspring are **nearly homozygous**. The higher the homozygosity, the smaller the differences between individuals, so the population has **low variation**.
-
-**Conversely, why cross-pollination gives high variation**: two parents with different genotypes produce gametes carrying **different combinations of alleles** → at fertilisation the offspring combine **two sets of alleles from different sources** (on top of crossing over and the random assortment of homologous chromosomes in meiosis) → the offspring differ from each other and from either parent → **high variation**.
+| **Genetic variation** | Usually lower because pollen and ovules come from the same plant | Usually greater because two plants can contribute different alleles |
+| **Response to environmental change** | With less variation, fewer individuals may have traits that help them survive a change | With more variation, some individuals are more likely to have traits suited to the new conditions |
+| **Reliance on pollinators** | Usually lower, especially if pollen can reach the stigma of the same flower without an insect | Usually greater in insect-pollinated plants because insects must carry pollen between plants. In wind-pollinated plants, wind carries the pollen |
 
 </details>
 
 ### 16.3.5 植物的受精 (Fertilisation in plants)
 
-**核心内容**：当 **花粉核**（雄配子）与 **胚珠中的一个核**（雌配子）融合时，发生受精。
+**Core**　**花粉核与胚珠内的一个细胞核融合**，即发生受精。
 
-**植物受精的过程（Supplement）**：
+**花粉管的生长与受精（Supplement）**
 
-1. **传粉**——花粉粒落到柱头上。
-2. **萌发**——花粉粒吸收柱头上的糖溶液并萌发，长出 **花粉管**。
-3. **花粉管生长**——花粉管 **沿花柱向下生长** 朝向子房。管分泌酶以消化穿过花柱组织的路径。花粉管核始终位于尖端，指引生长方向。
-   - **为什么它恰好朝这个方向长（不是随便长）**：① **趋化性**——子房/胚珠（尤其珠孔附近的助细胞）会向花柱 **分泌化学物质**，形成从柱头到胚珠的 **浓度梯度**，花粉管尖端顺着"越来越浓"的方向生长；② **物理通道唯一**——花柱的引导组织是一条 **疏松、富含糖液的组织通道**，而胚珠端 **只有珠孔这一个开口**，花粉管无法从别处进入胚珠，所以"找通道"的结果必然是"沿花柱下到珠孔"。**换掉花柱组织、或堵住珠孔，花粉管就到不了胚珠**——这正是①和②各自不可缺少的证据。
-4. **进入胚珠**——花粉管进入子房，到达胚珠末端一个微小的开口（珠孔）。
-5. **受精**——花粉管经珠孔 **进入胚珠** 后，其尖端破裂、释放出 **雄核**；雄核进入胚珠内，与 **卵核融合** 形成 **受精卵**。
-6. **受精后变化**——受精卵在种子内发育成 **胚**。胚珠发育为 **种子**。子房发育为 **果实**（包裹种子并帮助其传播）。花的其他部分（萼片、花瓣、雄蕊、柱头、花柱）枯萎并脱落。
+1. 花粉粒在柱头上萌发，长出花粉管。
+2. 花粉管穿过花柱向子房生长，并进入胚珠。
+3. 花粉核沿花粉管移动，与胚珠内的卵细胞核融合，形成受精卵。
 
 <details markdown="1">
 <summary>English version — 16.3.5</summary>
 
-**Core**: Fertilisation occurs when a **pollen nucleus** (male gamete) fuses with a **nucleus in an ovule** (female gamete).
+**Core.** Fertilisation occurs when a **pollen nucleus fuses with a nucleus in an ovule**.
 
-**Process of fertilisation in plants (Supplement)**:
+**Pollen tube growth and fertilisation (Supplement)**
 
-1. **Pollination** – a pollen grain lands on the stigma.
-2. **Germination** – the pollen grain absorbs sugar solution from the stigma and germinates, producing a **pollen tube**.
-3. **Pollen tube growth** – the pollen tube grows **down the style** towards the ovary. The tube secretes enzymes to digest its way through the style tissue. The pollen tube nucleus stays at the tip, directing growth.
-   - **Why it grows in exactly this direction (it does not grow at random)**: ① **chemotropism** – the ovary/ovule (especially the synergids beside the micropyle) **secretes chemicals** towards the style, setting up a **concentration gradient** from stigma to ovule, and the pollen tube tip grows towards the **increasing** concentration; ② **the only physical route** – the transmitting tissue of the style is a **loose, sugar-rich channel**, and at the ovule end **the micropyle is the only opening**, so the tube cannot enter the ovule anywhere else; following the channel therefore necessarily means growing down the style to the micropyle. **Destroy the style tissue, or block the micropyle, and the tube never reaches the ovule** – which is why both ① and ② are needed.
-4. **Entry into the ovule** – the pollen tube enters the ovary and reaches a tiny opening (the micropyle) at the end of an ovule.
-5. **Fertilisation** – the pollen tube **enters the ovule**; its tip then breaks, releasing the **male nucleus**, which **fuses with the female nucleus** inside the ovule to form a **zygote**.
-6. **Post‑fertilisation changes** – The zygote develops into an **embryo plant** within the seed. The ovule develops into a **seed**. The ovary develops into a **fruit** (which encloses the seeds and aids their dispersal). Other flower parts (sepals, petals, stamens, stigma, style) wither and fall off.
+1. A pollen grain germinates on the stigma and produces a pollen tube.
+2. The pollen tube grows through the style towards the ovary and enters an ovule.
+3. The pollen nucleus travels down the tube and fuses with the egg cell nucleus in the ovule to form a zygote.
 
 </details>
 
 ### 16.3.6 种子的萌发 (Seed germination)
 
-萌发是种子开始生长并发育成新植株的过程。当条件适宜时，种子内的胚打破休眠并恢复生长。
-
-种子萌发所需的三个环境条件是 **水分、氧气和适宜的温度**。
-
-| 条件 | 为什么需要 |
-| :--- | :--- |
-| **水分** | 用于 **激活酶**，分解子叶（种叶）中储存的养料（淀粉→葡萄糖）。水分也使种子吸水膨胀，种皮破裂。水将溶解的物质运输到正在生长的胚内。 |
-| **氧气** | 用于 **有氧呼吸**，释放能量（ATP）供细胞分裂和生长使用。正在生长的胚呼吸速率极高，需要持续供氧。 |
-| **适宜的温度** | 为参与呼吸和生长的酶提供 **最适条件** 的温度。太冷 = 酶工作太慢；太热 = 酶变性。多数种子在 20–25℃ 左右萌发良好。 |
-
-**注意**：光照通常 **不是** 萌发所必需的（种子在地下萌发，那里没有光）。然而，有些种子确实需要光照来打破休眠。大纲不要求了解光照的影响。
+萌发是种子开始生长的过程。种子萌发需要**水、氧气和适宜的温度**。种子吸水后开始生长，有氧呼吸释放生长所需的能量，适宜的温度使参与萌发的酶能正常发挥作用。
 
 #### 16.3.6.1 种子萌发的探究实验 (Investigating seed germination)
 
-> 对应官方 16.3 第 8 条「Investigate and describe the environmental conditions that affect germination of seeds」的 **investigate** 半边——用对照实验检验上面的三个条件。
+每组用相同数量、同种且有活力的种子。各组观察时间相同，将每个处理组与对照组比较。种子的第一条根伸出时，记作已萌发。
 
-**基本设计**：取 **4 组** 相同的培养皿，每组放入 **等量、同一品种、大小一致且已打破休眠的活种子**（如各 10 粒），放在同一房间的同一位置，每次只让 **一个变量不同**。
-
-| 培养皿 | 处理方式 | 改变的变量 | 预期结果 |
-| :--- | :--- | :--- | :--- |
-| **A（对照）** | 湿润棉花 + 充足空气 + 室温（约 20–25℃） | 无（水、氧、温度均适宜） | 种子 **萌发** |
-| **B** | **干燥**棉花（不加水）+ 充足空气 + 室温 | 缺水 | 不萌发 |
-| **C** | 湿润棉花，但用水 **煮沸后冷却**（除去溶解氧）并 **覆盖一层油** 隔绝空气 + 室温 | 缺氧 | 不萌发 |
-| **D** | 湿润棉花 + 充足空气 + **低温**（如 4℃ 冰箱） | 温度不适宜 | 不萌发 |
-
-- **自变量**：水分、氧气、温度（每条对照只改变其中一个）。
-- **因变量**：种子是否萌发；可进一步记录 **开始萌发所需的天数** 或 **萌发百分率**，使结果可量化。
-- **控制变量**：种子的数量、品种、大小与年龄；培养皿大小；棉花/滤纸的量；光照（统一放在同一暗处或同一光照下）；观察时间（如 7 天）。
-- **为什么要设对照组**：单独一组"不萌发"无法说明是哪个条件造成的——只有与 **水、氧、温度全适宜的 A 组** 比较，才能断定萌发失败是由缺少的那个条件引起。
-- **结论**：种子萌发需要 **水、氧气和适宜的温度** 同时满足；缺任一项，萌发不能发生。
-
-> **考试要点**：①"C 组水煮沸后加油封"是高频装置图，问其目的——答"除去水中的溶解氧并隔绝空气，制造缺氧条件"。②至少写出 2 个控制变量才能拿满变量控制分。③预期结果要写"萌发/不萌发"，不要只写"长得快/慢"。
-
-#### 16.3.6.2 变形式设计：连续梯度变量——不同加水量对萌发「速率」的影响 (Variant design: a continuous gradient of water volume)
-
-> 上面的 A–D 四组只能回答"**需不需要**水"（有／无），回答不了"**多少水萌发最快**"。真题 0610/63 O/N 2022 Q2 问的正是后者：不同加水量对萌发**速率**的影响——这类题必须改用**连续梯度设计**，不能再用"有／无"对照。
-
-**设计**：取 **5 组**相同的培养皿，每组 **10 粒**同一批、大小一致、已打破休眠的活种子，分别加 **2 / 4 / 6 / 8 / 10 cm³ 水**（等间距的连续梯度），**其余条件全部相同**：同种棉花（或滤纸）、同一房间同一位置、室温、充足空气（不封口、不加任何油层）、同一光照条件、同一天开始、每天同一时刻观察。
-
-| 组别 | 加水量（cm³） | 其余条件 | 记录内容 |
-| :--- | :--- | :--- | :--- |
-| **1** | 2 | 全部相同 | 每日**新萌发**种子数 |
-| **2** | 4 | 全部相同 | 每日**新萌发**种子数 |
-| **3** | 6 | 全部相同 | 每日**新萌发**种子数 |
-| **4** | 8 | 全部相同 | 每日**新萌发**种子数 |
-| **5** | 10 | 全部相同 | 每日**新萌发**种子数 |
-
-- **自变量**：加水量（cm³）——这是**连续变量**，每组取一个**数值**，不再是"有水／无水"。
-- **因变量**：**每日新萌发种子数** → 换算成**累积萌发率（%）**：
-  `累积萌发率(%) = (该组累计萌发的种子数 ÷ 该组种子总数) × 100`
-- **「萌发」的判定口径**：以**胚根（radicle）突破种皮伸出约 2 mm** 记为萌发，5 组用**同一标准**、每天**同一时刻**计数。否则各组"算不算萌发"的标准不一致，累积萌发率就无法比较。
-- **作图口径**：以 **时间（天）** 为横轴、**累积萌发率（%）** 为纵轴，**5 条曲线画在同一张图上**，并标明各条线对应多少 cm³ 水。**不要画柱状图**——时间是连续变量，柱状图会把"快慢"这个信息丢掉。
-- **"萌发速率"怎么读**：①曲线的**最陡处斜率**（单位 **% day⁻¹**，数值越大越快）；②达到 **50% 萌发所需的天数（T₅₀）**（越小越快）。速率必须**带单位**，不能只写"较快""较慢"。
-- **预期结果（先升后降）**：水太少 → 种子吸水不足，酶不能被激活、种皮不破裂 → 萌发慢或不萌发；水量适中（如 6 cm³ 左右）→ 萌发最快；水太多（如 10 cm³）→ 种子被水淹没，水把空气挤出、**缺氧** → 有氧呼吸受阻，萌发变慢，甚至种子腐烂。
-- **控制变量**：种子的数量／品种／大小／年龄；棉花或滤纸的量与面积；培养皿的大小；是否加盖；温度；光照；观察总天数；每日观察的时刻。
-- **额外提醒**：水量过多造成的失败，其实是**缺氧**造成的——所以这条梯度同时也检验了"水"和"氧"两个条件的交互。答题时要分清"缺水"与"水太多导致缺氧"这两种完全不同的原因，不能都写成"水不合适"。
-
-#### 16.3.6.3 两类不同的实验设计：「证明需要什么」与「找出最适量」 (Two different designs: necessity vs optimum)
-
-| 要回答的问题 | 该用哪种设计 | 本章的例子 |
+| 组别 | 条件 | 预期结果 |
 | :--- | :--- | :--- |
-| "**某条件是不是必需的？**" | **有／无对照**：只改一个变量，把"有"和"无"相比，并与水、氧、温度全都适宜的组对照 | 16.3.6.1 的 A–D 四组（水、氧、温度各自"有 vs 无"） |
-| "**多少最合适（最适量）？**" | **连续梯度设计**：至少 5 组、等间距取不同数值，每组只差这一个量 | 16.3.6.2 的 2 / 4 / 6 / 8 / 10 cm³ 水 |
+| **A（对照组）** | 湿棉絮、接触空气、温度适宜 | 种子萌发 |
+| **B（缺水）** | 干棉絮、接触空气、温度与 A 相同 | 少量或没有种子萌发 |
+| **C（低氧）** | 将种子浸没在煮沸后于油层下冷却的水中，温度与 A 相同 | 少量或没有种子萌发 |
+| **D（低温）** | 湿棉絮、接触空气、温度比 A 低 | 萌发较慢，或相同时间内萌发的种子较少 |
 
-- **为什么不能拿 D 组（4 ℃）回答"最适温度是多少"**：D 组只有"室温"和"4 ℃"两个水平，而且它的设计目的是"有／无"判断，只能证明**温度必须适宜**，给不出最适温度的数值。要测最适温度，必须另设**温度梯度**（如 10 / 15 / 20 / 25 / 30 / 35 ℃，每组其余条件相同，比较各组的萌发速率），这才是"找最适量"的设计。
-- **一句话记法**：**有／无对照回答"要不要"，梯度设计回答"多少最好"**。真题问"速率"或"最适"时，只写有／无对照**拿不到设计分**。
+煮沸可去除水中大部分溶解氧，油层可减少氧气重新进入水中。探究氧气的作用时，另设一组种子浸没在同温度、未经煮沸且充有空气的水中，以检查浸没本身的影响。
 
----
+- **自变量**是该次比较中改变的条件，即水、氧气供应或温度。
+- **因变量**是相同时间内萌发的种子数或萌发百分率。
+- **控制变量**包括种子的种类、数量和年龄、观察时间，以及每次比较中的其他萌发条件。
 
 <details markdown="1">
 <summary>English version — 16.3.6</summary>
 
-Germination is the process by which a seed begins to grow and develop into a new plant. The embryo inside the seed breaks dormancy and resumes growth when conditions are favourable.
-
-The three environmental conditions required for seed germination are **water, oxygen, and a suitable temperature**.
-
-| Condition | Why it is needed |
-| :--- | :--- |
-| **Water** | Needed to **activate enzymes** that break down stored food reserves (starch to glucose) in the cotyledons (seed leaves). Water also allows the seed to swell and the seed coat to split. Water transports dissolved substances within the growing embryo. |
-| **Oxygen** | Needed for **aerobic respiration**, which releases energy (ATP) for cell division and growth. The growing embryo has a very high respiration rate and requires a continuous supply of oxygen. |
-| **Suitable temperature** | A temperature warm enough to provide **optimum conditions for enzymes** involved in respiration and growth. Too cold = enzymes work too slowly; too hot = enzymes denature. Most seeds germinate well at around 20–25°C. |
-
-**Note**: Light is generally **not required** for germination (seeds germinate underground where there is no light). However, some seeds do need light to break dormancy. The syllabus does not require knowledge of light effects.
+Germination is the start of growth from a seed. Seeds need **water, oxygen and a suitable temperature**. Water allows the seed to take up water and begin growing. Oxygen is used in aerobic respiration, which releases energy for growth. A suitable temperature allows enzymes involved in germination to work.
 
 **16.3.6.1 Investigating seed germination**
 
-> Covers the **investigate** half of official 16.3 item 8, "Investigate and describe the environmental conditions that affect germination of seeds" – the controlled experiments that test the three conditions above.
+Use equal numbers of viable seeds of the same species. Compare each treatment with the control over the same period. Count a seed as germinated when the first root emerges.
 
-**Basic design**: use **4 identical Petri dishes**, each with the **same number of viable, dormant‑broken seeds of the same species and size** (e.g. 10 each), kept in the same room in the same position, with **only one variable changed at a time**.
-
-| Dish | Treatment | Variable changed | Expected result |
-| :--- | :--- | :--- | :--- |
-| **A (control)** | moist cotton wool + plenty of air + room temperature (about 20–25°C) | none (water, oxygen and temperature all suitable) | seeds **germinate** |
-| **B** | **dry** cotton wool (no water) + plenty of air + room temperature | no water | no germination |
-| **C** | moist cotton wool, but water **boiled and then cooled** (removes dissolved oxygen) and **covered with a layer of oil** (excludes air) + room temperature | no oxygen | no germination |
-| **D** | moist cotton wool + plenty of air + **low temperature** (e.g. 4°C fridge) | unsuitable temperature | no germination |
-
-- **Independent variable**: water, oxygen, temperature (only one per comparison).
-- **Dependent variable**: whether the seeds germinate; a quantitative record is the **number of days to first germination** or the **percentage germination**.
-- **Controlled variables**: number, species, size and age of the seeds; size of the dish; amount of cotton wool; light (all kept in the same dark place or under the same light); length of observation (e.g. 7 days).
-- **Why a control is needed**: a single non‑germinating dish does not show which condition caused the failure – only by comparing with **dish A, where water, oxygen and temperature are all suitable**, can you conclude that the missing condition prevented germination.
-- **Conclusion**: germination requires **water, oxygen and a suitable temperature** together; if any one is missing, germination cannot occur.
-
-> **Exam points**: (1) The "boiled water plus oil layer" set‑up in dish C is a favourite diagram question – its purpose is "to remove dissolved oxygen and exclude air, creating oxygen‑free conditions". (2) At least two controlled variables must be stated to earn full marks for variable control. (3) The expected result must be "germinates / does not germinate", not "grows faster / slower".
-
-**16.3.6.2 Variant design: a continuous gradient of water volume and the rate of germination**
-
-> The A–D dishes above answer only "**is** water **needed**?" (present / absent); they cannot answer "**how much** water gives the fastest germination". That is exactly what 0610/63 O/N 2022 Q2 asks: the effect of different volumes of water on the **rate** of germination. Such a question needs a **continuous gradient design**, not a present/absent control.
-
-**Design**: use **5 identical Petri dishes**, each with **10 viable seeds** of the same batch, size and dormancy-broken state, and add **2 / 4 / 6 / 8 / 10 cm³ of water** respectively (an evenly spaced continuous gradient). **Everything else is identical**: same type and amount of cotton wool (or filter paper), same room and position, room temperature, plenty of air (lids not sealed, no oil layer), the same light conditions, started on the same day and observed at the same time each day.
-
-| Dish | Water added (cm³) | Everything else | What is recorded |
-| :--- | :--- | :--- | :--- |
-| **1** | 2 | identical | number of **newly germinated** seeds each day |
-| **2** | 4 | identical | number of **newly germinated** seeds each day |
-| **3** | 6 | identical | number of **newly germinated** seeds each day |
-| **4** | 8 | identical | number of **newly germinated** seeds each day |
-| **5** | 10 | identical | number of **newly germinated** seeds each day |
-
-- **Independent variable**: volume of water added (cm³) – a **continuous variable**: each group takes one **numerical value**, not "water / no water".
-- **Dependent variable**: the **number of newly germinated seeds per day**, converted to a **cumulative germination percentage**:
-  `cumulative germination (%) = (total seeds germinated in that dish ÷ total number of seeds in that dish) × 100`
-- **Criterion for "germinated"**: count a seed as germinated once the **radicle has broken through the seed coat and emerged by about 2 mm**, using the **same criterion in all 5 dishes** and counting at the **same time each day**. Otherwise the groups use different definitions of "germinated" and the cumulative percentages cannot be compared.
-- **How to plot it**: time (days) on the x-axis, cumulative germination (%) on the y-axis, with **all 5 curves on the same graph**, each labelled with its water volume. **Do not use a bar chart** – time is a continuous variable and a bar chart throws away the "fast / slow" information.
-- **How to read "rate of germination"**: (1) the **slope at the steepest part** of the curve (unit **% day⁻¹**; a larger value means faster); (2) the **number of days to reach 50% germination (T₅₀)** (smaller = faster). A rate must **carry a unit**; "faster"/"slower" alone is not a rate.
-- **Expected result (rises then falls)**: too little water → the seed cannot absorb enough water, the enzymes are not activated and the seed coat does not split → slow or no germination; a moderate volume (e.g. around 6 cm³) → fastest germination; too much water (e.g. 10 cm³) → the seeds are flooded, water pushes the air out and they become **short of oxygen** → aerobic respiration is limited, germination slows and the seeds may even rot.
-- **Controlled variables**: number / species / size / age of the seeds; amount and area of cotton wool or filter paper; size of the dish; whether a lid is used; temperature; light; total number of days; the time of day at which observations are made.
-- **Extra point**: failure caused by too much water is really failure caused by **lack of oxygen** – so this gradient also tests the interaction of the "water" and "oxygen" requirements. In an answer you must separate "not enough water" from "too much water causing oxygen shortage"; do not write "the water was unsuitable" for both.
-
-**16.3.6.3 Two different designs: proving a requirement vs finding the optimum**
-
-| Question to answer | Design to use | Example in this topic |
+| Group | Conditions | Expected result |
 | :--- | :--- | :--- |
-| "**Is this condition necessary?**" | **Present / absent control**: change one variable only, compare "with" against "without", and compare with the dish where water, oxygen and temperature are all suitable | dishes A–D in 16.3.6.1 (water, oxygen and temperature each "with vs without") |
-| "**How much is best (the optimum)?**" | **Continuous gradient design**: at least 5 groups with evenly spaced values, differing in that one quantity only | 2 / 4 / 6 / 8 / 10 cm³ of water in 16.3.6.2 |
+| **A (control)** | Moist cotton wool, access to air and a suitable temperature | Seeds germinate |
+| **B (no water)** | Dry cotton wool, access to air and the same temperature as A | Little or no germination |
+| **C (reduced oxygen)** | Seeds submerged in water that has been boiled and cooled under a layer of oil, at the same temperature as A | Little or no germination |
+| **D (low temperature)** | Moist cotton wool and access to air, at a lower temperature | Slower germination or fewer seeds germinate in the same time |
 
-- **Why dish D (4 °C) cannot answer "what is the optimum temperature"**: dish D has only two levels ("room temperature" and "4 °C") and its design purpose is a present/absent judgement, so it proves only that **the temperature must be suitable** – it gives no value for the optimum. To find the optimum temperature you need a separate **temperature gradient** (e.g. 10 / 15 / 20 / 25 / 30 / 35 °C, everything else identical, comparing the germination rate in each group) – that is the "find the optimum" design.
-- **One-line summary**: **a present/absent control answers "is it needed?", a gradient design answers "how much is best"**. When the exam question asks about a **rate** or an **optimum**, a present/absent control alone **scores no design marks**.
+Boiling removes much of the dissolved oxygen. The oil limits oxygen re-entering the water. For the oxygen comparison, also use seeds submerged in unboiled, aerated water at the same temperature to check the effect of submersion.
 
----
+- **Independent variable** — water, oxygen availability or temperature, depending on the comparison.
+- **Dependent variable** — number or percentage of seeds that germinate over the same period.
+- **Control variables** — seed species, number and age, observation period, and the other germination conditions for each comparison.
 
 </details>
+
+---
 
 ## 16.4 人类的有性生殖 (Sexual reproduction in humans)
 
@@ -1272,12 +1026,10 @@ The spread of STIs can be controlled through:
 | 混淆胎盘和脐带 | **胎盘** = 物质交换的器官（营养、气体、废物）。**脐带** = 连接缆线。胎盘允许交换；脐带将胎儿血液运进和运出胎盘 |
 | 说母体与胎儿的血液混合 | 血液供应 **不混合**——它们被一层薄膜隔开。物质通过该屏障扩散进行交换 |
 | 混淆植物的传粉和受精 | **传粉** = 花粉从花药传到柱头。**受精** = 花粉核与胚珠内卵核融合。传粉必须先于受精发生 |
-| 写“花变成果实” | **子房** 发育成果实。**胚珠** 发育成种子。花的其他部分枯萎脱落 |
 | 混淆 FSH 和 LH 的作用 | **FSH** = 刺激卵泡发育 + 雌激素产生。**LH** = 触发排卵 + 刺激孕酮产生 |
 | 说孕酮使子宫内膜增厚 | **雌激素** 使内膜增厚（第 6–13 天）。**孕酮** 在排卵后维持内膜（第 14–28 天） |
 | 说“精子游向卵巢” | 精子游向 **输卵管**（不是卵巢）——受精时卵子位于输卵管内 |
 | 混淆自花传粉和异花传粉 | **自花传粉**：同一朵花或同一植株。**异花传粉**：同一物种的不同植株 |
-| 说种子萌发需要光 | 种子需要 **水分、氧气和适宜的温度**。光照通常 **不是** 萌发所必需的 |
 | 混淆睾酮和雌激素的效应 | **睾酮** = 男性激素（睾丸、精子、声音、毛发、肌肉）。**雌激素** = 女性激素（卵巢、乳房、月经、臀部） |
 | 说 HIV 就是艾滋病 | **HIV** 是病毒（病因）。**艾滋病** 是综合征（免疫系统严重受损的晚期状态）。并非每个 HIV 感染者都患有艾滋病 |
 | 说性传播感染只能靠避孕套预防 | 避孕套非常有效，但限制性伴侣数量、定期检测、教育以及抗逆转录病毒治疗也是重要方法 |
@@ -1306,13 +1058,13 @@ The spread of STIs can be controlled through:
 | 条文动词（官方原文） | 要求你做什么 | 本主题的落点（条文号） | 常见失分 |
 | :--- | :--- | :--- | :--- |
 | **State** | 一句话给事实/名称/数字，**不需要 because** | 配子的核是单倍体、受精卵是二倍体（16.2 **Core 1 / Supp 3**）；受精 = 花粉核与胚珠内核融合（16.3 **Core 6**）；某些病原体和毒素能穿过胎盘（16.4 **Supp 10**）；HIV 是导致 STI 的病原体、可致艾滋病（16.6 **Core 2 / Core 3**） | 把 `state` 扩写成一大段，反而漏掉那句必须出现的事实句 |
-| **Describe** | 按 **顺序/结构** 写出关键词链，不要求解释原因 | 无性生殖的过程（16.1 **Core 1**）；传粉（16.3 **Core 5**）；花粉管生长与进入胚珠（16.3 **Supp 12**）；月经周期中卵巢与内膜的变化（16.5 **Core 2**）；HIV 的传播方式（16.6 **Core 4**） | 只写结论（"花粉管长进去"）而漏掉中间步骤（酶消化花柱 → 经珠孔进入 → 尖端破裂释放雄核） |
+| **Describe** | 按 **顺序/结构** 写出关键词链，不要求解释原因 | 无性生殖的过程（16.1 **Core 1**）；传粉（16.3 **Core 5**）；花粉管生长与进入胚珠（16.3 **Supp 12**）；月经周期中卵巢与内膜的变化（16.5 **Core 2**）；HIV 的传播方式（16.6 **Core 4**） | 只写结论（"花粉管长进去"）而漏掉中间步骤（穿过花柱生长 → 进入胚珠 → 细胞核融合） |
 | **Explain** | 每一环都要有"**原因 → 结果**"，缺一环就缺一分 | 精子与卵细胞的适应性特征（16.4 **Core 4 / Core 5**）；激素如何控制月经周期与妊娠（16.5 **Supp 4**）；如何控制 STI 的传播（16.6 **Core 5**） | 只写"因为有鞭毛所以能游"——没有写出"鞭毛摆动 → 产生推力 → 精子逆流体前进 → 到达输卵管内的卵" |
 | **Discuss** | **正反两面都给**，并给出取舍/条件 | 无性生殖的优缺点（16.1 **Supp 3**）；有性生殖的优缺点（16.2 **Supp 4**）；自花/异花传粉对种群的影响（16.3 **Supp 11**） | 只写优点；或优点缺点混在同一句里，导致评卷无法分辨 |
 | **Identify (in diagrams and images)** | 在图上 **指出并写出名称**，名称必须用官方英文 | 虫媒花各部分（16.3 **Core 1**）；风媒花的花药与柱头（16.3 **Core 3**）；男性生殖系统各部件（16.4 **Core 1**）；女性生殖系统各部件（16.4 **Core 2**）；脐带、胎盘、羊膜囊、羊水（16.4 **Core 8**） | 只写中文不写英文；或用俗称（"胞衣""羊膜水"）代替官方术语 |
 | **Draw** | 画出能 **逐项指认** 的结构图（见 16.3.1 的绘图自查清单） | 虫媒花纵切面（16.3 **Core 1**） | 漏画胚珠；把胚珠画到子房外；结构之间无包含关系 |
 | **Distinguish** | 写出 **差异点**（通常是成对的对比，2 条以上） | 虫媒花与风媒花的花粉粒（16.3 **Core 4**） | 只描述一方（"虫媒花的花粉大"），没写另一方 |
-| **Investigate** | 写出 **实验设计**：自变量、因变量、控制变量、对照、预期结果 | 影响种子萌发的环境条件（16.3 **Core 8**，见 16.3.6.1–16.3.6.3） | 只写"需要水、氧、适宜温度"——那是 `state` 的答案，`investigate` 要的是 **怎么检验** |
+| **Investigate** | 写出 **实验设计**：自变量、因变量、控制变量、对照、预期结果 | 影响种子萌发的环境条件（16.3 **Core 8**，见 16.3.6.1） | 只写"需要水、氧、适宜温度"——那是 `state` 的答案，`investigate` 要的是 **怎么检验** |
 
 **一句话总则**：`state / identify` 是"**点**"，`describe` 是"**线**"，`explain` 是"**因果链**"，`discuss / distinguish` 是"**两条线并列**"，`investigate` 是"**一张实验设计表**"。看到动词先决定写"点/线/链/并列/表"，再动笔。
 

@@ -38,7 +38,7 @@ Efficient gas exchange in the alveoli requires the following four features:
 | **Rich capillary network** | Hundreds of capillaries around each alveolus | Continuously take away O₂ and bring CO₂ | maintains steep concentration gradient |
 | **Ventilation** | Breathing movements renew air | Keeps alveolar O₂ high, CO₂ low | maintains concentration gradient |
 
-> These five rows are not five isolated facts: the first two change the **surface area** and the **thickness** in the expression above, and the last three (moist lining, capillary network, ventilation) all work to maintain the **concentration difference**. In an answer, say which term of the expression each feature changes – that is what "explain" is asking for.
+> **Four syllabus features**: large surface area, thin surface, good blood supply and good ventilation. The moist surface helps gases dissolve and can support an explanation.
 
 ### 11.1.3 Concentration gradient
 
@@ -49,7 +49,7 @@ Efficient gas exchange in the alveoli requires the following four features:
 
 - **Good blood supply** continuously removes oxygenated blood and brings deoxygenated blood, **maintaining the steep concentration gradient** for both gases.
 
-> **Paper 4 template**: “Good blood supply maintains a steep concentration gradient, so oxygen diffuses rapidly into the blood and carbon dioxide diffuses rapidly out.”
+> **Paper 4 answer**: Muscles respire faster during exercise → blood CO₂ concentration increases → the brain detects the change → breathing becomes faster and deeper. 0610/43 O/N/23 Q3(c)(iii) also accepted a fall in blood pH and nerve impulses from the brain to the diaphragm or intercostal muscles.
 
 ---
 
@@ -149,7 +149,7 @@ In **quiet** exhalation the internal intercostals take **no part** – quiet exh
 - **Method**: bubble exhaled air through limewater.
 - **Positive result**: turns from colourless to **milky/cloudy**.
 
-**The chemistry (you must be able to write this on Paper 4)**:
+**The chemistry (for understanding the observation)**:
 
 ```
 CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O
@@ -166,14 +166,14 @@ Bubbling exhaled air through limewater once only gives a **qualitative** result.
 | Step | What to do |
 | :--- | :--- |
 | **① Prepare two tubes** | Take two **identical** test tubes and put **equal volumes of the same concentration** of **fresh** limewater in each (e.g. 10 cm³ measured from the same bottle with the same measuring cylinder); make the **liquid levels equal** (mark the level on the outside of each tube) |
-| **② Connect the gas** | **Tube A = inspired air** (the subject **breathes in** through the delivery tube, or air is drawn into a large syringe and slowly pushed through); **Tube B = expired air** (the same subject **breathes out** through the tube); use the **same apparatus, same tube diameter, same depth of tube below the surface** for both |
-| **③ Pass equal amounts of gas** | The subject breathes **10 times in each case** (or equal volumes, e.g. 100 cm³ each, are pushed in with a syringe), at the **same rate** |
+| **② Connect the gas** | **Tube A = inspired air** (use a gas syringe to bubble room air through the limewater); **Tube B = expired air** (collect exhaled air separately, then use a gas syringe to bubble it through the limewater); use the **same apparatus, same tube diameter, same depth of tube below the surface** for both |
+| **③ Pass equal amounts of gas** | Use the syringes to pass **equal volumes** of the two samples at the **same rate** |
 | **④ Observe and record** | Record the **time taken to turn cloudy (s)** or the **number of bubbles needed to turn the limewater cloudy**; compare A and B. Tube B turning cloudy sooner / needing fewer bubbles → higher CO₂ concentration in expired air |
 
 | Controlled variable | Why it must be controlled |
 | :--- | :--- |
 | **Same subject** | Different people have different metabolic rates and therefore different CO₂ concentrations in expired air → the tubes would not be comparable |
-| **Same breathing rate and depth** (same 10 breaths at the same speed) | A different volume of air passed through means a different total amount of CO₂, so the time taken would no longer reflect concentration |
+| **Same gas volume and flow rate** | A different volume of air passed through means a different total amount of CO₂, so the time taken would no longer reflect concentration |
 | **Same tube diameter and liquid level** (equal volume and concentration of limewater) | The volume and height of limewater determine how much CO₂ is needed to turn it cloudy, and hence how long it takes |
 
 > ⚠ **How the conclusion may be worded**: inspired air contains **very little CO₂ but not zero** (~0.04%), so after **enough** bubbles tube A **also turns cloudy — just much more slowly** (see 11.1.7.3). The conclusion may therefore only say "**tube B turns cloudy faster** (or needs fewer bubbles) than tube A" — it must **not** say "inspired air cannot turn limewater cloudy".
@@ -197,7 +197,7 @@ Bubbling exhaled air through limewater once only gives a **qualitative** result.
 
 During exercise, muscle cells respire more → **more CO₂ produced** → CO₂ diffuses into blood → CO₂ combines with water to form carbonic acid (H₂CO₃) → **blood pH decreases** (becomes slightly more acidic) → **chemoreceptors in the medulla** (brain) detect the change → send nerve impulses to **diaphragm and intercostal muscles** → muscles contract more **frequently and forcefully** → **rate and depth of breathing increase**.
 
-> **Paper 4 template**: “Increased CO₂ → pH decrease → chemoreceptors in brain detect → impulses to diaphragm and intercostal muscles → rate and depth increase → more O₂ taken in, more CO₂ removed.”
+> **Paper 4 answer**: Muscles respire faster during exercise → blood CO₂ concentration increases → the brain detects the change → breathing becomes faster and deeper. 0610/43 O/N/23 Q3(c)(iii) also accepted a fall in blood pH and nerve impulses from the brain to the diaphragm or intercostal muscles.
 
 #### 11.1.8.3 Investigation: effect of physical activity on rate and depth of breathing (Core 5)
 
@@ -324,7 +324,7 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 - [ ] List the main components of inspired and expired air with typical percentages
 - [ ] (**Supplement**) Explain the differences in composition (O₂ falls, CO₂ and water vapour rise)
 - [ ] Describe the limewater test for CO₂ and its positive result
-- [ ] Design a **controlled two-tube** experiment comparing inspired and expired air (equal volume/concentration of limewater, same subject and apparatus, same 10 breaths, compare time to turn cloudy / bubble count) and state 3 controlled variables
+- [ ] Design a **controlled two-tube** experiment comparing inspired and expired air (equal volume/concentration of limewater, same apparatus and equal gas volumes and flow rates, compare time to turn cloudy / bubble count) and state 3 controlled variables
 
 ### Effect of physical activity on breathing (Supplement)
 - [ ] State the effect of physical activity on breathing rate and depth
@@ -382,7 +382,7 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 | **Chronic bronchitis** | tar, smoke | tar **paralyses and destroys the cilia** (compare the mucus–cilia escalator in 11.1.9) → cilia beat weakly, **clearance falls** → mucus and particles **collect and stagnate** in the airways; chronic inflammation also makes goblet cells multiply and secrete more mucus → persistent cough, sputum, repeated infections |
 | **Emphysema** | particulates in smoke | inflammation → release of elastase by macrophages → breakdown of alveolar walls → reduced surface area → breathlessness |
 | **Lung cancer** | carcinogens in tar (e.g. benzopyrene) | DNA mutation in lung cells → uncontrolled cell division → tumour |
-| **Cardiovascular effects** | nicotine, carbon monoxide | CO binds to haemoglobin (irreversibly) reducing oxygen‑carrying capacity; nicotine causes vasoconstriction and raises blood pressure |
+| **Cardiovascular effects** | nicotine, carbon monoxide | CO binds to haemoglobin reducing oxygen‑carrying capacity; nicotine causes vasoconstriction and raises blood pressure |
 
 #### Harmful substances in tobacco smoke
 

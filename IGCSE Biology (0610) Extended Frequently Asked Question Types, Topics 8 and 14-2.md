@@ -1,8 +1,14 @@
-# IGCSE Biology (0610) Extended: Frequently Asked Question Types, Topics 8 and 14-20
+# IGCSE Biology (0610) Extended: Frequently Asked Question Types, Topics 4, 8 and 14-21
 
 **Paper check:** In CAIE 0610, **Paper 2 = Multiple Choice (Extended)** and **Paper 4 = Theory (Extended)**. This list is based on the patterns of past papers, not on any single paper. The exact questions change each year, but these types come up again and again.
 
 **Paper 2** questions are one mark each: diagrams, data, and small calculations. **Paper 4** questions are structured, with *describe / explain / suggest* and often a graph or table.
+
+## Topic 4: Biological molecules
+
+| Paper 2 (MCQ) | Paper 4 (Theory) |
+| --- | --- |
+| Base pairing in DNA: A with T and C with G (S) |  |
 
 ## Topic 8: Transport in plants
 
@@ -57,43 +63,62 @@
 | Probability of an offspring phenotype from a cross | **Genetic diagram** (parents → gametes → offspring → ratio) |
 | Chromosome number in gametes vs body cells | **Pedigree / family tree:** deduce genotypes |
 | Mitosis vs meiosis | **Codominance:** blood groups (I^A, I^B, i) |
-| Base pairing in DNA | Sex determination (XX / XY) |
+|  | Sex determination (XX / XY) |
 | Which person is heterozygous? | **Test cross** to find an unknown genotype (S) |
-| ⛔ OUT OF SYLLABUS · Sickle cell heterozygote advantage | ⛔ OUT OF SYLLABUS · Why heterozygous carriers survive in malarial areas (not in the 2026–2028 syllabus) |
 |  | DNA, genes and protein synthesis (S) |
-|  | Causes and effects of mutation |
 
 ## Topic 18: Variation and selection
 
 | Paper 2 | Paper 4 |
 | --- | --- |
-| Continuous vs discontinuous variation | **Explain** evolution by natural selection (a 4-6 mark question) |
-| Order of steps in natural selection | Selective breeding: describe the steps |
-| Adaptive features of an organism | **Suggest adaptations** of an unfamiliar organism to its environment |
-| Selective breeding vs natural selection | Graph or histogram of variation, and what causes it |
-| Antibiotic resistance as a natural-selection example | ⛔ OUT OF SYLLABUS · Sickle cell as a second example (not in the 2026–2028 syllabus) |
+| Distinguish continuous and discontinuous variation using examples or a graph | Use data to identify the pattern of variation and explain the classification |
+| Put the steps of natural selection in order | Explain how more favourable alleles become more common over generations |
+| Identify an adaptive feature from an image | Explain how features such as rolled leaves or different root systems help xerophytes, or how air spaces and upper stomata help floating leaves (S) |
+| Compare natural and artificial selection (S) | Apply selective breeding to a named trait in a crop plant or domesticated animal |
+| Identify mutation as a source of new alleles | State what raises mutation rate. Describe a gene mutation as a random change in the DNA base sequence (S). |
+| Identify how selection favours resistant bacteria (S) | Explain how antibiotic resistance becomes more common in a bacterial population (S) |
+
+**Past-paper practice.** See 0610/21 M/J/26 Q32–33 and 0610/23 M/J/26 Q32–33 for Paper 2. For Paper 4, see 0610/42 M/J/25 Q4 on xerophytes, 0610/42 O/N/25 Q5(c)(iii) on antibiotic resistance, 0610/41 O/N/23 Q4(b) on mutation and 0610/43 M/J/24 Q4(b) on selection.
 
 ## Topic 19: Organisms and their environment
 
 | Paper 2 | Paper 4 |
 | --- | --- |
-| Identify the producer, consumer or trophic level from a food web | **Food web:** effect of removing or adding an organism |
-| Which pyramid is correct for a food chain? | **Pyramids** of numbers and biomass: draw or interpret |
-| Energy transfer calculations | **Why energy is lost** between trophic levels |
-| Carbon cycle: identify the process at an arrow | **Carbon cycle** diagram and description |
-| Population growth curve | **Population growth curve:** phases and limiting factors |
-|  | Energy-efficiency calculation (%) |
+| Identify the producer, consumer or trophic level from a food web | Predict effects of overharvesting or introducing a species using the feeding links shown |
+| Identify a pyramid of numbers or biomass | Draw and interpret both pyramids. Explain an advantage of using biomass rather than numbers. |
+| Interpret a pyramid of energy (S) | Draw a pyramid of energy and explain its advantages over the other two pyramids (S) |
+| Calculate the percentage of energy transferred or lost using the given data (S) | Calculate energy transfer and explain energy losses between trophic levels (S) |
+| Identify processes in the carbon cycle | Describe how carbon moves through the cycle |
+| Identify processes and the roles of microorganisms in the nitrogen cycle (S) | Complete or explain a nitrogen cycle diagram, following the direction of each arrow (S) |
+| Identify phases of a population growth curve | Interpret a growth curve and explain what causes each phase (S for the explanation) |
+
+**Past-paper practice.** See 0610/41 M/J/25 Q1(a) on energy transfer, 0610/43 M/J/26 Q5(b)–(c) on energy pyramids and population growth, and 0610/42 O/N/24 Q6(a) on the nitrogen cycle.
 
 ## Topic 20: Human influences on ecosystems
 
 | Paper 2 | Paper 4 |
 | --- | --- |
-| Effects of deforestation | **Eutrophication:** explain the full sequence (the most frequently asked) |
-| Greenhouse gases and their sources | **Greenhouse effect** and global warming: explain |
-| Conservation methods | **Deforestation:** consequences for the environment and the carbon cycle |
-| Causes of eutrophication | Pollution (fertilisers, sewage, plastics, non-biodegradable waste) |
-|  | Conservation and sustainability: quotas, protected areas, captive breeding, seed banks |
-|  | Graph of CO₂ vs temperature over time: describe and interpret |
+| Match methods of increasing food production to their effects | Describe the advantages and disadvantages of monoculture or intensive livestock production |
+| Define biodiversity and identify effects of deforestation | Explain how deforestation can lead to soil loss, flooding, habitat loss and higher atmospheric CO₂ |
+| Identify sources of carbon dioxide or methane | Describe how these gases contribute to the enhanced greenhouse effect and climate change. Use any CO₂ and temperature data provided. |
+| Identify effects of sewage, excess fertiliser or plastics | Describe water pollution and the effects of plastics on land and in water. Explain the eutrophication sequence (S). |
+| Distinguish sustainable use from overharvesting | Explain how quotas, protected areas, replanting or regulation of fishing nets help protect forests and fish stocks (S) |
+| Identify conservation methods for endangered species, including captive breeding and seed banks | Describe AI and IVF in captive breeding, or explain why reduced genetic variation puts a small population at risk (S) |
+
+**Past-paper practice.** See 0610/41 O/N/25 Q3(c) on eutrophication, 0610/41 M/J/26 Q5(c) on deforestation and climate change, 0610/42 M/J/26 Q2(d) and Q2(f) on fishing nets and AI or IVF, and 0610/42 O/N/25 Q4(b)(i) on small populations.
+
+## Topic 21: Biotechnology and genetic modification
+
+| Paper 2 | Paper 4 |
+| --- | --- |
+| Match yeast products to bread or biofuel production | Explain why carbon dioxide makes dough rise and why ethanol is useful as a fuel |
+| Match pectinase or a washing-powder enzyme to its use | Plan a washing-powder comparison, identify controlled variables and explain the results using enzyme activity |
+| Identify the enzyme and sugars involved in lactose-free milk (S) | Explain how lactase is used to produce lactose-free milk (S) |
+| Identify a product made in a fermenter (S) | Use a fermenter diagram to explain the control of temperature, pH, oxygen, nutrients and waste products (S) |
+| Identify a use of genetic modification or the role of a plasmid (S for plasmids) | Describe why bacteria are useful and outline the syllabus sequence for production of a human protein (S for the sequence) |
+| Match an example of a GM crop to its intended trait | Discuss benefits and disadvantages for that crop, or suggest what to check over generations before release (S) |
+
+**Past-paper practice.** See 0610/22 M/J/26 Q39 on washing powders, 0610/21 O/N/25 Q39 on pectinase, 0610/41 M/J/24 Q4(a) on lactase, 0610/43 M/J/25 Q5(c) on fermenters, 0610/43 O/N/24 Q6(b)–(c) on genetic modification and 0610/42 M/J/25 Q3(b)(ii) on testing GM crops.
 
 ## The question types that appear most often in Paper 4
 

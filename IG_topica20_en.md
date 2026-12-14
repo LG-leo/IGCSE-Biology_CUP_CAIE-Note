@@ -34,9 +34,9 @@
 | Advantages | Disadvantages |
 |-----------|---------------|
 | Efficient to plant, manage, and harvest large areas | **Reduces biodiversity** — only one species/variety is grown |
-| Higher yields per unit area | **More vulnerable to disease** — if one plant gets infected, the entire crop can be wiped out |
+| Standardised harvesting can improve efficiency | **More vulnerable to disease** — a disease can spread quickly among susceptible plants |
 | Easier to use machinery | **Soil exhaustion** — growing the same crop repeatedly depletes specific nutrients from the soil |
-| | **Increased need for fertilisers and pesticides** — monocultures attract more pests and require more chemical inputs |
+| | **Increased need for fertilisers and pesticides** — a susceptible crop may need more pest control |
 
 ### 20.1.3 🔹 Intensive Livestock Production (集约化畜牧业) — Advantages & Disadvantages
 
@@ -54,11 +54,9 @@
 ### 20.2.1 🔹 Biodiversity (生物多样性)
 
 - **Biodiversity**: the **number of different species** that live in an area.
-- High biodiversity = a healthy, stable ecosystem.
+- Species diversity can decrease when habitats are destroyed.
 
 ### 20.2.2 🔹 Reasons for Habitat Destruction
-
-> ⚠️ **Follow the syllabus numbering**: official 20.2 Core 2 has only **(a)(b)(c)**. Earlier versions split (a) into three items and renumbered as (a)–(e), so that a candidate writing "(e) pollution" no longer matched the syllabus's (c). The table below **restores the official three letters**, with housing / crop / livestock as **sub-items of (a)**.
 
 | Reason (official letter) | Explanation |
 |--------|-------------|
@@ -89,73 +87,42 @@
 
 ### 20.3.1 🔹 Water Pollution — Untreated Sewage & Excess Fertiliser
 
-**The two pollutants must be split into separate chains – the mechanisms differ and must not be merged** (this is where this section is most often got wrong):
+**Untreated sewage:** bacteria and other decomposers break down organic matter. Their aerobic respiration uses dissolved oxygen, making it harder for fish and other aquatic organisms to survive. Sewage may also introduce pathogens that cause disease.
 
-**① Untreated sewage** – this actually involves **two different harms**, which must be written separately:
+**Excess fertiliser:** rainfall can wash nutrients such as nitrates and phosphates into rivers or lakes. Aquatic producers grow rapidly and dissolved oxygen may fall. See 20.3.2 for the full Extended explanation.
 
-| Component | Chain of harm | Note |
-| :--- | :--- | :--- |
-| **Organic matter** | Organic matter enters the water → **decomposers (bacteria, fungi) multiply rapidly and feed on it** → the decomposers **respire aerobically**, using up the **dissolved oxygen** → dissolved oxygen ↓ → **fish and other oxygen-requiring organisms suffocate and die** | The thing that **uses up the oxygen is the organic matter** (as decomposers break it down) – **not the pathogens** |
-| **Pathogens** | Pathogens (bacteria, viruses, parasites) enter the water → **directly cause disease in people and livestock** (cholera, typhoid, dysentery), or infect aquatic organisms | **The real effect of pathogens is causing disease, not removing oxygen.** Pathogens are **not** broken down en masse by decomposers as food, nor do they disappear when oxygen is low – so putting "pathogens" into the oxygen-consuming chain is a **misplaced mechanism** |
-
-> **Remember the two chains in one line**: **organic matter → decomposers → oxygen used up → fish suffocate**; **pathogens → disease (people/livestock)**. The two chains are **parallel**, not one.
-
-**② Excess fertiliser** – the full causal chain, answerable at Core level (you do not have to wait for the Supplement eutrophication subsection):
-
-| Step | What happens | Direction |
-| :--- | :--- | :--- |
-| 1 | Fertiliser (**nitrates, phosphates**) is **washed / runs off into rivers and lakes** with rain | nutrient ions ↑ |
-| 2 | These ions are plant nutrients → the **producers in the water (algae, phytoplankton) grow explosively (algal bloom)** | producers ↑↑ |
-| 3 | The algae die and sink → **decomposers multiply** to break down this organic matter | decomposers ↑↑ |
-| 4 | The decomposers **respire aerobically**, using up **dissolved oxygen** | dissolved oxygen ↓ |
-| 5 | **Dissolved oxygen falls below the level fish and other aerobes need → fish die** | fish ↓ |
-
-> **Why fertiliser raises crop yield (supplying the missing intermediate links)**: chemical fertiliser supplies **nitrate (for nitrogen)** and **phosphate (for phosphorus)** ions → these ions are the raw materials for making **amino acids and proteins (need N)** and **nucleic acids, phospholipids and ATP (need P)** → with enough raw material, **synthesis of protein and chlorophyll speeds up → photosynthesis and growth rate rise → biomass increases → yield rises**. It is **not** "fertiliser makes plants grow fast" – the middle links "ions → raw materials → synthesis of organic matter → biomass" must be there.
->
-> **Two consequences of the same act** (do not confuse them when answering): **in the field**, fertiliser = higher yield (good for people); **fertiliser running into water** = eutrophication (harmful to the ecosystem). That is why "excess" is the problem – enough is a nutrient, too much is a pollutant.
+In fields, fertilisers supply mineral ions needed for plant growth and can improve crop yields.
 
 ### 20.3.2 🔹 Eutrophication (富营养化) (Supplement)
 
-Eutrophication is the process by which excess nutrients (nitrates, phosphates) cause severe damage to aquatic ecosystems. The steps are (**the full 7-step chain; the same numbering is used here and in Appendix B**):
+| Step | What happens |
+|---|---|
+| 1 | **More nitrate and other ions** are available in the water, for example after fertiliser runs off fields. |
+| 2 | **Producers grow faster**, such as algae forming a bloom. |
+| 3 | When producers die, **decomposers break down more dead material**. |
+| 4 | **Aerobic respiration by decomposers increases**. |
+| 5 | **Dissolved oxygen decreases**. |
+| 6 | **Organisms that need dissolved oxygen may die**. |
 
-| Step | What Happens |
-|------|-------------|
-| 1 | **Nitrate- and phosphate-containing fertiliser is washed into the water by rain** — fertiliser (or untreated sewage) is carried into rivers/lakes, so the availability of nitrate and other ions increases |
-| 2 | **Algae grow rapidly (algal bloom)** — algae and phytoplankton multiply quickly and cover the water surface |
-| 3 | **Algae cover the surface and block light → underwater plants die** — submerged plants receive no light, so photosynthesis stops and they die (**not in the official 6-point list; accepted by textbooks and most mark schemes — write it**) |
-| 4 | **Decomposers multiply and break down the dead organic matter** — bacteria and fungi feed on the dead algae and plants and increase in number |
-| 5 | **Decomposers respire aerobically, using up dissolved oxygen** — decomposition consumes large amounts of dissolved oxygen |
-| 6 | **Dissolved oxygen decreases** — oxygen levels in the water drop dramatically |
-| 7 | **Organisms that require dissolved oxygen die** — fish and other aerobic aquatic organisms suffocate and die |
-
-> **One-line chain**: fertiliser washed in → algal bloom → light blocked, underwater plants die → decomposers multiply → aerobic respiration uses up oxygen → dissolved oxygen falls → fish die
-
-> ⚠️ **One single convention for numbering and for "how many points to write" (Appendix B and the single-point question section both follow it)**
->
-> - **Officially required = 6 points** (20.3 Supplement 4): ① increased availability of nitrate and other ions → ② increased growth of producers → ③ increased **decomposition** after death of producers → ④ increased **aerobic respiration** by decomposers → ⑤ **reduction** in dissolved oxygen → ⑥ **death** of organisms requiring dissolved oxygen.
-> - The **7-step numbering** in this table exists so that the common textbook step (shading) also has a place; in the table it is **step 3**. The official 6-point list does not include it, but **textbooks and most mark schemes accept it — write it** (it cannot lose you a mark, and some schemes award one for it).
-> - **The mapping (learn it this way and the two sets never collide)**: official ①=table 1　official ②=table 2　**official ③=table 4**　**official ④=table 5**　**official ⑤=table 6**　**official ⑥=table 7**; **table step 3 (shading) has no official counterpart but is expected rather than optional**.
-> - So: **the official 6 points (table steps 1, 2, 4, 5, 6, 7) alone earn full marks; writing step 3 as well costs nothing and is safer.**
-
-**Three commonly examined consequences (textbook additions — write them)**
-
-- **Loss of biodiversity / species diversity**: a bloom changes community structure, and the less tolerant species disappear first → aquatic biodiversity falls.
-- **Algal blooms may release toxins**: some algae (e.g. cyanobacteria) produce toxins that kill fish and other aquatic animals directly, and can be passed along the food chain.
-- **Shading (step 3)**: not in the official 6 points, but accepted by textbooks and most mark schemes — **writing it cannot lose you a mark**.
+A dense algal bloom can block light from reaching submerged plants, reducing their photosynthesis and causing some to die. The mark scheme for **0610/41 O/N/25 Q3(c)** accepts this explanation of how more dead material becomes available for decomposition.
 
 ### 20.3.3 🔹 Non-biodegradable Plastics
 
-- **Non-biodegradable plastics**: they are **not broken down by micro-organisms (not biodegraded)**, so they **persist** in the environment (for hundreds to thousands of years).
-- **Do not write "plastics do not break down" and "plastics break down into microplastics" side by side** – the two sentences contradict each other literally. The accurate version: plastics are **not biodegraded**; they are **fragmented** by **ultraviolet light, wind and waves, abrasion and temperature change** into smaller and smaller pieces, down to **microplastics (< 5 mm across)**. **Fragmentation ≠ decomposition**: fragmentation only makes the pieces smaller, the polymer molecules are unchanged and it is still plastic; decomposition would break the organic matter down into inorganic substances. So the correct wording is **"fragmented into microplastics, not biodegraded"**.
-- **Effects in aquatic ecosystems**: ① animals **ingest** plastic (mistaking it for food) → blocked gut and a false feeling of fullness → **starvation and death**; ② large animals become **entangled** → injury, drowning, inability to feed; ③ **microplastics** are taken in by zooplankton and fish → **passed along the food chain** (and may carry adsorbed toxic pollutants with them).
-- **Effects in terrestrial ecosystems**: ① plastic fragments **accumulate** in the soil and change its pore structure, **blocking water infiltration and root growth**; ② land animals **ingest or become entangled in** it; ③ microplastics enter the soil food chain.
+Non-biodegradable plastics persist because microorganisms do not readily break them down. A plastic object can fragment into smaller pieces that remain in the environment.
+
+| Ecosystem | Examples of effects |
+|---|---|
+| **Aquatic** | Animals can swallow plastic, which may block the gut, or become entangled and struggle to move, feed or surface to breathe. Small particles can pass along food chains after being eaten. |
+| **Terrestrial** | Plastic litter accumulates on land and in soil. Land animals can swallow it or become entangled. |
+
+If the question asks about both ecosystems, give a relevant example for each.
 
 ### 20.3.4 🔹 Air Pollution — Methane & Carbon Dioxide
 
 | Gas | Source | Effect |
 |-----|--------|--------|
 | **Carbon dioxide (CO₂)** | Burning fossil fuels (coal, oil, gas), deforestation, industrial processes | **Enhanced greenhouse effect** → global warming → **climate change** |
-| **Methane (CH₄)** | Cattle farming (ruminant digestion), rice paddies (waterlogged, oxygen-poor soil), landfill sites, natural gas leaks | **Enhanced greenhouse effect** → **global warming** → **climate change** (methane is a far more potent greenhouse gas than CO₂ – but it stays in the atmosphere for a shorter time than CO₂) |
+| **Methane (CH₄)** | Cattle farming (ruminant digestion), rice paddies (waterlogged, oxygen-poor soil), landfill sites, natural gas leaks | **Enhanced greenhouse effect** → **global warming** → **climate change** |
 
 **Mechanism of the greenhouse effect (the natural effect comes first, then the "enhanced" one):**
 
@@ -167,36 +134,6 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 
 - **Natural greenhouse effect**: steps 1-3 above are a **natural** process. Without it the Earth's average temperature would be far lower and life would be difficult to sustain; it is **not** caused by humans.
 - **Enhanced greenhouse effect**: human activities (burning fossil fuels, deforestation, agriculture) have **increased the concentration** of CO₂ and CH₄ → more infrared radiation is absorbed and re-radiated in step 3 → the atmosphere warms **beyond the natural level** → global warming → **climate change** (**melting glaciers and polar ice caps → rising sea levels → coastal habitats flooded**; more extreme weather; shifts in species ranges).
-
-### 20.3.5 🔹 Bioaccumulation (生物富集与生物放大) (Beyond syllabus)
-
-| Concept | Explanation |
-|---------|-------------|
-| **Bioaccumulation (生物富集)** | The **concentration** of a substance **rises progressively within one individual** over its lifetime (intake > excretion). |
-| **Biomagnification (生物放大)** | The concentration **increases at each trophic level** up the food chain → **top predators reach the highest concentration and are harmed most** (e.g. birds of prey, humans). |
-| **Distinction from fertilisers** | **Fertilisers** → eutrophication; **insecticides (e.g. DDT)** → bioaccumulation / biomagnification. Do not mix them up (see Appendix C). |
-
-**A substance only accumulates / magnifies if it satisfies all 3 conditions at once (miss one and it never accumulates)**:
-
-| # | Condition | Why it is necessary | Counter-example (what happens without it) |
-| :--- | :--- | :--- | :--- |
-| **1** | **Non-biodegradable (persistent)** | The substance is **not broken down** in the body or the environment, so it can persist and build up | Organophosphate insecticides are broken down quickly in the environment → they do not magnify along food chains |
-| **2** | **Not easily excreted** | Once absorbed it **cannot be excreted or metabolised**, so intake > output and net accumulation is positive | Water-soluble substances (urea, alcohol) are quickly excreted by kidney/liver → no accumulation |
-| **3** | **Fat-soluble (lipid-soluble)** | Such substances **dissolve in fat** and are stored in adipose tissue (subcutaneous fat, liver, milk), with **no excretion route** – fat is not washed out the way body fluids are | Water-soluble substances stay in body fluids → excreted quickly in urine, sweat and breath |
-
-> **Condition 3 is the one most often omitted, and it is the decisive one**: DDT accumulates precisely because it is a **fat-soluble, persistent, poorly excreted** organochlorine – it dissolves in fat, animals **have no enzyme to metabolise it**, so "easy to take in, almost impossible to get rid of". **Write all three conditions together**: asked "why do pesticides accumulate in food chains?", answering only "they are toxic / non-biodegradable" usually earns 1 mark.
-
-**Why the concentration rises at each level – three links adding up; drop one and the concentration does not rise**:
-
-| Link | Mechanism | A feel for the numbers (DDT) |
-| :--- | :--- | :--- |
-| **① Eats a lot (a predator consumes many prey over its life)** | A predator eats **many** prey individuals in its lifetime and **adds all the DDT in each one** to its own body | A bird of prey may eat **thousands** of small birds or mice |
-| **② Excretes little (intake > output)** | Because it is persistent and fat-soluble, almost everything that comes in stays and almost nothing leaves → **net accumulation is positive** | Every meal "adds another layer" |
-| **③ Biomass decreases along the chain (the same amount of substance is packed into fewer bodies)** | Because of the 10% energy rule, **biomass at one level is far smaller than at the level below**; the same quantity of DDT is shared out over a **much smaller biomass** → the **concentration per unit mass** rises | The DDT in 100 kg of plankton eaten by 10 kg of small fish gives about 10 times the concentration in the fish |
-
-> **"The concentration rises" is the arithmetic result of ① + ② + ③** – the toxin does not become "stronger". The **total amount** actually **falls** along the chain (not every portion is passed on), but the **amount per kilogram of body mass** **rises**. So "concentration increases up the food chain" must be accompanied by "**because each level adds its prey's toxin to its own body and cannot excrete it, and the level above has far less biomass**". **Classic DDT case**: water 0.000003 ppm → phytoplankton 0.04 ppm → small fish 0.5 ppm → large fish 2 ppm → **birds of prey 25 ppm** (about 8 million times) – top predators suffer most, and DDT also makes birds' **eggshells thinner**, so breeding fails.
-
----
 
 ## 20.4 Conservation
 
@@ -252,11 +189,11 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | **Quotas** | Limiting the number of fish that can be caught |
 | **Monitoring** | Tracking fish populations to ensure they are not being overfished |
 
-### 20.4.7 🔹 Reasons for Conservation Programmes
+### 20.4.7 🔹 Reasons for Conservation Programmes (Supplement)
 
 | Reason | Explanation |
 |--------|-------------|
-| **(a) Maintaining or increasing biodiversity** | High biodiversity makes ecosystems more stable and resilient |
+| **(a) Maintaining or increasing biodiversity** | Conservation helps maintain species diversity |
 | **(b) Reducing extinction** | Protecting species from disappearing forever |
 | **(c) Protecting vulnerable ecosystems** | Safeguarding habitats that are easily damaged (e.g. rainforests, coral reefs) |
 | **(d) Maintaining ecosystem functions** | Including: |
@@ -268,11 +205,11 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | Technique | Explanation |
 |-----------|-------------|
 | **Artificial insemination (AI)** | Sperm is collected from a male and artificially inserted into a female, allowing breeding without the animals needing to meet (useful for endangered species in different locations) |
-| **In vitro fertilisation (IVF)** | Eggs are fertilised by sperm outside the body (in a lab), then the embryos are implanted into a surrogate female — increases the number of offspring produced |
+| **In vitro fertilisation (IVF)** | Eggs are fertilised by sperm outside the body (in a lab), then an embryo is transferred into the uterus of a female |
 
 ### 20.4.9 🔹 Risks of Reduced Population Size (Supplement)
 
-- When a species' **population size decreases**, its **genetic variation** also decreases.
+- When a species' **population size decreases**, its **genetic variation** may decrease.
 - **Risks include**:
   - **Inbreeding** — closely related individuals breed, increasing the chance of harmful recessive alleles being expressed
   - **Reduced ability to adapt** — with less genetic variation, the population is less able to adapt to environmental changes (e.g. new diseases, climate change)
@@ -291,7 +228,7 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | **Negative effects of monoculture** | What are the disadvantages of large-scale monoculture? | Reduced genetic diversity / increased risk of pests and disease / depletion of soil nutrients / reduced biodiversity. |
 | **Effects of deforestation** | Which of the following is **least likely** to be a result of deforestation? | **An increase in biodiversity**. |
 | **Direct causes of deforestation** | What is the main cause of deforestation? | Expansion of agricultural land / urbanisation / logging. |
-| **Effects of non-biodegradable plastics** | What are the effects of plastic pollution on aquatic and terrestrial ecosystems? | Animals ingest or become entangled in plastic / plastic breaks down into microplastics / release of toxins. |
+| **Effects of non-biodegradable plastics** | What are the effects of plastic pollution on aquatic and terrestrial ecosystems? | Animals ingest or become entangled in plastic / small plastic fragments may pass along food chains. |
 | **Identifying pollutants** | Which of the following pollutants causes eutrophication? | Untreated sewage / fertilisers (rich in nitrates and phosphates). |
 | **Definition of a sustainable resource** | What is a sustainable resource? | A resource which is produced as rapidly as it is removed from the environment so that it does not run out. |
 | **Methods of conserving fish stocks** | Which of the following helps to maintain fish stocks? | Establishing protected areas / closed seasons / controlling mesh size / quota management. |
@@ -308,19 +245,17 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | Question type | Question keyword | Answer template (according to the mark scheme) |
 | :--- | :--- | :--- |
 | **Effects of deforestation** | Explain the undesirable effects of deforestation. | **Reduced biodiversity**: loss of habitats for many species, leading to extinction. **Loss of soil**: tree roots hold soil together; without them, soil is easily eroded by rain and wind. **Flooding**: less water absorbed by trees and soil, increased surface runoff leads to flooding. **Increase in atmospheric CO₂**: fewer trees for photosynthesis and burning/rotting trees release CO₂. |
-| **The process of eutrophication (6-mark question; 7-step numbering)** | Explain the process of eutrophication. | **Numbered exactly as in §20.3.2; the 6 officially required points are steps 1, 2, 4, 5, 6 and 7:** 1. Nitrates/phosphates in fertiliser are washed into the water by rain. 2. Algae grow rapidly (algal bloom) and cover the surface. 4. Decomposers multiply and break down the dead organic matter. 5. Decomposers respire aerobically, using up dissolved oxygen. 6. Dissolved oxygen decreases. 7. Fish and other aerobic organisms die. **(Step 3 "algae block light → underwater plants die" is not in the official 6 points, but textbooks and most mark schemes accept it — write it; omitting it does not lose a mark.)** |
+| **Eutrophication (Supplement)** | Explain the process of eutrophication. | Nutrient ions increase → producers grow → dead producers are decomposed → decomposers respire more aerobically → dissolved oxygen falls → organisms that need it may die. |
 | **Enhanced greenhouse effect** | Explain the enhanced greenhouse effect and how it leads to climate change. | Human activities (burning fossil fuels, deforestation, agriculture) release greenhouse gases (CO₂, methane). These gases trap infrared (thermal) radiation in the atmosphere. This causes the enhanced greenhouse effect, leading to global warming and climate change (rising sea levels, extreme weather). |
 | **Sustainable forest management** | Describe how forests can be conserved sustainably. | **Education**: teaching the importance of forests and sustainable use. **Protected areas**: establishing national parks and reserves. **Quotas**: limiting the amount of timber harvested. **Replanting**: planting new trees to replace those cut down. |
 | **Sustainable management of fish stocks** | Describe how fish stocks can be conserved sustainably. | **Education**: educating fishermen about sustainable practices. **Closed seasons**: banning fishing during breeding seasons. **Protected areas**: creating marine protected areas. **Controlled net types and mesh size**: using nets that allow small/young fish to escape. **Quotas**: setting limits on total catch. **Monitoring**: regularly assessing fish populations. |
 | **Effects of overfishing** | Explain how overfishing affects the ecosystem. | Removing a large number of fish reduces food availability for predators (e.g., seabirds, larger fish). It may cause population increase in prey species (e.g., zooplankton). This disrupts the balance of the food web and can lead to collapse of fish stocks. |
 | **Methods of conserving endangered species** | Describe how endangered species can be conserved. | **Monitoring and protecting species and habitats**; **Education** to raise awareness; **Captive breeding programmes** to increase population numbers; **Seed banks** to preserve genetic diversity of plant species. |
 | **Advantages and disadvantages of monocultures** | Discuss the advantages and disadvantages of large-scale monocultures of crop plants. | **Advantages**: efficient for planting, management, and harvesting using machinery; high yields. **Disadvantages**: lack of genetic variation makes crops vulnerable to disease or pests; reduces biodiversity; depletes soil nutrients. |
-| **Bioaccumulation (生物富集与生物放大)** (see §20.3.5) | Explain how pesticides can accumulate in food chains. | Pesticides are non-biodegradable and persist in the environment. They are absorbed by plants or small organisms. When animals eat these organisms, the pesticide accumulates in their bodies. Concentration increases at each trophic level (biomagnification), causing harm to top predators. |
 | **Advantages and disadvantages of intensive livestock production** | Discuss the advantages and disadvantages of intensive livestock production. | **Advantages**: **higher productivity** (animals grow faster, more meat/milk/eggs per unit time); **lower cost** (scale and automation cut the cost per unit, so food is cheaper); **year-round production** (a controlled environment removes seasonal limits); **less land needed** (the same output uses less land, indirectly sparing habitats). **Disadvantages**: **poor animal welfare** (crowded, unnatural conditions, natural behaviours impossible); **disease spreads faster** (high density → pathogens pass quickly between individuals, which often means routine prophylactic drugs → worsening antibiotic resistance); **high energy use** (heating, lighting, ventilation, feed transport → high carbon emissions); **waste disposal** (large amounts of manure concentrated in one place → nitrate/phosphate leaching → eutrophication, plus methane release). |
-| **Non-biodegradable plastics (aquatic + terrestrial)** | Describe the effects of non-biodegradable plastics in both aquatic and terrestrial ecosystems. | **Shared**: plastics are **not biodegraded** by micro-organisms, only **fragmented** by UV/abrasion **into microplastics**, so they persist. **Aquatic**: ① animals **ingest** them → blocked gut, false fullness → starvation and death; ② large animals become **entangled** → injury, drowning, unable to feed; ③ **microplastics pass along the food chain**, carrying adsorbed pollutants. **Terrestrial**: ① fragments **accumulate** in soil, changing pore structure → **water infiltration and root growth blocked**; ② land animals **ingest or become entangled**; ③ microplastics enter the soil food chain. **Answer with 2 points for each ecosystem** – writing only the aquatic ones loses half the marks. |
-| **Why organisms become endangered or extinct** | Explain why organisms become endangered or extinct. | Six causes, each with one mechanism: **climate change** (temperature and weather patterns shift → the habitat falls outside the species' physiological tolerance); **habitat destruction** (habitat cleared or fragmented → nowhere to live, and a small fragment cannot support a breeding population); **hunting** (killed directly for meat, fur, ivory or "sport" → death rate > birth rate); **overharvesting** (removal rate > reproduction rate); **pollution** (toxic substances kill directly, or reach lethal concentrations in top predators through bioaccumulation); **introduced species** (aliens compete with or prey on natives, or bring diseases to which natives have no immunity). **In every case the route is one of three: death rate up / birth rate down / genetic variation down.** |
+| **Non-biodegradable plastics in water and on land** | Describe the effects in both ecosystems. | Aquatic animals may swallow plastic or become entangled. On land, plastic persists in soil or harms animals that eat it. |
+| **Why organisms become endangered or extinct** | Explain why organisms become endangered or extinct. | Six causes, each with one mechanism: **climate change** (temperature and weather patterns shift → the habitat falls outside the species' physiological tolerance); **habitat destruction** (habitat cleared or fragmented → nowhere to live, and a small fragment cannot support a breeding population); **hunting** (killed directly for meat, fur, ivory or "sport" → death rate > birth rate); **overharvesting** (removal rate > reproduction rate); **pollution** (toxic substances kill directly, or make the habitat unsuitable); **introduced species** (aliens compete with or prey on natives, or bring diseases to which natives have no immunity). **In every case the route is one of three: death rate up / birth rate down / genetic variation down.** |
 | **Genetic risks to a small population** | Explain the risks to a species if its population size decreases, reducing genetic variation. | The chain: **smaller population → fewer individuals breeding → less genetic variation (fewer kinds of allele)** → ① **inbreeding**: related individuals mate → **harmful recessive alleles become paired** (aa) and are expressed → deformed young, low survival; ② **reduced ability to adapt**: against a **new disease or climate change** the population **may simply lack** the necessary alleles → natural selection has nothing to work on; ③ **higher extinction risk**: a small population is also hit by **chance events** (disease, fire, skewed sex ratio) – one disaster can finish it. **Note: you do not need genetic drift.** |
-| **Ways to reduce pollution from fertilisers (Beyond syllabus)** | Suggest ways to reduce pollution from fertilisers. | Use organic fertilisers instead of chemical fertilisers; apply fertilisers in appropriate amounts (not excess); use buffer strips of vegetation to absorb runoff; plant cover crops to reduce nutrient leaching. |
 
 ---
 
@@ -330,7 +265,6 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | :--- | :--- | :--- |
 | **Confusing the greenhouse effect with the enhanced greenhouse effect** | The greenhouse effect is a natural process that keeps the Earth warm; the **enhanced greenhouse effect** is caused by human activities (burning fossil fuels, deforestation) and leads to global warming. | Options that state “greenhouse effect is caused by humans” (confusing the two). |
 | **Confusing the cause and the result of eutrophication** | Eutrophication is caused by **excess nutrients (nitrates, phosphates)**, not by a lack of oxygen. The drop in oxygen is the **result**, not the cause. | Options that state “lack of oxygen causes eutrophication”. |
-| **Confusing the environmental effects of fertilisers and insecticides** | Fertilisers → eutrophication; insecticides → bioaccumulation/biomagnification (Beyond syllabus). | Options that state “fertilisers cause bioaccumulation”. |
 | **Confusing the effect of deforestation on CO₂** | Deforestation **increases** atmospheric CO₂ (less photosynthesis + CO₂ released by burning/decay). | Options that state “deforestation decreases CO₂”. |
 | **Confusing sustainable and non-renewable resources** | Sustainable resources (e.g. forests, fish) can **regenerate** while they are being used; fossil fuels are **non-renewable**. | Options that state “fossil fuels are sustainable resources”. |
 | **Confusing artificial insemination and in vitro fertilisation** | **AI**: sperm is collected and inserted into the female's reproductive tract, so **fertilisation occurs inside the female's body**; **IVF**: the egg and sperm are brought together in the laboratory, so **fertilisation occurs outside the body (in vitro**, literally "in glass"), and the embryo is then implanted into the uterus. (0610 does not use the terms "internal/external fertilisation" – describe *where* fertilisation happens instead of labelling it.) | Options that mix up the two definitions, or that say "in IVF the embryo develops outside the mother for the whole pregnancy". |
@@ -338,7 +272,7 @@ Eutrophication is the process by which excess nutrients (nitrates, phosphates) c
 | **Confusing the causes of extinction** | Habitat destruction, overharvesting, pollution, climate change and introduced species can all cause extinction. | Options that give only one cause, or list unrelated causes. |
 | **Assuming all pollutants are non-biodegradable** | Some pollutants (e.g. organic matter in sewage) can be **broken down** by microorganisms; plastics and heavy metals are **non-biodegradable**. | Options that state “all pollutants are non-biodegradable”. |
 | **Reading "biodiversity" as "number of individuals"** | **Biodiversity = the number of different species in an area**, not the total number of organisms and not genetic variation. Test: **a field with 10 000 locusts of one species has very low biodiversity**; a wetland with 50 species of a few dozen each has high biodiversity. | Options that state “biodiversity is the total number of organisms in an area” or “a field with many locusts has high biodiversity”. |
-| **Mixing up "algae die" and "underwater plants die" in eutrophication – the causal order reversed** | **The two have completely different causes**: **underwater plants die because they are shaded by the algae** (the algae are still alive and blocking their light) – so "shading" must come **before** "underwater plants die"; **the algae themselves die because the bloom exhausts the nutrients / their life cycle ends** (after the bloom), and they then become the **food supply for decomposers**. **Saying "algae die → they block light → underwater plants die" reverses the causation**: dead algae no longer block any light. | Options that state “dead algae block light and kill underwater plants”, or “underwater plants die first, then algae grow”. |
+| **Shading during eutrophication** | A bloom can reduce light for submerged plants and reduce their photosynthesis. Some plants may die and provide material for decomposers. | Explain the fall in dissolved oxygen through decomposers’ aerobic respiration. |
 
 ---
 
@@ -379,7 +313,6 @@ Human Influences on Ecosystems
 | State one method of conserving fish stocks. | Closed seasons / quotas / protected areas / controlled mesh size. |
 | State one effect of deforestation. | Loss of biodiversity / soil erosion / flooding / increase in atmospheric CO₂. |
 | Name one method of conserving endangered species. | Captive breeding programme / seed bank / education / habitat protection. |
-| State one way to reduce the risk of eutrophication. | Reduce fertiliser use / use buffer strips / treat sewage before discharge. |
 | State the name of the gas that is the main cause of the enhanced greenhouse effect. | Carbon dioxide (CO₂). |
 | State one advantage of a monoculture. | High yield / efficient for machinery. |
 | State one disadvantage of a monoculture. | Low genetic diversity / vulnerable to disease / reduces biodiversity. |
@@ -389,17 +322,16 @@ Human Influences on Ecosystems
 
 ## Appendix F Command words
 
-> The verb in the syllabus fixes *how deep* the answer has to go. Only the verbs that **actually occur in Topic 20** are listed.
+> The verb in the syllabus fixes *how deep* the answer has to go. Use these examples to interpret the wording of the question.
 
 | Command word (syllabus wording) | What it asks you to do | Where it lands in this topic | Typical mark loser |
 | :--- | :--- | :--- | :--- |
-| **Describe** | Give the **sequence or the categories** as a chain of key words; no explanation of causes | How humans have increased food production (a)–(d) (20.1 **Core 1**); biodiversity = the number of different species (20.2 **Core 1**); effects of non-biodegradable plastics in aquatic and terrestrial ecosystems (20.3 **Core 2**); sources and effects of methane and CO₂ (20.3 **Core 3**); definition of a sustainable resource (20.4 **Core 1**); the four ways of conserving endangered species (20.4 **Core 4**); reasons for conservation programmes (a)–(d) (20.4 **Supp 7**); use of AI and IVF (20.4 **Supp 8**) | Writing only the aquatic effect of plastics and omitting the terrestrial one; giving only 2 conservation methods when the syllabus lists 4 |
+| **Describe** | Give the **sequence or the categories** as a chain of key words; no explanation of causes | How humans have increased food production (a)–(e) (20.1 **Core 1**); biodiversity = the number of different species (20.2 **Core 1**); effects of non-biodegradable plastics in aquatic and terrestrial ecosystems (20.3 **Core 2**); sources and effects of methane and CO₂ (20.3 **Core 3**); definition of a sustainable resource (20.4 **Core 1**); the four ways of conserving endangered species (20.4 **Core 4**); reasons for conservation programmes (a)–(d) (20.4 **Supp 7**); use of AI and IVF (20.4 **Supp 8**) | Writing only the aquatic effect of plastics and omitting the terrestrial one; giving only 2 conservation methods when the syllabus lists 4 |
 | **State** | One sentence giving a fact – **no "because" needed** | Through altering food webs and food chains humans can have a negative impact on habitats (20.2 **Core 3**); forests and fish stocks can be conserved and managed sustainably (20.4 **Core 2**) | Turning a `state` answer into an explanation |
 | **Explain** | Every link needs a **cause → effect** | The five undesirable effects of deforestation (20.2 **Core 4**); the whole eutrophication process (20.3 **Supp 4**); why organisms become endangered or extinct (20.4 **Core 3**); how forests can be conserved sustainably (20.4 **Supp 5**); how fish stocks can be conserved sustainably (20.4 **Supp 6**); genetic risks of a small population (20.4 **Supp 9**) | Giving only the conclusion ("it causes eutrophication") without the six links "nutrients ↑ → producers ↑ → decomposers ↑ → oxygen used up → dissolved oxygen ↓ → fish die"; or writing 4 links instead of 6 |
-| **Discuss** | **Both sides**, plus the trade-off | Advantages and disadvantages of large-scale monocultures (20.1 **Core 2**); of intensive livestock production (20.1 **Core 3**) | Listing only the disadvantages; or mixing advantages and disadvantages in one sentence so the examiner cannot separate them |
-| **Outline** | Give only the **skeleton of the points** | How selective breeding over many generations improves crops and livestock (20.1 **Core 1(e)**) | Writing `outline` as a long paragraph |
+| **Discuss** | Give reasoned points about the aspect asked for | Advantages and disadvantages of large-scale monocultures (20.1 **Core 2**); of intensive livestock production (20.1 **Core 3**) | Listing only the disadvantages; or mixing advantages and disadvantages in one sentence so the examiner cannot separate them |
 
-**The one-line rule**: `state` = a **word**, `describe` = a **chain**, `explain` = **cause and effect**, `discuss` = **both sides + trade-off**, `outline` = a **skeleton**. When you see `explain`, first count how many links the chain has, then write them one by one – one missing link, one missing mark.
+**Use the command word.** Describe the relevant features or steps. For explain, link each cause to its effect. Give the number of points requested.
 
 ---
 
@@ -428,3 +360,5 @@ Human Influences on Ecosystems
 | (S) Reasons for conservation | (S) Biodiversity, reduce extinction, protect ecosystems, ecosystem functions |
 | (S) AI and IVF | (S) Describe use in captive breeding |
 | (S) Small populations | (S) Explain risks of reduced genetic variation |
+
+**Past-paper practice.** See 0610/41 O/N/25 Q3(c) on eutrophication, 0610/41 M/J/26 Q5(c) on deforestation and climate change, 0610/42 M/J/26 Q2(d) and Q2(f) on fishing nets and AI or IVF, and 0610/42 O/N/25 Q4(b)(i) on small populations.

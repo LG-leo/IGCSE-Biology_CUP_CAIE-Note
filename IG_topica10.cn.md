@@ -182,7 +182,7 @@ All these methods are essential components of public health strategies to reduce
 
 **疫苗接种过程：**
 1. 将 **减毒的病原体** 或其 **抗原** 引入体内（通过注射或口服滴剂）。
-   - **为什么"减毒"既安全又能免疫**：减毒后病原体**失去致病能力**（不能在体内大量繁殖、不产生毒素或毒素已被去除），但它表面的**抗原形状没有改变** → 仍能被淋巴细胞识别 → 照样刺激产生抗体与记忆细胞。所以接种者不会真正发病，却得到了与真实感染相同的免疫记忆。
+   - **减毒疫苗如何引发免疫**：减毒降低了病原体引起疾病的能力。淋巴细胞仍能识别疫苗中的抗原，产生抗体与记忆细胞。
 2. 抗原 **刺激淋巴细胞产生免疫反应**。
 3. 淋巴细胞产生与抗原互补的 **特异性抗体**。
 4. 产生 **记忆细胞** 并留存在血液中。
@@ -197,7 +197,7 @@ Vaccination is a method of inducing active immunity without the person suffering
 
 **The vaccination process:**
 1. **Weakened pathogens** or their **antigens** are introduced into the body (via injection or oral drops).
-   - **Why "weakened" is both safe and immunogenic**: a weakened pathogen has **lost its ability to cause disease** (it cannot multiply extensively in the body, and does not produce toxin or its toxin has been removed), but the **shape of its antigens is unchanged** → lymphocytes still recognise it → antibodies and memory cells are still produced. The person therefore does not become ill, yet gains the same immune memory as a real infection.
+   - **How an attenuated vaccine triggers immunity**: attenuation reduces the pathogen’s ability to cause disease. Lymphocytes can still recognise the vaccine antigens, leading to antibody production and the formation of memory cells.
 2. The antigens **stimulate an immune response** by lymphocytes.
 3. Lymphocytes produce **specific antibodies** that are complementary to the antigens.
 4. **Memory cells** are produced that remain in the blood.
@@ -223,7 +223,7 @@ Vaccination is a method of inducing active immunity without the person suffering
 **被动免疫的主要特征：**
 - 提供 **即时** 但 **暂时** 的保护（抗体会逐渐被分解且不再被补充）。
 - **不产生记忆细胞**——因此，一旦抗体被分解，个体就不再具有免疫力。
-- 如果个体再次遇到同一种病原体，由于没有记忆细胞来快速应答，他们将会生病。
+- 外来的抗体会逐渐被分解。被动免疫本身不产生记忆细胞，因此保护是短期的。
 
 **母乳喂养的重要性**：母乳喂养在婴儿自身免疫系统尚未完全发育成熟的时期，为其提供了至关重要的 **被动免疫**。
 - 母乳中的抗体（主要是 **IgA**）**不被吸收进血液**，而是留在婴儿**肠道内、覆盖肠黏膜**，就地结合病原体 → 所以它**直接保护的是胃肠道**（肠道感染、腹泻）。
@@ -246,7 +246,7 @@ Vaccination is a method of inducing active immunity without the person suffering
 **Key features of passive immunity:**
 - Provides **immediate** but **temporary** protection (antibodies are eventually broken down and not replaced).
 - **Memory cells are NOT produced** — therefore, once the antibodies are broken down, the individual is no longer immune.
-- If the individual encounters the same pathogen again, they will not have any memory cells to mount a quick response and will become ill.
+- The transferred antibodies are gradually broken down. Passive immunisation itself produces no memory cells, so its protection is short-lived.
 
 **Importance of breastfeeding**: Breastfeeding provides essential **passive immunity** to the infant at a time when the infant's own immune system is not yet fully developed.
 - The antibodies in breast milk (mainly **IgA**) are **not absorbed into the blood**; they stay in the **gut and coat its lining**, where they bind pathogens on the spot → so what they protect **directly is the gastrointestinal tract** (gut infections, diarrhoea).
@@ -433,7 +433,7 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 - **Compare active and passive immunity (4–6 marks)**: Cover: (1) source of antibodies (self‑produced vs. from another); (2) speed of protection (slower vs. immediate); (3) duration (long‑term vs. short‑term); (4) memory cells (produced vs. not produced); (5) give examples for each.
 - **Explain the importance of hygiene/clean water/etc. in disease control**: Link each method to its mechanism (e.g. sewage treatment removes pathogens from water before it re‑enters the environment, preventing transmission of water‑borne diseases like cholera).
 - **Data analysis**: You may be given a graph showing primary vs. secondary immune response (antibody concentration over time after first and second exposure). The secondary response is faster, larger, and longer‑lasting — because memory cells are already present from the first exposure.
-- **Labelling diagrams**: You may be asked to identify a phagocyte on a diagram, or identify a lymphocyte producing antibodies, or a memory cell, or antibodies binding to antigens on a pathogen.
+- **Labelling diagrams**: You may be asked to identify a phagocyte on a diagram, or identify a lymphocyte producing antibodies, or antibodies binding to antigens on a pathogen.
 
 ---
 

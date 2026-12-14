@@ -2,7 +2,7 @@
 
 > **Important Notes**
 
-> This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 15, page 33). The **four Core statements** of 15.1 (definition of a drug, antibiotics for bacterial infections, resistance reducing effectiveness, antibiotics do not affect viruses) fall in **Paper 1 (multiple choice) / Paper 3 (theory)**; the **one Supplement statement** (using antibiotics only when essential to limit resistant bacteria) is also examined in **Paper 2 / Paper 4**. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
+> This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 15, page 33). The four Core statements apply to Core papers and can also be assessed in Extended papers. The one Supplement statement is an Extended requirement and is especially relevant to Paper 2 / Paper 4. This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -71,6 +71,8 @@ Whether an antibiotic works depends on the **type of pathogen**, not on the symp
 
 ### 15.1.4 Limiting the Development of Resistant Bacteria (Supplement)
 
+> **Past-paper correction**: the mark schemes checked also accept completing the prescribed course, avoiding antibiotics for viral infections, rotating antibiotics, using combinations, reducing agricultural use, and isolation or hygiene to reduce spread. These are usable answer points, not additional 15.1 syllabus statements.
+
 The development and spread of antibiotic resistance can be slowed by **using antibiotics only when essential**.
 
 **The command word is *Explain*: "every use applies selection pressure, so use less" is an assertion with no process and no result, and it earns no explanation marks. The full chain is**:
@@ -86,7 +88,7 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 
 **Ways to limit development of antibiotic resistance:**
 1. **Only take antibiotics when prescribed** by a doctor for a bacterial infection. Do not take antibiotics for viral infections (e.g. colds, flu).
-2. **Take the full prescribed course** (**Beyond syllabus | mark scheme not yet verified**: 15.1 contains no such statement, but past mark schemes commonly use it, so it is kept with the wording below) – if you stop as soon as symptoms improve, bacteria are still alive (the **individuals relatively less sensitive to the drug are the ones most likely to survive**); they keep multiplying → the infection **returns**, and in the returning population the **proportion of resistant individuals is higher**. Two cautions: ① do **not** write "to make sure all the bacteria are killed" – the bacteria in the body are never all killed (the normal flora alone rules that out) and it cannot explain why resistance rises; ② phrase it as "**take the full prescribed course**", not "you must finish every tablet".
+2. **Take the full prescribed course** (not a separate 15.1 statement, but accepted in the mark schemes checked) – if you stop as soon as symptoms improve, less-sensitive bacteria may survive and multiply, so the infection may return with a higher proportion of resistant individuals. Phrase it as "**take the full prescribed course**", not "you must finish every tablet".
 3. **Use antibiotics only when a doctor prescribes them** – never for a viral infection (unnecessary use makes resistance worse).
 
 **Example — MRSA:**
@@ -94,7 +96,7 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 
 | Key Exam Point | Explanation |
 | :--- | :--- |
-| Antibiotics kill bacteria, not viruses | Because antibiotics target structures (e.g. cell wall) that viruses do not have |
+| Antibiotics kill bacteria, not viruses | Antibiotics act on bacterial structures or processes. Viruses do not have the same cellular structures, so antibiotics do not treat viral infections |
 | Resistance is caused by random mutations | Bacteria with mutations that confer resistance survive and reproduce when exposed to antibiotics |
 | Resistance is an example of natural selection | The antibiotic is the selective agent – it kills susceptible bacteria, leaving resistant ones to thrive |
 | Completing the course is essential | Stopping early → bacteria are still alive (the less sensitive individuals are the ones most likely to survive) → they keep multiplying → the infection returns, with a higher proportion of resistant individuals |
@@ -146,7 +148,7 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 | Thinking resistance is caused by the antibiotic | Resistance is caused by **random mutations** that already exist in the bacterial population. The antibiotic simply selects for bacteria that have these mutations |
 | Saying "a bacterium becomes immune to an antibiotic" | Use the term **resistant**, not "immune". Immunity is a specific term used for the vertebrate immune system |
 | Writing "antibiotics work on the common cold" | The common cold is caused by a **virus**, so antibiotics are **ineffective** and should not be used |
-| Stopping a course of antibiotics early "to save them for next time" | This is dangerous – take the full **prescribed** course (**Beyond syllabus – mark scheme not yet verified**). **There is only one mechanism**: with symptoms improved, bacteria are still alive, and the **individuals that are relatively less sensitive to the drug are the ones most likely to survive and keep multiplying**, so the infection returns with a **higher proportion of resistant individuals** |
+| Stopping an antibiotic course early | Completing the prescribed course is accepted in the mark schemes checked. If treatment stops early, less-sensitive bacteria may survive and multiply, so the infection may return with a higher proportion of resistant individuals |
 | Confusing MRSA with a virus | MRSA is a **bacterium**, not a virus. It is a strain of *Staphylococcus aureus* that is resistant to methicillin and other antibiotics |
 | Not giving a reason for limiting antibiotic use | The key argument: reducing unnecessary use **reduces selection pressure**, so resistant strains are less likely to develop and spread |
 

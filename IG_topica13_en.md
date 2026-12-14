@@ -65,7 +65,7 @@ The urinary system filters blood and produces and excretes urine.
 
 > **Recognising the organs in a diagram of the urinary system (13.1 identify statement: locate top-to-bottom first, then check which tube it joins)**
 >
-> - **Recognising a kidney**: ① position – at the **back (dorsal) of the abdominal cavity**, one either side of the vertebral column, further back than the liver and stomach. ② shape – **bean-shaped** (a bean with one hollowed side), about a fist in size in an adult. ③ neighbours – the hollowed side (hilum) faces the vertebral column, and the renal artery, renal vein and ureter all enter/leave there. ④ most easily confused with the **adrenal gland** (a small cap sitting on top of the kidney – Beyond syllabus) and other abdominal glands: a kidney is a **single solid bean-shaped organ** and it must be continuous with a ureter.
+> - **Recognising a kidney**: ① position – at the **back (dorsal) of the abdominal cavity**, one either side of the vertebral column, further back than the liver and stomach. ② shape – **bean-shaped** (a bean with one hollowed side), about a fist in size in an adult. ③ neighbours – the hollowed side (hilum) faces the vertebral column, and the renal artery, renal vein and ureter all enter/leave there. ④ most easily confused with the **adrenal gland** (a small cap sitting on top of the kidney, assessed in 14.3 Core 2(a)) and other abdominal glands: a kidney is a **single solid bean-shaped organ** and it must be continuous with a ureter.
 > - **Recognising a ureter**: ① position – running **down and slightly inwards** from the hilum of the kidney to the bladder. ② shape – one **long, thin, straight tube** (far longer than the urethra). ③ neighbours – the **upper end joins the kidney, the lower end joins the back of the bladder**. ④ most easily confused with the **urethra**: a ureter runs "kidney → bladder", a urethra runs "bladder → outside", so **check whether it connects to the kidney or leads out of the body**.
 > - **Recognising the bladder**: ① position – **lowest part of the pelvis, on the midline**. ② shape – a **sac (an expandable bag)**, wide at the top and narrowing to an inverted cone/pear. ③ neighbours – two ureters enter at the top, one urethra leaves at the bottom centre. ④ most easily confused with the uterus (which lies behind the bladder in female diagrams): the bladder is a **thin-walled hollow sac** and **always has two ureters entering it**.
 > - **Recognising the urethra**: ① position – running **straight down from the base of the bladder** to the outside. ② shape – a short, straight single tube (longer in males, where it passes through the penis). ③ neighbours – **connected only to the bladder**, with no other tube joining it. ④ most easily confused with a ureter (see above): "**joined to the kidney = ureter, leads outside = urethra**".
@@ -169,19 +169,21 @@ In selective reabsorption, **all glucose**, **most water** and **some ions** are
 | **Selective reabsorption** | Renal tubules (especially PCT) | Reabsorb useful molecules (e.g., glucose) and most water back into blood | active transport, osmosis, etc. |
 | **Urine formation** | **Along the whole tubule** (the filtrate gradually becomes urine as it passes each region; it is finally **finalised/concentrated in the collecting duct**, then drains into the renal pelvis) | Excrete waste (urea, excess substances), regulate water balance | filtrate composition changes with reabsorption in each region; ADH further concentrates the urine in the collecting duct (**ADH is beyond syllabus**) |
 
+> **Diagram practice (0610/43 May/June 2023, Fig. 4.1, Q4(b))**: blood is filtered in glomerulus K. The tubule at L reabsorbs all the glucose and returns it to the blood in the capillaries at M. Some ions and most of the filtered water also return to the blood. Urine containing urea, excess water and excess ions flows through collecting duct N.
+
 #### 13.1.7.5 Composition of Blood Plasma, Filtrate and Urine (common Paper 4 question)
 
 > How to read the table (state the basis explicitly): the left-hand column is **blood plasma** in the **renal artery**, i.e. before filtration; "filtrate" is the fluid just formed inside the **capsular space** of Bowman’s capsule; "urine" is the final urine leaving the body.
 >
-> **Why plasma rather than whole blood**: the question asked in the exam is "compare **blood plasma**, filtrate and urine". If you compare whole blood instead, writing "blood cells: absent" for the filtrate and urine suggests that **ultrafiltration held the cells back** – but plasma contains no cells in the first place, so that row cannot exist in a plasma comparison. Keep the two ideas apart.
+> **Follow the question’s labels**: 0610/42 Oct/Nov 2024 Q3(a)(i) accepted either blood or plasma for fluid A. If a question asks about whole blood, include that blood cells are retained during filtration.
 
 | Component | Blood plasma (renal artery, before filtration) | Filtrate (in Bowman’s capsule) | Urine |
 | :--- | :--- | :--- | :--- |
 | **Proteins (large molecules)** | present (plasma proteins) | **absent** (molecules too large to be filtered out) | absent |
 | **Glucose** | present | present | **absent** (**all** of it is reabsorbed in the PCT) |
-| **Urea** | present | present | **concentration much higher** (urea is **not** reabsorbed, while water is, so it becomes concentrated) |
+| **Urea** | present | present | usually at a higher concentration because much of the filtered water is reabsorbed |
 | **Mineral salts / ions** | present | present | variable (reabsorbed according to need; the excess is left behind) |
-| **Water** | present | large amount | small amount (most of it is reabsorbed) |
+| **Water** | present | present | present. Most of the filtered water returns to the blood |
 
 > **If the question says whole blood instead**: blood cells are **also** absent from the filtrate and the urine, for the same reason – **they are too large to pass through the glomerular capillary wall and the wall of Bowman’s capsule**. Check whether the question says **blood plasma** or **whole blood** before deciding whether to mention blood cells.
 
@@ -189,9 +191,11 @@ Three conclusions (marked point by point in Paper 4):
 
 1. **Proteins never appear in the filtrate** because protein molecules are too large to pass through the glomerular capillary wall and the wall of Bowman’s capsule; on a **whole-blood** basis the blood cells are held back for the same reason (being even larger).
 2. **Healthy urine contains no glucose** because the PCT reabsorbs **all** of the glucose in the filtrate back into the blood by active transport; so **glucose in the urine (a positive urine test for glucose) indicates a blood glucose concentration that is too high, as in diabetes**.
-3. **Urea is not reabsorbed**, whereas most of the water is, so the **concentration of urea in urine is far higher than in plasma** (the filtrate is concentrated and the urea is "left behind").
+3. **Urea is excreted in urine**. As most of the filtered water is reabsorbed, the urea remaining in the fluid generally becomes more concentrated.
 
-> Only the level "reabsorbed by active transport / by osmosis" is required: Supplement 5(c) states explicitly that *details of these processes are not required*.
+> **Amount and percentage in 0610/42 Oct/Nov 2024 Q3(a)**: water made up **90%** of fluids A and B and **94%** of urine C in Table 3.1. Most of the original filtered water can be reabsorbed even when water accounts for a larger percentage of the smaller volume left. In a data question, use the figures provided.
+
+> **13.1 Supplement 5** requires an outline of what is filtered, reabsorbed and left in the urine. Transport mechanisms can help explain the process and can earn credit when relevant to the question.
 
 ---
 
@@ -228,12 +232,10 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 
 - **Removal of toxic metabolic waste**: accumulation of urea, CO₂ etc. disrupts normal cell function.
 
-  **Why urea is toxic (13.1 statement 9: `limited to` the toxicity of urea – this is the explain point you must be able to write)**
+  **Why urea must be excreted (13.1 Supplement 9)**
 
-  - **Where it comes from**: the liver **deaminates** excess amino acids → **urea** is produced. Amino acids cannot be stored, so the excess must be dealt with and urea is **produced continuously**.
-  - **Why it is harmful**: urea is a nitrogen-containing waste. It dissolves in the blood, **enters cells** and **interferes with enzyme-controlled metabolism**, and affects the normal functioning of cell membranes. The higher the concentration, the greater the interference.
-  - **Why it must be excreted**: urea is **not reused** by the body, so if the kidney does not remove it, it **accumulates** in the blood → metabolism in cells throughout the body is inhibited.
-  - **Answer chain (A → process → because → result)**: `urea is made in the liver by deamination → carried in the blood to the kidney → because urea is toxic and interferes with enzyme-controlled reactions → therefore the kidney must excrete it in urine, otherwise it accumulates in the blood and inhibits metabolism in all cells.`
+  - **State, 1 mark**: urea is toxic or harmful, as in 0610/43 May/June 2023 Q4(a)(iii).
+  - **Explain**: if the kidneys do not remove urea, it builds up in the blood and can harm the body.
 - **Maintaining homeostasis**: regulates body water, salt and pH balance.
 - **Preventing osmotic imbalance**: excretion of excess water and ions maintains normal cell osmotic pressure.
 - **Removing CO₂**: maintains blood pH stability (CO₂ dissolves to form carbonic acid, affecting pH).
@@ -260,7 +262,7 @@ The liver converts excess amino acids into urea and also synthesises proteins. T
 | **State** | one fact, no explanation | CO₂ excreted via the lungs; kidneys excrete urea, excess water and ions; urea is formed in the liver | turning a "state" into an essay and still omitting the fact |
 | **Describe** | the **sequence**/structure, with the keywords | nephron structure; the three steps of urine formation; the steps of deamination | "urine is formed" with no ultrafiltration → reabsorption → urine |
 | **Outline** | the skeleton of points only | the nephron and its blood vessels; (a)(b)(c) of urine formation | writing an outline as an unbroken paragraph |
-| **Explain** | **cause → consequence**, every link stated | why urea must be excreted (toxicity); why protein is absent from the filtrate | "urea is toxic" with no account of how it harms cells |
+| **Explain** | **cause → consequence**, every link stated | why urea must be excreted (toxicity); why protein is absent from the filtrate | omitting the consequence of urea building up when the question asks for an explanation |
 | **Identify (in diagrams)** | point to it and give the **name** | kidney, ureter, bladder, urethra; cortex and medulla | confusing ureter/urethra; judging cortex/medulla by shade alone, ignoring the striping |
 
 ---

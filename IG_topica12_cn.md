@@ -127,7 +127,7 @@ The ATP produced by respiration is used in the following seven essential energy�
 **实验设计**
 - **材料**：酵母菌悬液 + 葡萄糖溶液（提供底物）。
 - **自变量**：水浴温度（如 20 °C、30 °C、40 °C、50 °C、60 °C）。
-- **因变量**：单位时间内产生的气体量——**每分钟气泡数**，或用排水集气法测气体体积。
+- **因变量**：CO₂ 产生速率。用气体注射器量出单位时间内气体体积的变化。若气泡大小相近，也可用每分钟气泡数估算。
 - **控制变量**：酵母菌悬液的浓度与体积、葡萄糖浓度与体积、反应时间、pH。
 - **对照**：煮沸后冷却的酵母菌（酶已变性），预期几乎无气泡产生。
 
@@ -142,17 +142,16 @@ The ATP produced by respiration is used in the following seven essential energy�
 2. 最适温度之后要说 **denaturation（变性）**，不能说"酶被杀死"。
 3. 问"为何每次用相同体积的酵母悬液"时，答"保证**酶的量相同**"。
 
-#### 12.1.3.1 装置：如何真正制造「无氧」并检定 CO₂ (Set-up: making it truly anaerobic, and testing the CO₂)
+#### 12.1.3.1 装置：限制氧气进入并检定 CO₂ (Set-up: limiting oxygen entry and testing for CO₂)
 
-- **如何排除氧气**（不排氧，测到的就不是无氧呼吸）：反应瓶装满酵母菌悬液 + 葡萄糖溶液，**在液面上加一层薄油**（液体石蜡／食用油）把液面与空气隔开；也可用无氧气体（如氮气）先冲洗瓶内空间。
-- **⚠ 只"塞紧瓶塞"不算排除氧气**：瓶塞只挡住外界空气进来，**瓶内原有的空气与溶解在液体里的氧仍然存在**，酵母照样能做有氧呼吸——而这恰恰就是 12.1.3.4 描述的"净气体变化 ≈ 0"的情形。想让结果能归因于无氧呼吸，必须把**液相与气相里的氧都排掉**（加油层最简便）。
-- 不加这层油时，瓶内空气与溶解氧会让酵母**同时进行有氧呼吸**，产生的 CO₂ 来源混杂，速率无法归因于无氧呼吸。
+- **油层的作用**：在酵母与葡萄糖的混合液表面加一层薄油，防止氧气继续进入溶液。将反应瓶接到气体注射器，让产生的 CO₂ 能排入注射器。
+- **原有的氧气**：油层限制外界氧气进入，酵母仍可利用液体里原有的溶解氧。若要从计时开始就测无氧呼吸，应事先除去混合液中的溶解氧。
 - **CO₂ 如何检定**：把产生的气体通入**石灰水**（氢氧化钙溶液）→ 变**乳白／浑浊**（生成不溶的碳酸钙）；或用**碳酸氢盐指示剂**（hydrogencarbonate indicator）→ 随 CO₂ 增多由**红**变**橙**再变**黄**。
-- **顺带要排除的干扰**：气体的体积本身受温度影响（热胀冷缩），所以只能比较**同一温度下**"单位时间产生的气泡数／气体体积"，不能把不同水浴里同一时刻读到的体积直接当成速率的比较。
+- **比较不同温度**：待各组混合液达到各自的水浴设定温度后，用相同的计时方法和时间窗测量，计算 CO₂ 体积变化 ÷ 时间变化。尽量保持集气条件一致，包括注射器所在处的温度。
 
 #### 12.1.3.2 计时与重复：先在水浴中平衡温度，再计时；每个温度重复 3 次 (Equilibration and replicates)
 
-- **先平衡温度，再开始计时**：把装有酵母菌悬液的瓶**先放入设定温度的水浴约 5 分钟**，待悬液与水浴同温后，才加入葡萄糖（或才开始计时）。否则反应起始阶段液体还没到设定温度，测出的速率既不代表该温度，也无法重复。
+- **先平衡温度，再开始计时**：将酵母悬液和葡萄糖溶液分别放入水浴，待两者都达到设定温度后混合。混合后立即计时，反应瓶继续留在水浴中。
 - **每个温度重复 3 次取平均值**：同一温度做 **3 组平行**（3 次重复），用**平均值**作图／比较。目的：减小**随机误差**，并让个别异常值（漏气、气泡粘连）不至于毁掉整条曲线。
 - 若某一次重复与另两次差得远，应**查明原因后重做**，不能直接把"不好看"的数据删掉。
 
@@ -162,19 +161,17 @@ The ATP produced by respiration is used in the following seven essential energy�
 - **扣分点：把 min 写成 m**。`min` 是分钟，`m` 是米——`cm³ m⁻¹` 在量纲上根本不是速率，这种单位错误在 Paper 4/6 直接不给单位分。
 - 若题目要求换算成"每秒"，记住 **1 min⁻¹ = 1/60 s⁻¹**（数值要**除**以 60，不是乘）。
 
-**worked example（先把数算对，再谈单位）**：某温度下 **30 s** 内用排水集气法收到 **12 cm³** 气体。
+**真题例（0610/42，2024 年 5–6 月，Q1(c)(i)–(ii)）**：图 1.2 中气体注射器对应的读数为 **10 min 时 11 cm³**、**15 min 时 19 cm³**。
 
-- 速率 = 12 cm³ ÷ 30 s = **0.4 cm³ s⁻¹**
-- 换成每分钟：0.4 × 60 = **24 cm³ min⁻¹**（也可直接 12 ÷ 0.5 min = 24 cm³ min⁻¹）
-- 若题目要"气泡数"：数得 30 s 内 **9 个气泡** → 9 × 2 = **18 气泡 min⁻¹**
-- 反查：某组报"2 cm³ s⁻¹"，则 1 min 应收到 120 cm³ ——若图上液面明显不到这个量，说明单位或读数错了一处。
+- CO₂ 平均产生速率 = (19 − 11) ÷ (15 − 10) = **1.6 cm³ min⁻¹**。
+- Q1(c)(i) 的三分分别给读图、计算和单位。Q1(c)(ii) 接受「防止氧气进入」或「让 CO₂ 逸出」。
 
 #### 12.1.3.4 方法学提醒：有氧条件下「净气体变化 ≈ 0」 (Methodological warning: net gas change ≈ 0 under aerobic conditions)
 
 - 酵母以糖类为底物做**有氧呼吸**时，吸收的 O₂ 体积与放出的 CO₂ 体积**几乎相等**：`C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O`（1 分子葡萄糖消耗 6 分子 O₂、放出 6 分子 CO₂）。
-- 因此**有氧条件下净气体变化 ≈ 0**：**气泡计数／排水集气法在通气条件下不代表呼吸速率**，它们只会显示"几乎没有净气体变化"，把速率读成 0 或读成噪声。
-- 12.1.3 之所以能用气泡计数，前提正是 **12.1.3.1 已经把氧气排除**——此时只放出 CO₂ 而不消耗 O₂，气泡数（或气体体积）才与呼吸速率成正比。
-- 要测**有氧呼吸**速率，必须用**呼吸计（respirometer）直接测 O₂ 的消耗量**，而不是测气体总体积。（超纲拓展：呼吸计内放碱液吸收 CO₂ 的装置细节属 A-Level 内容，0610 只需掌握"测 O₂ 消耗"这个思路）
+- 在密闭装置中，葡萄糖有氧呼吸造成的气体净体积变化可能很小。读数接近零时，酵母仍可能在呼吸。
+- 在无氧条件下，CO₂ 产生速率可反映酵母的呼吸速率。气体注射器可直接测体积，气泡大小相近时也可计数估算趋势。
+- 若要测有氧呼吸速率，可用呼吸计测量氧气消耗速率。
 
 #### 12.1.3.5 亚甲基蓝褪色时间法 (Methylene blue decolourisation time)
 
@@ -198,7 +195,7 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 **Experimental design**
 - **Materials**: yeast suspension + glucose solution (substrate).
 - **Independent variable**: water-bath temperature (e.g. 20 °C, 30 °C, 40 °C, 50 °C, 60 °C).
-- **Dependent variable**: gas produced per unit time – **bubbles per minute**, or volume collected by displacement of water.
+- **Dependent variable**: the rate of CO₂ production, measured as the change in gas volume per unit time with a gas syringe. Bubbles per minute give an estimate if bubble sizes are similar.
 - **Controlled variables**: concentration and volume of yeast suspension, concentration and volume of glucose, reaction time, pH.
 - **Control**: yeast that has been boiled and cooled (enzymes denatured) – expect almost no bubbles.
 
@@ -213,17 +210,16 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 2. After the optimum, use the word **denaturation**; do not say the enzyme is "killed".
 3. "Why use the same volume of yeast suspension each time?" → to keep the **amount of enzyme** the same.
 
-**12.1.3.1 Set-up: making it truly anaerobic, and testing the CO₂**
+**12.1.3.1 Set-up: limiting oxygen entry and testing for CO₂**
 
-- **How to exclude oxygen** (without this you are not measuring anaerobic respiration): fill the reaction vessel with yeast suspension + glucose solution and **add a thin layer of oil** (liquid paraffin / cooking oil) on top of the liquid to seal it from the air; flushing the air space with an oxygen-free gas (e.g. nitrogen) works too.
-- **⚠ Simply stoppering the vessel does NOT exclude oxygen**: a stopper only keeps fresh air out – the air already inside the vessel and the oxygen **dissolved in the liquid** are still there, and the yeast will respire aerobically. That is exactly the situation described in 12.1.3.4 ("net gas change ≈ 0"). To attribute the result to anaerobic respiration you must remove the oxygen from **both the liquid and the gas space** (an oil layer is the simplest way).
-- Without the oil layer, the air in the vessel and the dissolved oxygen make the yeast respire **aerobically as well**, so the CO₂ produced has mixed origins and the rate cannot be attributed to anaerobic respiration.
+- **Oil layer**: cover the yeast and glucose mixture with a thin layer of oil to prevent oxygen from entering the solution. Connect the flask to a gas syringe so that the CO₂ produced can still escape into the syringe.
+- **Oxygen already present**: the oil limits entry of new oxygen. Any dissolved oxygen initially present can still be used by the yeast. If the aim is to measure anaerobic respiration from the start, use a mixture with dissolved oxygen removed.
 - **How to test for CO₂**: bubble the gas through **limewater** (calcium hydroxide solution) → it turns **milky / cloudy** (insoluble calcium carbonate forms); or use **hydrogencarbonate indicator** → as CO₂ increases it changes from **red** to **orange** to **yellow**.
-- **A related interference to rule out**: the volume of a gas depends on its temperature (it expands when warmed), so you may only compare "bubbles or volume produced per unit time **at the same temperature**"; never treat readings taken at the same moment in different water baths as a comparison of rates.
+- **Comparing temperatures**: once the mixtures have reached their respective water-bath temperatures, use the same timing procedure and interval for each run. Calculate ΔCO₂ volume ÷ Δtime and keep the gas collection conditions, including the temperature at the syringe, as similar as possible.
 
 **12.1.3.2 Equilibration and replicates: reach the set temperature first, then time; 3 repeats per temperature**
 
-- **Equilibrate the temperature before timing**: put the vessel of yeast suspension **into the water bath at the set temperature for about 5 minutes** first, and only add the glucose (or start the clock) once the suspension is at that temperature. Otherwise the liquid is not yet at the set temperature at the start, so the measured rate belongs to no particular temperature and cannot be repeated.
+- **Equilibrate before timing**: bring the yeast suspension and glucose solution separately to the set water-bath temperature. Mix them, keep the vessel in the bath and start timing as soon as they are mixed.
 - **Repeat each temperature 3 times and average**: run **3 parallel set-ups** (3 repeats) at every temperature and plot/compare the **mean**. Purpose: to reduce **random error** and stop a single outlier (leaking seal, coalescing bubbles) from ruining the whole curve.
 - If one repeat is far from the other two, **find the cause and repeat the run** – do not simply delete the data that "looks wrong".
 
@@ -233,19 +229,17 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 - **Mark-losing point: writing m instead of min.** `min` is minutes; `m` is metres – `cm³ m⁻¹` is not a rate at all in dimensional terms, and this kind of unit error scores no unit mark in Paper 4/6.
 - If the question asks for "per second", remember **1 min⁻¹ = 1/60 s⁻¹** (you must **divide** by 60, not multiply).
 
-**Worked example (get the arithmetic right before worrying about units)**: at one temperature, **12 cm³** of gas is collected by displacement of water in **30 s**.
+**Past-paper example (0610/42 May/June 2024, Q1(c)(i)–(ii))**: the gas syringe readings in Fig. 1.2 are **11 cm³ at 10 min** and **19 cm³ at 15 min**.
 
-- Rate = 12 cm³ ÷ 30 s = **0.4 cm³ s⁻¹**
-- Per minute: 0.4 × 60 = **24 cm³ min⁻¹** (equivalently 12 ÷ 0.5 min = 24 cm³ min⁻¹)
-- If the question wants bubbles: **9 bubbles** counted in 30 s → 9 × 2 = **18 bubbles min⁻¹**
-- Check back: if a group reports "2 cm³ s⁻¹", then 1 min should give 120 cm³ – if the liquid level in the diagram is nowhere near that, either the unit or the reading is wrong.
+- Mean CO₂ production rate = (19 − 11) ÷ (15 − 10) = **1.6 cm³ min⁻¹**.
+- Q1(c)(i) awards three marks for the graph readings, calculation and unit. Q1(c)(ii) accepts preventing oxygen entry or allowing CO₂ to escape.
 
 **12.1.3.4 Methodological warning: net gas change ≈ 0 under aerobic conditions**
 
 - When yeast respires **aerobically** on a carbohydrate substrate, the volume of O₂ taken in is **almost equal** to the volume of CO₂ given out: `C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O` (1 glucose uses 6 O₂ and releases 6 CO₂).
-- So **under aerobic conditions the net gas change ≈ 0**: **bubble counting / gas collection by displacement of water does not measure the rate of respiration** when air is present – it shows only "almost no net gas change", and the rate reads as 0 or as noise.
-- Bubble counting works in 12.1.3 only because **12.1.3.1 has already excluded oxygen** – now CO₂ is released but no O₂ is used up, so the bubble count (or gas volume) is proportional to the rate of respiration.
-- To measure the rate of **aerobic** respiration you must use a **respirometer to measure O₂ uptake directly**, not the total gas volume. (Beyond syllabus: the details of a respirometer and the use of an alkali to absorb CO₂ are A-Level content; for 0610 you only need the idea "measure O₂ uptake".)
+- In a closed system, aerobic respiration of glucose can therefore cause little net change in gas volume. A reading near zero can occur even while the yeast is respiring.
+- Under anaerobic conditions, the rate of CO₂ production is an indicator of the rate of yeast respiration. A gas syringe measures volume directly. Bubble counting approximates the trend when bubbles are of similar size.
+- To measure aerobic respiration, for example, use a respirometer to measure oxygen uptake.
 
 **12.1.3.5 Methylene blue decolourisation time**
 
@@ -497,7 +491,7 @@ Bubble counting only works for the **gas-producing** anaerobic respiration of ye
 3. **肝脏进行有氧呼吸分解乳酸**
    - 在肝脏细胞中，乳酸被氧气氧化。
    - 一部分乳酸被彻底分解为**二氧化碳和水**，并释放能量（这些能量部分被肝脏利用，部分以热的形式散发）。
-   - **口径提示**：按 0610 的考纲口径（12.3 Supplement 7 限定 (a)(b)(c)），这一步只要求写到"**乳酸在肝细胞中被有氧呼吸分解**"；乳酸再转化为葡萄糖/糖原属于超纲内容，不要求掌握。
+   - **考纲与评分**：12.3 Supplement 7 要求写乳酸在肝中被有氧呼吸分解。0610/43（2024 年 10–11 月）Q4(b)(iii) 的评分标准也接受「乳酸转化为葡萄糖」作为其中一个给分点。
 
 这就是为何在短跑冲刺后，虽然已经停止奔跑，但心跳和呼吸仍会持续快速一段时间——身体正在积极地偿还这笔“氧债”。只有当乳酸从血液中清除、身体各组织恢复到静息状态，心跳和呼吸才能回到正常水平。
 
@@ -527,7 +521,7 @@ When exercise stops, the following three processes occur simultaneously until th
 3. **The liver carries out aerobic respiration of lactic acid**
    - In liver cells, lactic acid is oxidised using oxygen.
    - Some of the lactic acid is completely broken down to **carbon dioxide and water**, releasing energy (some of which is used by the liver, the rest is given off as heat).
-   - **Scope note**: in the 0610 syllabus (12.3 Supplement 7 is `limited to` (a)(b)(c)), this step only needs to reach "**lactic acid is respired aerobically in the liver**"; converting lactic acid back into glucose/glycogen is beyond the syllabus and is not required.
+   - **Syllabus and marking**: 12.3 Supplement 7 specifies aerobic respiration of lactic acid in the liver. In 0610/43 Oct/Nov 2024 Q4(b)(iii), the mark scheme also accepted conversion of lactic acid to glucose for one marking point.
 
 This is why, after a sprint, even though you have stopped running, your heart rate and breathing remain rapid for some time — the body is actively repaying this “oxygen debt”. Only when the lactic acid has been cleared from the blood and all tissues have returned to their resting state can heart rate and breathing return to normal.
 
@@ -601,15 +595,15 @@ The following comparison table is essential for clearly distinguishing between t
 </details>
 
 ### Paper 4（结构题）
-- **酵母温度实验（Core 2）**：自变量（温度）／因变量（每分钟气泡数或气体体积）／控制变量／对照（煮沸后冷却的酵母）／最适温度后 **denaturation（变性）** 的机制／曲线 **先升后降**，均为固定得分点。
-- **氧债（Supplement 7(a)(b)(c)）**：必须写出三步——① 心率仍维持较高（把乳酸经血液运到肝）；② 呼吸仍深而快（供氧）；③ 肝内把乳酸 **有氧分解**（只写到这一步；"再转回葡萄糖／糖原"属超纲，不要求也不建议写）。
+- **酵母温度实验（Core 2）**：联系水浴温度与 CO₂ 产生速率。设计题要写清变量控制与速率的比较方法。解释高温下速率降低时，将酶变性和活性位点形状改变联系起来。
+- **氧债（Supplement 7(a)–(c)）**：按题干选用下列给分点。心率仍较高，乳酸经血液运到肝脏。呼吸仍深而快，提供氧气。乳酸在肝脏中被有氧呼吸分解。
 - **有氧 vs 无氧对比**：至少覆盖「是否需要氧气／发生场所／分解程度／终产物／能量多少」五个维度。
 
 <details markdown="1">
 <summary>English version — Paper 4 (Structured Questions)</summary>
 
-- **Yeast temperature investigation (Core 2)**: independent variable (temperature) / dependent variable (bubbles per minute or gas volume) / controlled variables / control (boiled then cooled yeast) / the mechanism of **denaturation** above the optimum / the **rise-then-fall** curve – all are standard mark-scheme points.
-- **Oxygen debt (Supplement 7(a)(b)(c))**: all three steps must appear – ① heart rate stays high (lactic acid transported in the blood to the liver); ② breathing stays deep and fast (supplying oxygen); ③ **aerobic** breakdown of lactic acid in the liver (stop there – converting lactic acid back to glucose/glycogen is beyond the syllabus and should not be added).
+- **Yeast temperature investigation (Core 2)**: link water-bath temperature to the rate of CO₂ production. For planning questions, describe the controls and how you compare rates. When explaining a fall in rate at high temperature, link enzyme denaturation to the change in active-site shape.
+- **Oxygen debt (Supplement 7(a)–(c))**: for a question about recovery, use the points relevant to the question. Continued fast heart rate carries lactic acid in the blood to the liver. Continued deeper, faster breathing supplies oxygen. Lactic acid is respired aerobically in the liver.
 - **Aerobic vs anaerobic comparison**: cover at least oxygen requirement / site / degree of breakdown / end products / energy yield.
 
 </details>

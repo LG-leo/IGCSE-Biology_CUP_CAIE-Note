@@ -1,4 +1,4 @@
-# IGCSE Biology: Topics 8 and 14-20 with Exam-Style Questions and Mark Schemes
+# IGCSE Biology: Topics 8 and 14-21 with Exam-Style Questions and Mark Schemes
 
 I can't reproduce actual CAIE past paper text because it is copyrighted. Instead, these are **original questions written in the CAIE style**, with mark schemes in the same format (one ✓ = one mark). Each one also has a short note on how the marks are earned.
 
@@ -140,9 +140,8 @@ If you want to go through a real paper, tell me the code (e.g. 0610/42/M/J/23) a
 **Q2.** State two differences between mitosis and meiosis. **[2]**
 
 **Mark scheme (any two):**
-- ✓ Mitosis gives 2 cells, meiosis gives 4
 - ✓ Mitosis gives genetically identical cells, meiosis gives genetically different cells
-- ✓ Mitosis gives diploid cells, meiosis gives haploid cells
+- ✓ Mitosis maintains chromosome number, while meiosis halves it from diploid to haploid
 - ✓ Mitosis is for growth/repair, meiosis is for gamete production
 
 ---
@@ -165,19 +164,19 @@ If you want to go through a real paper, tell me the code (e.g. 0610/42/M/J/23) a
 **Mark scheme:**
 - ✓ Select cows with high milk yield and bulls from high-yielding mothers
 - ✓ Breed them together
-- ✓ Select the best offspring and breed again
+- ✓ Select high-yielding daughters and use them as parents for the next generation
 - ✓ Repeat over many generations
 
 ---
 
 ## Topic 19: Organisms and their environment
 
-**Q1.** Explain why there are rarely more than five trophic levels in a food chain. **[3]**
+**Q1.** Explain why food chains usually have fewer than five trophic levels. **[3]**
 
 **Mark scheme:**
-- ✓ Energy is lost at each level (only about 10% is passed on)
-- ✓ Lost through respiration/heat, uneaten parts, and waste (egestion/excretion)
-- ✓ Not enough energy remains to support another level
+- ✓ Only part of the energy at each trophic level passes to the next level
+- ✓ Energy is transferred to the environment as heat during respiration, or remains in uneaten or undigested material
+- ✓ After several transfers, too little energy remains to support a higher trophic level
 
 **Q2.** Describe how carbon dioxide is removed from and returned to the atmosphere. **[4]**
 
@@ -185,11 +184,13 @@ If you want to go through a real paper, tell me the code (e.g. 0610/42/M/J/23) a
 - ✓ Removed by photosynthesis
 - ✓ Returned by respiration (plants, animals, microorganisms)
 - ✓ Returned by combustion of fossil fuels/wood
-- ✓ Returned by decomposition by bacteria and fungi
+- ✓ Returned when decomposers such as bacteria and fungi respire as they break down dead material
 
 **Q3.** The population of bacteria in a flask rises slowly, then rapidly, then levels off. Suggest why it levels off. **[2]**
 
-**Mark scheme (any two):** ✓ nutrients/food run out ✓ toxic waste accumulates ✓ space/oxygen is limiting, so the death rate equals the birth rate
+**Mark scheme:**
+- ✓ One relevant limiting factor, such as nutrients becoming scarce or waste accumulating
+- ✓ Cells divide and die at about the same rate, so population size stays approximately constant
 
 ---
 
@@ -198,17 +199,54 @@ If you want to go through a real paper, tell me the code (e.g. 0610/42/M/J/23) a
 **Q1.** Explain how fertiliser runoff from a farm can kill fish in a nearby lake. **[5]**
 
 **Mark scheme:**
-- ✓ Nitrates (fertiliser) wash into the lake and cause algae to grow rapidly (algal bloom)
-- ✓ Algae block light, so submerged plants cannot photosynthesise and die
-- ✓ Dead plants/algae are decomposed by bacteria
-- ✓ Bacteria use up the oxygen (aerobic respiration)
-- ✓ Fish die from lack of oxygen
+- ✓ Fertiliser runoff increases the availability of nitrate and other nutrient ions in the lake
+- ✓ Algae and other producers grow rapidly
+- ✓ Decomposition increases when producers die
+- ✓ Increased aerobic respiration by decomposers reduces dissolved oxygen
+- ✓ Fish die because they do not have enough dissolved oxygen
 
-**Tip:** this chain is one of the most commonly asked questions. Marks are lost for writing "the fertiliser poisons the fish". The real cause is **oxygen depletion**.
+**Additional explanation.** A dense algal bloom can shade submerged plants. Reduced photosynthesis can cause them to die, providing more material for decomposers. This explanation was accepted in 0610/41 O/N/25 Q3(c).
 
 **Q2.** Describe two undesirable effects of deforestation. **[2]**
 
-**Mark scheme (any two):** ✓ habitat loss/extinction/reduced biodiversity ✓ soil erosion/flooding ✓ less CO₂ taken up, so more global warming ✓ disruption of the water cycle
+**Mark scheme (any two distinct effects):**
+- ✓ Loss of forest habitat reduces biodiversity and can lead to extinction
+- ✓ Fewer roots hold the soil in place, so rain can wash it away
+- ✓ More rainwater runs off the land, increasing the risk of flooding
+- ✓ Fewer trees remove carbon dioxide by photosynthesis, so atmospheric carbon dioxide increases
+
+---
+
+## Topic 21: Biotechnology and genetic modification
+
+**Q1.** A student wants to find out how water temperature affects the removal of an egg stain by a biological washing powder. Give one variable to keep constant, describe one way to compare stain removal, and explain why excessive heat may reduce the powder’s effectiveness. **[3]**
+
+**Mark scheme:**
+- ✓ Keep one relevant factor the same, such as washing time, type and amount of stain, or detergent concentration
+- ✓ Measure the remaining stained area or compare all samples with the same colour scale
+- ✓ Excessive heat denatures the enzyme, changing the shape of its active site and reducing its activity
+
+**Q2.** Explain how lactase is used to make lactose-free milk for people who are lactose intolerant. **[3]**
+
+**Mark scheme:**
+- ✓ Lactase breaks down lactose in the milk
+- ✓ The products are glucose and galactose
+- ✓ Lactose is broken down before the milk is drunk, so the person does not have to digest the lactose themselves
+
+**Q3.** Explain why a fermenter has a cooling jacket and a stirrer. **[3]**
+
+**Mark scheme:**
+- ✓ Respiration by microorganisms releases heat, which the cooling jacket removes
+- ✓ Maintaining a suitable temperature allows their enzymes to function effectively
+- ✓ The stirrer distributes the contents evenly, for example nutrients or dissolved oxygen
+
+**Q4.** A maize variety has been genetically modified to resist an insect pest. Suggest two things to check by growing the crop for several generations before release. **[2]**
+
+**Mark scheme (any two):**
+- ✓ Whether offspring inherit and express the insect-resistant trait
+- ✓ Whether yield or crop quality is suitable
+- ✓ Whether plants grow well in the intended conditions
+- ✓ Whether the modification has unexpected effects
 
 ---
 

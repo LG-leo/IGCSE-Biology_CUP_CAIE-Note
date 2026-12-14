@@ -61,7 +61,7 @@ Efficient gas exchange in the alveoli requires the following four features:
 
 > 潮湿表面：肺泡内表面覆盖一层薄薄的液体，气体必须先溶解在这层液体中才能扩散，因此溶解后扩散 **速度快得多**。
 
-> 这五行不是五个孤立的事实：前两行改的是公式里的**表面积**和**厚度**，后三行（湿润、毛细血管网、通气）都在维护**浓度差**。答题时先说清「这一条改动了公式里的哪一项」，就不会只写「有很多肺泡」而拿不到 explain 的分。
+> **考纲四项**：大表面积、薄表面、良好的血液供应和良好的通气。湿润表面帮助气体溶解，可作为解释。
 
 <details markdown="1">
 <summary>English version — 11.1.2</summary>
@@ -74,7 +74,7 @@ Efficient gas exchange in the alveoli requires the following four features:
 | **Rich capillary network** | Hundreds of capillaries around each alveolus | Continuously take away O₂ and bring CO₂ | maintains steep concentration gradient |
 | **Ventilation** | Breathing movements renew air | Keeps alveolar O₂ high, CO₂ low | maintains concentration gradient |
 
-> These five rows are not five isolated facts: the first two change the **surface area** and the **thickness** in the expression above, and the last three (moist lining, capillary network, ventilation) all work to maintain the **concentration difference**. In an answer, say which term of the expression each feature changes – that is what "explain" is asking for.
+> **Four syllabus features**: large surface area, thin surface, good blood supply and good ventilation. The moist surface helps gases dissolve and can support an explanation.
 
 </details>
 
@@ -111,7 +111,7 @@ Efficient gas exchange in the alveoli requires the following four features:
 
 - **Good blood supply** continuously removes oxygenated blood and brings deoxygenated blood, **maintaining the steep concentration gradient** for both gases.
 
-> **Paper 4 template**: “Good blood supply maintains a steep concentration gradient, so oxygen diffuses rapidly into the blood and carbon dioxide diffuses rapidly out.”
+> **Paper 4 answer**: Muscles respire faster during exercise → blood CO₂ concentration increases → the brain detects the change → breathing becomes faster and deeper. 0610/43 O/N/23 Q3(c)(iii) also accepted a fall in blood pH and nerve impulses from the brain to the diaphragm or intercostal muscles.
 
 ---
 
@@ -275,7 +275,7 @@ In **quiet** exhalation the internal intercostals take **no part** – quiet exh
 
 | 气体 | 吸入气（大气） | 呼出气 | 差异原因 |
 | :--- | :--- | :--- | :--- |
-| **氧气 (O₂)** | 约 21% | **约 16%** | 被组织细胞用于呼吸作用 |
+| **氧气 (O₂)** | 约 21% | **约 16%** | 被组织细胞用于有氧呼吸 |
 | **二氧化碳 (CO₂)** | 约 0.04% | **约 4%** | 细胞呼吸作用的废物 |
 | **水蒸气 (H₂O)** | 较低，且随环境温湿度变化 | **饱和 (saturated)**（37 ℃ 下已达饱和，不再给百分比） | 空气流经呼吸道时被加温至近体温并蒸发加湿，故呼出气已达饱和 |
 | **氮气 (N₂)** | 约 78% | 约 78% | 惰性气体，不被利用 |
@@ -285,7 +285,7 @@ In **quiet** exhalation the internal intercostals take **no part** – quiet exh
 #### 11.1.7.2 成分差异的原因解释 (Differences in composition explained)（Supplement）
 
 - 当空气到达肺泡时，O₂ 扩散进入血液（用于细胞呼吸），因此呼出气中 O₂ **减少**。
-- 细胞呼吸产生的 CO₂ 扩散进入血液，运输到肺部，再从肺泡扩散进入呼吸道，因此呼出气中 CO₂ **增加**。
+- 细胞呼吸产生的 CO₂ 扩散进入血液，运输到肺部，再从血液扩散进入肺泡，再随呼气排出，因此呼出气中 CO₂ **增加**。
 - **水蒸气增加**的因果链是：呼吸道黏膜和肺泡表面**都覆盖着一层液体** → 空气流过时，这层液体**蒸发**成水蒸气混进空气里 → 同时空气被加温到接近体温（约 37 ℃），而**温度越高，空气能容纳的水蒸气越多** → 到肺泡时空气已被「加满」到饱和。所以呼出气的水蒸气必然多于（通常较干冷的）吸入气。写「空气被加湿，所以水蒸气多」是同义反复、不给分；得分点是**液面蒸发**与**升温提高容纳量**这两环。
 
 #### 11.1.7.3 用石灰水检测 CO₂ (Testing for CO₂ with limewater)
@@ -296,7 +296,7 @@ In **quiet** exhalation the internal intercostals take **no part** – quiet exh
 
 **阳性结果**：石灰水由清澈变 **乳白色/浑浊**。
 
-**化学原理（Paper 4 要写得出）**：
+**化学原理（辅助理解）**：
 
 ```
 CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O
@@ -314,14 +314,14 @@ CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O
 | 步骤 | 做法 |
 | :--- | :--- |
 | **① 准备两管** | 取两支**相同**的试管，各装**等量、等浓度**的**新鲜**石灰水（例：同一瓶石灰水、用同一量筒各量 10 cm³），并让两管**液面高度一致**（可在管外壁划线作标记） |
-| **② 分别接气** | **A 管接吸入气**（受试者对着导管**吸气**，或用大注射器先抽取室内空气再缓慢推入），**B 管接呼出气**（同一受试者向管内**呼气**）；两管用**同一套装置、同一管径、导管插入液面同一深度** |
-| **③ 通入等量气体** | 受试者**同样呼吸 10 次**（或用注射器各推入**等体积**气体，如各 100 cm³），推入／呼出的**速度也保持一致** |
+| **② 分别接气** | **A 管接吸入气**（用气体注射器取室内空气，再缓慢通入石灰水），**B 管接呼出气**（先收集呼出气，再用气体注射器缓慢通入石灰水）；两管用**同一套装置、同一管径、导管插入液面同一深度** |
+| **③ 通入等量气体** | 用注射器以**相同速度**分别通入**等体积**的两种气体 |
 | **④ 观察并记录** | 记录**变浑浊所需的时间 (s)**，或**使石灰水变浑浊所需的气泡数**；比较 A、B 两管。B 管浑浊得快／气泡数少 → 呼出气 CO₂ 浓度更高 |
 
 | 控制变量 | 为什么要控制 |
 | :--- | :--- |
 | **同一受试者** | 不同人的代谢率不同，呼出气 CO₂ 浓度也不同 → 两管无法比较 |
-| **同一呼吸频率与深度**（同样 10 次、同样速度） | 通气量不同 → 通进石灰水的 CO₂ 总量不同，时间长短就不能反映浓度 |
+| **气体体积和流速相同** | 通气量不同 → 通进石灰水的 CO₂ 总量不同，时间长短就不能反映浓度 |
 | **同一管径与液面高度**（等量等浓度石灰水） | 石灰水的体积与液柱高度决定"变浑浊"所需的 CO₂ 量 → 直接决定耗时长短 |
 
 > ⚠ **结论只能怎么写**：吸入气的 CO₂ 很低但**非零**（约 0.04%），通入**足够多**气泡后 A 管**同样会变浑浊，只是慢得多**（见 11.1.7.3）。因此结论只能说"**B 管比 A 管快**（或用的气泡数更少）"，**不能**说"吸入气不能使石灰水变浑浊"。
@@ -352,7 +352,7 @@ CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O
 - **Method**: bubble exhaled air through limewater.
 - **Positive result**: turns from colourless to **milky/cloudy**.
 
-**The chemistry (you must be able to write this on Paper 4)**:
+**The chemistry (for understanding the observation)**:
 
 ```
 CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O
@@ -369,14 +369,14 @@ Bubbling exhaled air through limewater once only gives a **qualitative** result.
 | Step | What to do |
 | :--- | :--- |
 | **① Prepare two tubes** | Take two **identical** test tubes and put **equal volumes of the same concentration** of **fresh** limewater in each (e.g. 10 cm³ measured from the same bottle with the same measuring cylinder); make the **liquid levels equal** (mark the level on the outside of each tube) |
-| **② Connect the gas** | **Tube A = inspired air** (the subject **breathes in** through the delivery tube, or air is drawn into a large syringe and slowly pushed through); **Tube B = expired air** (the same subject **breathes out** through the tube); use the **same apparatus, same tube diameter, same depth of tube below the surface** for both |
-| **③ Pass equal amounts of gas** | The subject breathes **10 times in each case** (or equal volumes, e.g. 100 cm³ each, are pushed in with a syringe), at the **same rate** |
+| **② Connect the gas** | **Tube A = inspired air** (use a gas syringe to bubble room air through the limewater); **Tube B = expired air** (collect exhaled air separately, then use a gas syringe to bubble it through the limewater); use the **same apparatus, same tube diameter, same depth of tube below the surface** for both |
+| **③ Pass equal amounts of gas** | Use the syringes to pass **equal volumes** of the two samples at the **same rate** |
 | **④ Observe and record** | Record the **time taken to turn cloudy (s)** or the **number of bubbles needed to turn the limewater cloudy**; compare A and B. Tube B turning cloudy sooner / needing fewer bubbles → higher CO₂ concentration in expired air |
 
 | Controlled variable | Why it must be controlled |
 | :--- | :--- |
 | **Same subject** | Different people have different metabolic rates and therefore different CO₂ concentrations in expired air → the tubes would not be comparable |
-| **Same breathing rate and depth** (same 10 breaths at the same speed) | A different volume of air passed through means a different total amount of CO₂, so the time taken would no longer reflect concentration |
+| **Same gas volume and flow rate** | A different volume of air passed through means a different total amount of CO₂, so the time taken would no longer reflect concentration |
 | **Same tube diameter and liquid level** (equal volume and concentration of limewater) | The volume and height of limewater determine how much CO₂ is needed to turn it cloudy, and hence how long it takes |
 
 > ⚠ **How the conclusion may be worded**: inspired air contains **very little CO₂ but not zero** (~0.04%), so after **enough** bubbles tube A **also turns cloudy — just much more slowly** (see 11.1.7.3). The conclusion may therefore only say "**tube B turns cloudy faster** (or needs fewer bubbles) than tube A" — it must **not** say "inspired air cannot turn limewater cloudy".
@@ -411,7 +411,7 @@ Bubbling exhaled air through limewater once only gives a **qualitative** result.
 6. 膈肌和肋间肌的收缩 **频率增加、幅度增大**
 7. 结果：**呼吸深度和频率都增加** → 更多 O₂ 被吸收，更多 CO₂ 被清除
 
-> ⭐ **Paper 4 答题模板**：答案必须包含以下关键词：**carbon dioxide increases → pH decreases → chemoreceptors in brain detect → send impulses to diaphragm and intercostal muscles → rate and depth of breathing increase**。
+> ⭐ **Paper 4 答题模板**：运动时肌肉呼吸作用加快 → 血液中 CO₂ 浓度升高 → 大脑检测到变化 → 呼吸变快、变深。0610/43 O/N/23 Q3(c)(iii) 也接受血液 pH 下降、大脑向膈肌或肋间肌发送神经冲动等解释。
 
 #### 11.1.8.3 实验：体力活动对呼吸频率与深度的影响 (Investigate, Core 5)
 
@@ -500,7 +500,7 @@ minute ventilation (dm³ min⁻¹) = breathing rate (breaths min⁻¹) × tidal 
 
 During exercise, muscle cells respire more → **more CO₂ produced** → CO₂ diffuses into blood → CO₂ combines with water to form carbonic acid (H₂CO₃) → **blood pH decreases** (becomes slightly more acidic) → **chemoreceptors in the medulla** (brain) detect the change → send nerve impulses to **diaphragm and intercostal muscles** → muscles contract more **frequently and forcefully** → **rate and depth of breathing increase**.
 
-> **Paper 4 template**: “Increased CO₂ → pH decrease → chemoreceptors in brain detect → impulses to diaphragm and intercostal muscles → rate and depth increase → more O₂ taken in, more CO₂ removed.”
+> **Paper 4 answer**: Muscles respire faster during exercise → blood CO₂ concentration increases → the brain detects the change → breathing becomes faster and deeper. 0610/43 O/N/23 Q3(c)(iii) also accepted a fall in blood pH and nerve impulses from the brain to the diaphragm or intercostal muscles.
 
 **11.1.8.3 Investigation: effect of physical activity on rate and depth of breathing (Core 5)**
 
@@ -690,7 +690,7 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 - [ ] List the main components of inspired and expired air with typical percentages
 - [ ] (**Supplement**) Explain the differences in composition (O₂ falls, CO₂ and water vapour rise)
 - [ ] Describe the limewater test for CO₂ and its positive result
-- [ ] Design a **controlled two-tube** experiment comparing inspired and expired air (equal volume/concentration of limewater, same subject and apparatus, same 10 breaths, compare time to turn cloudy / bubble count) and state 3 controlled variables
+- [ ] Design a **controlled two-tube** experiment comparing inspired and expired air (equal volume/concentration of limewater, same apparatus and equal gas volumes and flow rates, compare time to turn cloudy / bubble count) and state 3 controlled variables
 
 </details>
 
@@ -811,7 +811,7 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 | **慢性支气管炎** | 焦油、烟气 | 焦油**麻痹并破坏气道纤毛**（对照 11.1.9 的粘液‑纤毛清除系统）→ 纤毛摆动减弱、**清除率下降** → 粘液与颗粒**滞留堆积**在气道 → 同时气道慢性炎症使杯状细胞增生、粘液分泌更多 → 长期咳嗽、痰多、易反复感染 |
 | **肺气肿** | 烟气中的颗粒物 | 炎症 → 巨噬细胞释放弹性蛋白酶 → 肺泡壁被破坏 → 肺泡融合 → 表面积减少 → 气体交换效率下降 |
 | **肺癌** | 焦油中的致癌物（如苯并芘） | 细胞 DNA 突变不受控制 → 癌细胞形成 → 肿瘤生长 |
-| **心血管疾病** | 尼古丁、一氧化碳 | 一氧化碳与血红蛋白结合（不可逆），降低携氧能力；尼古丁使血管收缩、心率加快、血压升高 |
+| **心血管疾病** | 尼古丁、一氧化碳 | 一氧化碳与血红蛋白结合，降低携氧能力；尼古丁使血管收缩、心率加快、血压升高 |
 
 ####  烟草烟雾中的主要有害物质 (Harmful substances in tobacco smoke)
 
@@ -838,7 +838,7 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 | **Chronic bronchitis** | tar, smoke | tar **paralyses and destroys the cilia** (compare the mucus–cilia escalator in 11.1.9) → cilia beat weakly, **clearance falls** → mucus and particles **collect and stagnate** in the airways; chronic inflammation also makes goblet cells multiply and secrete more mucus → persistent cough, sputum, repeated infections |
 | **Emphysema** | particulates in smoke | inflammation → release of elastase by macrophages → breakdown of alveolar walls → reduced surface area → breathlessness |
 | **Lung cancer** | carcinogens in tar (e.g. benzopyrene) | DNA mutation in lung cells → uncontrolled cell division → tumour |
-| **Cardiovascular effects** | nicotine, carbon monoxide | CO binds to haemoglobin (irreversibly) reducing oxygen‑carrying capacity; nicotine causes vasoconstriction and raises blood pressure |
+| **Cardiovascular effects** | nicotine, carbon monoxide | CO binds to haemoglobin reducing oxygen‑carrying capacity; nicotine causes vasoconstriction and raises blood pressure |
 
 **Harmful substances in tobacco smoke**
 

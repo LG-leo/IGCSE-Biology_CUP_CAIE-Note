@@ -2,7 +2,7 @@
 
 > **重要说明**
 
-> 本文档严格依据 **CAIE 2026–2028 年教学大纲**（第 15 节，第 33 页）编写。15.1 的 **Core 4 条**（药物定义、抗生素治疗细菌感染、耐药性降低效力、抗生素不作用于病毒）属 **Paper 1（选择题）／Paper 3（理论题）** 范围；**Supplement 1 条**（仅在必要时使用抗生素以限制耐药菌）另需应付 **Paper 2／Paper 4**。本资料专为首次系统学习与深入理解而设计，提供详尽的解释、常见的误解辨析以及与现实生活的联系。
+> 本文档严格依据 **CAIE 2026–2028 年教学大纲**（第 15 节，第 33 页）编写。15.1 的 **Core 4 条**适用于 Core 试卷，也会在 Extended 试卷中考查；**Supplement 1 条**属于 Extended 要求，重点对应 Paper 2／Paper 4。本资料专为首次系统学习与深入理解而设计，提供详尽的解释、常见的误解辨析以及与现实生活的联系。
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -135,6 +135,8 @@ Whether an antibiotic works depends on the **type of pathogen**, not on the symp
 
 ### 15.1.4 限制耐药菌的产生 (Limiting the development of resistant bacteria)（Supplement）
 
+> **真题校正**：已核对的评分标准还接受“按医嘱完成疗程”“避免给病毒感染使用抗生素”“轮换抗生素”“联合使用抗生素”“减少畜牧业使用”和“隔离、卫生以减少传播”等措施。这些是答题时可使用的措施，不需要把它们当作 15.1 的额外条文。
+
 通过 **仅在必要时使用抗生素**，可以减缓抗生素耐药性的产生和传播。
 
 **条文动词是 Explain，只写"每次用药都施加选择压力，所以少用就好"只有断言、没有过程，拿不到 explanation 分。完整的链是**：
@@ -150,7 +152,7 @@ Whether an antibiotic works depends on the **type of pathogen**, not on the symp
 
 **限制抗生素耐药性产生的方法：**
 1. **仅在医生处方抗生素时服用**，用于治疗细菌感染。不要为病毒感染（如感冒、流感）服用抗生素。
-2. **按医生处方用足疗程**（**超纲拓展｜MS 待核**：0610 的 15.1 条文里没有这一条，但历年答案常用它，所以保留并按下面口径写）——症状好转就停，体内仍有细菌存活（其中**对药物相对不敏感的个体更容易活下来**）→ 它们继续繁殖 → 感染**复发**，而且复发时菌群中**耐药个体的比例更高**。注意两点：① **不要**写成"以确保所有细菌被杀死"——体内细菌不可能被全部杀光（正常菌群也占一部分），这样写既不准确也解释不了耐药性为何上升；② 措辞用"**按医嘱用足处方疗程**"，不要写成"必须吃完全部药片"。
+2. **按医生处方用足疗程**（真题评分标准接受）——症状好转就停，体内仍有细菌存活，其中较不敏感的个体更容易存活并繁殖，感染可能复发且耐药个体比例升高。措辞用"**按医嘱用足处方疗程**"，不要写成"必须吃完全部药片"。
 3. **只在医生处方时使用**——不为病毒感染服用抗生素（不必要的用药会加剧耐药性）。
 
 **例子——MRSA：**
@@ -158,10 +160,10 @@ Whether an antibiotic works depends on the **type of pathogen**, not on the symp
 
 | 关键考点 | 解释 |
 | :--- | :--- |
-| 抗生素能杀死细菌，而非病毒 | 因为抗生素靶向的结构（如细胞壁）是病毒所不具备的 |
+| 抗生素能杀死细菌，而非病毒 | 抗生素作用于细菌的结构或过程；病毒没有相同的细胞结构，抗生素因此不能治疗病毒感染 |
 | 耐药性是由随机突变引起的 | 当暴露于抗生素时，携带使其产生耐药性突变的细菌得以存活并繁殖 |
 | 耐药性是自然选择的实例 | 抗生素是选择剂——它杀死敏感细菌，留下耐药细菌大量繁殖 |
-| 按医嘱用足疗程（**超纲拓展｜MS 待核**） | 过早停药 → 体内仍有细菌存活（其中对药物相对不敏感的个体更容易活下来）→ 它们继续繁殖 → 感染复发，且复发时菌群中耐药个体比例更高。措辞写"按医嘱用足处方疗程"，不写"必须吃完全部药片" |
+| 按医嘱用足疗程（真题评分标准接受） | 过早停药 → 体内仍有细菌存活（其中对药物相对不敏感的个体更容易活下来）→ 它们继续繁殖 → 感染复发，且复发时菌群中耐药个体比例更高。措辞写"按医嘱用足处方疗程"，不写"必须吃完全部药片" |
 | MRSA 是一种众所周知的耐药菌株 | MRSA 代表耐甲氧西林金黄色葡萄球菌 |
 
 ---
@@ -184,7 +186,7 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 
 **Ways to limit development of antibiotic resistance:**
 1. **Only take antibiotics when prescribed** by a doctor for a bacterial infection. Do not take antibiotics for viral infections (e.g. colds, flu).
-2. **Take the full prescribed course** (**Beyond syllabus | mark scheme not yet verified**: 15.1 contains no such statement, but past mark schemes commonly use it, so it is kept with the wording below) – if you stop as soon as symptoms improve, bacteria are still alive (the **individuals relatively less sensitive to the drug are the ones most likely to survive**); they keep multiplying → the infection **returns**, and in the returning population the **proportion of resistant individuals is higher**. Two cautions: ① do **not** write "to make sure all the bacteria are killed" – the bacteria in the body are never all killed (the normal flora alone rules that out) and it cannot explain why resistance rises; ② phrase it as "**take the full prescribed course**", not "you must finish every tablet".
+2. **Take the full prescribed course** (not a separate 15.1 statement, but accepted in the mark schemes checked) – if you stop as soon as symptoms improve, less-sensitive bacteria may survive and multiply, so the infection may return with a higher proportion of resistant individuals. Phrase it as "**take the full prescribed course**", not "you must finish every tablet".
 3. **Use antibiotics only when a doctor prescribes them** – never for a viral infection (unnecessary use makes resistance worse).
 
 **Example — MRSA:**
@@ -274,7 +276,7 @@ The development and spread of antibiotic resistance can be slowed by **using ant
 | 认为耐药性是由抗生素引起的 | 耐药性是由细菌群体中早已存在的 **随机突变** 引起的。抗生素只是筛选出了携带这些突变的细菌 |
 | 说“一个细菌对抗生素产生了免疫力” | 应使用术语 **耐药性**，而非“免疫力”。免疫是专门用于脊椎动物免疫系统的术语 |
 | 写“抗生素对普通感冒有效” | 普通感冒是由 **病毒** 引起的，因此抗生素 **无效**，不应使用 |
-| “为了下次生病时用”，提前停用抗生素疗程 | 这是危险的——应完成全程疗程。**机制只有一条**：症状好转时体内仍有细菌存活，其中**对药物相对不敏感的个体更容易活下来并继续繁殖**，于是复发，且复发时菌群中**耐药个体比例更高** |
+| 提前停用抗生素疗程 | 真题评分标准接受“按医嘱完成疗程”。过早停药时仍有细菌存活，其中较不敏感的个体更容易存活并继续繁殖，感染可能复发且耐药个体比例升高 |
 | 将 MRSA 与病毒混淆 | MRSA 是一种 **细菌**，不是病毒。它是一种对甲氧西林和其他抗生素耐药的金黄色葡萄球菌菌株 |
 | 未说明限制抗生素使用的理由 | 关键论据：减少不必要使用 **可降低选择压力**，因此耐药菌株不太可能产生和传播 |
 

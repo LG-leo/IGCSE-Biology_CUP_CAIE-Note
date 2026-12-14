@@ -16,6 +16,8 @@
 | **转基因生物 (GMO) 的应用与争议** | **应用**：抗虫/抗除草剂作物、增加营养（如黄金大米）。<br>**争议**：生态影响、伦理问题等。 |
 
 ---
+**自学顺序。** 先读各小节的详细讲解和示范，再做「自己试」。展开 English version 可以逐段核对术语和答句。学完做章末自测。
+
 ## 21.1 生物技术与基因改造 (Biotechnology and genetic modification)
 
 ### 21.1.1 🔹 细菌在生物技术和基因改造中的用途
@@ -53,14 +55,23 @@
 
 </details>
 
+**自己试。** 题目已给出细菌能制造复杂分子，再写两个适合用细菌的理由。
+
+<details>
+<summary>看答案</summary>
+
+They reproduce rapidly. They contain plasmids that can carry genes. 还可写 There are few ethical concerns about growing or manipulating bacteria.
+
+</details>
+
 ## 21.2 生物技术 (Biotechnology)
 
 ### 21.2.1 🔹 酵母菌的无氧呼吸 — 乙醇生产（生物燃料）
 
 - **酵母菌 (Yeast)** 在 **无氧条件 (anaerobic conditions)** 下进行 **无氧呼吸 (anaerobic respiration)**，将糖转化为 **乙醇 (ethanol)** 和 **二氧化碳 (CO₂)**。
 - 乙醇可用作 **生物燃料 (biofuel)**（如生物乙醇，可添加到汽油中作为汽车燃料）。
-- **为什么必须无氧**：有氧时酵母改用**有氧呼吸**（葡萄糖 → 二氧化碳 + 水），**乙醇产量骤降甚至为零**，所以发酵容器必须**密封隔氧**（装置见 21.2.6.1）。
-- **工业链条（超纲拓展，了解即可）**：原料（甘蔗汁、糖蜜，或玉米淀粉先糖化成糖）→ 灭菌防杂菌 → 无氧发酵 → **蒸馏**（发酵液中乙醇约 10–15% 时酵母即被自身产物抑制，必须蒸出）→ 与汽油掺混（如 E10）。乙醇算"可再生"燃料，是因为原料植物生长时通过光合作用固定 CO₂。
+- **和有氧呼吸对比**：考点是酵母**无氧呼吸**产生乙醇和 CO₂。有氧呼吸的产物是 CO₂ 和水。
+- **工业背景（拓展）**：用含糖原料让酵母生产乙醇，之后可蒸馏分离乙醇。考点是无氧呼吸与乙醇的用途。
 
 > 反应式（词方程）：**葡萄糖 → 乙醇 + 二氧化碳（+ 能量）**。
 > 官方 12.3 Core 3 的词方程原文是 `glucose → alcohol + carbon dioxide`，**不含能量项**；括号里的"+能量"只是提示能量释放，不写也不算错。
@@ -70,8 +81,8 @@
 
 - **Yeast** carries out **anaerobic respiration** under **anaerobic conditions**, converting sugar into **ethanol** and **carbon dioxide (CO₂)**.
 - Ethanol can be used as a **biofuel** (e.g. bioethanol, which can be added to petrol as a vehicle fuel).
-- **Why it must be anaerobic**: if oxygen is present the yeast switches to **aerobic respiration** (glucose → carbon dioxide + water) and the **ethanol yield falls sharply, often to zero**, so the vessel must be **sealed from air** (see 21.2.6.1).
-- **Industrial chain (Beyond syllabus – for context)**: raw material (sugar-cane juice, molasses, or maize starch first broken down to sugar) → sterilise to prevent contamination → anaerobic fermentation → **distillation** (fermentation stops at roughly 10–15% ethanol because the yeast is inhibited by its own product, so the ethanol must be distilled off) → blended with petrol (e.g. E10). Ethanol counts as "renewable" because the crop fixed CO₂ by photosynthesis while it grew.
+- **Compare with aerobic respiration:** yeast produces ethanol and carbon dioxide during anaerobic respiration. Complete aerobic respiration produces carbon dioxide and water.
+- **Industrial context:** yeast produces ethanol from sugars. Distillation can then separate the ethanol. The syllabus focus is anaerobic respiration and the use of ethanol as a fuel.
 
 > Word equation: **glucose → ethanol + carbon dioxide (+ energy)**.
 > The wording in the 12.3 Core 3 statement is `glucose → alcohol + carbon dioxide` and it contains **no energy term**; the "(+ energy)" only reminds you that energy is released, and omitting it is not wrong.
@@ -121,8 +132,8 @@
 - **优点**：
   - 在 **较低温度** 下有效工作 → 节省能源和金钱
   - 有效去除 **有机污渍**
-- **为什么低温也有效**：酶是**催化剂**，它靠**降低反应的活化能**直接水解污渍中的蛋白质/脂肪/淀粉，不需要高温；传统洗衣粉靠高温下漂白剂与表面活性剂起作用，所以温度要求高得多。
-- **限制与禁忌**（"describe the use" 的失分点）：① 水温过高（约 45 ℃ 以上）酶变性失活；② **蛋白酶会水解羊毛、丝绸这类蛋白质纤维**，所以不能用来洗毛料和真丝；③ 酶可**引起皮肤过敏**，手洗时可能刺激；④ 与含氯漂白剂同用会使酶失活。
+- **低温使用的好处**：合适的酶能在较低温度下分解污渍，有时可减少加热用电。
+- **实际使用的例子**：过高的温度可能使酶变性。羊毛和丝绸含蛋白质，含蛋白酶的洗衣粉是否适用要看产品说明。
 
 #### 21.2.4.1 🔹 探究实验：不同条件下生物洗衣粉的去污效果 (Investigating washing powders)
 
@@ -131,7 +142,7 @@
 **实验设计（可直接抄进卷面）**：
 
 1. **布片 (cloth squares)**：同一材质（如棉布）、同一大小（如 5 cm × 5 cm），剪成若干片，编号。
-2. **涂污渍**：每片涂**同量、同一种**污渍——蛋白类（如 1 cm³ 蛋清 / 牛奶 / 血）**或**脂肪类（如 1 滴食用油），用玻璃棒涂成相同面积，晾干。
+2. **涂污渍**：每片涂**同量、同一种**污渍——蛋白类（如 1 cm³ 蛋清 / 牛奶）**或**脂肪类（如 1 滴食用油），用玻璃棒涂成相同面积，晾干。
 3. **自变量（二选一）**：
    - **温度**：在 **20 ℃ / 40 ℃ / 60 ℃** 的水浴中洗，其余条件完全相同（同一品牌、同一种、同浓度洗衣粉）；
    - **洗衣粉种类**：**含酶洗衣粉 vs 不含酶（普通）洗衣粉**，同一温度（如 40 ℃）、同一浓度。
@@ -145,11 +156,11 @@
 | **因变量** | **去污程度**：污渍残留面积 (mm²) 或灰度 / 等级评分（1–5） |
 | **控制变量** | 布片材质与大小、污渍种类与用量、水量、洗衣粉浓度、洗涤时间、搅动速度、水的 pH |
 
-**为什么温度不是越高越好（必背一句）**：酶是蛋白质，**约 45 ℃ 以上开始明显变性 (denature)**，活性位点形状被破坏、无法再与底物结合，所以去污力**反而下降**——这就是"高温反而不行"的原因，也是生物洗衣粉宣称"40 ℃ 以下省电"的根据。60 ℃ 组去污变差，正是酶变性失活的证据。
+**为什么温度过高时可能洗得更差**：酶变性后活性位点形状改变，较少底物能结合。去污效果和最适温度应从题图或数据判断。
 
-**结论怎么写**：在 20–40 ℃ 范围内，温度升高去污增强，最适温度通常在 **35–40 ℃**（不同产品配方不同）；**约 45 ℃ 以上**变性开始占上风，到 60 ℃ 含酶洗衣粉去污力**明显下降**（酶迅速失活）。**注意别把"最适"和"变性起点"写成同一个温度**：在最适温度处酶活性最高，变性是**超过**最适之后才逐渐占主导。同一温度下，含酶洗衣粉对**蛋白 / 脂肪类**污渍的去污力优于不含酶洗衣粉；而对**泥渍等非蛋白、非脂肪污渍**并无优势——这正是**酶具有专一性 (specificity)** 的体现。
+**结论怎么写**：指出图中哪一个测试温度的残留污渍最少，再用具体数据作比较。若温度升高后效果下降，可用酶变性解释。
 
-**为什么用"含酶 vs 不含酶"作对照**：它把"酶到底有没有贡献"单独隔离出来——两组除酶以外全部相同，因此去污差异只能归因于酶。
+**怎样检验酶有没有作用**：用两种其他成分相同的配方，只改变是否加酶。两种商业产品的其他配方也可能不同，因此可比较去污效果，但差异不一定只由酶引起。
 
 <details markdown="1">
 <summary>English version — 21.2.4</summary>
@@ -161,8 +172,8 @@
 - **Advantages**:
   - Work effectively at **lower temperatures** → saves energy and money
   - Effectively remove **organic stains**
-- **Why they work at low temperature**: enzymes are **catalysts** – they **lower the activation energy** of the hydrolysis of protein/fat/starch, so no high temperature is needed. Traditional powders rely on bleach and surfactants working at high temperature, so they need much hotter water.
-- **Limits and warnings** (the part of "describe the use" that loses marks): ① above about 45 ℃ the enzymes denature; ② **proteases hydrolyse protein fibres such as wool and silk**, so the powder must not be used on wool or silk; ③ enzymes can **cause skin allergies** in hand-washing; ④ using the powder with chlorine bleach inactivates the enzymes.
+- **Lower-temperature washing:** suitable enzymes can break down stains at lower temperatures, which can reduce the energy used to heat water.
+- **Practical examples:** excessive heat can denature enzymes. For wool and silk, check whether a product containing protease is suitable for protein fibres.
 
 **21.2.4.1 🔹 Investigating washing powders — how to design the experiment**
 
@@ -171,7 +182,7 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 **Experimental design (ready to copy into an exam)**:
 
 1. **Cloth squares**: same fabric (e.g. cotton), same size (e.g. 5 cm × 5 cm), cut several and label them.
-2. **Add the stain**: put the **same amount of the same** stain on each square – a protein stain (e.g. 1 cm³ of egg white / milk / blood) **or** a fat stain (e.g. 1 drop of cooking oil) – spread it over an equal area with a glass rod and let it dry.
+2. **Add the stain**: put the **same amount of the same** stain on each square – a protein stain (e.g. 1 cm³ of egg white or milk) **or** a fat stain (e.g. 1 drop of cooking oil) – spread it over an equal area with a glass rod and let it dry.
 3. **Independent variable (choose one)**:
    - **Temperature**: wash in water baths at **20 ℃ / 40 ℃ / 60 ℃**, everything else identical (same brand, same type, same concentration of powder);
    - **Type of powder**: **biological (enzyme) powder vs non-biological powder**, at the same temperature (e.g. 40 ℃) and the same concentration.
@@ -185,11 +196,11 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 | **Dependent** | **Cleanliness**: area of stain remaining (mm²) or grey-scale score (1–5) |
 | **Controlled** | Fabric and size of cloth, type and amount of stain, volume of water, powder concentration, washing time, speed of agitation, pH of the water |
 
-**Why a higher temperature is not better (one sentence you must know)**: enzymes are proteins, and **above about 45 ℃ they start to denature noticeably** – the shape of the active site is destroyed so the substrate no longer fits and the cleaning power **falls**. That is why "high temperature does not work", and why biological powders are advertised as working below 40 ℃. The poorer result at 60 ℃ is the evidence of denaturation.
+**Why excessively high temperature can reduce cleaning:** denaturation changes the active site so less substrate binds. Use the question data to judge how well the powder works at each temperature.
 
-**How to write the conclusion**: between 20 and 40 ℃ cleaning improves as temperature rises, with the optimum usually **between 35 and 40 ℃** (it varies between products); **above about 45 ℃** denaturation starts to dominate, and at 60 ℃ the enzyme powder's performance **drops clearly** (rapid loss of activity). **Do not write the same temperature as both the optimum and the onset of denaturation**: activity is highest *at* the optimum, and denaturation only takes over *beyond* it. At the same temperature, the biological powder removes **protein / fat** stains better than the non-biological powder, but has **no advantage against stains such as mud** that are neither protein nor fat – a demonstration of enzyme **specificity**.
+**How to write the conclusion:** identify the tested temperature that leaves the least stain and quote values when comparing results. Denaturation may explain a fall in effectiveness at higher temperatures.
 
-**Why use "enzyme vs no enzyme" as the control**: it isolates the contribution of the enzyme – the two sets differ in nothing else, so any difference in cleaning must be due to the enzyme.
+**How to test the enzyme’s contribution:** compare otherwise identical mixtures with and without the enzyme. Different commercial products can be compared for performance, but ingredients other than enzymes may also affect the result.
 
 </details>
 
@@ -198,7 +209,7 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 - **乳糖酶 (lactase)** 把乳糖（牛奶中的糖，一种**双糖**）水解为 **葡萄糖 (glucose)** 和 **半乳糖 (galactose)** 两种**单糖**。
 - 用途：生产 **无乳糖牛奶 (lactose-free milk)**，供 **乳糖不耐受 (lactose intolerant)** 的人饮用。
 
-**「Explain the use of lactase」要写出的完整因果链**（21.2 Supplement 5 的动词是 **Explain**，只写"分解成葡萄糖和半乳糖"拿不到解释分）：
+**乳糖不耐受的背景（帮助理解）。** 必考答法是乳糖酶在加工牛奶时将乳糖分解成葡萄糖和半乳糖，用于生产适合乳糖不耐受者的无乳糖牛奶。
 
 1. **问题出在哪**：乳糖不耐受的人，小肠上皮细胞产生的**乳糖酶不足** → 牛奶里的乳糖**既不能被水解、也不能被直接吸收**（双糖必须先分解成单糖才能吸收）。
 2. **不分解会怎样**：乳糖留在肠腔 → ① 把水**吸进肠腔**（渗透作用）→ 腹泻；② 被**大肠中的细菌发酵** → 产生气体 → 腹胀、肠鸣、腹痛。
@@ -213,7 +224,7 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 - **Lactase** hydrolyses lactose (the sugar in milk, a **disaccharide**) into **glucose** and **galactose**, two **monosaccharides**.
 - Use: to produce **lactose-free milk** for people who are **lactose intolerant**.
 
-**The full causal chain you need for “Explain the use of lactase”** (the command word in 21.2 Supplement 5 is **Explain**, so “it breaks lactose into glucose and galactose” on its own earns no explanation marks):
+**Background on lactose intolerance.** The exam explanation links lactase breaking lactose into glucose and galactose to producing lactose-free milk.
 
 1. **Where the problem lies**: people who are lactose intolerant produce **too little lactase** in the epithelium of the small intestine → the lactose in milk **cannot be hydrolysed and cannot be absorbed directly** (a disaccharide must be split into monosaccharides before absorption).
 2. **What happens if it is not broken down**: lactose stays in the gut → ① it **draws water into the gut** by osmosis → diarrhoea; ② it is **fermented by bacteria in the large intestine** → gas → bloating, wind, abdominal pain.
@@ -305,6 +316,24 @@ The syllabus asks not only **what** must be controlled but **how** fermenters ar
 
 </details>
 
+**自己试。** 用加酶洗衣粉清洗蛋渍。改变水温时，写一种应保持相同的条件、一种去污测量方法，再解释高温为什么可能使去污效果下降。
+
+<details>
+<summary>看答案</summary>
+
+例如保持**洗涤时间相同**，测量**布片上残留污渍的面积**。蛋白酶在过高温度下可能**变性**，活性位点形状改变，较少蛋白质底物能结合，污渍分解变慢。
+
+</details>
+
+**自己试。** 发酵罐图上标出冷却水套和搅拌器。分别解释它们有什么用。
+
+<details>
+<summary>看答案</summary>
+
+**水套**带走微生物呼吸产生的热，使温度保持在适合酶工作的范围。**搅拌器**使罐内温度、养分或氧气分布更均匀。答哪一种分布要结合题目。
+
+</details>
+
 ## 21.3 基因改造 (Genetic modification)
 
 ### 21.3.1 🔹 定义（核心）
@@ -350,14 +379,14 @@ The syllabus asks not only **what** must be controlled but **how** fermenters ar
 | **(a) 分离人类基因** | 使用 **限制性内切酶 (restriction enzymes)** 切割含有人类目标基因的 DNA，形成 **黏性末端 (sticky ends)** |
 | **(b) 切割细菌质粒 DNA** | 使用 **相同的限制性内切酶** 切割细菌质粒 DNA，形成 **互补的黏性末端** |
 | **(c) 插入人类 DNA** | 使用 **DNA 连接酶 (DNA ligase)** 将人类 DNA 插入细菌质粒 DNA，形成 **重组质粒 (recombinant plasmid)** |
-| **(d) 将重组质粒插入细菌** | 将重组质粒导入细菌细胞（**具体细节不要求掌握**；实操上常用 CaCl₂ 处理使细菌壁通透性增大 + 短暂热激，属超纲拓展） |
+| **(d) 将重组质粒插入细菌** | 重组质粒进入细菌。考纲只要求说明这一步。 |
 | **(e) 细菌增殖** | 含有重组质粒的细菌通过 **二分裂 (binary fission)** 增殖，大量繁殖，重组质粒随之复制 |
 | **(f) 表达人类基因** | 细菌表达人类基因，**生产人类蛋白质**（如胰岛素） |
 
-**两个必须讲清的"为什么"（Paper 4 就考这两处）**：
+**分清两种酶的作用。**
 
-1. **为什么必须用"相同的"限制酶**：一种限制酶只识别一种特定碱基序列，并**在该序列处以固定方式切断**。所以用同一种酶切人类 DNA 和质粒，切出来的**单链突出端（黏性末端）碱基序列相同**——两边正好**互补**，可以靠**氢键**暂时配对。若换成两种不同的酶，突出端序列不互补，就接不上。
-2. **DNA 连接酶连接的是什么**：氢键只是把两段 DNA"粘"在一起，真正把骨架接上的是连接酶——它催化相邻核苷酸之间形成**磷酸二酯键**，把糖-磷酸骨架连成一条连续的链。
+1. **为什么用相同的限制酶**：用它切开人类 DNA 和细菌质粒会形成**互补的黏性末端**，两端能配对。
+2. **DNA 连接酶**将两段 DNA 连接，形成重组质粒。
 
 **过程总结：**
 
@@ -372,13 +401,7 @@ DNA 连接酶连接 → 重组质粒
 
 #### 21.3.3.1 🔹 （跨主题综合 · 17.4 应用）为什么 GM 作物要先繁育多代？
 
-> **口径说明**：官方 21.3 没有单列"繁育多代"这一条——Supplement 3 只限定 (a)–(f) 的细菌产人蛋白流程，Supplement 4 只讲优缺点。本节是把 **17.4 单杂交遗传**（纯合/杂合、自交分离）与 **21.3.2 的 GM 作物**接起来的综合应用，属于**跨主题推理**，不是 21.3 的条文内容；写答案时按 17.4 的术语作答
-
-- 转入的外源基因在第一代（T₀）通常只是 **杂合** 的：繁育多代并逐代自交/筛选，才能得到 **纯合 (homozygous)** 株系，使该基因 **稳定遗传**，后代不再出现性状分离。
-- 外源基因插入染色体上的位置是随机的，不同株系的 **表达水平差别很大**，有的几乎不表达、甚至被 **沉默 (gene silencing)（超纲拓展）**；所以必须繁育多代并检测，**筛掉这些不表达的株系**。
-- 只有经多代选择、后代 **表型一致 (uniform phenotype)** 的株系才能作为品种 **商业化推广**——否则农民种下去，长出的植株高矮、抗性参差不齐，产量无法保证。
-
-> 三个得分点记法：**纯合 → 稳定 → 一致**（稳定遗传、稳定表达、表型一致）。
+0610/42 M/J/25 第 3(b)(ii) 题接受这些理由：检查后代是否遗传并表达目标性状、产量或质量是否合适、能否在预定环境生长，以及是否有意外影响。选择题目要求的点数作答。
 
 <details markdown="1">
 <summary>English version — 21.3.3</summary>
@@ -390,14 +413,14 @@ Using **bacterial production of a human protein** as an example:
 | **(a) Isolation of the human gene** | Use **restriction enzymes** to cut the DNA containing the human target gene, forming **sticky ends** |
 | **(b) Cutting of bacterial plasmid DNA** | Use the **same restriction enzymes** to cut the bacterial plasmid DNA, forming **complementary sticky ends** |
 | **(c) Insertion of human DNA** | Use **DNA ligase** to join the human DNA into the bacterial plasmid DNA, forming a **recombinant plasmid** |
-| **(d) Insertion of recombinant plasmids into bacteria** | The recombinant plasmid is introduced into bacterial cells (**specific details are not required**; in practice this is often done by treating the bacteria with CaCl₂ to make the wall more permeable, followed by a brief heat shock – beyond syllabus) |
+| **(d) Insertion of recombinant plasmids into bacteria** | The recombinant plasmids are introduced into bacteria. |
 | **(e) Multiplication of bacteria** | Bacteria containing the recombinant plasmid multiply by **binary fission**, producing many copies of the plasmid |
 | **(f) Expression of the human gene** | Bacteria express the human gene and **produce the human protein** (e.g. insulin) |
 
-**Two "why" points you must be able to explain (Paper 4 asks exactly these)**:
+**Distinguish the two enzymes.**
 
-1. **Why the *same* restriction enzyme must be used**: a restriction enzyme recognises one specific base sequence and cuts it in a fixed way. Cutting both the human DNA and the plasmid with the same enzyme therefore produces **sticky ends with the same base sequence** – the two ends are **complementary** and pair by **hydrogen bonds**. With two different enzymes the overhangs would not match and could not be joined.
-2. **What DNA ligase actually joins**: hydrogen bonds only hold the two fragments together temporarily; ligase makes the join permanent by forming **phosphodiester bonds** between adjacent nucleotides, so the sugar–phosphate backbones become one continuous strand.
+1. **Why use the same restriction enzyme?** The two DNA fragments have **complementary sticky ends** that can pair.
+2. **DNA ligase** joins the DNA fragments to form a recombinant plasmid.
 
 **Process Summary:**
 
@@ -410,15 +433,9 @@ Joined by DNA ligase → recombinant plasmid
 Inserted into bacteria → bacteria multiply → human protein produced
 ```
 
-**21.3.3.1 🔹 (Cross-topic synthesis · an application of 17.4) Why GM crops are bred for several generations first**
+**21.3.3.1 Why GM crops are tested over several generations**
 
-> **Scope note**: the 21.3 statements do not list "breeding for several generations" – Supplement 3 is `limited to` the (a)–(f) process of making a human protein in bacteria, and Supplement 4 covers only advantages and disadvantages. This section links **17.4 monohybrid inheritance** (homozygous/heterozygous, segregation on selfing) to the **GM crops of 21.3.2**; it is cross-topic reasoning, not 21.3 content, so answer it in 17.4 terminology.
-
-- In the first generation (T₀) the inserted gene is usually only **heterozygous**, so several generations of selfing/crossing and selection are needed to obtain a **homozygous** line, in which the gene is **inherited stably** and no longer segregates in later offspring.
-- The inserted gene lands at a **random position** in the chromosomes, so **expression differs greatly** between lines — some lines hardly express it, or it becomes **silenced (gene silencing) (Beyond syllabus)**; breeding over several generations with testing **removes these non-expressing lines**.
-- Only a line that has been selected over many generations and whose offspring are **uniform in phenotype** can be **released commercially** — otherwise the crop grown from the seed would vary in height and resistance, and yield could not be guaranteed.
-
-> Three marking points: **homozygous → stable → uniform** (stable inheritance, stable expression, uniform phenotype).
+In 0610/42 M/J/25 Q3(b)(ii), credit was given for checking whether offspring inherit and express the desired trait, whether yield and quality are suitable, whether the crop grows in the intended conditions, and whether it has unintended effects. The question asks what researchers can check before release.
 
 </details>
 
@@ -433,20 +450,19 @@ Inserted into bacteria → bacteria multiply → human protein produced
 | **提高产量** | 抗虫、抗除草剂 → 虫害与杂草的竞争减少 → 更多光合产物进入籽粒 → **因此单位面积产量更高** |
 | **减少农药使用** | 作物自身抗虫 → 喷药次数减少 → 农药流入水体与土壤的量减少 → **因此对水生生物和非靶标昆虫的伤害减轻，食品残留也降低** |
 | **改善营养价值** | 插入合成 β-胡萝卜素的基因 → 米粒中积累维生素 A 的前体 → **因此以大米为主食的人群可减少维生素 A 缺乏（夜盲、免疫力下降）** |
-| **提高抗逆性（超纲拓展）** | 转入抗旱/抗盐基因 → 在干旱或盐渍的边际土地上也能生长 → **因此可扩大可耕地面积** |
+| **提高抗逆性（应用例子）** | 转入抗旱/抗盐基因 → 在干旱或盐渍的边际土地上也能生长 → **因此可扩大可耕地面积** |
 | **降低生产成本** | 农药与劳动力投入减少 → **因此单位产品的成本下降** |
 | **解决粮食短缺** | 单产提高 → 同样面积能供养更多人口 → **因此缓解粮食压力** |
 
 | 缺点 (Disadvantages) | 展开：为什么是缺点 → 因此… |
 |-------------------|---------------------|
-| **长期健康影响未知** | 大规模食用的人群数据还不足 → **因此无法排除长期慢性风险**（"不确定性"本身就是缺点） |
 | **可能引起过敏反应** | 转入的基因来自其他物种 → 它编码的蛋白对人体可能是**新的过敏原** → **因此部分人食用后可能出现过敏** |
 | **基因流动到野生近缘种** | 花粉传播到野生近缘种 → 杂交后代获得抗性基因 → **因此出现难以用除草剂清除的"超级杂草"** |
 | **降低生物多样性** | 大面积单一种植同一品种 → 田间遗传背景高度一致 → **因此一旦出现新病虫害，可能大面积同时失收** |
 | **伦理问题** | 有些人认为跨物种转移基因"违背自然"、或担心对生命被"改造"缺少知情同意 → **因此引发公众反对与监管争议** |
-| **跨国公司控制种子供应** | 种子多受专利保护、且常为不能留种的高产种 → **因此农民每季都必须重新购买，小农的生产成本上升** |
+| **种子成本** | 有些 GM 种子更贵，或农户要购买新一季的种子，成本可能增加。 |
 
-**"Discuss 4 分"怎么写才满分**：① 正反都有（只写优点最多一半分）；② 每条给**机制 + 后果**，不要只写口号；③ 最后一句给**权衡结论**，例如：`GM 作物在增产与减少农药上收益明确，但基因流动与种子垄断的风险需要监管来对冲，因此是否推广取决于具体作物与当地管理能力。`
+**讨论题**：若题目同时问利弊，分别写出符合题目情境的优点和缺点。0610/43 O/N/24 Q6(c) 共 4 分，单写一面最多 3 分。
 
 ---
 
@@ -462,22 +478,30 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 | **Increased yield** | Pest and herbicide resistance → less competition from insects and weeds → more photosynthetic product goes into the grain → **therefore the yield per hectare is higher** |
 | **Reduced pesticide use** | The crop is itself insect-resistant → fewer sprays → less pesticide running into water and soil → **therefore less harm to aquatic life and non-target insects, and less residue in food** |
 | **Improved nutritional value** | Genes for β-carotene synthesis are inserted → vitamin A precursors accumulate in the grain → **therefore populations living mainly on rice suffer less vitamin A deficiency (night blindness, weaker immunity)** |
-| **Increased stress tolerance (Beyond syllabus)** | Drought- or salt-tolerance genes → the crop can grow on marginal land → **therefore the area of usable farmland increases** |
+| **Increased stress tolerance (application example)** | Drought- or salt-tolerance genes → the crop can grow on marginal land → **therefore the area of usable farmland increases** |
 | **Lower production costs** | Less pesticide and less labour → **therefore the cost per unit of produce falls** |
 | **Addressing food shortages** | Higher yield per hectare → the same area feeds more people → **therefore pressure on food supply is reduced** |
 
 | Disadvantage | Development: why it is a disadvantage → therefore… |
 |------------|---------------|
-| **Unknown long-term health effects** | Data on populations eating GM food over many years are still limited → **therefore long-term chronic risks cannot be ruled out** (the uncertainty is itself the disadvantage) |
 | **Possible allergic reactions** | The inserted gene comes from another species → the protein it codes for may be a **new allergen** → **therefore some people may react allergically** |
 | **Gene flow to wild relatives** | Pollen spreads to wild relatives → the hybrids inherit the resistance gene → **therefore "superweeds" appear that are hard to kill with herbicide** |
 | **Reduced biodiversity** | Large areas are planted with a single variety → the genetic background in the field is uniform → **therefore a new pest or disease could destroy the whole crop at once** |
 | **Ethical concerns** | Some people regard moving genes between species as "unnatural", or object that life is being "engineered" without consent → **therefore public opposition and regulatory disputes arise** |
-| **Corporate control of seed supply** | Seed is usually patented and often sold as high-yielding seed that cannot be saved → **therefore farmers must buy seed every season and smallholders' costs rise** |
+| **Seed costs** | Some GM seeds can cost more, or may need to be bought again for the next crop. |
 
-**How to score full marks on a 4-mark "Discuss"**: ① give both sides (advantages only = at most half marks); ② give a **mechanism plus consequence** for each point, not a slogan; ③ finish with a **balanced judgement**, e.g. `GM crops clearly raise yield and cut pesticide use, but gene flow and seed monopolies are real risks that need regulation – so whether to grow them depends on the crop and on local management capacity.`
+**Discussion questions:** give relevant advantages and disadvantages when both are requested. In 0610/43 O/N/24 Q6(c), either side could earn up to three of the four marks.
 
 ---
+
+</details>
+
+**自己试。** 题目说一种玉米经过改造后能抵抗虫害。写一个与抗虫性有关的好处，以及繁育几代后应该检查的两个结果。
+
+<details>
+<summary>看答案</summary>
+
+好处可写**虫害减少后，产量可能提高**，或**可能少用相应的杀虫剂**。检查可写**后代是否仍表现出抗虫性**，以及**产量或品质是否合适**。也可检查在预定环境下能否正常生长，或有无意外影响。
 
 </details>
 
@@ -492,7 +516,7 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 │   ├── 酵母无氧呼吸 → 乙醇（生物燃料）
 │   ├── 酵母无氧呼吸 → CO₂（面包发酵）
 │   ├── 果胶酶 → 果汁产量提高、更清澈
-│   ├── 生物洗衣粉 → 蛋白酶、脂肪酶去污；探究：温度 20/40/60 ℃ 或 含酶 vs 不含酶，比较去污程度
+│   ├── 生物洗衣粉 → 蛋白酶、脂肪酶去污；探究：改变水温，或在其他成分相同时改变有无酶，比较残留污渍
 │   ├── 乳糖酶 → 无乳糖牛奶（Supplement）
 │   ├── 发酵罐 → 控制温度、pH、氧气、营养、废物
 │   │   └── 怎么控制：水套/探针控温、搅拌+无菌空气、pH 探针加酸碱、补料、分批收获
@@ -502,7 +526,7 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
     ├── 示例：细菌产人蛋白、抗除草剂、抗虫、改善营养
     ├── 过程（Supplement）：
     │   限制酶切割 → 黏性末端 → DNA 连接酶 → 重组质粒 → 插入细菌 → 表达
-    ├── 为何先繁育多代：纯合 → 稳定遗传；筛掉不表达株系；表型一致方可推广
+    ├── 为何先繁育多代：核实目标性状能否遗传和表达，检查产量、品质和意外表现
     └── 优缺点（Supplement）：
         ├── 优点：高产、少农药、营养好、抗逆
         └── 缺点：健康未知、过敏、基因流动、生物多样性降低、伦理问题
@@ -523,14 +547,14 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
     *   **答案要点**：酵母菌在无氧条件下，利用糖进行无氧呼吸，产生二氧化碳气体，使面团膨胀。
 *   **果汁生产**：
     *   **关键词**：Pectinase, break down pectin, cell walls, clear juice。
-    *   **答案要点**：果胶酶能分解果胶（植物细胞壁的一种成分），使细胞壁破裂，从而释放更多果汁，并产生更清澈的果汁。
+    *   **答案要点**：果胶酶能分解果胶（植物细胞壁的一种成分），使果肉更容易压榨，从而释放更多果汁，并产生更清澈的果汁。
 *   **生物燃料**：
     *   **关键词**：Yeast, anaerobic respiration, glucose → ethanol + carbon dioxide (+ energy)。
     *   **答案要点**：酵母菌无氧呼吸将葡萄糖分解为乙醇和二氧化碳，乙醇可作为生物燃料。
 *   **生物酶洗衣粉**：
-    *   **关键词**：Enzymes (protease, lipase), break down stains, lower temperatures；investigate：same cloth, same stain, vary temperature (20/40/60 ℃) or enzyme vs non-enzyme powder, compare cleanliness。
+    *   **关键词**：Enzymes (protease, lipase), break down stains, lower temperatures；investigate：same cloth, same stain, vary temperature (several temperatures) or enzyme vs non-enzyme powder, compare cleanliness。
     *   **答案要点**：蛋白酶、脂肪酶等能分解蛋白质和脂肪类污渍，且可在较低温下有效工作，节能、保护织物。
-    *   **探究题要点**（21.2 Core 4）：同种布片 + 同量同种污渍 → 改变温度（20/40/60 ℃）或换含酶 / 不含酶洗衣粉 → 其余（水量、浓度、时间、搅动、布片）全同 → 用残留面积或灰度评分比去污程度；**约 45 ℃ 以上酶开始明显变性**，所以 60 ℃ 组反而更差。
+    *   **探究题要点**：使用相同布片和同种同量污渍，只改变水温或洗衣粉类型，测量残留污渍，重复后比较。按题给数据判断。
 *   **乳糖不耐受**：
     *   **关键词**：Lactase, break down lactose, glucose and galactose。
     *   **答案要点**：乳糖酶可将牛奶中的乳糖分解为葡萄糖和半乳糖，用于生产无乳糖牛奶。
@@ -548,14 +572,14 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
     *   **Answer points**: under anaerobic conditions yeast respires anaerobically using sugar, producing carbon dioxide gas, which makes the dough rise.
 *   **Fruit juice production**:
     *   **Keywords**: Pectinase, break down pectin, cell walls, clear juice.
-    *   **Answer points**: pectinase breaks down pectin (a component of plant cell walls), so the cell walls break down; this releases more juice and produces clearer juice.
+    *   **Answer points**: pectinase breaks down pectin (a component of plant cell walls), making the fruit easier to press; this releases more juice and produces clearer juice.
 *   **Biofuels**:
     *   **Keywords**: Yeast, anaerobic respiration, glucose → ethanol + carbon dioxide (+ energy). The official wording in 12.3 uses "alcohol".
     *   **Answer points**: yeast respires anaerobically, breaking glucose down into ethanol and carbon dioxide; the ethanol can be used as a biofuel.
 *   **Biological washing powders**:
-    *   **Keywords**: Enzymes (protease, lipase), break down stains, lower temperatures; investigation: same cloth, same stain, vary temperature (20/40/60 ℃) or enzyme vs non-enzyme powder, compare cleanliness.
+    *   **Keywords**: Enzymes (protease, lipase), break down stains, lower temperatures; investigation: same cloth, same stain, vary temperature (several temperatures) or enzyme vs non-enzyme powder, compare cleanliness.
     *   **Answer points**: proteases and lipases break down protein and fat stains and work effectively at lower temperatures, saving energy and protecting fabrics.
-    *   **Investigation points** (21.2 Core 4): identical cloth squares + the same amount of the same stain → change the temperature (20/40/60 ℃) or swap the enzyme powder for a non-enzyme powder → keep everything else the same (water volume, concentration, time, agitation, cloth) → compare cleanliness by remaining stain area or a grey-scale score; **above about 45 ℃ the enzymes denature**, so the 60 ℃ set is actually worse.
+    *   **Investigation points**: use the same cloth and stain, vary either temperature or detergent, measure the remaining stain and repeat. Interpret the results using the data.
 *   **Lactose intolerance**:
     *   **Keywords**: Lactase, break down lactose, glucose and galactose.
     *   **Answer points**: lactase breaks down the lactose in milk into glucose and galactose and is used to produce lactose-free milk.
@@ -567,7 +591,7 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 *   **步骤**（与正文 21.3.3 的 (a)–(f) 六步一一对应，不要背成四步）：
     1.  **(a) 分离人类基因**：用**限制性内切酶**从供体 DNA 上切下目标基因，产生**黏性末端**。
     2.  **(b) 切割质粒**：用**相同的（同一种）限制性内切酶**切开细菌**质粒**，产生**互补的黏性末端**。
-    3.  **(c) 连接**：用**DNA 连接酶**形成**磷酸二酯键**，把目标基因与质粒骨架接起来，形成**重组质粒**。
+    3.  **(c) 连接**：**DNA 连接酶**把基因与质粒 DNA 连接成重组质粒。
     4.  **(d) 导入 (Transformation)**：将重组质粒导入受体细胞（如细菌）。
     5.  **(e) 增殖**：含重组质粒的细菌通过**二分裂 (binary fission)** 大量繁殖，质粒随之复制。
     6.  **(f) 表达**：受体细胞表达目标基因，生产所需产品（如人胰岛素）。
@@ -587,17 +611,14 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 *   **Steps** (these are the six steps (a)–(f) of 21.3.3 – do not compress them into four):
     1.  **(a) Isolation of the human gene**: **restriction enzymes** cut the target gene out of the donor DNA, producing **sticky ends**.
     2.  **(b) Cutting the plasmid**: the **same (identical) restriction enzyme** cuts open the bacterial **plasmid**, producing **complementary sticky ends**.
-    3.  **(c) Ligation**: **DNA ligase** forms **phosphodiester bonds**
-> **0610 用词 / 0610 wording**：考纲 21.3.3(c) 只要求 *insertion of human DNA into plasmid DNA using DNA ligase to form a recombinant plasmid*；**phosphodiester bond** 属分子层面细节，考纲与 36 份 P4 卷（2020–2025）都未出现。
-> Syllabus 21.3.3(c) only requires *using DNA ligase to form a recombinant plasmid*; **phosphodiester bond** never appears in the syllabus or in the 36 Paper 4 papers (2020–2025).
-, joining the gene to the plasmid backbone to form a **recombinant plasmid**.
+    3.  **(c) Ligation**: **DNA ligase** joins the gene to the plasmid DNA to form a recombinant plasmid.
     4.  **(d) Transformation**: the recombinant plasmid is inserted into a recipient cell (e.g. a bacterium).
     5.  **(e) Multiplication**: bacteria containing the recombinant plasmid multiply by **binary fission**, and the plasmid is copied with them.
     6.  **(f) Expression**: the recipient cell expresses the target gene and produces the required product (e.g. human insulin).
 *   **Key concepts**: vector (plasmid), restriction enzyme, DNA ligase, sticky ends, recombinant DNA.
 *   **Applications of GM crops**:
     *   **Keywords**: herbicide resistance, pest resistance (e.g. Bt toxin), increased yield, improved nutritional qualities (e.g. Golden Rice).
-    *   **Answer points**: resistance to herbicides, resistance to pests, increased yield, improved nutritional quality (e.g. Golden Rice contains more vitamin A).
+    *   **Answer points**: resistance to herbicides, resistance to pests, increased yield, improved nutritional quality (e.g. Golden Rice contains beta-carotene, a vitamin A precursor).
 *   **Advantages of bacteria in genetic engineering**:
     *   **Keywords**: contain plasmids, rapid reproduction.
     *   **Answer points**: they contain plasmids (ideal vectors), reproduce rapidly, and raise few ethical concerns.
@@ -686,18 +707,45 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 
 ---
 
-## 附录 E Paper 2 / Paper 4 常见问法 (Question types by paper)
+## 附录 · 学完自测（20 分）
 
-> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+先自己写，再打开评分。括号内是题目分值。
 
-| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
-|:---|:---|
+1. **细菌（3 分）**。State three reasons why bacteria are useful in biotechnology and genetic modification. 写三个理由。
+2. **酵母与果胶酶（4 分）**。Name the process yeast uses in bread-making, the gas that makes the dough rise, the useful product for biofuel, and the enzyme that helps increase juice yield.
+3. **洗衣粉（3 分）**。For an investigation into the effect of temperature, give one variable to keep constant, one way of measuring stain removal, and one reason why excessive heat may reduce cleaning.
+4. **乳糖酶和发酵罐（5 分）**。Name the two sugars formed when lactase breaks down lactose. State one way of controlling temperature in a fermenter and explain why it is controlled. Name one product made using a fermenter.
+5. **基因改造和作物（5 分）**。Name the enzyme that joins DNA fragments, explain why the DNA fragments have matching ends when the same restriction enzyme is used, and give one possible advantage and one possible disadvantage of GM crops.
+
+<details>
+<summary>展开答案与评分</summary>
+
+| 题号 | 得分点 |
+|---|---|
+| **1** | 繁殖快、制造复杂分子、有质粒、伦理顾虑少，四选三，每点 1 分。 |
+| **2** | **Anaerobic respiration、carbon dioxide、ethanol、pectinase**，各 1 分。 |
+| **3** | 给一个合理的控制变量，例如洗涤时间相同（1）；给一种测量方法，例如残留污渍面积（1）；过高温度使酶变性、活性降低（1）。 |
+| **4** | **Glucose**（1）、**galactose**（1）；例如用水套冷却（1），使温度适合微生物的酶工作（1）；胰岛素、青霉素、菌蛋白任一项（1）。 |
+| **5** | **DNA ligase**（1）；形成 **sticky ends**（1），两边的末端**互补**（1）；一项合理优点（1）和一项合理缺点（1），例如减少虫害和基因可能传给野生近缘植物。 |
+
+第 1 题回看 21.1，第 2–4 题回看 21.2，第 5 题回看 21.3。错题只补缺的得分点，再独立做一次。
+
+</details>
+
+**真题题号备查。** 0610/22 M/J/26 Q39 考生物洗衣粉，0610/21 O/N/25 Q39 考果胶酶，0610/41 M/J/24 Q4(a) 考乳糖酶，0610/43 M/J/25 Q5(c) 考发酵罐，0610/43 O/N/24 Q6(b)–(c) 和 0610/42 M/J/25 Q3(b) 考基因改造与作物应用。
+
+## 附录 · Paper 2 / Paper 4 常见问法
+
+左栏是选择题常见考法，右栏是结构题常用英文得分点。表中 **(S)** 表示 Extended 的 Supplement 考点。
+
+| Paper 2 常见问法 | Paper 4 答题要点 |
+|---|---|
 | Why bacteria are used | State rapid reproduction and ability to make complex molecules |
 | (S) Bacteria and ethics, plasmids | (S) Discuss few ethical concerns and presence of plasmids |
 | Yeast and ethanol | Describe anaerobic respiration in yeast for biofuel production |
 | Yeast in bread | Describe the role of anaerobic respiration in bread-making |
 | Pectinase | Describe use in fruit juice production |
-| Biological washing powders | Investigate and describe the use of enzymes |
+| Biological washing powders | Plan a fair test of washing powders, explain enzyme action and interpret the results using the given data |
 | (S) Lactase | (S) Explain use to produce lactose-free milk |
 | (S) Fermenters | (S) Describe large-scale production of insulin, penicillin, mycoprotein |
 | (S) Fermenter conditions | (S) Explain control of temperature, pH, oxygen, nutrient supply, waste products |
@@ -705,3 +753,4 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 | Examples of GM | Outline: human genes in bacteria for human proteins; herbicide resistance; insect resistance; improved nutrition in crops |
 | (S) Steps of genetic modification | (S) Outline: restriction enzymes (sticky ends), cut plasmid, ligase to make recombinant plasmid, insert into bacteria, multiply, gene expressed |
 | (S) Pros/cons of GM crops | (S) Discuss advantages and disadvantages for crops such as soya, maize, rice |
+| (S) Evaluate testing before GM crop release | (S) Suggest what to check in the offspring, such as the trait, crop performance or unintended effects |

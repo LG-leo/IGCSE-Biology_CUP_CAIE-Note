@@ -16,6 +16,8 @@
 
 ---
 
+**自学顺序。** 先读各小节的详细讲解和示范，再做「自己试」。展开 English version 可以逐段核对术语和答句。学完做章末自测。
+
 ## 7.1 饮食 (Diet)
 
 ### 7.1.1 什么是均衡膳食？ (What is a balanced diet?)
@@ -23,8 +25,7 @@
 - 具体的比例因**年龄、性别、活动量和生理状态**（例如怀孕、哺乳、儿童和青少年的生长发育期）而异。**为什么会有差别（不要只背结论）**：
   - **活动量↑** → 肌肉收缩做的功↑ → 单位时间消耗的能量↑ → 需要更多碳水化合物和脂肪供能（运动员的碳水摄入明显多于久坐者）。
   - **生长发育（儿童、青少年、孕期与哺乳期）** → 要额外摄入蛋白质和矿物质去**建造新组织**，还要额外供能，所以单位体重的需求高于成人。
-  - **性别** → 男性肌肉占体重的比例通常更高；肌肉即使在静息状态下也要持续耗能（维持膜电位等，这一静息耗能即**基础代谢率 BMR**——**BMR 这一术语属超纲拓展**，答题写"肌肉在静息时也耗能"即可），所以同等体重下男性 BMR 通常略高。
-  - **年龄（老年）** → 肌肉量下降 → BMR 下降 → 总能量需求减少；但蛋白质、钙和维生素 D 的需求不降反升（对抗骨质流失）。
+  - **背景**：年龄、活动量和生长阶段可影响饮食需要。例如，运动量增加时往往需要更多能量。
 
 <details markdown="1">
 <summary>English version — 7.1.1</summary>
@@ -33,8 +34,7 @@
 - The exact proportions vary depending on **age, sex, activity level and physiological state** (e.g. pregnancy, breastfeeding, growth during childhood and adolescence). **Why they vary (do not just memorise the conclusion)**:
   - **Activity level ↑** → more work done by contracting muscles → more energy used per unit time → more carbohydrate and fat needed for respiration (an athlete eats far more carbohydrate than a sedentary student).
   - **Growth (children, adolescents, pregnancy and breastfeeding)** → extra protein and mineral ions are needed to **build new tissue**, plus extra energy, so demand per kilogram of body mass is higher than in an adult.
-  - **Sex** → men usually have a higher proportion of muscle; muscle uses energy even at rest (maintaining membrane potentials — this resting energy use is the **basal metabolic rate, BMR**), so at the same body mass men usually have a slightly higher BMR.
-  - **Age (elderly)** → muscle mass falls → BMR falls → total energy demand falls; but the need for protein, calcium and vitamin D rises (to oppose bone loss).
+  - **Context:** age, activity and growth affect dietary needs. Greater physical activity usually increases energy demand.
 
 </details>
 
@@ -43,7 +43,7 @@
 | 营养素 | 主要膳食来源 | 重要性 / 功能 |
 | :--- | :--- | :--- |
 | **碳水化合物** | 面包、米饭、土豆、意面、谷物 | 为呼吸作用提供**能量**。淀粉是植物中主要的储存性碳水化合物；糖原是动物体内的储存形式。淀粉被**淀粉酶**水解后产生**简单还原糖 (simple reducing sugars)**，例如**麦芽糖 (maltose)**（见 7.4.1 / 7.4.2）。 |
-| **脂肪和油（脂质）** | 黄油、食用油、奶酪、肥肉、坚果 | 提供**能量**（**单位质量**能量密度高：约 **37 kJ g⁻¹**，碳水化合物约 **17 kJ g⁻¹**，即约 **2.2 倍**（**具体数值属超纲拓展**，考纲只要求"脂肪单位质量释放能量更多"，不要求记数））；构成**细胞膜**的一部分；提供**隔热层**；保护脆弱器官（如肾脏）；储存脂溶性维生素——IGCSE 只需掌握**维生素 D** *（A、E、K 属超纲拓展；7.1.2(d) 把维生素限定为 **C 与 D**）*。 |
+| **脂肪和油（脂质）** | 黄油、食用油、奶酪、肥肉、坚果 | 提供及储存能量、隔热，并构成细胞膜的一部分。 |
 | **蛋白质** | 肉、鱼、蛋、乳制品、豆类、扁豆、坚果 | 用于组织的**生长和修复**；用于制造酶、激素（如胰岛素）和血红蛋白。蛋白质被分解成氨基酸，然后重新组合成人体所需的蛋白质。 |
 | **维生素 – 维生素 C** | 新鲜水果和蔬菜，尤其是柑橘类水果、辣椒、西红柿 | 用于合成**胶原蛋白**，保持皮肤和牙龈健康。**缺乏会导致坏血病**：牙龈出血、伤口愈合不良、虚弱。 |
 | **维生素 – 维生素 D** | 油性鱼、蛋黄、肝脏；也可由皮肤在阳光下合成 | 促进小肠对**钙的吸收**进入血液。**缺乏会导致佝偻病**（儿童）：骨骼变软、变形；*成人则导致骨软化症（超纲拓展——7.1.2(d) 只要求 C 与 D，佝偻病是必考例子）*。 |
@@ -58,7 +58,7 @@
 | Nutrient | Principal Dietary Sources | Importance / Functions |
 | :--- | :--- | :--- |
 | **Carbohydrates** | Bread, rice, potatoes, pasta, cereals | Provide **energy** for respiration. Starch is the main storage carbohydrate in plants; glycogen is the storage form in animals. Starch is hydrolysed by **amylase** to **simple reducing sugars**, e.g. **maltose** (see 7.4.1 / 7.4.2). |
-| **Fats and oils (lipids)** | Butter, cooking oils, cheese, fatty meat, nuts | Provide **energy** with a high energy density **per unit mass**: about **37 kJ g⁻¹**, against about **17 kJ g⁻¹** for carbohydrates (**beyond syllabus** – the statement only needs "fat releases more energy per gram") (about **2.2 times**); form part of **cell membranes**; provide **thermal insulation**; protect delicate organs (e.g. kidneys); store fat‑soluble vitamins – at IGCSE you only need **vitamin D** here *(vitamins A, E and K are Beyond syllabus; 7.1.2(d) limits vitamins to **C and D**)*. |
+| **Fats and oils (lipids)** | Butter, cooking oils, cheese, fatty meat, nuts | Supply and store energy, provide thermal insulation and form part of cell membranes. |
 | **Proteins** | Meat, fish, eggs, dairy products, beans, lentils, nuts | Needed for **growth and repair** of tissues; used to make enzymes, hormones (e.g. insulin) and haemoglobin. Proteins are broken down into amino acids and reassembled into human proteins. |
 | **Vitamins – Vitamin C** | Fresh fruits and vegetables, especially citrus fruits, peppers, tomatoes | Needed for synthesis of **collagen**, which keeps skin and gums healthy. **Deficiency causes scurvy**: bleeding gums, poor wound healing, weakness. |
 | **Vitamins – Vitamin D** | Oily fish, egg yolk, liver; also made by skin in sunlight | Needed for **absorption of calcium** from the small intestine into the blood. **Deficiency causes rickets** (in children): soft, deformed bones; *and osteomalacia in adults (Beyond syllabus – 7.1.2(d) limits vitamins to C and D; rickets is the required example)*. |
@@ -94,6 +94,15 @@
 
 </details>
 
+**自己试。** 坏血病和佝偻病各是缺什么？从表里各选一种食物。
+
+<details>
+<summary>看答案</summary>
+
+坏血病来自**维生素 C 缺乏**，可举橙子。佝偻病的考纲答案是**维生素 D 缺乏**，可举油性鱼。英文可写 **vitamin C deficiency** 和 **vitamin D deficiency**。
+
+</details>
+
 ## 7.2 消化系统 (Digestive system)
 
 ### 7.2.1 消化道和附属器官 (The alimentary canal and associated organs)
@@ -104,7 +113,7 @@
 1. **口腔** – 摄食；物理消化（咀嚼）；通过唾液淀粉酶对淀粉进行化学消化。
 2. **食道** – 通过**蠕动**（环形肌和纵行肌有节奏的波浪式收缩）将食物从口腔运送到胃。
 3. **胃** – 物理消化（肌肉壁的搅动）；通过**胃蛋白酶**（一种蛋白酶）对蛋白质进行化学消化；盐酸杀死病原体，并为胃蛋白酶提供酸性环境（≈pH 2）。
-4. **小肠** – 由**十二指肠**（前段）和**回肠**（后段）组成。
+4. **小肠** – 包括前段的**十二指肠**和末段的**回肠**。
    - 十二指肠：接收来自肝脏/胆囊的**胆汁**与来自胰腺的**胰液**，**完成大部分化学消化**；**最后一步（麦芽糖 → 葡萄糖）在小肠上皮细胞膜上完成**（见 7.4.2）。
    - 回肠：将消化后的营养物质**吸收**进入血液和淋巴（通过绒毛）。
 5. **大肠** – 由**结肠**、**直肠**和**肛门**组成。
@@ -143,7 +152,7 @@ The digestive system consists of the **alimentary canal** (the tube that food pa
 1. **Mouth** – ingestion; physical digestion (chewing / mastication); chemical digestion of starch by salivary amylase.
 2. **Oesophagus** – carries food from mouth to stomach by **peristalsis** (rhythmic, wave‑like contractions of circular and longitudinal muscles).
 3. **Stomach** – physical digestion (churning of muscular walls); chemical digestion of protein by **pepsin** (a protease); hydrochloric acid kills pathogens and provides acidic pH (≈pH 2) for pepsin.
-4. **Small intestine** – consists of the **duodenum** (first part) and the **ileum** (second part).
+4. **Small intestine** – includes the **duodenum** (first part) and the **ileum** (final part).
    - Duodenum: receives **bile** from the liver/gall bladder and **pancreatic juice** from the pancreas; **carries out most of the chemical digestion** – the **final step (maltose → glucose) happens on the membranes of the small‑intestine epithelial cells** (see 7.4.2).
    - Ileum: **absorption** of digested nutrients into the blood and lymph (via villi).
 5. **Large intestine** – consists of the **colon**, **rectum** and **anus**.
@@ -180,8 +189,8 @@ The digestive system consists of the **alimentary canal** (the tube that food pa
 | 过程 | 定义 |
 | :--- | :--- |
 | **摄食 (Ingestion)** | 将食物和饮料等物质通过口腔摄入体内的过程。 |
-| **消化 (Digestion)** | 将大、不溶性食物分子分解为小、可溶性分子的过程。包括物理消化和化学消化。 |
-| **吸收 (Absorption)** | 小食物分子和离子从肠道进入血液（或淋巴）的过程。 |
+| **消化 (Digestion)** | 食物被分解的过程，包括物理消化和化学消化。 |
+| **吸收 (Absorption)** | 营养物质从肠道进入血液。脂肪消化后吸收的物质可以先经过淋巴运输。 |
 | **同化作用 (Assimilation)** | 身体的细胞对已吸收营养物质的**摄取和利用**。例如，被吸收的氨基酸被肌肉细胞摄取，用于制造人体蛋白质；被吸收的葡萄糖被呼吸细胞摄取，通过呼吸作用提供能量。 |
 | **排遗 (Egestion)** | 未消化的食物残渣作为粪便通过肛门排出体外的过程。（请勿与排泄混淆——排泄是代谢废物如尿素、二氧化碳的排出过程。） |
 
@@ -193,12 +202,21 @@ The digestive system consists of the **alimentary canal** (the tube that food pa
 | Process | Definition |
 | :--- | :--- |
 | **Ingestion** | The taking of substances, e.g. food and drink, into the body through the mouth. |
-| **Digestion** | The breakdown of large, insoluble food molecules into small, soluble molecules. This involves both physical and chemical digestion. |
-| **Absorption** | The movement of small food molecules and ions from the intestine into the blood (or lymph). |
+| **Digestion** | The breakdown of food, including physical and chemical digestion. |
+| **Absorption** | The movement of nutrients from the intestines into the blood. Products of fat digestion can travel via the lymph first. |
 | **Assimilation** | The **uptake and use** of absorbed nutrients by the cells of the body. For example, absorbed amino acids are taken up by muscle cells and used to synthesise human proteins; absorbed glucose is taken up by respiring cells and used to provide energy (via respiration). |
 | **Egestion** | The removal of undigested food from the body as faeces through the anus. (Do not confuse with excretion — excretion is removal of metabolic wastes, e.g. urea, CO₂.) |
 
 ![Image](https://github.com/user-attachments/assets/74929f5a-2af0-48e6-a11f-1175bc57b47c)
+
+</details>
+
+**自己试。** 胆汁在哪里制造，在哪里储存？葡萄糖从肠道进入血液、随后被肌肉细胞摄取和利用，分别叫什么？
+
+<details>
+<summary>看答案</summary>
+
+肝脏 **liver** 制造胆汁，胆囊 **gall bladder** 储存胆汁。肠道到血液是 **absorption**，细胞摄取并利用是 **assimilation**。
 
 </details>
 
@@ -342,6 +360,15 @@ A tooth consists of the crown (visible part above the gum) and the root (embedde
 
 </details>
 
+**自己试。** 胆汁作用后，脂肪滴变小。为什么这属于物理消化？这对脂肪酶有什么帮助？
+
+<details>
+<summary>看答案</summary>
+
+脂肪变成**更小的液滴**，脂肪分子没有发生化学变化。小液滴使**总表面积增大**，让 **lipase** 能与更多脂肪接触，使消化更快。
+
+</details>
+
 ## 7.4 化学消化 (Chemical digestion)
 
 **化学消化是什么（Core 7.4.1）**：用**酶**把**大而不溶**的食物分子分解成**小而可溶**的分子（例如淀粉 → 葡萄糖，蛋白质 → 氨基酸，脂肪 → 脂肪酸 + 甘油）。与物理消化不同，这里**分子本身被改变了**：化学键被水解切断。
@@ -367,7 +394,7 @@ A tooth consists of the crown (visible part above the gum) and the root (embedde
 | **Protease** (general term) | Stomach (pepsin); pancreas (trypsin) | Stomach; small intestine | pepsin **≈2** (acidic); trypsin **≈8** (alkaline) | Protein | Amino acids |
 | **Lipase** | Pancreas | Small intestine (duodenum) | **≈7–8** (slightly alkaline) | Fats and oils (lipids) | Fatty acids and glycerol |
 
-> **Core vs Supplement wording**: Core 7.4.3(a) says only that amylase breaks down starch to **simple reducing sugars**; Supplement 7.4.6(a) then names the sugar as **maltose**, which Supplement 7.4.6(b) breaks down to **glucose** on the **membranes of the epithelium lining the small intestine**. So **simple reducing sugars is the umbrella term and maltose is the named example** – knowing only "the product is maltose" without the umbrella term loses marks on a Core‑level question.
+> Core 用简单还原糖描述淀粉酶作用后的产物，Extended 进一步指明麦芽糖及麦芽糖酶的作用。
 
 </details>
 
@@ -380,7 +407,7 @@ A tooth consists of the crown (visible part above the gum) and the root (embedde
 **蛋白质的消化：**
 蛋白质在消化道的不同部位由不同的蛋白酶分解，每种酶都适应了局部的 pH 环境：
 - **胃蛋白酶 (Pepsin)**：在**胃**中分泌；在胃的**酸性**环境（pH ≈2）中发挥最佳活性。它将大分子蛋白质分解成较小的多肽。
-- **胰蛋白酶 (Trypsin)**：由**胰腺**分泌，释放到**小肠**；在小肠的**碱性**环境（pH ≈8）中发挥最佳活性。它继续将多肽分解为氨基酸。
+- **胰蛋白酶 (Trypsin)**：由**胰腺**分泌，释放到**小肠**；在小肠的**碱性**环境（pH ≈8）中发挥最佳活性。它进一步分解蛋白质和多肽。整段蛋白质消化最终产生氨基酸。
 
 **为什么需要不同的蛋白酶？** 胃内是强酸环境，像胰蛋白酶这样的酶在此会变性。反之，胃蛋白酶在碱性小肠中也不会发挥功能。这说明了酶的专一性及其对不同环境的适应。
 
@@ -394,7 +421,7 @@ A tooth consists of the crown (visible part above the gum) and the root (embedde
 **Protein digestion:**
 Proteins are broken down by different proteases in different parts of the gut, each adapted to the local pH:
 - **Pepsin**: secreted in the **stomach**; works optimally in the **acidic** conditions (pH ≈2) of the stomach. It breaks large protein molecules into smaller polypeptides.
-- **Trypsin**: secreted by the **pancreas** and released into the **small intestine**; works optimally in the **alkaline** conditions (pH ≈8) of the small intestine. It continues the breakdown of polypeptides into amino acids.
+- **Trypsin**: secreted by the **pancreas** and released into the **small intestine**; works optimally in the **alkaline** conditions (pH ≈8) of the small intestine. It continues the breakdown of proteins and polypeptides. The final products of protein digestion are amino acids.
 
 **Why different proteases?** The stomach is extremely acidic, and an enzyme like trypsin would denature there. Conversely, pepsin would not function in the alkaline small intestine. This illustrates enzyme specificity and adaptation to different environments.
 
@@ -434,6 +461,15 @@ Hydrochloric acid is secreted by cells in the stomach wall. Its functions are:
 
 </details>
 
+**自己试。** 补全「淀粉 → ___ → 葡萄糖」，写出两步的酶。再说胆汁进入十二指肠怎样帮助胰蛋白酶工作。
+
+<details>
+<summary>看答案</summary>
+
+淀粉经 **amylase** 变成 **maltose（麦芽糖）**，麦芽糖经 **maltase** 变成葡萄糖。胆汁呈碱性，**中和了来自胃的酸性混合物**，给胰蛋白酶提供合适的碱性条件。
+
+</details>
+
 ## 7.5 吸收 (Absorption)
 
 ### 7.5.1 吸收发生在哪里？ (Where does absorption occur?)
@@ -454,11 +490,11 @@ Hydrochloric acid is secreted by cells in the stomach wall. Its functions are:
 
 | 适应性特征 | 如何增强吸收 |
 | :--- | :--- |
-| **非常长**（成年人可达 6–7 米） | 为吸收提供了巨大的**表面积**。 |
+| **非常长** | 为吸收提供了巨大的**表面积**。 |
 | **内表面积通过皱襞、绒毛和微绒毛极大增加** | 内衬有褶皱，每条褶皱上覆盖着数百万个微小的指状突起，称为**绒毛**（单数：villus），每个绒毛细胞表面还有更小的突起，称为**微绒毛**——这提供了巨大的总表面积。 |
 | **绒毛壁仅一个细胞厚** | 为营养物质进入血液或淋巴提供了**很短的扩散距离**。 |
 | **每个绒毛内有密集的毛细血管网** | 被吸收的营养物质（如葡萄糖、氨基酸、水溶性维生素、矿物质）能被血液迅速运走，**维持了陡峭的浓度梯度**。 |
-| **每个绒毛内有乳糜管（淋巴管）** | 脂肪酸和甘油**不溶于水**，不能直接溶在血浆里运走；它们进入上皮细胞后**重新合成（重新酯化）脂肪**，因仍不溶于水、颗粒又大，无法进入毛细血管，于是进入**乳糜管**（淋巴管），经淋巴系统运输，最终汇入血液。 |
+| **每个绒毛内有乳糜管（淋巴管）** | 吸收脂肪消化后的产物，并通过淋巴运走；淋巴最终汇入血液。 |
 
 <details markdown="1">
 <summary>English version — 7.5.2</summary>
@@ -467,11 +503,11 @@ The small intestine, especially the ileum, is highly adapted for efficient absor
 
 | Adaptation | How It Increases Absorption |
 | :--- | :--- |
-| **Very long** (approximately 6–7 metres in an adult human) | Provides a large **surface area** for absorption. |
+| **Very long** | Provides a large **surface area** for absorption. |
 | **Internal surface area is greatly increased by folds, villi and microvilli** | The inner lining is folded, and each fold is covered with millions of tiny finger‑like projections called **villi** (singular: villus), and each villus cell has even tinier projections called **microvilli** — this gives an enormous total surface area. |
 | **Wall of villus is one cell thick** | Provides a **short diffusion distance** for nutrients to cross into the blood or lymph. |
 | **Dense network of blood capillaries inside each villus** | Absorbed nutrients (e.g. glucose, amino acids, water‑soluble vitamins, minerals) are rapidly carried away by the blood, **maintaining a steep concentration gradient**. |
-| **Lacteal (lymphatic vessel) inside each villus** | Fatty acids and glycerol are **not water-soluble**, so they cannot simply dissolve in blood plasma; inside the epithelial cells they are **recombined (re-esterified) into fat**, which is still insoluble and too large to enter a capillary, so it enters the **lacteal** instead, travels in the lymph and eventually joins the blood. |
+| **Lacteal inside each villus** | Takes up products of fat digestion and carries them away in the lymph, which later joins the blood. |
 
 </details>
 
@@ -481,7 +517,7 @@ The small intestine, especially the ileum, is highly adapted for efficient absor
 - 一层薄的**上皮细胞外层**（一个细胞厚）——为被吸收的分子提供短的扩散距离。
 - 每个上皮细胞表面的**微绒毛**——进一步增加表面积。
 - 靠近表面的密集的**毛细血管**网——运走被吸收的葡萄糖、氨基酸、矿物质和水溶性维生素。
-- 中心的一条**乳糜管**（淋巴系统的一个分支）——吸收脂肪酸和甘油：二者不溶于水，进入上皮细胞后**重新酯化合成脂肪**，仍不溶于水，故不能进入毛细血管，只能进入乳糜管随淋巴运走。
+- 中心的**乳糜管**属于淋巴系统，运走脂肪消化后吸收的产物。
 - **杯状细胞 (goblet cells)**——分泌粘液以润滑和保护肠道内壁。*（官方在 **11.1 人体气体交换** 讲杯状细胞，此处仅提示。）*
 
 ---
@@ -500,7 +536,7 @@ A single villus contains:
 - A **thin outer layer of epithelial cells** (one cell thick) — short diffusion distance for absorbed molecules.
 - **Microvilli** on the surface of each epithelial cell — further increase surface area.
 - A dense network of **blood capillaries** close to the surface — carry away absorbed glucose, amino acids, minerals and water‑soluble vitamins.
-- A **lacteal** (a branch of the lymphatic system) at the centre — absorbs fatty acids and glycerol: being insoluble in water, they are **re-esterified into fat** inside the epithelial cells, and because this fat will not dissolve they cannot enter the capillaries; they enter the lacteal and are carried away in the lymph.
+- A central **lacteal** takes up products of fat digestion and carries them away in the lymph.
 - **Goblet cells** — secrete mucus to lubricate and protect the intestinal lining. *(The syllabus teaches goblet cells in **11.1 Gas exchange in humans**, not in 7.5 – mentioned here as context only.)*
 
 ---
@@ -511,6 +547,15 @@ A single villus contains:
 > - **Recognising the microvilli**: ① position – on the **lumen-facing surface** of the epithelial cells. ② shape – a **fine brush border of short hairs** on the epithelium, far shorter than the villus itself. ③ neighbours – outside the single epithelial layer, projecting into the lumen. ④ most easily confused with the **villus itself**: a villus is a finger-like projection in which you can see vessels and a lacteal, whereas microvilli are only the fine brush edge of the cell membrane, visible only at much higher magnification.
 > - **Recognising the capillary network**: ① position – **immediately below the epithelium**, running along the length of the villus. ② shape – a fine network of tubes; in transverse section, a **ring of small round holes** inside the epithelial ring. ③ neighbours – **parallel to, but not connected with**, the central lacteal (two separate sets of tubes). ④ most easily confused with the lacteal: capillaries contain **red blood cells**, are narrower and lie nearer the edge; the lacteal has **no red cells**, is wider and lies in the centre.
 > - **Recognising the lacteal**: ① position – the **centre** of the villus. ② shape – a **blind-ended** tube (closed at the tip, not open to the lumen) with a lumen wider than a capillary. ③ neighbours – surrounded by the capillary network, **not joined to the blood vessels**, draining downwards into lymph vessels. ④ most easily confused with the capillaries (see above). Memory hook: "**central, blind-ended, no blood cells = lacteal**".
+
+</details>
+
+**自己试。** 图中 X 指向上皮表面的细小突起，Y 指向绒毛中央的管。写出 X、Y 的名称，各说明一个作用。
+
+<details>
+<summary>看答案</summary>
+
+**X 是 microvilli（微绒毛）**，增大吸收表面积。**Y 是 a lacteal（乳糜管）**，吸收并运走脂肪消化后吸收的物质。
 
 </details>
 
@@ -603,12 +648,39 @@ A single villus contains:
 
 ---
 
-## 附录 E Paper 2 / Paper 4 常见问法 (Question types by paper)
+## 附录 · 学完自测（20 分）
 
-> **口径**：下表据 CAIE 0610（2026–2028）考纲逐条推导，列出本章在 Paper 2（选择题）与 Paper 4（结构化笔试）中最常见的**问法形状**与**必答要点**；不是真题转录。答案措辞保留英文原样，因为考场上要写的正是这些措辞。**表中 `(S)` = Supplement（仅 Extended 要求），其余为 Core。**
+先写，再展开评分。遇到 **name / state**，给清楚的名称或事实。遇到 **explain**，把原因和结果连起来。
 
-| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
-|:---|:---|
+1. **饮食（3 分）。** State the cause of scurvy and the cause of rickets. State one function of iron in the diet.
+2. **消化系统（4 分）。** Name the organ that makes bile and the organ that stores it. Distinguish between absorption and assimilation.
+3. **物理消化（4 分）。** State what molars do. Explain how bile helps the physical digestion of fats and how this speeds up digestion by lipase.
+4. **化学消化（5 分）。** Name the enzymes in the sequence starch → maltose → glucose. Name the protease that acts in the stomach. State two functions of hydrochloric acid in gastric juice.
+5. **吸收（4 分）。** State where most water is absorbed. Name two structures that increase the internal surface area of the small intestine. State the function of a lacteal.
+
+<details>
+<summary>展开答案与评分</summary>
+
+| 题号 | 每个得分点 |
+|---|---|
+| **1（3 分）** | 坏血病因为缺**维生素 C**（1）；佝偻病因为缺**维生素 D**（1）；铁用于制造**血红蛋白**（1）。 |
+| **2（4 分）** | **Liver** 制造胆汁（1），**gall bladder** 储存胆汁（1）；**absorption** 是营养从肠道进入血液（1），**assimilation** 是细胞摄取并利用营养（1）。 |
+| **3（4 分）** | 磨齿磨碎食物（1）；胆汁使大脂肪滴变成小脂肪滴（1）；总表面积增大（1）；脂肪酶能更快消化脂肪（1）。 |
+| **4（5 分）** | **Amylase**（1）、**maltase**（1）、**pepsin**（1）；胃酸杀死有害微生物（1），提供适宜的酸性 pH（1）。 |
+| **5（4 分）** | 大部分水在**小肠**吸收（1）；**villi**（1）、**microvilli**（1）增大表面积；**lacteal** 吸收并运走来自脂肪消化的物质（1）。 |
+
+第 1–5 题各对应 7.1–7.5。哪题丢分，就回到对应小节，只重练漏掉的得分点。
+
+</details>
+
+**真题题号备查。** 0610/42 O/N/25 Q1 考消化器官、物理消化、胆汁、牙齿和绒毛。0610/21 M/J/26 Q11 考乳化；0610/22 M/J/26 Q11 考绒毛内的运输；0610/41 M/J/26 Q2(d) 比较吸收和同化。
+
+## 附录 · Paper 2 / Paper 4 常见问法
+
+左栏是选择题常见考法，右栏是结构题常用英文得分点。表中 **(S)** 表示 Extended 的 Supplement 考点。
+
+| Paper 2 常见问法 | Paper 4 答题要点 |
+|---|---|
 | What is a balanced diet | Describe a balanced diet |
 | Source and importance of a nutrient | State sources and importance of carbohydrates, fats, proteins, vitamins C and D, calcium, iron, fibre, water |
 | Cause of scurvy or rickets | State the causes of scurvy and rickets |
@@ -616,12 +688,12 @@ A single villus contains:
 | Match process to definition | Define ingestion, digestion, absorption, assimilation, egestion |
 | Physical vs chemical digestion | Describe physical digestion; why it increases surface area for enzymes |
 | Types and functions of teeth | Identify incisors, canines, premolars, molars; give functions |
-| Tooth structure | Describe enamel, dentine, pulp, nerves, blood vessels, cement |
+| Tooth structure | Identify enamel, dentine, pulp, nerves, blood vessels and cement; relate the root to bone and gums |
 | Role of the stomach | Describe the stomach's role in physical digestion |
 | Chemical digestion definition | Describe chemical digestion: large insoluble to small soluble molecules |
-| Enzyme / substrate / product table | Amylase (starch → sugars), protease (protein → amino acids), lipase (fats → fatty acids + glycerol); where secreted and where they act |
+| Enzyme / substrate / product table | Amylase (starch → simple reducing sugars), protease (protein → amino acids), lipase (fats → fatty acids + glycerol); where secreted and where they act |
 | Role of hydrochloric acid | Kill microorganisms; give acidic pH for enzymes |
-| (S) Starch digestion | (S) Amylase → maltose; maltase → glucose on the small intestine lining |
+| (S) Starch digestion | (S) Amylase: starch → maltose; maltase: maltose → glucose on the membranes of the small-intestine epithelium |
 | (S) Protein digestion | (S) Pepsin (acid, stomach) and trypsin (alkaline, small intestine) |
 | (S) Bile | (S) Outline bile emulsifying fats to increase surface area; explain bile as alkaline, neutralising stomach acid |
 | Where nutrients are absorbed | State small intestine absorbs nutrients; most water is absorbed there, some in the colon |
