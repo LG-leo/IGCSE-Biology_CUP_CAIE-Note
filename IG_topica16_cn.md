@@ -438,7 +438,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | 结构 | 功能 |
 | :--- | :--- |
 | **卵巢**（单数：ovary） | 产生 **卵子（ovum）**——雌配子。每个月经周期通常有一个卵子成熟并排出。卵巢也分泌女性性激素 **雌激素** 和 **孕酮**。 |
-| **输卵管**（官方词 **oviduct**；旧称 Fallopian tube / 法洛皮欧管） | 连接每个卵巢到子宫的管道。靠近卵巢的开放漏斗状末端捕获排出的卵子。内衬 **纤毛细胞**，纤毛摆动产生水流，将卵子沿输卵管推向子宫。**受精通常发生在输卵管内**。 |
+| **输卵管**（官方词 **oviduct**） | 连接每个卵巢到子宫的管道。靠近卵巢的开放漏斗状末端捕获排出的卵子。内衬 **纤毛细胞**，纤毛摆动产生水流，将卵子沿输卵管推向子宫。**受精通常发生在输卵管内**。 |
 | **子宫**（womb） | 中空的肌肉器官，内壁柔软海绵状（子宫内膜）。是受精卵（受精卵）**植入** 并发育为胚胎继而胎儿的地方。如果未受精，子宫内膜脱落并在月经期间排出。 |
 | **宫颈** | 子宫下端的肌肉环，形成从阴道进入子宫的入口。它在怀孕期间将发育中的胎儿保持在原位，并分泌黏液栓以防感染。分娩时，宫颈 **扩张**（变宽）让婴儿通过。 |
 | **阴道** | 从宫颈通向体外的肌肉管道。性交时 **接收阴茎和精子**。也充当分娩时的 **产道**，以及经血排出的通路。 |
@@ -448,7 +448,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 > **在女性生殖系统图上认出各部分（16.4 识图条文：先找成对的"卵圆形 + 伞状末端"，再认中间的腔）**
 >
 > - **在图上认出卵巢 (ovaries)**：① 位置——**盆腔两侧**（子宫的左右上方）。② 形状——**卵圆形**的实体小体（图中常画有内含的小圆点=卵泡）。③ 相邻关系——**不与子宫直接相连**，其旁是输卵管末端的伞状开口。④ 最容易混淆的是肾/睾丸（都是卵圆形器官）：卵巢在**盆腔内、位于子宫两侧**，且**必定挨着输卵管的伞端**。
-> - **在图上认出输卵管 (oviducts / Fallopian tubes)**：① 位置——从子宫两侧**向外上方**伸出。② 形状——一条**弯曲的细管**，**末端呈漏斗/伞状（指状突起）**、开口于腹腔。③ 相邻关系——**内侧连子宫腔，外侧的伞端悬在卵巢旁**（不直接连卵巢）。④ 最容易混淆的是输尿管（也进入盆腔）：输尿管**通向膀胱**，输卵管**通向子宫**——顺着管道走，看它抵达哪个器官。
+> - **在图上认出输卵管 (oviducts)**：① 位置——从子宫两侧**向外上方**伸出。② 形状——一条**弯曲的细管**，**末端呈漏斗/伞状（指状突起）**、开口于腹腔。③ 相邻关系——**内侧连子宫腔，外侧的伞端悬在卵巢旁**（不直接连卵巢）。④ 最容易混淆的是输尿管（也进入盆腔）：输尿管**通向膀胱**，输卵管**通向子宫**——顺着管道走，看它抵达哪个器官。
 > - **在图上认出子宫 (uterus)**：① 位置——盆腔**正中**，位于膀胱与直肠之间。② 形状——一个**倒置的梨形/腔状厚壁器官**，壁厚、中间有腔。③ 相邻关系——**两侧各接一条输卵管**，下端收窄为宫颈接阴道。④ 最容易混淆的是膀胱：膀胱**薄壁、上接两条输尿管**；子宫**厚壁、两侧接输卵管**，且下端有宫颈。
 > - **在图上认出宫颈 (cervix)**：① 位置——子宫的**最下端**。② 形状——一段**短窄的肌肉环（"瓶颈"）**，比子宫体明显细。③ 相邻关系——上方接子宫腔，下方接阴道，是两者之间唯一的通道。④ 最容易混淆的是阴道本身：**宫颈是子宫的一部分（厚肌肉环、较窄）**，阴道是宫颈以下的管道（较宽、有皱褶）。
 > - **在图上认出阴道 (vagina)**：① 位置——从宫颈**向下通向体外**。② 形状——一条**肌肉性管道**，管壁有皱褶、可扩张。③ 相邻关系——上端包住宫颈（形成阴道穹），下端开口于体外。④ 最容易混淆的是尿道：**阴道开口在尿道开口的后方**，且阴道**上接子宫（不接膀胱）**。
@@ -461,7 +461,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | Structure | Function |
 | :--- | :--- |
 | **Ovaries** (singular: ovary) | Produce **egg cells (ova)** – the female gametes. Usually one egg matures and is released per menstrual cycle. The ovaries also secrete the female sex hormones **oestrogen** and **progesterone**. |
-| **Oviducts** (Fallopian tubes) | Tubes connecting each ovary to the uterus. The open, funnel‑shaped end near the ovary captures the released egg. Lined with **ciliated cells** that beat to create a current wafting the egg along the oviduct towards the uterus. **Fertilisation normally occurs in the oviduct**. |
+| **Oviducts** | Tubes connecting each ovary to the uterus. The open, funnel‑shaped end near the ovary captures the released egg. Lined with **ciliated cells** that beat to create a current wafting the egg along the oviduct towards the uterus. **Fertilisation normally occurs in the oviduct**. |
 | **Uterus** (womb) | A hollow, muscular organ with a soft, spongy lining (endometrium). It is where a fertilised egg (zygote) **implants** and develops into an embryo and then a foetus during pregnancy. If fertilisation does not occur, the uterine lining breaks down and is shed during menstruation. |
 | **Cervix** | A ring of muscle at the lower end of the uterus, forming the entrance to the uterus from the vagina. It keeps the developing foetus in place during pregnancy and secretes a plug of mucus during pregnancy to protect against infection. During childbirth, the cervix **dilates** (widens) to allow the baby to pass through. |
 | **Vagina** | A muscular tube leading from the cervix to the outside of the body. It **receives the penis and sperm** during sexual intercourse. It also acts as the **birth canal** during delivery of the baby and serves as the passageway for menstrual flow. |
@@ -471,7 +471,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 > **Recognising the parts of the female reproductive system in a diagram (16.4 identify statement: find the paired "oval + funnel-ended" structures first, then the central cavity)**
 >
 > - **Recognising the ovaries**: ① position – **either side of the pelvis** (above and to the left/right of the uterus). ② shape – small solid **oval** bodies (often drawn containing small circles = follicles). ③ neighbours – **not directly attached to the uterus**; beside each lies the funnel-shaped end of an oviduct. ④ most easily confused with the kidneys/testes (also oval organs): the ovaries are **inside the pelvis, either side of the uterus**, and **always next to the funnel end of an oviduct**.
-> - **Recognising the oviducts (Fallopian tubes)**: ① position – extending **outwards and upwards** from the two sides of the uterus. ② shape – a **curved thin tube** whose **outer end is a funnel with finger-like fimbriae**, open to the abdominal cavity. ③ neighbours – the **inner end joins the uterine cavity, the funnel end hangs beside the ovary** (not fused to it). ④ most easily confused with the ureters (which also enter the pelvis): a ureter runs to the **bladder**, an oviduct runs to the **uterus** – follow the tube and see which organ it reaches.
+> - **Recognising the oviducts**: ① position – extending **outwards and upwards** from the two sides of the uterus. ② shape – a **curved thin tube** whose **outer end is a funnel with finger-like fimbriae**, open to the abdominal cavity. ③ neighbours – the **inner end joins the uterine cavity, the funnel end hangs beside the ovary** (not fused to it). ④ most easily confused with the ureters (which also enter the pelvis): a ureter runs to the **bladder**, an oviduct runs to the **uterus** – follow the tube and see which organ it reaches.
 > - **Recognising the uterus**: ① position – **midline of the pelvis**, between bladder and rectum. ② shape – an **inverted pear-shaped, thick-walled hollow organ** with a cavity inside. ③ neighbours – **one oviduct joins each side**, and the lower end narrows into the cervix and vagina. ④ most easily confused with the bladder: the bladder is **thin-walled and receives two ureters**, the uterus is **thick-walled, receives two oviducts** and ends in a cervix.
 > - **Recognising the cervix**: ① position – the **lowest part of the uterus**. ② shape – a **short, narrow muscular ring (the "neck")**, clearly narrower than the body of the uterus. ③ neighbours – uterine cavity above, vagina below; it is the only passage between them. ④ most easily confused with the vagina itself: the **cervix is part of the uterus (thick muscular ring, narrow)**, the vagina is the tube below it (wider, folded).
 > - **Recognising the vagina**: ① position – runs **downwards from the cervix to the outside**. ② shape – a **muscular tube** with a folded, stretchable wall. ③ neighbours – its upper end surrounds the cervix (forming the fornix), its lower end opens to the outside. ④ most easily confused with the urethra: the **vaginal opening lies behind the urethral opening**, and the vagina **leads up to the uterus, not the bladder**.
