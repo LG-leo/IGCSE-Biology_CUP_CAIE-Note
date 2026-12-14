@@ -217,7 +217,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 
 | Structure | Function |
 | :--- | :--- |
-| **Ovaries** (singular: ovary) | Produce **egg cells (ova)** – the female gametes. Females are born with all their immature eggs already present in the ovaries. At puberty, eggs begin to mature (usually one per menstrual cycle). The ovaries also secrete the female sex hormones **oestrogen** and **progesterone**. |
+| **Ovaries** (singular: ovary) | Produce **egg cells (ova)** – the female gametes. Usually one egg matures and is released per menstrual cycle. The ovaries also secrete the female sex hormones **oestrogen** and **progesterone**. |
 | **Oviducts** (Fallopian tubes) | Tubes connecting each ovary to the uterus. The open, funnel‑shaped end near the ovary captures the released egg. Lined with **ciliated cells** that beat to create a current wafting the egg along the oviduct towards the uterus. **Fertilisation normally occurs in the oviduct**. |
 | **Uterus** (womb) | A hollow, muscular organ with a soft, spongy lining (endometrium). It is where a fertilised egg (zygote) **implants** and develops into an embryo and then a foetus during pregnancy. If fertilisation does not occur, the uterine lining breaks down and is shed during menstruation. |
 | **Cervix** | A ring of muscle at the lower end of the uterus, forming the entrance to the uterus from the vagina. It keeps the developing foetus in place during pregnancy and secretes a plug of mucus during pregnancy to protect against infection. During childbirth, the cervix **dilates** (widens) to allow the baby to pass through. |
@@ -268,7 +268,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | **Size** | Very small (~45 µm long) – among the smallest cells in the human body | Large (~0.15 mm diameter) – just visible to the naked eye. The largest cell in the human body |
 | **Structure** | Highly specialised: head region (nucleus + acrosome), mid‑piece (mitochondria), flagellum | Round, relatively unspecialised, surrounded by a jelly coat |
 | **Motility** | Capable of locomotion – actively swims using its flagellum | Not capable of locomotion – moved passively by cilia in the oviduct and by contractions of the oviduct wall |
-| **Numbers produced** | Produced in **huge numbers** every day after puberty (~100‑300 million released per ejaculation) | About a **million** primary follicles in each ovary at birth, falling to a few hundred thousand by puberty; usually only **one** matures and is released per menstrual cycle (ovulation), and only around 400–500 are ovulated over a woman's reproductive lifetime |
+| **Numbers produced** | Produced in **huge numbers** every day after puberty (~100‑300 million released per ejaculation) | Usually only **one egg** matures and is released per menstrual cycle (ovulation). |
 
 ### 16.4.6 Early development: zygote to implantation
 

@@ -437,7 +437,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 
 | 结构 | 功能 |
 | :--- | :--- |
-| **卵巢**（单数：ovary） | 产生 **卵子（ovum）**——雌配子。女性出生时所有未成熟卵子已存在于卵巢中。青春期后，卵子开始成熟（通常每个月经周期一个）。卵巢也分泌女性性激素 **雌激素** 和 **孕酮**。 |
+| **卵巢**（单数：ovary） | 产生 **卵子（ovum）**——雌配子。每个月经周期通常有一个卵子成熟并排出。卵巢也分泌女性性激素 **雌激素** 和 **孕酮**。 |
 | **输卵管**（官方词 **oviduct**；旧称 Fallopian tube / 法洛皮欧管） | 连接每个卵巢到子宫的管道。靠近卵巢的开放漏斗状末端捕获排出的卵子。内衬 **纤毛细胞**，纤毛摆动产生水流，将卵子沿输卵管推向子宫。**受精通常发生在输卵管内**。 |
 | **子宫**（womb） | 中空的肌肉器官，内壁柔软海绵状（子宫内膜）。是受精卵（受精卵）**植入** 并发育为胚胎继而胎儿的地方。如果未受精，子宫内膜脱落并在月经期间排出。 |
 | **宫颈** | 子宫下端的肌肉环，形成从阴道进入子宫的入口。它在怀孕期间将发育中的胎儿保持在原位，并分泌黏液栓以防感染。分娩时，宫颈 **扩张**（变宽）让婴儿通过。 |
@@ -460,7 +460,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 
 | Structure | Function |
 | :--- | :--- |
-| **Ovaries** (singular: ovary) | Produce **egg cells (ova)** – the female gametes. Females are born with all their immature eggs already present in the ovaries. At puberty, eggs begin to mature (usually one per menstrual cycle). The ovaries also secrete the female sex hormones **oestrogen** and **progesterone**. |
+| **Ovaries** (singular: ovary) | Produce **egg cells (ova)** – the female gametes. Usually one egg matures and is released per menstrual cycle. The ovaries also secrete the female sex hormones **oestrogen** and **progesterone**. |
 | **Oviducts** (Fallopian tubes) | Tubes connecting each ovary to the uterus. The open, funnel‑shaped end near the ovary captures the released egg. Lined with **ciliated cells** that beat to create a current wafting the egg along the oviduct towards the uterus. **Fertilisation normally occurs in the oviduct**. |
 | **Uterus** (womb) | A hollow, muscular organ with a soft, spongy lining (endometrium). It is where a fertilised egg (zygote) **implants** and develops into an embryo and then a foetus during pregnancy. If fertilisation does not occur, the uterine lining breaks down and is shed during menstruation. |
 | **Cervix** | A ring of muscle at the lower end of the uterus, forming the entrance to the uterus from the vagina. It keeps the developing foetus in place during pregnancy and secretes a plug of mucus during pregnancy to protect against infection. During childbirth, the cervix **dilates** (widens) to allow the baby to pass through. |
@@ -547,7 +547,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | **大小** | 非常小（约 45 µm 长）——人体中最小的细胞之一 | 大（直径约 0.15 mm）——肉眼几乎可见。人体中最大的细胞 |
 | **结构** | 高度特化：头部（细胞核+顶体）、中段（线粒体）、鞭毛 | 圆形，相对不特化，被胶状外被包围 |
 | **运动能力** | 能自主运动——利用鞭毛主动游动 | 不能自主运动——由输卵管内的纤毛和输卵管壁的收缩被动移动 |
-| **产生数量** | 青春期后每天产生 **极多**（每次射精约释放 1–3 亿个） | 出生时每个卵巢内约有 **百万级** 原始卵泡，到青春期只剩约 **数十万**；每个月经周期通常只有一个成熟并排出（排卵），女性一生中大约只排出 400–500 个卵子 |
+| **产生数量** | 青春期后每天产生 **极多**（每次射精约释放 1–3 亿个） | 每个月经周期通常只有 **一个卵子** 成熟并排出（排卵）。 |
 
 <details markdown="1">
 <summary>English version — 16.4.5</summary>
@@ -557,7 +557,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | **Size** | Very small (~45 µm long) – among the smallest cells in the human body | Large (~0.15 mm diameter) – just visible to the naked eye. The largest cell in the human body |
 | **Structure** | Highly specialised: head region (nucleus + acrosome), mid‑piece (mitochondria), flagellum | Round, relatively unspecialised, surrounded by a jelly coat |
 | **Motility** | Capable of locomotion – actively swims using its flagellum | Not capable of locomotion – moved passively by cilia in the oviduct and by contractions of the oviduct wall |
-| **Numbers produced** | Produced in **huge numbers** every day after puberty (~100‑300 million released per ejaculation) | About a **million** primary follicles in each ovary at birth, falling to a few hundred thousand by puberty; usually only **one** matures and is released per menstrual cycle (ovulation), and only around 400–500 are ovulated over a woman's reproductive lifetime |
+| **Numbers produced** | Produced in **huge numbers** every day after puberty (~100‑300 million released per ejaculation) | Usually only **one egg** matures and is released per menstrual cycle (ovulation). |
 
 </details>
 
