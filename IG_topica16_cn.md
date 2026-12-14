@@ -390,7 +390,7 @@ Boiling removes much of the dissolved oxygen. The oil limits oxygen re-entering 
 | :--- | :--- |
 | **睾丸**（单数：testis） | 从青春期开始持续产生 **精子**（雄配子）。也产生激素 **睾酮**。位于体外的阴囊中。 |
 | **阴囊** | 容纳睾丸并使其位于 **体外** 的皮肤囊。这使睾丸保持在 **略低于体温** 的温度（约 34–35℃），这对正常的精子生成至关重要。在核心体温（37℃）下，精子生成会受损。 |
-| **输精管**（vas deferens） | 肌肉质管道，将精子从每个睾丸向上输送到腹腔并通往尿道。射精时，蠕动的收缩波推动精子前进。 |
+| **输精管**（vas deferens） | 肌肉质管道，将精子从每个睾丸向上输送到腹腔并通往尿道。 |
 | **前列腺** | 产生富含营养的液体，与精子混合形成 **精液**。该液体含有酶和糖，为精子提供营养，帮助其游动和存活。前列腺液也有助于中和尿道中残留尿液的酸性；而**精液中的碱性液体（主要来自精囊）** 则可中和女性阴道的酸性。 |
 | **尿道** | 贯穿阴茎中心的管道。它将精液（射精时）**或** 尿液（排尿时）排出体外。尿道基部的一环肌肉阻止精液和尿液混合——两者从不被同时释放。 |
 | **阴茎** | 男性的外部器官，在性交时将 **精子送入阴道**。它含有勃起组织，充血后变硬勃起，得以插入。 |
@@ -414,7 +414,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | :--- | :--- |
 | **Testes** (singular: testis) | Produce **sperm cells** (male gametes) continuously from puberty onwards. Also produce the hormone **testosterone**. Located outside the body in the scrotum. |
 | **Scrotum** | A sac of skin that holds the testes **outside the body**. This keeps the testes at a temperature **slightly lower than body temperature** (around 34–35°C), which is essential for normal sperm production. Sperm production is impaired at core body temperature (37°C). |
-| **Sperm ducts** (vas deferens) | Muscular tubes that carry sperm from each testis, up into the abdomen and towards the urethra. During ejaculation, waves of **muscular contraction** of the tube wall push sperm along. |
+| **Sperm ducts** (vas deferens) | Muscular tubes that carry sperm from each testis, up into the abdomen and towards the urethra. |
 | **Prostate gland** | Produces a nutrient‑rich fluid that mixes with sperm cells to form **semen**. This fluid contains enzymes and sugars that nourish sperm and help them swim and survive. The prostate fluid also helps neutralise the acidity of any urine remaining in the urethra, while the **alkaline fluid of semen (mainly from the seminal vesicles)** neutralises the acidity of the female vagina. |
 | **Urethra** | A tube running down the centre of the penis. It carries **either** semen (during ejaculation) **or** urine (during urination) out of the body. A ring of muscle at the base of the urethra prevents semen and urine from mixing – they are never released simultaneously. |
 | **Penis** | The external male organ that **transfers sperm into the vagina** during sexual intercourse. It contains erectile tissue which fills with blood to become erect, enabling penetration. |
