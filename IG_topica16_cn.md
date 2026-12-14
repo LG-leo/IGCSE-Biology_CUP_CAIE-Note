@@ -292,7 +292,7 @@ In diagrams and images, look for two typical features:
 | :--- | :--- | :--- |
 | **遗传变异** | 花粉与胚珠来自同一植株，后代的遗传变异通常较少 | 两株植物可提供不同的等位基因，后代的遗传变异通常较多 |
 | **应对环境变化的能力** | 变异较少，具备有利性状、能在新环境中存活的个体可能较少 | 变异较多，部分个体更有可能具有适合新环境的性状 |
-| **对传粉者的依赖** | 通常较低，尤其是花粉可自行到达同一朵花的柱头时 | 在虫媒植物中通常较高，因为需要昆虫在不同植株间传粉。风媒植物则靠风传粉 |
+| **对传粉者的依赖** | 如果花粉能自行或借助风到达同一植株的柱头，那么自花传粉可以在没有动物传粉者的情况下发生。如果花粉无法通过这些方式到达柱头，那么自花传粉也可能需要昆虫等动物传粉者。 | 如果风能把花粉带到同种另一株植物的柱头，那么异花传粉可以在没有动物传粉者的情况下发生。如果该植物靠昆虫在植株间传粉，那么没有这些传粉者时，异花传粉就无法发生。 |
 
 <details markdown="1">
 <summary>English version — 16.3.4</summary>
@@ -306,7 +306,7 @@ In diagrams and images, look for two typical features:
 | :--- | :--- | :--- |
 | **Genetic variation** | Usually lower because pollen and ovules come from the same plant | Usually greater because two plants can contribute different alleles |
 | **Response to environmental change** | With less variation, fewer individuals may have traits that help them survive a change | With more variation, some individuals are more likely to have traits suited to the new conditions |
-| **Reliance on pollinators** | Usually lower, especially if pollen can reach the stigma of the same flower without an insect | Usually greater in insect-pollinated plants because insects must carry pollen between plants. In wind-pollinated plants, wind carries the pollen |
+| **Reliance on pollinators** | If pollen can reach a stigma on the same plant on its own or by wind, then self-pollination can occur without animal pollinators. If it cannot reach a stigma in either of these ways, then self-pollination may also depend on animal pollinators such as insects. | If wind can carry pollen to a stigma on another plant of the same species, then cross-pollination can occur without animal pollinators. If the plant depends on insects to carry pollen between plants, then cross-pollination cannot occur in their absence. |
 
 </details>
 

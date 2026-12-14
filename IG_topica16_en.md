@@ -151,7 +151,7 @@ In diagrams and images, look for two typical features:
 | :--- | :--- | :--- |
 | **Genetic variation** | Usually lower because pollen and ovules come from the same plant | Usually greater because two plants can contribute different alleles |
 | **Response to environmental change** | With less variation, fewer individuals may have traits that help them survive a change | With more variation, some individuals are more likely to have traits suited to the new conditions |
-| **Reliance on pollinators** | Usually lower, especially if pollen can reach the stigma of the same flower without an insect | Usually greater in insect-pollinated plants because insects must carry pollen between plants. In wind-pollinated plants, wind carries the pollen |
+| **Reliance on pollinators** | If pollen can reach a stigma on the same plant on its own or by wind, then self-pollination can occur without animal pollinators. If it cannot reach a stigma in either of these ways, then self-pollination may also depend on animal pollinators such as insects. | If wind can carry pollen to a stigma on another plant of the same species, then cross-pollination can occur without animal pollinators. If the plant depends on insects to carry pollen between plants, then cross-pollination cannot occur in their absence. |
 
 ### 16.3.5 Fertilisation in plants
 
