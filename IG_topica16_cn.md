@@ -438,9 +438,9 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | 结构 | 功能 |
 | :--- | :--- |
 | **卵巢**（单数：ovary） | 产生 **卵子（ovum）**——雌配子。每个月经周期通常有一个卵子成熟并排出。卵巢也分泌女性性激素 **雌激素** 和 **孕酮**。 |
-| **输卵管**（官方词 **oviduct**） | 连接每个卵巢到子宫的管道。靠近卵巢的开放漏斗状末端捕获排出的卵子。内衬 **纤毛细胞**，纤毛摆动产生水流，将卵子沿输卵管推向子宫。**受精通常发生在输卵管内**。 |
-| **子宫**（womb） | 中空的肌肉器官，内壁柔软海绵状（子宫内膜）。是受精卵（受精卵）**植入** 并发育为胚胎继而胎儿的地方。如果未受精，子宫内膜脱落并在月经期间排出。 |
-| **宫颈** | 子宫下端的肌肉环，形成从阴道进入子宫的入口。它在怀孕期间将发育中的胎儿保持在原位，并分泌黏液栓以防感染。分娩时，宫颈 **扩张**（变宽）让婴儿通过。 |
+| **输卵管**（官方词 **oviduct**） | 连接每个卵巢到子宫的管道。内衬 **纤毛细胞**，纤毛摆动产生水流，将卵子沿输卵管推向子宫。**受精通常发生在输卵管内**。 |
+| **子宫** | 中空的肌肉器官。是受精卵 **植入** 并发育为胚胎继而胎儿的地方。 |
+| **宫颈** | 子宫下端的肌肉环，形成从阴道进入子宫的入口。它在怀孕期间将发育中的胎儿保持在原位，并分泌黏液栓以防感染。 |
 | **阴道** | 从宫颈通向体外的肌肉管道。性交时 **接收阴茎和精子**。也充当分娩时的 **产道**，以及经血排出的通路。 |
 
 **注意**：卵巢 = 卵子 + 激素（雌激素和孕酮）。受精 → 输卵管。子宫 = 胎儿发育。阴道 = 接收精子 + 产道。
@@ -461,9 +461,9 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | Structure | Function |
 | :--- | :--- |
 | **Ovaries** (singular: ovary) | Produce **egg cells (ova)** – the female gametes. Usually one egg matures and is released per menstrual cycle. The ovaries also secrete the female sex hormones **oestrogen** and **progesterone**. |
-| **Oviducts** | Tubes connecting each ovary to the uterus. The open, funnel‑shaped end near the ovary captures the released egg. Lined with **ciliated cells** that beat to create a current wafting the egg along the oviduct towards the uterus. **Fertilisation normally occurs in the oviduct**. |
-| **Uterus** (womb) | A hollow, muscular organ with a soft, spongy lining (endometrium). It is where a fertilised egg (zygote) **implants** and develops into an embryo and then a foetus during pregnancy. If fertilisation does not occur, the uterine lining breaks down and is shed during menstruation. |
-| **Cervix** | A ring of muscle at the lower end of the uterus, forming the entrance to the uterus from the vagina. It keeps the developing foetus in place during pregnancy and secretes a plug of mucus during pregnancy to protect against infection. During childbirth, the cervix **dilates** (widens) to allow the baby to pass through. |
+| **Oviducts** | Tubes connecting each ovary to the uterus. Lined with **ciliated cells** that beat to create a current wafting the egg along the oviduct towards the uterus. **Fertilisation normally occurs in the oviduct**. |
+| **Uterus** | A hollow, muscular organ. It is where a fertilised egg (zygote) **implants** and develops into an embryo and then a foetus during pregnancy. |
+| **Cervix** | A ring of muscle at the lower end of the uterus, forming the entrance to the uterus from the vagina. It keeps the developing foetus in place during pregnancy and secretes a plug of mucus during pregnancy to protect against infection. |
 | **Vagina** | A muscular tube leading from the cervix to the outside of the body. It **receives the penis and sperm** during sexual intercourse. It also acts as the **birth canal** during delivery of the baby and serves as the passageway for menstrual flow. |
 
 **Note**: Ovaries = eggs + hormones (oestrogen and progesterone). Fertilisation → oviduct. Uterus = foetus development. Vagina = receives sperm + birth canal.
@@ -482,7 +482,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 
 **受精** 是来自 **雄配子**（精子）和 **雌配子**（卵细胞）的 **核融合**。
 
-- 受精通常发生在 **输卵管** 中（通常在靠近卵巢的上三分之一段）。
+- 受精通常发生在 **输卵管** 中。
 - 性交时，约 **1–3 亿个**（100–300 million）精子被送入阴道（与 16.4.5 表中的数字一致——不是"数百万"）。它们游过宫颈，进入子宫，再向上进入输卵管；沿途大量精子被阴道的酸性环境杀死、被宫颈黏液拦住、被白细胞吞噬，能到达卵子附近的只是极少数。
 - 只有一个精子能够成功穿透卵细胞膜。一旦进入，卵子表面发生变化（**胶状外被** 硬化），不再允许其他精子进入。
 - 精子核与卵核融合，形成 **受精卵**。
@@ -493,7 +493,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 
 **Fertilisation** is the fusion of the **nuclei** from a male gamete (sperm cell) and a female gamete (egg cell).
 
-- Fertilisation usually occurs in the **oviduct** (often in the upper third, closest to the ovary).
+- Fertilisation usually occurs in the **oviduct**.
 - During sexual intercourse, about **100–300 million** sperm are deposited in the vagina (this is the figure given in the table in 16.4.5 – **not** "a few million"). They swim through the cervix, into the uterus, and up into the oviducts; many are killed by the acidity of the vagina, trapped by cervical mucus or engulfed by white blood cells along the way, and only a very small minority ever reach the egg.
 - Only one sperm cell successfully penetrates the egg cell membrane. Once it enters, the egg's surface changes (the jelly coat hardens) so no more sperm can enter.
 - The sperm nucleus fuses with the egg nucleus, forming a **zygote**.
@@ -508,16 +508,15 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | 适应性特征 | 功能 |
 | :--- | :--- |
 | **鞭毛（尾部）** | 一条长长的鞭状尾巴，通过摆动推动精子，使其能够 **游向卵子**，穿过女性生殖道 |
-| **大量线粒体** | 位于头部后方的中段。它们通过有氧呼吸释放能量（ATP），为鞭毛的摆动提供动力 |
+| **大量线粒体** | 它们通过有氧呼吸释放能量（ATP），为鞭毛的摆动提供动力 |
 | **顶体中的酶**（头部区域） | 顶体是精子头部顶端一个帽状结构，含有 **消化酶**。当精子接触卵子时，这些酶被释放出来，**消化出一条穿过卵子周围胶状外被的通道**，使精子得以穿透并受精 |
-| **流线型头部** | 减小精子游动时的阻力 |
 
 **卵细胞的适应性特征**：
 
 | 适应性特征 | 功能 |
 | :--- | :--- |
 | **细胞质中含有能量储存（养料储备）** | 为受精后发育中的受精卵提供营养和能量，供其在沿输卵管移动的同时不断进行细胞分裂 |
-| **胶状外被 (jelly coat)** | 卵细胞 **细胞膜外面** 的一层胶状（富含糖蛋白）外被，在 **受精后发生变化**（硬化/皮层反应），变得对其他精子不可通透，防止多精入卵（多个精子使同一卵子受精）。**注意名称**：考纲用的词是 **jelly coat**；"卵黄膜 (vitelline membrane)"与"透明带 (zona pellucida)"是另外两个不同的结构，**不能拿来互相当同义词**，答题时写 jelly coat 最稳妥 |
+| **胶状外被 (jelly coat)** | 卵细胞 **细胞膜外面** 的一层胶状外被，在 **受精后发生变化**（硬化），变得对其他精子不可通透，防止多个精子使同一卵子受精。**注意名称**：考纲用的词是 **jelly coat** |
 
 <details markdown="1">
 <summary>English version — 16.4.4</summary>
@@ -527,16 +526,15 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | Adaptation | Function |
 | :--- | :--- |
 | **Flagellum (tail)** | A long, whip‑like tail that beats to propel the sperm, allowing it to **swim towards the egg** through the female reproductive tract |
-| **Many mitochondria** | Located in the mid‑piece, just behind the head. They release energy (ATP) through aerobic respiration to power the beating of the flagellum |
+| **Many mitochondria** | They release energy (ATP) through aerobic respiration to power the beating of the flagellum |
 | **Enzymes in the acrosome** (head region) | The acrosome is a cap‑like structure at the tip of the sperm head containing **digestive enzymes**. When the sperm reaches the egg, these enzymes are released to **digest a pathway through the jelly coat** surrounding the egg, enabling the sperm to penetrate and fertilise it |
-| **Streamlined head** | Reduces resistance as the sperm swims |
 
 **Egg cell (ovum) adaptations**:
 
 | Adaptation | Function |
 | :--- | :--- |
 | **Cytoplasm containing energy stores** (food reserves) | Provides nutrients and energy for the developing zygote after fertilisation, supplying it as it repeatedly divides while travelling along the oviduct |
-| **Jelly coat** | A jelly-like (glycoprotein-rich) layer **outside the cell membrane** of the egg that **changes after fertilisation** (hardens / cortical reaction) to become impermeable to other sperm, preventing polyspermy (multiple sperm fertilising the same egg). **On the name**: the syllabus word is **jelly coat**; the "vitelline membrane" and the "zona pellucida" are two *different* structures and must **not** be used as synonyms for it – write "jelly coat" in answers |
+| **Jelly coat** | A jelly-like layer **outside the cell membrane** of the egg that **changes after fertilisation** (hardens) to become impermeable to other sperm, preventing multiple sperm fertilising the same egg. **On the name**: the syllabus word is **jelly coat** |
 
 </details>
 

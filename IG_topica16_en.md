@@ -218,9 +218,9 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | Structure | Function |
 | :--- | :--- |
 | **Ovaries** (singular: ovary) | Produce **egg cells (ova)** – the female gametes. Usually one egg matures and is released per menstrual cycle. The ovaries also secrete the female sex hormones **oestrogen** and **progesterone**. |
-| **Oviducts** | Tubes connecting each ovary to the uterus. The open, funnel‑shaped end near the ovary captures the released egg. Lined with **ciliated cells** that beat to create a current wafting the egg along the oviduct towards the uterus. **Fertilisation normally occurs in the oviduct**. |
-| **Uterus** (womb) | A hollow, muscular organ with a soft, spongy lining (endometrium). It is where a fertilised egg (zygote) **implants** and develops into an embryo and then a foetus during pregnancy. If fertilisation does not occur, the uterine lining breaks down and is shed during menstruation. |
-| **Cervix** | A ring of muscle at the lower end of the uterus, forming the entrance to the uterus from the vagina. It keeps the developing foetus in place during pregnancy and secretes a plug of mucus during pregnancy to protect against infection. During childbirth, the cervix **dilates** (widens) to allow the baby to pass through. |
+| **Oviducts** | Tubes connecting each ovary to the uterus. Lined with **ciliated cells** that beat to create a current wafting the egg along the oviduct towards the uterus. **Fertilisation normally occurs in the oviduct**. |
+| **Uterus** | A hollow, muscular organ. It is where a fertilised egg (zygote) **implants** and develops into an embryo and then a foetus during pregnancy. |
+| **Cervix** | A ring of muscle at the lower end of the uterus, forming the entrance to the uterus from the vagina. It keeps the developing foetus in place during pregnancy and secretes a plug of mucus during pregnancy to protect against infection. |
 | **Vagina** | A muscular tube leading from the cervix to the outside of the body. It **receives the penis and sperm** during sexual intercourse. It also acts as the **birth canal** during delivery of the baby and serves as the passageway for menstrual flow. |
 
 **Note**: Ovaries = eggs + hormones (oestrogen and progesterone). Fertilisation → oviduct. Uterus = foetus development. Vagina = receives sperm + birth canal.
@@ -237,7 +237,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 
 **Fertilisation** is the fusion of the **nuclei** from a male gamete (sperm cell) and a female gamete (egg cell).
 
-- Fertilisation usually occurs in the **oviduct** (often in the upper third, closest to the ovary).
+- Fertilisation usually occurs in the **oviduct**.
 - During sexual intercourse, about **100–300 million** sperm are deposited in the vagina (this is the figure given in the table in 16.4.5 – **not** "a few million"). They swim through the cervix, into the uterus, and up into the oviducts; many are killed by the acidity of the vagina, trapped by cervical mucus or engulfed by white blood cells along the way, and only a very small minority ever reach the egg.
 - Only one sperm cell successfully penetrates the egg cell membrane. Once it enters, the egg's surface changes (the jelly coat hardens) so no more sperm can enter.
 - The sperm nucleus fuses with the egg nucleus, forming a **zygote**.
@@ -250,16 +250,15 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 | Adaptation | Function |
 | :--- | :--- |
 | **Flagellum (tail)** | A long, whip‑like tail that beats to propel the sperm, allowing it to **swim towards the egg** through the female reproductive tract |
-| **Many mitochondria** | Located in the mid‑piece, just behind the head. They release energy (ATP) through aerobic respiration to power the beating of the flagellum |
+| **Many mitochondria** | They release energy (ATP) through aerobic respiration to power the beating of the flagellum |
 | **Enzymes in the acrosome** (head region) | The acrosome is a cap‑like structure at the tip of the sperm head containing **digestive enzymes**. When the sperm reaches the egg, these enzymes are released to **digest a pathway through the jelly coat** surrounding the egg, enabling the sperm to penetrate and fertilise it |
-| **Streamlined head** | Reduces resistance as the sperm swims |
 
 **Egg cell (ovum) adaptations**:
 
 | Adaptation | Function |
 | :--- | :--- |
 | **Cytoplasm containing energy stores** (food reserves) | Provides nutrients and energy for the developing zygote after fertilisation, supplying it as it repeatedly divides while travelling along the oviduct |
-| **Jelly coat** | A jelly-like (glycoprotein-rich) layer **outside the cell membrane** of the egg that **changes after fertilisation** (hardens / cortical reaction) to become impermeable to other sperm, preventing polyspermy (multiple sperm fertilising the same egg). **On the name**: the syllabus word is **jelly coat**; the "vitelline membrane" and the "zona pellucida" are two *different* structures and must **not** be used as synonyms for it – write "jelly coat" in answers |
+| **Jelly coat** | A jelly-like layer **outside the cell membrane** of the egg that **changes after fertilisation** (hardens) to become impermeable to other sperm, preventing multiple sperm fertilising the same egg. **On the name**: the syllabus word is **jelly coat** |
 
 ### 16.4.5 Comparison of male and female gametes
 
