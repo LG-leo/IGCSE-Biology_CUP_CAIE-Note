@@ -118,14 +118,7 @@ Some topics (10, 18, 19, 20) include a single‑point practice question appendix
 
 ---
 
-## Version history
-
-- **Version 1.0** – Complete set for the 2023–2025 syllabus, including all 21 topics.
-- **Version 2.0** – Re-aligned to the **2026–2028** syllabus: all 21 topics × 2 languages restructured so that heading level 2 matches the official 61 sections exactly (`tools/check_structure.py` enforces this).
-
----
-
-## Feedback and contributions
+# Feedback and contributions
 
 If you find any error or omission, please open an issue or contact the author. These guides are constantly refined based on student feedback and past paper analysis.
 
