@@ -23,8 +23,8 @@ The expected female-to-male ratio is **1:1**.
 
 ### Supplement
 
-- The base sequence of a gene determines the amino-acid sequence used to make a protein.
-- Different amino-acid sequences give different protein shapes.
+- The base sequence of a gene determines the base sequence of its **messenger RNA (mRNA)**, which determines the amino-acid sequence of the protein.
+- A protein chain folds as its amino acids interact. Changing their sequence can change these interactions and the shape of the folded protein.
 - DNA controls cell function by controlling production of proteins, including enzymes, membrane carriers and receptors for neurotransmitters.
 - Protein production is limited to these points: the gene remains in the nucleus; mRNA is a copy of the gene; mRNA is made in the nucleus and moves to the cytoplasm; mRNA passes through ribosomes; ribosomes assemble amino acids into proteins; the base sequence of mRNA determines the amino-acid sequence.
 - Most body cells contain the same genes, but many genes are not expressed in a particular cell because the cell makes only the proteins it needs.
@@ -52,6 +52,7 @@ The expected female-to-male ratio is **1:1**.
 - **Inheritance** is the transmission of genetic information from generation to generation.
 - **Genotype** is the genetic make-up of an organism in terms of the alleles present.
 - **Phenotype** is the observable features of an organism.
+- A **monohybrid cross** follows the inheritance of one characteristic controlled by a single gene.
 - **Homozygous** means having two identical alleles of a particular gene.
 - Two identical homozygous individuals that breed together are pure-breeding.
 - **Heterozygous** means having two different alleles of a particular gene. A heterozygous individual is not pure-breeding.
@@ -64,6 +65,8 @@ The expected female-to-male ratio is **1:1**.
 ### Core practice
 
 **Punnett square.** In pea plants, A gives purple flowers and is dominant to a for white flowers. Cross two purple heterozygotes, **Aa × Aa**.
+
+Each gamete carries one allele of the flower-colour gene, so either **A** or **a** can come from each **Aa** parent. At fertilisation, one allele comes from each parent. The rows show one parent's gametes and the columns show the other's. For example, row **A** and column **a** give an **Aa** offspring.
 
 | Gametes | A | a |
 | :--- | :--- | :--- |
@@ -86,54 +89,69 @@ In this example, the characteristic is inherited through a gene on a non-sex chr
 
 - A test cross identifies an unknown genotype by crossing the individual with a homozygous recessive individual.
 - **Codominance** occurs when both alleles in a heterozygous organism contribute to the phenotype.
-- In ABO blood groups, the phenotypes are A, B, AB and O. The alleles are I^A, I^B and I^O.
+- In ABO blood groups, the phenotypes are A, B, AB and O. The alleles are Iᴬ, Iᴮ and Iᵒ.
 - A **sex-linked characteristic** is controlled by a gene on a sex chromosome and is more common in one sex than the other.
 - Red-green colour blindness is an example of sex linkage.
 - Use genetic diagrams to predict monohybrid crosses involving codominance or sex linkage and calculate phenotypic ratios.
 
 #### Test cross
 
-Cross an individual with the dominant phenotype (**AA** or **Aa**) with **aa**, which supplies only a gametes. **AA × aa** gives all Aa with the dominant phenotype. **Aa × aa** gives an expected **1 dominant : 1 recessive** ratio. A recessive offspring shows that the unknown parent is Aa.
+Cross an individual with the dominant phenotype (**AA** or **Aa**) with **aa**, which supplies only a gametes. **AA × aa** gives all Aa with the dominant phenotype. **Aa × aa** gives an expected **1 dominant : 1 recessive** ratio. A recessive offspring shows that the unknown parent is Aa. With only a few offspring, an **Aa** parent can also produce a group in which every offspring shows the dominant phenotype.
 
 #### ABO blood groups
 
-Iᴬ and Iᴮ are codominant with each other and both are dominant to Iᴼ.
+Iᴬ and Iᴮ are codominant with each other and both are dominant to Iᵒ. The allele Iᵒ uses a lower-case superscript o. Blood group O uses an upper-case O.
 
 | Blood group | Genotype |
 | :--- | :--- |
-| A | IᴬIᴬ or IᴬIᴼ |
-| B | IᴮIᴮ or IᴮIᴼ |
+| A | IᴬIᴬ or IᴬIᵒ |
+| B | IᴮIᴮ or IᴮIᵒ |
 | AB | IᴬIᴮ |
-| O | IᴼIᴼ |
+| O | IᵒIᵒ |
 
-**Example.** Type A (**IᴬIᴼ**) × type B (**IᴮIᴼ**).
+**Worked example.** In this three-generation ABO pedigree, squares represent males and circles represent females. Use person 5's blood group to work out the genotypes of people 2, 3 and 4. Then find the probability that the next child of 3 and 4 has group AB.
 
-| Gametes | Iᴬ | Iᴼ |
+```text
+□1 A ────┬──── ○2 B
+         │
+       □3 A ─────┬───── ○4 B
+                 │
+               ○5 O
+```
+
+Person 5 has group O (**IᵒIᵒ**), so each parent passed on **Iᵒ**. Person 3 has group A (**IᴬIᵒ**) and person 4 has group B (**IᴮIᵒ**). Person 3 inherited **Iᴬ** from the parent with group A (person 1) and **Iᵒ** from the parent with group B (person 2). This gives person 2 the genotype **IᴮIᵒ**.
+
+| Gametes | Iᴬ | Iᵒ |
 | :--- | :--- | :--- |
-| Iᴮ | IᴬIᴮ (AB) | IᴮIᴼ (B) |
-| Iᴼ | IᴬIᴼ (A) | IᴼIᴼ (O) |
+| Iᴮ | IᴬIᴮ | IᴮIᵒ |
+| Iᵒ | IᴬIᵒ | IᵒIᵒ |
 
-Expected phenotype ratio: **1 A : 1 B : 1 AB : 1 O**.
+| Offspring genotype | IᴬIᴮ | IᴬIᵒ | IᴮIᵒ | IᵒIᵒ |
+| :--- | :--- | :--- | :--- | :--- |
+| Offspring phenotype | AB | A | B | O |
+
+The expected phenotype ratio is **1 AB : 1 A : 1 B : 1 O**. The probability that the next child has blood group AB is **1/4 (25%)**.
 
 #### Red-green colour blindness
 
-The recessive allele Xᵇ is on the X chromosome. The Y chromosome has no corresponding allele. A male with XᵇY is colour blind. A female with XᵇXᵇ is colour blind, and a female with XᴮXᵇ has normal vision and is a carrier. This explains why red-green colour blindness is more common in males.
+On the X chromosome, **Xᴺ** is the allele for normal red-green colour vision and **Xᵇ** is the recessive allele for red-green colour blindness. The Y chromosome has no corresponding allele. A male with XᵇY is colour blind. A female with XᵇXᵇ is colour blind. A female with XᴺXᵇ is a **carrier**. She has normal red-green colour vision and can pass the recessive allele **Xᵇ** to her children. This explains why red-green colour blindness is more common in males.
 
-**Example.** Carrier female (**XᴮXᵇ**) × male with normal vision (**XᴮY**).
+**Example.** Carrier female (**XᴺXᵇ**) × male with normal vision (**XᴺY**).
 
-| Gametes | Xᴮ | Y |
+| Gametes | Xᴺ | Y |
 | :--- | :--- | :--- |
-| Xᴮ | XᴮXᴮ (normal daughter) | XᴮY (normal son) |
-| Xᵇ | XᴮXᵇ (carrier daughter) | XᵇY (colour-blind son) |
+| Xᴺ | XᴺXᴺ (normal daughter) | XᴺY (normal son) |
+| Xᵇ | XᴺXᵇ (carrier daughter) | XᵇY (colour-blind son) |
 
 Expected phenotype ratio among all children: **3 with normal vision : 1 with red-green colour blindness**. Among sons, the expected ratio is **1:1**.
 
 ### Genetic-diagram checklist
 
-1. Write the parental genotypes.
-2. Write the gametes from each parent.
-3. Complete the Punnett square or offspring genotypes.
-4. State the phenotype ratio or probability requested.
+1. Write the parental genotypes. Include the parental phenotypes if asked.
+2. List the possible gamete alleles for each parent.
+3. Work out the offspring genotypes using a Punnett square or genetic diagram.
+4. Match each offspring genotype to its phenotype.
+5. Give the requested phenotype ratio or probability.
 
 ## Appendix · Question types by paper (Paper 2 / Paper 4)
 
@@ -157,5 +175,5 @@ The left column lists multiple-choice formats. The right column gives points to 
 | Pedigree | Interpret a pedigree for a given characteristic |
 | (S) Test cross | (S) Explain how to identify an unknown genotype |
 | (S) Codominance | (S) Describe; use in crosses |
-| (S) ABO blood groups | (S) Explain with alleles Iᴬ, Iᴮ and Iᴼ |
+| (S) ABO blood groups | (S) Explain with alleles Iᴬ, Iᴮ and Iᵒ |
 | (S) Sex-linkage | (S) Describe sex-linked characteristics; red-green colour blindness; use in crosses |

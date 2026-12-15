@@ -47,8 +47,8 @@ There are **four main sources** of genetic variation in populations:
 |--------|-------------|
 | **Mutation** | Random changes in DNA base sequences create **new alleles** |
 | **Meiosis** | Produces genetically different gametes |
-| **Random mating** | Individuals mate randomly, mixing alleles in the population |
-| **Random fertilisation** | Which sperm fertilises which egg is random, creating unique combinations of alleles |
+| **Random mating** | This concerns which individuals mate. For the characteristic being studied, genotype does not affect the choice of mate |
+| **Random fertilisation** | This concerns which gametes fuse. Which sperm fertilises which egg is a matter of chance, so even offspring of the same two parents can inherit different combinations of alleles |
 
 ### 18.1.6 🔹 Investigating variation
 
@@ -75,7 +75,7 @@ Core statement 5 requires you to "**investigate and describe** examples of conti
 
 **4. Describing the results**
 
-- **Continuous variation**: state the **range** (minimum → maximum) and the **peak (mode)**, e.g. "heights 150–190 cm, most between 165 and 170 cm".
+- **Continuous variation**: report the lowest and highest values. In a histogram with equal-width intervals, the tallest bar shows the **modal class** (the most frequent interval). For example, "heights ranged from 150 to 190 cm, and 165–170 cm was the most frequent interval".
 - **Discontinuous variation**: state the **count or proportion in each category**, e.g. "12 students group A, 5 group B, 3 group AB, 10 group O", and state that there are no intermediates.
 
 **Worked examples**
@@ -111,22 +111,35 @@ Core statement 5 requires you to "**investigate and describe** examples of conti
 |-----------------|-------------|
 | **Thin or no cuticle** | In some submerged leaves, a thin or absent cuticle lets gases diffuse between the leaf and the surrounding water |
 | **Stomata on upper surface** | In floating leaves (e.g. water lily), upper-surface stomata allow gas exchange with the air |
-| **Air spaces (aerenchyma)** | Large air spaces reduce leaf density so floating leaves stay at the surface, where they can obtain light and exchange gases. Air spaces also allow oxygen to diffuse to submerged parts |
+| **Large air spaces** | Large air spaces reduce leaf density so floating leaves stay at the surface, where they can obtain light and exchange gases. Air spaces also allow oxygen to diffuse to submerged parts |
 | **Reduced roots** | Some submerged species can absorb water and minerals through stems and leaves, so they have small roots or no roots |
 | **Flexible stems** | Stems are flexible to withstand water currents without breaking |
+
+*Aerenchyma* (Beyond syllabus) is the name for plant tissue with large air spaces.
 
 #### 18.2.3.2 🏜️ Xerophytes (旱生植物) — Plants adapted to living in dry/arid conditions
 
 | Adaptive Feature | Explanation |
 |-----------------|-------------|
 | **Thick cuticle** | A waxy, thick cuticle reduces water loss from the surface of leaves and stems |
-| **Sunken stomata** | Stomata are located in pits (depressions) to trap moist air, reducing the concentration gradient and slowing water loss |
+| **Sunken stomata** | Pits trap moist air near the stomata. This makes the water vapour concentration gradient between the air inside the leaf and the air around the stomata less steep, so water vapour diffuses out more slowly |
 | **Reduced leaf surface area** | Small leaves (e.g. pine needles) or leaves modified into spines (e.g. cacti) reduce the surface area for transpiration |
 | **Water storage tissue** | Succulent stems or leaves store water for use during dry periods (e.g. cactus) |
-| **Hairy leaves** | Hairs trap a layer of moist air near the leaf surface, reducing the water concentration gradient |
+| **Hairy leaves** | Hairs trap a layer of moist air near the stomata, reducing the water vapour concentration gradient and slowing transpiration |
 | **Rolled leaves** | Some xerophytes (e.g. marram grass) have rolled leaves that shelter stomata from wind and retain humid air, reducing water loss |
 | **Deep roots** | Reach water deeper in the soil |
 | **Shallow, widespread roots** | Absorb water quickly near the soil surface after rainfall |
+
+**Photomicrograph practice.** Describe two features visible in the cross-section of a marram grass leaf. [0610/42 M/J/25 Q4(b), Fig. 4.1](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_42.pdf#page=10)
+
+<details>
+<summary>Show answer</summary>
+
+**Describe.** The leaf is rolled inwards, and there are hairs on its inner surface.
+
+**Explain.** If asked how these features help, link each one to water loss. The rolled leaf shelters its inner surface from the wind. Hairs retain moist air near the stomata, so water vapour diffuses out more slowly.
+
+</details>
 
 ---
 
@@ -216,7 +229,7 @@ Variation and Selection
 ├── 18.2 Adaptive Features
 │   ├── Inherited features that help survival & reproduction
 │   ├── Hydrophytes (water plants): air spaces, thin cuticle, upper stomata
-│   └── Xerophytes (desert plants): thick cuticle, sunken stomata, reduced leaves, water storage
+│   └── Xerophytes (plants adapted to dry conditions): thick cuticle, sunken stomata, reduced leaves, water storage
 └── 18.3 Selection
     ├── Natural Selection
     │   ├── Variation → overproduction → struggle → better-adapted individuals more likely to reproduce → inheritance
@@ -272,7 +285,7 @@ Variation and Selection
 
 | Command word (syllabus wording) | What it asks you to do | Where it lands in this topic | Typical mark loser |
 | :--- | :--- | :--- | :--- |
-| **State** | One sentence giving a fact or classification – **no "because" needed** | Continuous variation = a range of phenotypes between two extremes, discontinuous = a limited number with no intermediates (18.1 **Core 2 / Core 3**); discontinuous variation is **usually** caused by genes only (18.1 **Core 4**); mutation produces new alleles (18.1 **Core 7**); ionising radiation and some chemicals raise the mutation rate (18.1 **Core 8**); mutation, meiosis, random mating and random fertilisation are sources of variation (18.1 **Supp 10**) | Expanding `state` into an explanation; dropping the word **usually** |
+| **State** | Express the requested information clearly. Use a word, phrase or short sentence as needed. | Continuous variation = a range of phenotypes between two extremes, discontinuous = a limited number with no intermediates (18.1 **Core 2 / Core 3**); discontinuous variation is **usually** caused by genes only (18.1 **Core 4**); mutation produces new alleles (18.1 **Core 7**); ionising radiation and some chemicals raise the mutation rate (18.1 **Core 8**); mutation, meiosis, random mating and random fertilisation are sources of variation (18.1 **Supp 10**) | Giving fewer points than requested or dropping a qualifier such as **usually** |
 | **Describe** | Give the relevant **features or steps** in enough detail to answer the question | Definition of variation (18.1 **Core 1**); mutation as a genetic change (18.1 **Core 6**); gene mutation as a random change in base sequence (18.1 **Supp 9**); definition of an adaptive feature (18.2 **Core 1**); natural selection (a)–(e) (18.3 **Core 1**); selective breeding (a)–(c) (18.3 **Core 2**); adaptation as a process (18.3 **Supp 4**); development of antibiotic resistance (18.3 **Supp 5**) | Writing natural selection as the single phrase "survival of the fittest", with steps missing |
 | **Explain** | Link the feature or process to its effect | Adaptive features of hydrophytes and xerophytes (18.2 **Supp 3**) | Naming a thick cuticle without saying it reduces water loss |
 | **Outline** | Give only the **skeleton of the points**, not every step in full | How selective breeding over many generations improves crops and livestock (18.3 **Core 3**); the **differences** between natural and artificial selection (18.3 **Supp 6**) | `outline` written as a long paragraph where the four steps cannot be seen; or a comparison with only one side |
@@ -280,7 +293,7 @@ Variation and Selection
 | **Investigate and describe** | Write the **investigation design** (sampling, measuring, recording, graphing) + a **description of the results** | Examples of continuous and discontinuous variation (18.1 **Core 5**; see 18.1.6) | Describing the result only ("height is continuous variation") with no sampling method or choice of graph |
 | **Interpret** | Read the diagram or information → **draw a conclusion**, and state the evidence | Recognising a species' adaptive features from an image or other information (18.2 **Core 2**) | Ignoring the image or data when the question asks you to use it |
 
-**The one-line rule**: `state` = a **word**, `describe` = a **chain of points**, `explain` = **cause and effect**, `outline` = a **skeleton**, `apply` = **transfer to the new case**, `investigate` = **design + results**, `interpret` = **conclusion + evidence**.
+**Quick reminder.** `state` = **give the requested information clearly**, `describe` = a **chain of points**, `explain` = **cause and effect**, `outline` = a **skeleton**, `apply` = **transfer to the new case**, `investigate` = **design + results**, `interpret` = **conclusion + evidence**.
 
 ---
 
@@ -303,4 +316,4 @@ Variation and Selection
 | (S) Antibiotic resistance | (S) Describe development of resistant bacteria as natural selection |
 | (S) Natural vs artificial selection | (S) Outline differences |
 
-**Past-paper practice.** Use 0610/21 M/J/26 Q32–33 for hydrophytes and natural selection, and 0610/23 M/J/26 Q32–33 for variation and selection. For Paper 4, try 0610/42 M/J/25 Q4 on xerophytes, 0610/42 O/N/25 Q5(c)(iii) on antibiotic resistance, 0610/41 O/N/23 Q4(b) on mutation and 0610/43 M/J/24 Q4(b) on selection.
+**Past-paper practice.** Use 0610/21 M/J/26 Q32–33 for hydrophytes and natural selection, and 0610/23 M/J/26 Q32–33 for variation and selection. For Paper 4, try 0610/42 M/J/25 Q4 on xerophytes, 0610/42 O/N/25 Q5(c)(iii) on antibiotic resistance and 0610/41 O/N/23 Q4(b) on mutation. In 0610/43 M/J/24, Q4(b)(i) covers selective breeding and Q4(b)(iii) compares natural and artificial selection.

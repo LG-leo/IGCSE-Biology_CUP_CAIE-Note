@@ -20,7 +20,12 @@
 
 **Mutation（突变）**是遗传改变，是形成新等位基因的方式。**电离辐射 ionising radiation** 和 **某些化学物质 some chemicals** 会提高突变率。
 
-**Extended。** **Gene mutation** 是 DNA 碱基序列的**随机**变化。四个遗传变异来源是 **mutation、meiosis、random mating、random fertilisation**（突变、减数分裂、随机交配、随机受精）。
+**Supplement。** **Gene mutation（基因突变）** 是 DNA 碱基序列的**随机**变化。考纲要求记住种群遗传变异的四个来源。
+
+- **Mutation（突变）** 使 DNA 碱基序列发生变化，可以产生新等位基因。
+- **Meiosis（减数分裂）** 产生遗传组成不同的配子。
+- **Random mating（随机交配）** 讲的是哪些个体成为亲本组合。就所研究的性状而言，个体的基因型不影响它和谁交配。
+- **Random fertilisation（随机受精）** 讲的是哪些配子结合。哪一个精子与哪一个卵细胞结合是随机的，所以同一对亲本的后代也可能继承不同的等位基因组合。
 
 **自己试。** 题目给了 4 根柱，分别是 A、B、AB、O。用两点解释为什么血型是不连续变异。再用一句英文定义基因突变。
 
@@ -35,7 +40,7 @@ There are only four phenotypes, with no intermediate phenotypes. A gene mutation
 
 **Adaptive feature（适应性特征）**是帮助生物在其环境中**生存和繁殖**的**遗传特征**。如果题目给图，先指出图上看到的特征。问到作用时，再写**特征 → 怎样帮助它**。例如北极熊有厚皮毛，它能减少寒冷环境中的热量流失。
 
-**Extended · 水生和旱生植物。** 图中给了哪种特征，就用哪一行来解释。
+**水生和旱生植物（Supplement）。** **Hydrophyte（水生植物）**是适应在水中生活的植物。**Xerophyte（旱生植物）**是适应在干燥环境中生活的植物。图中给了哪种特征，就用下表对应的一行来解释。
 
 | 环境 | 看到的特征 | 可以直接写的英文得分句 |
 |---|---|---|
@@ -43,10 +48,25 @@ There are only four phenotypes, with no intermediate phenotypes. A gene mutation
 | 水生植物 | 叶片有大气腔 | Large air spaces reduce leaf density so the leaf floats. |
 | 水生植物 | 某些沉水叶的角质层薄 | A thin cuticle allows gases to diffuse between the leaf and the water. |
 | 旱生植物 **xerophyte** | 厚蜡质角质层 | A thick waxy cuticle reduces water loss from the leaf surface. |
-| 旱生植物 | 下陷气孔、叶毛或卷叶 | Moist air is trapped near the stomata, reducing water loss by transpiration. |
+| 旱生植物 | 下陷气孔、叶毛或卷叶 | Moist air is trapped near the stomata. This reduces the water vapour concentration gradient, so water vapour diffuses out more slowly. |
 | 旱生植物 | 小叶或刺、肉质茎或叶 | Small leaves or spines reduce the surface area for transpiration. Succulent stems or leaves store water. |
 | 旱生植物 | 浅而广的根 | Shallow roots spread out to absorb water near the surface quickly after rain. |
 | 旱生植物 | 深根 | Deep roots absorb water from deeper in the soil. |
+
+下陷气孔、叶毛和卷叶都可以留住气孔附近的湿润空气。气孔外的空气越湿，叶内与气孔外的水蒸气浓度差就越小，水蒸气向外扩散得越慢，蒸腾失水也越少。
+
+*Aerenchyma*（超纲拓展）指含有大气腔的植物组织，中文叫通气组织。
+
+**显微图练习（Supplement）。** 看 marram grass 的叶片横切面，描述图中可见的两个旱生特征。 [0610/42 M/J/25 Q4(b)，图 4.1](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_42.pdf#page=10)
+
+<details>
+<summary>看答案</summary>
+
+**Describe。** 叶片向内卷起，接近一圈。卷叶的内表面有许多细毛。**The leaf is rolled inwards, and there are hairs on its inner surface.**
+
+**Explain。** 如果题目继续问作用，可以写卷叶挡风，内侧的细毛留住湿润空气，所以水蒸气向外扩散得更慢。
+
+</details>
 
 **自己试。** 图上 A 的根在地表附近横向铺开，B 的根垂直深入土壤。短暂下雨后，A 怎样取水？长期地表干燥时，B 怎样取水？
 
@@ -78,7 +98,15 @@ A 的浅根铺得广，可在下雨后迅速吸收土壤表层的水。B 的深�
 3. 从后代中选**耐旱**的个体再繁殖。
 4. **重复多代**。
 
-换成奶牛时，选产奶量高的母牛和来自高产家系的公牛，交配，再从后代选产奶量高的母牛，重复多代。**比较两种选择**时，写自然选择的压力来自环境，人工选择由人选择哪些亲本繁殖。
+换成奶牛时，选产奶量高的母牛和来自高产家系的公牛，交配，再从后代选产奶量高的母牛，重复多代。
+
+**比较两种选择（Supplement）。**
+
+| 比较点 | 自然选择 | 人工选择 |
+|---|---|---|
+| 选择压力 | 来自环境，例如捕食或资源竞争 | 来自人对目标性状的选择 |
+| 哪些个体更可能繁殖 | 较适应当时环境的个体更可能存活并繁殖 | 人选择具有目标性状的个体作为亲本 |
+| 多代后的变化 | 有利于适应当时环境的特征会更常见 | 人所选的性状会更常见 |
 
 **自己试。** 题目把小麦的目标改成短日照下也能开花。第一步和第三步应该选什么？哪一步用来把性状保留下去？
 
@@ -131,7 +159,7 @@ Describe how a farmer could use selective breeding to obtain wheat plants that f
 
 </details>
 
-**真题题号备查。** 0610/21 M/J/26 第 32–33 题（水生植物和自然选择）、0610/23 M/J/26 第 32–33 题（变异和选择）、0610/42 M/J/25 第 4 题（旱生植物）、0610/42 O/N/25 第 5(c)(iii) 题（耐药性）、0610/41 O/N/23 第 4(b) 题（突变）和 0610/43 M/J/24 第 4(b) 题（选择性育种）。
+**真题题号备查。** 0610/21 M/J/26 第 32–33 题（水生植物和自然选择）、0610/23 M/J/26 第 32–33 题（变异和选择）、0610/42 M/J/25 第 4 题（旱生植物）、0610/42 O/N/25 第 5(c)(iii) 题（耐药性）、0610/41 O/N/23 第 4(b) 题（突变）。0610/43 M/J/24 第 4(b)(i) 题考选择性育种，第 4(b)(iii) 题考自然选择与人工选择的比较。
 
 ## 附录 · Paper 2 / Paper 4 常见问法
 

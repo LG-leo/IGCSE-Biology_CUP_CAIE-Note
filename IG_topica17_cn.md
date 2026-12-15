@@ -19,7 +19,7 @@
 
 **Extended 再记两件事**
 
-1. **蛋白质怎样产生。** 基因留在细胞核 → mRNA 在核内形成，是基因的拷贝 → mRNA 进入细胞质并经过核糖体 → 核糖体把氨基酸组装成蛋白质。**mRNA 的碱基顺序决定氨基酸顺序，氨基酸顺序影响蛋白质形状。**
+1. **蛋白质怎样产生。** 基因留在细胞核。**信使 RNA（messenger RNA，mRNA）**在核内形成，是该基因的拷贝，**碱基顺序由基因决定**。mRNA 进入细胞质并经过核糖体，**它的碱基顺序决定核糖体连接氨基酸的顺序**。氨基酸链会折叠。氨基酸的排列改变时，它们之间的相互作用也可能改变，使蛋白质折叠成不同的形状。
 2. **DNA 怎样控制细胞。** DNA 控制蛋白质的产生，因此控制细胞功能。酶、膜载体和神经递质受体都是这类蛋白质。多数体细胞拥有同样的基因，但不同细胞只表达自己需要用来制造蛋白质的基因。
 
 > **英文拿分句** · The gene stays in the nucleus. A copy is made as mRNA and moves into the cytoplasm. At a ribosome, the base sequence of mRNA determines the order in which amino acids are joined.
@@ -68,24 +68,27 @@ Mitosis maintains the chromosome number, while meiosis halves it. Mitosis produc
 
 **Inheritance（遗传）**是遗传信息从一代传到下一代。**Genotype（基因型）**是所带的等位基因，例如 **Aa**。**Phenotype（表现型）**是能观察到的特征，例如**紫花**。
 
+**Monohybrid cross（单因子杂交）**只追踪一个由单个基因控制的性状。
+
 - **Homozygous（纯合）**：一对等位基因相同，如 AA 或 aa。相同的纯合亲本杂交，例如 AA × AA，后代仍然纯合，这叫纯种繁殖 **pure-breeding**。
-- **Heterozygous（杂合）**：一对等位基因不同，如 Aa。杂合个体可以产生两种不同的配子，后代不一定都保留它的性状。
+- **Heterozygous（杂合）**：同一基因的两个等位基因不同，如 Aa。杂合个体对该性状不能纯种繁殖（**not pure-breeding**）。
 - 在完全显性的题里，**dominant（显性）** A 有一个就表现。**Recessive（隐性）** a 只有在没有显性等位基因时才表现。
 
-**答题时写四行：亲本 → 配子 → 后代 → 表现型比例。**
+**遗传图解的顺序。** 写亲本基因型 → 列亲本配子 → 写后代基因型 → 标出每种基因型对应的表现型 → 给出题目要求的比例或概率。题目要求亲本表现型时，一并注明。
 
 示范：紫花 A 对白花 a 显性。两个紫花杂合亲本杂交。
 
 1. 亲本 **Aa × Aa**。
-2. 双方配子各为 **A、a**。
-3. 在 Punnett 方格里，每格从一边取一个字母。
+2. 对花色基因而言，每个配子只携带一个等位基因，所以两个 **Aa** 亲本产生的配子都可能带 **A** 或 **a**。
+3. 受精时，后代从双亲各获得一个等位基因。Punnett 方格的行和列分别表示一方亲本的配子，行上的 **A** 与列上的 **a** 相交，得到 **Aa**。
 
 |  | A | a |
 |---|---|---|
-| A | AA 紫 | Aa 紫 |
-| a | Aa 紫 | aa 白 |
+| A | AA | Aa |
+| a | Aa | aa |
 
-4. 表现型比例 **3 purple : 1 white**。题目问白花概率，就写 **1/4 = 25%**。
+4. 后代表现型为 **AA、Aa 紫花，aa 白花**。
+5. 表现型比例 **3 purple : 1 white**。题目问白花概率，就写 **1/4 = 25%**。
 
 **家系图怎么读。** 先看图例。通常方形代表男性，圆形代表女性，涂色表示表现出题目的性状。下面的基因在非性染色体上。
 
@@ -108,22 +111,40 @@ Aa 给 **A 或 a**，aa 只给 **a**。后代 **Aa 或 aa**。表现型 **1 紫 
 
 ### 17.4.2 测交、血型和伴性遗传（Extended）
 
-还是用上一课的四行。每次先确认**哪一个字母代表哪个等位基因**。
+沿用上一节的遗传图解顺序。每次先确认**哪一个字母代表哪个等位基因**。
 
 **测交 test cross。** 表现显性的个体可能是 AA 或 Aa。让它与 **aa** 杂交。若出现任何隐性后代 aa，未知亲本就一定给过 a，因此是 **Aa**。AA × aa 预期全显性，Aa × aa 预期各半。后代很少时，恰好全显性仍有可能来自 Aa。
 
-**共显性 codominance。** 杂合个体的两个等位基因都对表现型有贡献。在 ABO 中，Iᴬ 和 Iᴮ 共显性，两者各自对 Iᴼ 显性。
+**共显性 codominance。** 杂合个体的两个等位基因都对表现型有贡献。在 ABO 中，Iᴬ 和 Iᴮ 共显性，两者各自对 Iᵒ 显性。等位基因 Iᵒ 的上标是小写字母 o，O 型血用大写 O 表示。
 
 | 血型 | 基因型 |
 |---|---|
-| A | IᴬIᴬ 或 IᴬIᴼ |
-| B | IᴮIᴮ 或 IᴮIᴼ |
+| A | IᴬIᴬ 或 IᴬIᵒ |
+| B | IᴮIᴮ 或 IᴮIᵒ |
 | AB | IᴬIᴮ |
-| O | IᴼIᴼ |
+| O | IᵒIᵒ |
 
-示范：**IᴬIᴼ × IᴮIᴼ**。配子分别是 **Iᴬ / Iᴼ** 和 **Iᴮ / Iᴼ**。组合得到 **IᴬIᴮ、IᴬIᴼ、IᴮIᴼ、IᴼIᴼ**，所以 **AB、A、B、O 各 25%**。
+**三代 ABO 家系图示范。** 方形代表男性，圆形代表女性，字母表示血型。从 5 号向上推断 2、3、4 号的基因型，再算 3 号和 4 号的下一个孩子是 AB 型的概率。
 
-**伴性遗传 sex linkage。** 控制性状的基因在性染色体上，这可使该性状在一种性别中更常见。红绿色盲通常按 X 染色体上的隐性等位基因来考。设 **Xᴺ** 为正常色觉，**Xᵇ** 为色盲。男性只有一个 X，**XᵇY** 就表现色盲。女性 **XᴺXᵇ** 是携带者，**XᵇXᵇ** 才表现。
+```text
+□1 A ────┬──── ○2 B
+         │
+       □3 A ─────┬───── ○4 B
+                 │
+               ○5 O
+```
+
+5 号是 O 型（**IᵒIᵒ**），所以父母各传了一个 **Iᵒ**。3 号是 A 型（**IᴬIᵒ**），4 号是 B 型（**IᴮIᵒ**）。再往上一代看，3 号的 **Iᴬ** 来自 A 型的 1 号，**Iᵒ** 来自 B 型的 2 号，因此 2 号是 **IᴮIᵒ**。
+
+3 号的配子可带 **Iᴬ** 或 **Iᵒ**，4 号的配子可带 **Iᴮ** 或 **Iᵒ**。
+
+| 后代基因型 | IᴬIᴮ | IᴬIᵒ | IᴮIᵒ | IᵒIᵒ |
+|---|---|---|---|---|
+| 后代表现型 | AB 型 | A 型 | B 型 | O 型 |
+
+四种表现型的预期比例是 **1 AB : 1 A : 1 B : 1 O**。下一个孩子是 AB 型的概率是 **1/4（25%）**。
+
+**伴性遗传 sex linkage。** 控制性状的基因在性染色体上，这可使该性状在一种性别中更常见。红绿色盲通常按 X 染色体上的隐性等位基因来考。设 **Xᴺ** 为正常色觉，**Xᵇ** 为色盲。男性只有一个 X，**XᵇY** 就表现色盲。女性 **XᵇXᵇ** 表现色盲，**XᴺXᵇ** 则是**携带者（carrier）**，色觉正常，但可以把隐性等位基因 **Xᵇ** 传给后代。
 
 示范：**XᴺXᵇ × XᴺY**。母亲配子是 **Xᴺ / Xᵇ**，父亲配子是 **Xᴺ / Y**。四种后代中只有 **XᵇY** 色盲。问**全部孩子**，答案是 **1/4**。问**儿子中**，答案是 **1/2**。
 
@@ -132,7 +153,7 @@ Aa 给 **A 或 a**，aa 只给 **a**。后代 **Aa 或 aa**。表现型 **1 紫 
 <details>
 <summary>看答案</summary>
 
-亲本 **IᴬIᴮ × IᴼIᴼ**。第一位亲本给 **Iᴬ 或 Iᴮ**，另一位只给 **Iᴼ**。子女为 **IᴬIᴼ** 或 **IᴮIᴼ**，A 型和 B 型各半。没有子女能得到两个 Iᴼ。
+亲本 **IᴬIᴮ × IᵒIᵒ**。第一位亲本给 **Iᴬ 或 Iᴮ**，另一位只给 **Iᵒ**。子女为 **IᴬIᵒ** 或 **IᴮIᵒ**，A 型和 B 型各半。
 
 </details>
 
@@ -144,7 +165,7 @@ Aa 给 **A 或 a**，aa 只给 **a**。后代 **Aa 或 aa**。表现型 **1 紫 
 
 Tall plants can have genotype TT or Tt. Short plants have genotype tt. A heterozygous tall plant is crossed with a short plant. Show the parents, gametes, offspring genotypes and phenotype ratio.
 
-题意：杂合高茎植株与矮茎植株杂交。写四行遗传图解。
+题意：杂合高茎植株与矮茎植株杂交。写出亲本基因型、配子、后代基因型和表现型比例。
 
 **第 2 题 · 伴性遗传（3 分）**
 
@@ -186,5 +207,5 @@ A carrier mother (XᴺXᵇ) and a colour-blind father (XᵇY) have children. Sho
 | Pedigree | Interpret a pedigree for a given characteristic |
 | (S) Test cross | (S) Explain how to identify an unknown genotype |
 | (S) Codominance | (S) Describe; use in crosses |
-| (S) ABO blood groups | (S) Explain with alleles Iᴬ, Iᴮ and Iᴼ |
+| (S) ABO blood groups | (S) Explain with alleles Iᴬ, Iᴮ and Iᵒ |
 | (S) Sex-linkage | (S) Describe sex-linked characteristics; red-green colour blindness; use in crosses |
