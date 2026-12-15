@@ -46,7 +46,7 @@ There are **four main sources** of genetic variation in populations:
 | Source | Explanation |
 |--------|-------------|
 | **Mutation** | Random changes in DNA base sequences create **new alleles** |
-| **Meiosis** | Produces genetically different gametes |
+| **Meiosis** | Produces genetically different haploid cells, contributing to genetic variation in gametes |
 | **Random mating** | This concerns which individuals mate. For the characteristic being studied, genotype does not affect the choice of mate |
 | **Random fertilisation** | This concerns which gametes fuse. Which sperm fertilises which egg is a matter of chance, so even offspring of the same two parents can inherit different combinations of alleles |
 
@@ -163,6 +163,10 @@ Natural selection is the process by which organisms better adapted to their envi
 
 - **Adaptation** (as a process): the process, **resulting from natural selection**, by which populations become **more suited to their environment over many generations**.
 - It is not individuals that adapt — it is **populations** that change over time.
+
+**Worked example · Distribution of the sickle-cell allele.** In areas where malaria is common, people with one copy of the sickle-cell allele (heterozygotes) are less likely to develop severe malaria than people with no copies. People with two copies have sickle-cell anaemia, which can reduce survival.
+
+In this environment, heterozygotes are more likely to survive, reproduce and pass on the allele. Its frequency can increase over generations. This helps explain why the allele is more common in populations exposed to malaria than in populations without malaria. See 0610/43 M/J/19 Q5(c)(ii).
 
 ### 18.3.3 🔹 Supplement: Antibiotic Resistance in Bacteria
 

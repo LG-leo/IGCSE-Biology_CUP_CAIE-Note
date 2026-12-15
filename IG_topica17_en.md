@@ -12,6 +12,7 @@
 - Chromosomes are made of DNA. DNA contains genetic information in the form of genes.
 - A gene is a length of DNA that codes for a protein.
 - An allele is an alternative form of a gene.
+- A mutation can change the DNA base sequence of a gene and form a new allele. See Topic 18, section 18.1.
 - Human sex inheritance involves the X and Y chromosomes. Females are XX and males are XY. Eggs carry X. Sperm carry X or Y.
 
 | Sperm \ Egg | X |
@@ -45,6 +46,17 @@ The expected female-to-male ratio is **1:1**.
 - Meiosis is involved in the production of gametes.
 - Meiosis is a reduction division. The chromosome number is halved from diploid to haploid, producing genetically different cells.
 
+**Reading a life cycle.** `n` means one set of chromosomes and `2n` means two sets. To identify the type of division, compare the chromosome sets at the two ends of each arrow.
+
+| Process in the diagram | How to identify it |
+| :--- | :--- |
+| Adult animal (`2n`) → gametes (`n`) | **Meiosis** halves the chromosome number. |
+| Diploid stage of another organism (`2n`) → spores (`n`) | **Meiosis** also halves the chromosome number here. The products are spores. |
+| Haploid stage of the same organism (`n`) → gametes (`n`) | **Mitosis** keeps the chromosome number at `n`. |
+| Zygote (`2n`) → embryo (`2n`) | **Mitosis** produces more cells, each still `2n`. |
+
+When two gamete nuclei fuse, `n + n → 2n`. This process is **fertilisation**. For practice with both life cycles, see 0610/42 M/J/24 Q3(a)(i).
+
 ## 17.4 Monohybrid inheritance
 
 ### Core terminology
@@ -73,7 +85,16 @@ Each gamete carries one allele of the flower-colour gene, so either **A** or **a
 | A | AA (purple) | Aa (purple) |
 | a | Aa (purple) | aa (white) |
 
-Expected phenotype ratio: **3 purple : 1 white**. An **Aa × aa** cross gives equal numbers of Aa and aa, so the expected ratio is **1 purple : 1 white**.
+The expected phenotype ratio is **3 purple : 1 white**.
+
+**A 1:1 cross.** For **Aa × aa**, enter **A** and **a** for the heterozygous parent. If the diagram gives the **aa** parent two gamete spaces, enter **a** in both.
+
+| Gametes | A | a |
+| :--- | :--- | :--- |
+| a | Aa (purple) | aa (white) |
+| a | Aa (purple) | aa (white) |
+
+Two of the four boxes show purple flowers and two show white flowers. The expected phenotype ratio is **1 purple : 1 white**. For the same answer format, see 0610/33 M/J/18 Q6(d).
 
 **Pedigree.** Use the diagram's key. A square usually represents a male, a circle a female, and shading marks an individual with the characteristic. A horizontal line joins the parents and a line down leads to their offspring.
 
@@ -84,6 +105,16 @@ Expected phenotype ratio: **3 purple : 1 white**. An **Aa × aa** cross gives eq
 ```
 
 In this example, the characteristic is inherited through a gene on a non-sex chromosome. Two unaffected parents have an affected daughter, so the characteristic is recessive. The daughter is **aa** and both parents are **Aa**.
+
+**A dominant pedigree.** In this single-gene example on a non-sex chromosome, two affected parents have an unaffected daughter.
+
+```text
+■──●
+  │
+  ○
+```
+
+If the characteristic were recessive, both affected parents would be **aa** and all their children would be affected. The unaffected daughter shows that the characteristic is **dominant** in this pedigree. She is **aa**, so she inherited an **a** from each affected parent. Both parents are **Aa**. See 0610/22 M/J/25 Q31 for the same reasoning in a larger pedigree.
 
 ### Supplement
 
@@ -169,7 +200,7 @@ The left column lists multiple-choice formats. The right column gives points to 
 | (S) Mitosis | (S) Describe: nuclear division giving genetically identical cells; roles in growth, repair, replacement, asexual reproduction |
 | (S) Chromosome copying | (S) Replication before mitosis; copies separate, keeping chromosome number |
 | (S) Stem cells | (S) Describe unspecialised cells dividing by mitosis that can become specialised |
-| (S) Meiosis | (S) State it produces gametes; describe as reduction division giving genetically different cells |
+| (S) Meiosis | (S) State its role in gamete production and describe how it halves the chromosome number and gives genetically different cells |
 | Terms: genotype, phenotype, homozygous, heterozygous, dominant, recessive | Describe each; pure-breeding |
 | Predict the result of a cross | Complete a genetic diagram; Punnett square; ratios limited to 1:1 and 3:1 |
 | Pedigree | Interpret a pedigree for a given characteristic |

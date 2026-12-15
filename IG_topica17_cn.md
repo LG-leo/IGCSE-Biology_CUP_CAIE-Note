@@ -15,6 +15,8 @@
 - **Gene（基因）**是一段编码一种蛋白质的 DNA。答句：A gene is a length of DNA that codes for a protein.
 - **Allele（等位基因）**是同一个基因的不同版本。答句：An allele is an alternative form of a gene.
 
+突变可以改变基因的 DNA 碱基顺序，从而产生新的等位基因。见 Topic 18 的 18.1「变异」。
+
 **性别遗传。** 卵细胞带 X，精子带 X 或 Y。X 精子受精得到 **XX（女性）**，Y 精子受精得到 **XY（男性）**。预期比例为 **1:1**。
 
 **Extended 再记两件事**
@@ -43,7 +45,7 @@ mRNA 从 **nucleus** 到 **cytoplasm**。**Ribosomes** 组装氨基酸。**The b
 
 ## 17.3 减数分裂 (Meiosis)（Supplement）
 
-**Extended。** 减数分裂（meiosis）形成配子。染色体数目从二倍体减半至单倍体，新细胞的遗传组成不同。
+**Extended。** 减数分裂（meiosis）参与配子的形成。染色体数目从二倍体减半至单倍体，新细胞的遗传组成不同。
 
 **Haploid（单倍体）**细胞核有一套染色体。**Diploid（二倍体）**细胞核有两套，染色体成对。人的配子有 **23 条**，人的二倍体细胞有 **23 对**。
 
@@ -51,7 +53,18 @@ mRNA 从 **nucleus** 到 **cytoplasm**。**Ribosomes** 组装氨基酸。**The b
 |---|---|---|
 | 染色体数 | 保持原数目 | 从二倍体减半至单倍体 |
 | 遗传组成 | 新细胞遗传组成相同 | 新细胞遗传组成不同 |
-| 有什么用 | 生长、修复组织、替换细胞、无性生殖 | 形成配子（精子或卵细胞等） |
+| 有什么用 | 生长、修复组织、替换细胞、无性生殖 | 参与配子的形成 |
+
+**生命周期读图。** `n` 表示一套染色体，`2n` 表示两套。判断分裂类型时，先比较箭头起点和终点的染色体组数。
+
+| 图中的过程 | 怎样判断 |
+|---|---|
+| 动物成体（`2n`）→ 配子（`n`） | **减数分裂**，染色体数减半。 |
+| 某生物的二倍体阶段（`2n`）→ 孢子（`n`） | **减数分裂**，产物是孢子，染色体数同样减半。 |
+| 同一生物的单倍体阶段（`n`）→ 配子（`n`） | **有丝分裂**，两端都是 `n`。 |
+| 合子（`2n`）→ 胚胎（`2n`） | **有丝分裂**，细胞数增加，每个细胞仍是 `2n`。 |
+
+两个配子的细胞核结合，`n + n → 2n`，这个过程叫**受精（fertilisation）**。可对照 0610/42 M/J/24 Q3(a)(i) 的两种生命周期图练习。
 
 **自己试。** 题目让写两种分裂的两个区别。选表里两行，每行都写出两种分裂的区别。
 
@@ -100,12 +113,29 @@ Mitosis maintains the chromosome number, while meiosis halves it. Mitosis produc
 
 父母都没表现，女儿却表现，所以这里是**隐性**性状。女儿是 **aa**，父母各给了一个 a，且自己没表现，所以父母都是 **Aa**。
 
-**自己试。** 现在改成 Aa × aa。写出双方配子，以及紫花和白花的比例。
+**反过来的例子。** 仍按常染色体单基因的情况判断。两位亲本都表现该性状，女儿却没有表现。
+
+```text
+■──●
+  │
+  ○
+```
+
+如果性状是隐性的，两位表现该性状的亲本都会是 **aa**，他们的所有子女也都会表现。图中有不表现的女儿，所以这里是**显性**性状。女儿为 **aa**，两位亲本都表现且各传了一个 **a**，因此都是 **Aa**。0610/22 M/J/25 Q31 用的是同样的推理。
+
+**自己试。** 将花色杂交改成 **Aa × aa**。填出双方配子和四格的后代基因型、表现型，再写出紫花与白花的比例。
 
 <details>
 <summary>看答案</summary>
 
-Aa 给 **A 或 a**，aa 只给 **a**。后代 **Aa 或 aa**。表现型 **1 紫 : 1 白**。
+**Aa** 一侧填 **A、a**。题目给 **aa** 亲本留两个配子格时，两格都填 **a**。
+
+| 配子 | A | a |
+|---|---|---|
+| a | Aa（紫花） | aa（白花） |
+| a | Aa（紫花） | aa（白花） |
+
+四格中两格是紫花、两格是白花，预期表现型比例为 **1 紫 : 1 白**。可用 0610/33 M/J/18 Q6(d) 练习同样的填格格式。
 
 </details>
 
@@ -201,7 +231,7 @@ A carrier mother (XᴺXᵇ) and a colour-blind father (XᵇY) have children. Sho
 | (S) Mitosis | (S) Describe: nuclear division giving genetically identical cells; roles in growth, repair, replacement, asexual reproduction |
 | (S) Chromosome copying | (S) Replication before mitosis; copies separate, keeping chromosome number |
 | (S) Stem cells | (S) Describe unspecialised cells dividing by mitosis that can become specialised |
-| (S) Meiosis | (S) State it produces gametes; describe as reduction division giving genetically different cells |
+| (S) Meiosis | (S) State its role in gamete production and describe how it halves the chromosome number and gives genetically different cells |
 | Terms: genotype, phenotype, homozygous, heterozygous, dominant, recessive | Describe each; pure-breeding |
 | Predict the result of a cross | Complete a genetic diagram; Punnett square; ratios limited to 1:1 and 3:1 |
 | Pedigree | Interpret a pedigree for a given characteristic |
