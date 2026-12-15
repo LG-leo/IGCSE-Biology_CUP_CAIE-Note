@@ -14,17 +14,17 @@
 
 ### 11.1.1 气体交换表面的四大特征 (Four key features)（Core 必背）
 
-气体交换发生在肺泡中。气体扩散的快慢不是靠背五个特点，而是由下面这个关系决定的：
+肺部的**气体交换**是氧气从肺泡空气扩散入血、二氧化碳从血液扩散入肺泡的过程。下面的关系可帮助理解气体交换表面的四个特征。
 
 **扩散速率 ∝ （表面积 × 浓度差）÷ 扩散距离（表面厚度）**
 
-所谓「适应气体交换」，就是把这个式子里每一项都推到极致：**表面积尽量大**、**浓度差尽量大**（梯度陡）、**扩散距离尽量短**（厚度小）。第四个特征「良好的通气」本身不改变这三项，它的作用是**把浓度差维持在很陡的水平**——如果肺泡里的空气不换，肺泡内 O₂ 被吸空、CO₂ 积满，梯度就被抹平，前三条再好也没用。
+大量肺泡扩大交换面积，薄壁缩短扩散距离。**通气和血液供应共同维持浓度梯度**。通气把部分肺泡空气换成新鲜空气，流经肺泡的血液带来二氧化碳、带走氧气。
 
 气体交换表面必须具备以下四个关键特征：
 
 | 特征 | 解释 | 考场运用 |
 | :--- | :--- | :--- |
-| **大表面积 (Large surface area)** | 肺内有数百万个肺泡，总表面积约 70 m²。更多空间让气体同时扩散 | 氧进入血液、二氧化碳离开肺的速度更快 |
+| **大表面积 (Large surface area)** | 大量小肺泡提供很大的总交换面积 | 氧进入血液、二氧化碳离开肺的速度更快 |
 | **薄表面 (Thin surface)** | 肺泡壁仅一层上皮细胞，周围的毛细血管壁也是一层细胞。最短的扩散距离 | 气体扩散极快 |
 | **良好的血液供应 (Good blood supply)** | 肺泡被大量毛细血管网包围，持续输送缺氧血 | 维持陡峭的浓度梯度（血液持续带走氧气，送来二氧化碳） |
 | **良好的通气 (Good ventilation)** | 呼吸运动不断更新肺泡内的空气 | 保持肺泡内 O₂ 浓度高，CO₂ 浓度低 |
@@ -32,17 +32,17 @@
 <details markdown="1">
 <summary>English version — 11.1.1</summary>
 
-Gas exchange happens in the alveoli. How fast a gas diffuses is not a list of five facts to memorise; it is fixed by this relationship:
+**Gas exchange** in the lungs is the diffusion of oxygen from alveolar air into the blood and of carbon dioxide from the blood into alveolar air. The relationship below helps explain the four features:
 
 **rate of diffusion ∝ (surface area × concentration difference) ÷ diffusion distance (thickness of the surface)**
 
-"Adapted for gas exchange" therefore means pushing each term of that expression as far as possible: **as large a surface area as possible**, **as steep a concentration difference as possible**, **as short a diffusion distance as possible**. The fourth feature, good ventilation, does not change any of these three terms itself – its job is to **keep the concentration difference steep**. If the air in the alveoli were not renewed, O₂ would be drained and CO₂ would build up, the gradient would flatten, and the first three features would achieve nothing.
+Many alveoli give a large surface area, and thin walls shorten the diffusion distance. **Both ventilation and blood flow maintain the concentration gradients.** Ventilation replaces some alveolar air with fresh air. Blood arriving at the alveoli brings CO₂ and blood leaving them carries O₂ away.
 
 Efficient gas exchange in the alveoli requires the following four features:
 
 | Feature | Explanation | Exam application |
 | :--- | :--- | :--- |
-| **Large surface area** | Millions of alveoli provide a total surface area of ~70 m². More space for simultaneous gas exchange. | Faster diffusion of O₂ and CO₂ |
+| **Large surface area** | Many small alveoli provide a large total surface for gas exchange. | Faster diffusion of O₂ and CO₂ |
 | **Thin surface** | Alveolar wall is one cell thick; capillary wall is also one cell thick. Shortest diffusion distance. | Extremely fast diffusion |
 | **Good blood supply** | Dense capillary network surrounds each alveolus, continuously bringing deoxygenated blood to the alveoli and carrying oxygenated blood away. | Maintains steep concentration gradient |
 | **Good ventilation** | Breathing constantly refreshes air in the alveoli. | Keeps O₂ high and CO₂ low in the alveolar air |
@@ -54,12 +54,10 @@ Efficient gas exchange in the alveoli requires the following four features:
 | 适应结构 | 特征 | 功能 | 考试关键词 |
 | :--- | :--- | :--- | :--- |
 | **大量肺泡** | 数百万个微小气囊 | 提供巨大的表面积 | large surface area → faster diffusion |
-| **薄壁** | 单层鳞状上皮细胞，厚度约 0.1–0.5 µm | 扩散路径极短 | short diffusion distance |
-| **湿润表面** | 肺泡内表面覆盖薄层液体 | 气体溶于水后更易扩散 | gases dissolve → faster diffusion |
-| **丰富毛细血管网** | 每个肺泡被数百条毛细血管包围 | 持续带走 O₂，带来 CO₂ | maintains steep concentration gradient |
+| **薄壁** | 肺泡壁和毛细血管壁各只有一层细胞 | 扩散距离短 | short diffusion distance |
+| **湿润表面** | 肺泡内表面覆盖薄层液体 | 气体可先溶于液体，再扩散通过交换表面 | gases dissolve in the liquid lining |
+| **丰富毛细血管网** | 肺泡周围有密集的毛细血管网 | 持续带走 O₂，带来 CO₂ | maintains steep concentration gradients |
 | **通气机制** | 呼吸运动使空气不断进出 | 保持肺泡内 O₂ 高、CO₂ 低 | maintains concentration gradient |
-
-> 潮湿表面：肺泡内表面覆盖一层薄薄的液体，气体必须先溶解在这层液体中才能扩散，因此溶解后扩散 **速度快得多**。
 
 > **考纲四项**：大表面积、薄表面、良好的血液供应和良好的通气。湿润表面帮助气体溶解，可作为解释。
 
@@ -69,9 +67,9 @@ Efficient gas exchange in the alveoli requires the following four features:
 | Adaptation | Feature | Function | Exam keywords |
 | :--- | :--- | :--- | :--- |
 | **Many alveoli** | Millions of tiny air sacs | Provide a huge surface area | large surface area → faster diffusion |
-| **Thin walls** | Single layer of squamous epithelium, 0.1–0.5 µm thick | Extremely short diffusion path | short diffusion distance |
-| **Moist surface** | Inner surface lined with a thin layer of fluid | Gases dissolve and diffuse more easily | gases dissolve → faster diffusion |
-| **Rich capillary network** | Hundreds of capillaries around each alveolus | Continuously take away O₂ and bring CO₂ | maintains steep concentration gradient |
+| **Thin walls** | The walls of the alveoli and capillaries are each one cell thick | Short diffusion path | short diffusion distance |
+| **Moist surface** | Inner surface lined with a thin layer of fluid | Gases can dissolve before diffusing across the exchange surface | gases dissolve in the liquid lining |
+| **Rich capillary network** | A dense network surrounds the alveoli | Continuously takes away O₂ and brings CO₂ | maintains steep concentration gradients |
 | **Ventilation** | Breathing movements renew air | Keeps alveolar O₂ high, CO₂ low | maintains concentration gradient |
 
 > **Four syllabus features**: large surface area, thin surface, good blood supply and good ventilation. The moist surface helps gases dissolve and can support an explanation.
@@ -80,13 +78,15 @@ Efficient gas exchange in the alveoli requires the following four features:
 
 ### 11.1.3 浓度梯度的含义 (Concentration gradient)
 
-**浓度梯度 (Concentration gradient)**：在气体交换的语境下，是指气体从高浓度区域向低浓度区域扩散的差异。浓度梯度越陡峭，扩散速率越快。
+**浓度梯度 (concentration gradient)** 是物质的浓度沿距离改变的程度。相同距离内，浓度差越大，梯度越陡。净扩散沿浓度梯度由浓度较高处向浓度较低处进行。
 
 - **O₂ 的浓度梯度**：肺泡 O₂ 浓度高 → 毛细血管中 O₂ 浓度低 → O₂ 扩散进入血液
 - **CO₂ 的浓度梯度**：毛细血管中 CO₂ 浓度高 → 肺泡 CO₂ 浓度低 → CO₂ 扩散进入肺泡
 
 <details markdown="1">
 <summary>English version — 11.1.3</summary>
+
+The **concentration gradient** is how much the concentration of a substance changes with distance. Over the same distance, a bigger difference gives a steeper gradient. Net diffusion is down the gradient, from higher to lower concentration.
 
 - **O₂ gradient**: high in alveoli → low in capillary blood → O₂ diffuses into blood.
 - **CO₂ gradient**: high in capillary blood → low in alveoli → CO₂ diffuses into alveoli.
@@ -102,7 +102,7 @@ Efficient gas exchange in the alveoli requires the following four features:
 - 持续将含 CO₂ 的静脉血送到肺泡
 - 这 **维持了陡峭的浓度梯度**，使 O₂ 和 CO₂ 沿各自的扩散梯度尽可能快地持续交换
 
-> **Paper 4 真题示例**：「良好的血液供应是哺乳动物肺部有效功能所必需的。请给出气体交换系统能够实现肺部快速气体交换的其他三个特征。」标准答案：large surface area, thin walls (short diffusion distance), good ventilation (maintains concentration gradient).
+> **真题示例（0610/42 F/M/22 Q1(a)(ii)）**。题目要求列出气体交换表面的两项特征。可以选**大表面积**和**薄表面**，良好的血液供应和良好的通气也在该题的四个可选得分点中。若题目要求解释良好的血液供应，再写出它怎样维持浓度梯度。
 
 ---
 
@@ -111,9 +111,7 @@ Efficient gas exchange in the alveoli requires the following four features:
 
 - **Good blood supply** continuously removes oxygenated blood and brings deoxygenated blood, **maintaining the steep concentration gradient** for both gases.
 
-> **Paper 4 answer**: Muscles respire faster during exercise → blood CO₂ concentration increases → the brain detects the change → breathing becomes faster and deeper. 0610/43 O/N/23 Q3(c)(iii) also accepted a fall in blood pH and nerve impulses from the brain to the diaphragm or intercostal muscles.
-
----
+> **Past-paper example (0610/42 F/M/22 Q1(a)(ii))**. For two features of a human gas exchange surface, one valid pair is **large surface area** and **thin surface**. The mark scheme also accepts good blood supply and good ventilation as alternatives. If asked to explain good blood supply, link it to maintaining the concentration gradients.
 
 </details>
 
@@ -147,7 +145,7 @@ Efficient gas exchange in the alveoli requires the following four features:
 > - **在图上认出相关的毛细血管 (associated capillaries)**：① 位置——紧贴每个肺泡的外壁，在肺泡之间连成**细密的网**。② 形状——**极细的管道**（红细胞只能单行通过），管壁仅一层内皮细胞；图上常画成环绕薄壁小囊的细线网。③ 相邻关系——一端接细支气管旁的小动脉分支、另一端汇入小静脉；毛细血管壁与肺泡壁合起来就是**极薄的肺泡‑毛细血管膜**（气体只跨这两层）。④ 最容易混淆的是细支气管与肺泡之间的薄膜隔：毛细血管是**贴在肺泡外面、里面装着血的细管**，不是空腔气道。
 > - **在图上认出膈肌 (diaphragm)**：① 位置——**胸腔底部**，把胸腔与腹腔分开。② 形状——一片**穹顶状（向上拱起）的肌肉薄片**，两端附着在肋骨下缘与脊柱上。③ 相邻关系——上方是肺和心脏，下方是肝和胃。④ 最容易混淆的是胸廓下缘的肋骨（骨性、有弯曲弧度）：膈肌是**一整片连续薄膜状肌肉**，不是骨。
 > - **在图上认出肋骨 (ribs)**：① 位置——**胸廓两侧壁**，一排排从脊柱**向前绕到胸骨**的弧形骨条（左右各 12 根）。② 形状——**细长、带弧度的硬骨条**，前端以**软骨**接胸骨、后端连胸椎；相邻两根之间就是肋间隙。③ 相邻关系——外侧盖着肋间肌、内侧是胸膜和肺；最上一对靠近锁骨，最下两对前端不连胸骨。④ 最容易混淆的是膈肌与肋间肌：肋骨是**骨**，在图上画成一条条浅色硬条；骨与骨**之间**填着的才是肌肉，胸腔**底部**那一整片才是膈肌。
-> - **在图上认出肋间肌 (intercostal muscles)**：① 位置——**相邻两根肋骨之间**。② 形状——填满肋间隙的**薄肌肉层**，肌纤维斜向走。③ 相邻关系——分**两层**：**外肋间肌**最靠外（贴肋骨外表面），纤维自**后上方斜向前下方**（「双手插进口袋」的方向），在肋间隙**靠胸骨的一段**变为薄膜（外肋间膜）；**内肋间肌**在深面，纤维方向与外侧**正好相反**（自后下方斜向前上方），在肋间隙**靠脊柱的一端**变为薄膜。④ **内外两层的判别标准（Supplement 6 就考这个；单说「夹角明显」对内对外都成立，不能算判据）**：a) **看层次**——同时能看出两层、且**纤维交叉成 X** 的切面，靠观察者近的一层是外肋间肌；b) **看纤维倾斜方向**——向下、**向前**走的是外肋间肌，向下、**向后**走的是内肋间肌；c) **看哪一端缺如**——外肋间肌在**胸骨端**缺如（只剩膜），内肋间肌在**脊柱端**缺如（只剩膜）。⑤ 最容易混淆的是肋骨本身与胸大肌：肋间肌**在两肋之间**，不覆盖在肋骨外面。
+> - **在图上认出肋间肌 (intercostal muscles)**。先找**相邻两根肋骨之间**的肌肉。**外肋间肌**靠近胸壁外表面，**内肋间肌**更深，靠胸腔一侧。若图上画出肌纤维方向，应结合图中标明的观察方向判断内外层。
 > - **在图上认出胸膜 (pleural membranes)（超纲拓展——条文 Core 2 的 10 项结构不含胸膜，此条只作识别辅助）**：① 位置——肺**表面**与**胸壁内侧**各一层。② 形状——两条**紧贴在一起的细线/薄膜**，几乎不留空隙。③ 相邻关系——两层之间是极薄的**胸膜腔（含液体）**，肺表面那层随肺一起伸进叶间裂。④ 最容易混淆的是肺泡壁——胸膜包的是**整个肺**（在肺最外层），肺泡壁包的是单个气囊。
 
 #### 11.1.5.2 软骨在气管中的功能 (Cartilage in the trachea)（Supplement）
@@ -158,7 +156,13 @@ Efficient gas exchange in the alveoli requires the following four features:
 
 #### 11.1.5.3 胸腔的结构 (Thorax)
 
-**胸腔**：人体的胸廓腔，包含肋骨、肋间肌、膈肌、气管、肺以及壁层和脏层胸膜。胸膜可减少呼吸时肺与胸壁之间的摩擦。
+**胸部 (thorax)** 是肋廓所在的区域。肺位于肋廓内，膈肌构成胸腔底部。薄薄的胸膜及其间少量液体使肺能随胸壁运动（11.1.6 的超纲拓展）。
+
+**识图练习**。标出 A–J，并从喉开始追踪空气进入肺泡的路径。在右侧的肋间隙图上，根据胸壁外侧和肺的位置判断 K、L 哪一层是外肋间肌。
+
+![呼吸系统、肺泡放大图和胸壁切面识图练习，标记 A 至 L](images/t11-breathing-system.svg)
+
+**核对**。A 喉，B 气管，C 支气管，D 细支气管，E 肺泡，F 相关毛细血管，G 肺，H 膈肌，I 肋骨，J 肋间肌。K 外肋间肌，L 内肋间肌（Supplement）。空气的路径是 **A → B → C → D → E**。0610/42 F/M/22 Q1(b)(i) 要求标记线指向外肋间肌。
 
 ---
 
@@ -175,7 +179,7 @@ Efficient gas exchange in the alveoli requires the following four features:
 | **Intercostal muscles (internal & external)** | between ribs | external intercostals contract → lift ribs up and out → increase thoracic volume (inhalation); internal intercostals contract in forced exhalation → pull ribs down and in → reduce thoracic volume |
 | **Larynx** | top of trachea | voice production; air passage |
 | **Trachea** | in front of oesophagus | air passage; supported by C‑shaped cartilage rings |
-| **Bronchi** | two branches from trachea into each lung | air passage |
+| **Bronchi** | two main branches from the trachea, one entering each lung | air passage |
 | **Bronchioles** | further branches of bronchi | distribute air to alveoli |
 | **Alveoli** | tiny air sacs at ends of bronchioles | gas exchange |
 | **Associated capillaries** | surround each alveolus | gas exchange |
@@ -193,7 +197,7 @@ Efficient gas exchange in the alveoli requires the following four features:
 > - **Recognising the associated capillaries**: ① position – pressed against the outer wall of every alveolus, joined into a **fine network** between the air sacs. ② shape – **extremely narrow tubes** (a red blood cell passes through in single file) with a wall only one endothelial cell thick; drawn as a fine mesh wrapped round each thin-walled sac. ③ neighbours – one end receives a branch of a small artery beside the bronchiole, the other drains into a small vein; the capillary wall plus the alveolar wall together form the **very thin alveolar–capillary membrane** (gas crosses only these two layers). ④ most easily confused with the thin septum between alveoli or with a bronchiole: a capillary is a **fine blood-filled tube lying outside the alveolus**, not an air passage.
 > - **Recognising the diaphragm**: ① position – the **floor of the thorax**, separating it from the abdomen. ② shape – one **dome-shaped (upwardly arched) sheet of muscle**, attached at its edges to the lower ribs and vertebral column. ③ neighbours – lungs and heart above, liver and stomach below. ④ most easily confused with the lower ribs (bony and curved): the diaphragm is a **continuous sheet of muscle**, not bone.
 > - **Recognising the ribs**: ① position – the **side walls of the thorax**: a series of curved bones running from the vertebral column **forward round to the sternum** (12 pairs). ② shape – **long, slender, curved bones**; each is joined to the sternum by **cartilage** in front and to a vertebra behind, and the space between two neighbours is an intercostal space. ③ neighbours – intercostal muscles cover their outer surface, and pleura and lungs lie inside; the top pair sits near the clavicle and the lowest pairs are not attached to the sternum in front. ④ most easily confused with the diaphragm and the intercostal muscles: ribs are **bone**, drawn as pale hard bars; what fills the gaps **between** two of them is muscle, and the single sheet at the **floor** of the thorax is the diaphragm.
-> - **Recognising the intercostal muscles**: ① position – **between adjacent ribs**. ② shape – thin sheets of muscle filling the intercostal spaces, with fibres running obliquely. ③ neighbours – **two layers**: the **external intercostals** lie outermost (against the outer surface of the ribs), their fibres run **downwards and forwards** (the direction of "putting your hands in your pockets") and become a thin membrane (the external intercostal membrane) **towards the sternum**; the **internal intercostals** lie deeper, their fibres run **the opposite way** (downwards and backwards) and become a membrane **towards the vertebral column**. ④ **How to tell the two layers apart (this is exactly what Supplement 6 examines; "the fibres run at an obvious angle" is true of both layers and is therefore no criterion at all)**: a) **by depth** – in a section where both layers cross to form an **X**, the layer nearer the observer is the external intercostal; b) **by the direction of the fibres** – downwards and **forwards** = external, downwards and **backwards** = internal; c) **by which end is missing** – the externals are missing at the **sternal** end (membrane only) and the internals are missing at the **vertebral** end (membrane only). ⑤ most easily confused with the ribs themselves and with pectoral muscle: intercostal muscles lie **between the ribs**, never draped over the outside of them.
+> - **Recognising the intercostal muscles**. Start with the muscle tissue **between adjacent ribs**. The **external intercostal** layer is closer to the outer surface of the chest wall. The **internal intercostal** layer is deeper, towards the lungs. If the drawing shows the fibres, use their direction together with the stated orientation of the view to distinguish the layers.
 > - **Recognising the pleural membranes (Beyond syllabus – the 10 structures in Core 2 do not include the pleura; identification aid only)**: ① position – one layer **on the surface of each lung** and one on the **inside of the chest wall**. ② shape – two **thin lines/membranes pressed close together**, leaving almost no space. ③ neighbours – between them is the very thin pleural cavity (with fluid); the lung layer follows the lung into the fissures between lobes. ④ most easily confused with the alveolar wall: the pleura wraps **the whole lung** (its outermost coat), whereas an alveolar wall wraps a single air sac.
 
 **11.1.5.2 Cartilage in the Trachea (Supplement)**
@@ -203,9 +207,13 @@ Efficient gas exchange in the alveoli requires the following four features:
 
 **11.1.5.3 Thorax**
 
-The thorax is the chest cavity containing the ribs, intercostal muscles, diaphragm, trachea, lungs, and pleural membranes (reduce friction).
+The **thorax** is the chest region. The lungs lie inside the rib cage and the diaphragm forms the floor of the chest cavity. The thin pleural membranes and the film of liquid between them help the lungs move with the chest wall (Beyond syllabus context for 11.1.6).
 
----
+**Diagram practice.** Label A–J and trace the air path from the larynx to an alveolus. On the right-hand diagram, use the positions of the outer surface and the lungs to decide which layer, K or L, is external.
+
+![Breathing system, enlarged alveolus and chest wall section with letters A to L](images/t11-breathing-system.svg)
+
+**Check**. A larynx, B trachea, C bronchus, D bronchiole, E alveolus, F associated capillary, G lung, H diaphragm, I rib, J intercostal muscles. K external and L internal intercostal muscles (Supplement). Air follows **A → B → C → D → E**. In 0610/42 F/M/22 Q1(b)(i), the label line had to point to an external intercostal muscle.
 
 </details>
 
@@ -219,13 +227,13 @@ The thorax is the chest cavity containing the ribs, intercostal muscles, diaphra
 | **呼气 (Exhalation)** | 舒张 → 呈穹顶状 | 舒张 | **下降并内收（向下、向内）** | **减小** | **升高（高于大气压）** | **排出** |
 | **用力呼气 (Forced exhalation)**（Supplement） | 舒张 → 呈穹顶状 | 舒张；同时 **内肋间肌** 收缩 | **更用力地下降并内收** | **减小更多** | **升高更多** | **更快排出** |
 
-**为什么"容积变大"会变成"压力变小"（Supplement 8 的 explain 分就在这里）**：
+**胸腔容积怎样影响肺内压力（Supplement 8）**：
 
 1. **容积怎么变大**：膈肌收缩变平 → 胸腔**垂直径**增大；外肋间肌收缩使肋骨以脊柱为轴**向上向外转动** → 胸腔**前后径与左右径**增大。三条径一起增大 → 胸腔容积增大 → 肺被动扩张。
 2. **压力怎么变小**：此刻肺内气体的**量**还来不及改变（空气还没进来），但容纳它的**空间**变大了 → 单位体积内的分子数（气体密度）下降 → **肺内压低于大气压** → 空气沿压力梯度**进入**肺，直到肺内压与大气压相等。
 3. 呼气是同一套逻辑的反向：容积减小 → 密度升高 → 肺内压**高于**大气压 → 空气被压出。
 
-> 表里的"肺内压力"一栏，比较的对象始终是**大气压**（写"低于/高于大气压"才是得分表述，只写"变小/变大"不够）。
+> 解释空气为什么进出时，用**低于或高于大气压**写清流动方向。若题目只问压力怎样变化，0610/42 F/M/20 Q1(a)(ii) 与 0610/42 F/M/22 Q1(b)(iii) 均把 `pressure decreases` 列为评分点。
 
 > ⚠ **静息呼气是被动的，不需要内肋间肌**：外肋间肌与膈肌一舒张，胸廓的弹性回缩就足以把气排出。**内肋间肌只在用力呼气**（剧烈运动、咳嗽、吹气）**时才收缩**。把「内肋间肌收缩」写进平静呼气，是这一节最常见的错误。
 
@@ -249,13 +257,13 @@ Changes during inspiration (inhalation) and expiration (exhalation):
 | **Forced exhalation** (Supplement) | relaxes → domes up | relax; the **internal intercostals** contract as well | **pulled down and in more strongly** | **decreases more** | **increases more** | **out faster** |
 
 
-**How "volume increases" becomes "pressure falls" (this is where the Supplement 8 explain marks are)**:
+**Explaining the change in pressure (Supplement 8)**:
 
 1. **How the volume increases**: the diaphragm contracts and flattens → the **vertical** diameter of the thorax increases; the external intercostal muscles contract and rotate the ribs **up and outwards** about the vertebral column → the **front-to-back and side-to-side** diameters increase. All three diameters increase → thoracic volume increases → the lungs are stretched passively.
 2. **How the pressure falls**: the **amount** of gas in the lungs has not yet changed (no air has entered), but the **space** holding it has become larger → the number of molecules per unit volume (gas density) falls → **the pressure inside the lungs is lower than atmospheric pressure** → air moves **in** down the pressure gradient until the two pressures are equal.
 3. Expiration is the same logic in reverse: volume decreases → density rises → intrapulmonary pressure is **above** atmospheric → air is pushed out.
 
-> In the "intrapulmonary pressure" column, the comparison is always with **atmospheric pressure** ("below/above atmospheric" scores; "smaller/larger" on its own does not).
+> Use **below or above atmospheric pressure** to explain which way air flows. For questions that ask what happens to pressure, `pressure decreases` is a marking point in 0610/42 F/M/20 Q1(a)(ii) and 0610/42 F/M/22 Q1(b)(iii).
 
 > ⚠ **Quiet exhalation is passive and does not need the internal intercostals**: as the external intercostals and the diaphragm relax, elastic recoil of the thorax is enough to push the air out. The **internal intercostals contract only in forced exhalation** (vigorous exercise, coughing, blowing). Putting "the internal intercostals contract" into quiet exhalation is the most common error in this section.
 
@@ -264,8 +272,6 @@ Changes during inspiration (inhalation) and expiration (exhalation):
 The internal intercostal muscles contract, pulling the ribs **more strongly downwards and inwards**, so thoracic volume decreases by more and air is expelled faster and harder.
 
 In **quiet** exhalation the internal intercostals take **no part** – quiet exhalation is passive (relaxation of the diaphragm and external intercostals plus elastic recoil of the lungs). Writing "the internal intercostals contract during quiet breathing" is a common error.
-
----
 
 </details>
 
@@ -277,16 +283,15 @@ In **quiet** exhalation the internal intercostals take **no part** – quiet exh
 | :--- | :--- | :--- | :--- |
 | **氧气 (O₂)** | 约 21% | **约 16%** | 被组织细胞用于有氧呼吸 |
 | **二氧化碳 (CO₂)** | 约 0.04% | **约 4%** | 细胞呼吸作用的废物 |
-| **水蒸气 (H₂O)** | 较低，且随环境温湿度变化 | **饱和 (saturated)**（37 ℃ 下已达饱和，不再给百分比） | 空气流经呼吸道时被加温至近体温并蒸发加湿，故呼出气已达饱和 |
-| **氮气 (N₂)** | 约 78% | 约 78% | 惰性气体，不被利用 |
+| **水蒸气 (H₂O)** | 随环境温度、湿度变化 | 通常**含有更多水蒸气** | 水从呼吸道湿润表面蒸发进入空气 |
 
-> **注意**：吸入的空气中 CO₂ 非常低（约 0.04%），而呼出气中 CO₂ 约 4%，含量增加约 **100 倍**。
+氧气和二氧化碳百分比是近似示例。11.1 Core 4 要求描述氧气、二氧化碳和水蒸气的变化。
 
 #### 11.1.7.2 成分差异的原因解释 (Differences in composition explained)（Supplement）
 
 - 当空气到达肺泡时，O₂ 扩散进入血液（用于细胞呼吸），因此呼出气中 O₂ **减少**。
 - 细胞呼吸产生的 CO₂ 扩散进入血液，运输到肺部，再从血液扩散进入肺泡，再随呼气排出，因此呼出气中 CO₂ **增加**。
-- **水蒸气增加**的因果链是：呼吸道黏膜和肺泡表面**都覆盖着一层液体** → 空气流过时，这层液体**蒸发**成水蒸气混进空气里 → 同时空气被加温到接近体温（约 37 ℃），而**温度越高，空气能容纳的水蒸气越多** → 到肺泡时空气已被「加满」到饱和。所以呼出气的水蒸气必然多于（通常较干冷的）吸入气。写「空气被加湿，所以水蒸气多」是同义反复、不给分；得分点是**液面蒸发**与**升温提高容纳量**这两环。
+- 呼出气**通常含有更多水蒸气**，因为呼吸道内壁湿润，空气流过时水从表面**蒸发**到气体中。吸入气的温度和湿度会影响增加的水蒸气量。
 
 #### 11.1.7.3 用石灰水检测 CO₂ (Testing for CO₂ with limewater)
 
@@ -303,28 +308,21 @@ CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O
 ```
 
 - 生成的碳酸钙 **CaCO₃ 不溶于水**，以极细的白色固体微粒**悬浮**在液体里；这些微粒把穿过液体的**光线散射**掉，所以肉眼看到的是「乳白／浑浊」，而不是溶液本身变成了白色液体。
-- 因此「变浑浊」的快慢取决于**单位时间内生成的 CaCO₃ 微粒数**，也就取决于**通入的 CO₂ 总量与浓度**——这正是 11.1.7.4 必须控制「通入等量气体」的原因。
-
-**用途**：证明呼出气中含有 CO₂。也可用同一方法对比吸入气与呼出气：吸入气的 CO₂ **很低但非零**（约 0.04%），因此通入 **足够多** 气泡后 **同样会变浑浊，只是慢得多**。所以比较两管时必须比 **「变浑浊所需的时间」或「使石灰水变浑浊所需的气泡数」**，不能断言吸入气「不变浑浊」。
+- 该检验能显示气样中存在 CO₂。吸入气和呼出气都含 CO₂。在条件相同、气量相等的情况下，通入呼出气的石灰水通常变浑浊更快，或在观察结束时更浑浊。
 
 #### 11.1.7.4 二管对照实验：完整设计（对应 11.1 Core 3 的 Investigate 半边）
 
-只把"呼出气通入石灰水"做一遍，只能得到**定性**结果；要**比较**吸入气与呼出气，必须做成**对照实验**。四步走：
+把呼出气通入石灰水，可以检验它是否含有 CO₂。要比较两种气体，用两套条件相同的装置。
 
 | 步骤 | 做法 |
 | :--- | :--- |
-| **① 准备两管** | 取两支**相同**的试管，各装**等量、等浓度**的**新鲜**石灰水（例：同一瓶石灰水、用同一量筒各量 10 cm³），并让两管**液面高度一致**（可在管外壁划线作标记） |
-| **② 分别接气** | **A 管接吸入气**（用气体注射器取室内空气，再缓慢通入石灰水），**B 管接呼出气**（先收集呼出气，再用气体注射器缓慢通入石灰水）；两管用**同一套装置、同一管径、导管插入液面同一深度** |
-| **③ 通入等量气体** | 用注射器以**相同速度**分别通入**等体积**的两种气体 |
-| **④ 观察并记录** | 记录**变浑浊所需的时间 (s)**，或**使石灰水变浑浊所需的气泡数**；比较 A、B 两管。B 管浑浊得快／气泡数少 → 呼出气 CO₂ 浓度更高 |
+| **准备** | 用两支相同的试管，各装入同一瓶中取出的等体积新鲜石灰水。使用相同的导气管，并将管口插到液面下的相同深度。 |
+| **比较等体积气体** | 用室内空气代表吸入气，通入 A 管。另行收集呼出气，通入 B 管。用气体注射器以相同流速送入等体积的气体。 |
+| **记录** | 通入设定气量后，在相同背景下比较浑浊程度。B 管更浑浊，说明等体积的呼出气带入了更多 CO₂。 |
 
-| 控制变量 | 为什么要控制 |
-| :--- | :--- |
-| **同一受试者** | 不同人的代谢率不同，呼出气 CO₂ 浓度也不同 → 两管无法比较 |
-| **气体体积和流速相同** | 通气量不同 → 通进石灰水的 CO₂ 总量不同，时间长短就不能反映浓度 |
-| **同一管径与液面高度**（等量等浓度石灰水） | 石灰水的体积与液柱高度决定"变浑浊"所需的 CO₂ 量 → 直接决定耗时长短 |
+![两支气体注射器把吸入气 A 和呼出气 B 分别通入条件相同的石灰水装置](images/t11-limewater.svg)
 
-> ⚠ **结论只能怎么写**：吸入气的 CO₂ 很低但**非零**（约 0.04%），通入**足够多**气泡后 A 管**同样会变浑浊，只是慢得多**（见 11.1.7.3）。因此结论只能说"**B 管比 A 管快**（或用的气泡数更少）"，**不能**说"吸入气不能使石灰水变浑浊"。
+**另一种测法**。保持流速相同，比较两管达到同一浑浊程度所需的时间。这时通入气体的时间和体积可以不同。若在观察时限内 A 管没有达到指定程度，记录**“时限内未达到终点”**。本次没有观察到浑浊的气样仍可能含有少量 CO₂。
 
 ---
 
@@ -337,14 +335,15 @@ CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O
 | :--- | :--- | :--- | :--- |
 | **Oxygen (O₂)** | ~21% | **~16%** | used for cellular respiration |
 | **Carbon dioxide (CO₂)** | ~0.04% | **~4%** | waste product of respiration |
-| **Water vapour (H₂O)** | low and variable (depends on ambient humidity) | **saturated** (already saturated with water vapour at 37 °C – no percentage given) | air is warmed to near body temperature and humidified as it passes along the airways |
-| **Nitrogen (N₂)** | ~78% | ~78% | inert, not used |
+| **Water vapour (H₂O)** | variable, depending on temperature and humidity | usually **more water vapour** | water evaporates from the moist surfaces of the airways |
+
+The oxygen and carbon dioxide percentages are approximate examples. For 11.1 Core 4, describe the changes in oxygen, carbon dioxide and water vapour.
 
 **11.1.7.2 Differences in Composition Explained (Supplement)**
 
 - O₂ decreases because it is taken up by blood for cellular respiration.
 - CO₂ increases because it is produced by cellular respiration and diffuses into alveoli.
-- **Water vapour increases** because of this chain: the lining of the airways and the alveolar surface are **covered with a film of liquid** → as air flows past, that liquid **evaporates** into the air → at the same time the air is warmed to almost body temperature (about 37 °C), and **warm air can hold more water vapour** → by the time it reaches the alveoli the air is saturated. Expired air therefore always carries more water vapour than (usually cooler and drier) inspired air. Writing "the air is moistened, so there is more water vapour" is circular and earns nothing; the marks are for **evaporation from the liquid film** and for **warming raising the capacity**.
+- Expired air **usually contains more water vapour** because water evaporates from the moist lining of the airways into the air. How much water is added also depends on the temperature and humidity of the incoming air.
 
 **11.1.7.3 Testing for CO₂ with Limewater**
 
@@ -359,29 +358,21 @@ CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O
 ```
 
 - The **CaCO₃ formed is insoluble** and stays as extremely fine white particles **suspended** in the liquid. These particles **scatter** the light passing through the tube, which is why you see "milky/cloudy" – the solution itself has not turned into a white liquid.
-- How fast it turns cloudy therefore depends on **how many CaCO₃ particles are formed per unit time**, i.e. on the **total amount and the concentration of CO₂** bubbled through – which is exactly why the controlled comparison in 11.1.7.4 must pass **equal amounts of gas**.
-- **Uses**: this proves that expired air contains CO₂. It can also be used to compare inspired and expired air: inspired air has **very little CO₂ but not zero** (~0.04%), so bubbling **enough** inspired air through limewater **will also turn it cloudy – just much more slowly**. The two tubes must therefore be compared by **the time taken to turn cloudy** or **the number of bubbles needed to turn the limewater cloudy**, not by claiming that inspired air "does not turn it cloudy at all".
+- The test detects CO₂ in a gas sample. Both inspired and expired air contain CO₂. With the same volume of gas and comparable testing conditions, expired air normally makes limewater turn cloudy sooner or more noticeably during the observation.
 
 **11.1.7.4 Controlled two-tube experiment (the "Investigate" half of 11.1 Core 3)**
 
-Bubbling exhaled air through limewater once only gives a **qualitative** result. To **compare** inspired and expired air the test must be set up as a **controlled comparison**. Four steps:
+Bubbling exhaled air through limewater shows that it contains CO₂. Set up two matched tubes to compare it with inspired air.
 
 | Step | What to do |
 | :--- | :--- |
-| **① Prepare two tubes** | Take two **identical** test tubes and put **equal volumes of the same concentration** of **fresh** limewater in each (e.g. 10 cm³ measured from the same bottle with the same measuring cylinder); make the **liquid levels equal** (mark the level on the outside of each tube) |
-| **② Connect the gas** | **Tube A = inspired air** (use a gas syringe to bubble room air through the limewater); **Tube B = expired air** (collect exhaled air separately, then use a gas syringe to bubble it through the limewater); use the **same apparatus, same tube diameter, same depth of tube below the surface** for both |
-| **③ Pass equal amounts of gas** | Use the syringes to pass **equal volumes** of the two samples at the **same rate** |
-| **④ Observe and record** | Record the **time taken to turn cloudy (s)** or the **number of bubbles needed to turn the limewater cloudy**; compare A and B. Tube B turning cloudy sooner / needing fewer bubbles → higher CO₂ concentration in expired air |
+| **Prepare** | Put equal volumes of fresh limewater from the same batch into identical tubes. Use identical delivery tubes and immerse them to the same depth. |
+| **Compare equal volumes** | Collect room air for A and expired air for B. Use gas syringes to pass equal volumes through the limewater at the same flow rate. |
+| **Observe** | At the end of that fixed volume, compare the cloudiness of the two tubes against the same background. Greater cloudiness in B indicates that the same volume of expired air delivered more CO₂. |
 
-| Controlled variable | Why it must be controlled |
-| :--- | :--- |
-| **Same subject** | Different people have different metabolic rates and therefore different CO₂ concentrations in expired air → the tubes would not be comparable |
-| **Same gas volume and flow rate** | A different volume of air passed through means a different total amount of CO₂, so the time taken would no longer reflect concentration |
-| **Same tube diameter and liquid level** (equal volume and concentration of limewater) | The volume and height of limewater determine how much CO₂ is needed to turn it cloudy, and hence how long it takes |
+![Two gas syringes delivering inspired air A and expired air B to matched tubes of limewater](images/t11-limewater.svg)
 
-> ⚠ **How the conclusion may be worded**: inspired air contains **very little CO₂ but not zero** (~0.04%), so after **enough** bubbles tube A **also turns cloudy — just much more slowly** (see 11.1.7.3). The conclusion may therefore only say "**tube B turns cloudy faster** (or needs fewer bubbles) than tube A" — it must **not** say "inspired air cannot turn limewater cloudy".
-
----
+**Alternative measurement.** Keep the flow rate constant and record the time each tube takes to reach the same level of cloudiness. In this version the time and delivered volume may differ. If A has not reached the endpoint by the time limit, record **“endpoint not reached within the observation time”**. A clear tube during this test can still have received a small amount of CO₂.
 
 </details>
 
@@ -393,7 +384,9 @@ Bubbling exhaled air through limewater once only gives a **qualitative** result.
 | :--- | :--- |
 | **呼吸频率增加** | 每分钟呼吸次数增加 |
 | **呼吸深度增加** | 每次呼吸的空气量（潮气量）增加 |
-| **恢复期 (recovery) 延长** | **恢复期**：运动结束后呼吸频率与深度不会立刻回落，需数分钟才能回到静息水平；运动越剧烈，恢复期越长 |
+| **运动后恢复** | 呼吸频率和深度逐渐回到静息水平 |
+
+**潮气量 (tidal volume)** 是每次呼吸吸入或呼出的空气体积。考纲中的 **depth of breathing** 指的就是这一量。
 
 #### 11.1.8.2 机制解释 – 完整的生理过程 (Mechanism)（Supplement，⭐ 必背）
 
@@ -415,10 +408,10 @@ Bubbling exhaled air through limewater once only gives a **qualitative** result.
 
 #### 11.1.8.3 实验：体力活动对呼吸频率与深度的影响 (Investigate, Core 5)
 
-- **测频率**：受试者静坐休息 2 min 后，数 **1 min 内的呼吸次数**（胸腹起伏一次算一次呼吸），记录静息值。
-- **施加运动**：原地高抬腿／上下台阶 **2 min**，**一结束立即** 再数 1 min 呼吸次数；随后在 **恢复期每 1 min 复测一次**，直到回到静息值，记录恢复时间。
-- **测深度**：深度即每次呼吸进出的气量（**潮气量**），可用呼吸带（rubber band／胸带）随胸廓扩张的位移大小做半定量比较，或用简易肺量计测每次呼出气体积；也可比较"呼吸带被拉长的最大幅度"。
-- **变量**：自变量 = 静息 vs 运动后（及运动强度）；因变量 = 呼吸频率（次 min⁻¹）与潮气量；控制变量 = 同一受试者、同一姿势、每次计数均为 60 s、同一测量部位、运动时长相同。
+- **测频率**。静坐休息后，数 **20 s** 内的呼吸次数。胸腹起伏一轮算一次呼吸。次数乘 3 得每分钟呼吸次数。
+- **施加运动**。每次用相同的运动时长和强度，例如以固定节奏上下台阶 2 min。**运动一结束就开始计数**，仍数 20 s。若记录恢复过程，可再按固定的时间间隔复测。
+- **测深度**。用肺量计读取每次呼吸的空气体积（**潮气量**）。胸带可比较胸廓扩张幅度，用长度单位记录拉伸量。计算每分钟通气量时使用肺量计测得的气体体积。
+- **变量**。比较同一人静息与运动后的呼吸频率和潮气量，使用胸带时记录呼吸频率和胸廓扩张幅度。前后使用相同的姿势、测量方法和 20 s 计数窗口。重复实验时保持运动强度与时长一致。
 - **预期结果**：运动后频率明显升高、潮气量增大，二者都在恢复期逐渐回落 → 说明体力活动同时增加呼吸的 **频率与深度**。
 
 #### 11.1.8.4 数据处理：从计数到每分钟通气量 (Data processing: rate and ventilation)
@@ -437,7 +430,7 @@ minute ventilation (dm³ min⁻¹) = breathing rate (breaths min⁻¹) × tidal 
 
 > **单位陷阱**：潮气量常用 **cm³**（如 500 cm³），必须先 ÷ 1000 换成 **dm³**（0.5 dm³）再代入。1 dm³ = 1 L = 1000 cm³。
 
-> **与 11.1.8.3 的口径统一**：11.1.8.3 里写的是“数满 1 min”，也是对的；两种做法都行，**但同一次实验里两组必须用同样长的计时长度**。运动后**立即**那一组建议用 20 s：此时频率下降很快，数满 1 min 会把峰值摊平。
+> 使用较长的计数窗口时，所得是更长一段恢复过程的平均频率。运动前后用等长的计数窗口，再统一折算为每分钟呼吸次数。
 
 **③ 小表：静息 vs 运动后（自己先算，再核对）**
 
@@ -455,23 +448,18 @@ minute ventilation (dm³ min⁻¹) = breathing rate (breaths min⁻¹) × tidal 
 
 > **口径说明**：条文 11.1 Core 5 只要求 "investigate and describe the effect of physical activity on breathing"，**没有点名肺量计**。但考题常直接给一张呼吸描记图让你读数，所以这一节是**读图技能训练**，不是条文要求背诵的内容。
 
-呼吸描记图（spirogram）画的是**肺内气量随时间的变化**。读图只做四件事：
+呼吸描记图（spirogram）显示**气量随时间的变化**。先读横轴和纵轴的单位、刻度。
 
 | 要读的量 | 在图上怎么读 | 易错点 |
 | :--- | :--- | :--- |
-| **呼吸频率** | 数 **1 min 内的峰（或谷）个数**＝呼吸次数 | 次 min⁻¹；峰和谷**只数一种**，都数会翻倍 |
+| **呼吸频率** | 数已知时间内的完整呼吸周期，或测相邻两峰的时间差 | 时间以秒计时，`呼吸频率（次 min⁻¹）= 60 × 周期数 ÷ 秒数` |
 | **潮气量 (tidal volume)** | 相邻**峰与谷之间的垂直高度**＝一次呼吸进出的气量 | 先读纵轴刻度再换算单位（cm³／dm³） |
 | **频率的变化** | 相邻两个峰的**水平间距变短＝变快**，变长＝变慢 | 间距与频率成**反比**，不要直接拿间距当频率 |
 | **深度的变化** | 整条曲线的**上下摆幅变大＝每次呼吸更深** | 摆幅与频率是两件事：摆幅变大而间距不变＝只加深、不加快 |
 
-**worked example**：纵轴每小格 0.5 dm³，横轴每小格 5 s。某段曲线上 60 s 内有 20 个峰；峰顶读数 3.0 dm³、谷底读数 2.5 dm³。
+![相同刻度的两条呼吸描记图，A 的呼吸较慢较浅，B 的呼吸较快较深](images/t11-spirogram.svg)
 
-- 呼吸频率 = 60 s 内 20 个峰 = **20 次 min⁻¹**
-- 潮气量 = 3.0 − 2.5 = **0.5 dm³**（= 500 cm³）
-- 每分钟通气量 = 20 × 0.5 = **10 dm³ min⁻¹**（代回 11.1.8.4 的公式）
-- 若另一段曲线峰间距变短、摆幅同时变大，则频率与深度**一起**增加——这正是运动后的典型图形。
-
-> 两个常见错误：① 把曲线的**绝对高度**当成「这个人的肺有多大」——曲线上读到的只是**某一时刻肺内的气量**；② 横轴单位是 s 却把间距直接当 min⁻¹，忘了 ×60。
+**读图例**。A 的峰间隔为 **4 s**，所以呼吸频率是 `60 ÷ 4 = 15 次 min⁻¹`。潮气量是 `3.0 − 2.5 = 0.5 dm³`，每分钟通气量是 `15 × 0.5 = 7.5 dm³ min⁻¹`。B 的峰间隔为 **2 s**，潮气量是 `4.5 − 2.5 = 2.0 dm³`，所以呼吸频率为 **30 次 min⁻¹**，每分钟通气量为 **60 dm³ min⁻¹**。B 的峰更密、波幅更大，对应运动后呼吸变快、变深。
 
 #### 11.1.8.6 安全与方法学提示 (Safety and methodological points)
 
@@ -491,10 +479,9 @@ minute ventilation (dm³ min⁻¹) = breathing rate (breaths min⁻¹) × tidal 
 | :--- | :--- |
 | **Rate increases** | number of breaths per minute goes up |
 | **Depth increases** | tidal volume (amount per breath) increases |
-> **0610 用词 / 0610 wording**：考纲 11.1.5 与 11.1.10 只写 **rate and depth of breathing**；**tidal volume**（潮气量）是教材术语，考纲与 36 份 P4 卷（2020–2025）都未出现。答题写 "the volume of air moved per breath (depth)" 更稳。
-> The syllabus only says *rate and depth of breathing*; the label **tidal volume** never appears in the syllabus or in the 36 Paper 4 papers (2020–2025).
+| **Recovery after exercise** | the rate and depth gradually return towards their resting values |
 
-| **Recovery period lengthens** | after exercise the rate and depth of breathing do not fall immediately – **several minutes** are needed before they return to resting values; the harder the exercise, the longer the recovery period |
+**Tidal volume** is the volume of air moved into or out of the lungs in one breath. The syllabus calls this the **depth of breathing**.
 
 **11.1.8.2 Mechanism (Supplement – Paper 4 essential)**
 
@@ -504,10 +491,10 @@ During exercise, muscle cells respire more → **more CO₂ produced** → CO₂
 
 **11.1.8.3 Investigation: effect of physical activity on rate and depth of breathing (Core 5)**
 
-- **Measuring rate**: after the subject has sat still for 2 min, count the **number of breaths in 1 min** (one rise and fall of the chest/abdomen = one breath) and record the resting value.
-- **Applying exercise**: the subject runs on the spot / steps up and down for **2 min**; the breathing rate is counted for 1 min **immediately after** the exercise, then **re-measured every 1 min** during recovery until it returns to the resting value (record the recovery time).
-- **Measuring depth**: depth is the volume of air moved per breath (**tidal volume**). It can be compared semi-quantitatively with a chest band (the distance the band stretches as the chest expands), or measured with a simple spirometer.
-- **Variables**: independent variable = rest vs after exercise (and exercise intensity); dependent variables = breathing rate (breaths min⁻¹) and tidal volume; controlled variables = same subject, same posture, every count lasting 60 s, same measuring site, same duration of exercise.
+- **Measuring rate**. After the subject has sat quietly, count breaths for **20 s**. One rise and fall of the chest counts as one breath. Multiply by 3 to obtain breaths per minute.
+- **Applying exercise**. Use the same duration and intensity for each repeat, for example 2 min of stepping at a fixed pace. Start counting **immediately after** exercise and use the same 20 s counting window. Repeat at fixed intervals if recording recovery.
+- **Measuring depth**. Use a spirometer to read the air volume per breath (**tidal volume**). A chest band can compare chest expansion before and after exercise. It measures stretch, so report that measure in units of length and use a spirometer reading in the minute-ventilation calculation.
+- **Variables**. Compare rest with after exercise. Measure breathing rate and tidal volume, or breathing rate and chest expansion if using a chest band. Use the same subject, posture, method and 20 s interval for both measurements. Keep exercise intensity and duration the same between repeats.
 - **Expected result**: after exercise both rate and tidal volume increase, and both fall gradually during recovery → physical activity increases the **rate and depth** of breathing.
 
 **11.1.8.4 Data processing: from counting to minute ventilation**
@@ -525,7 +512,7 @@ minute ventilation (dm³ min⁻¹) = breathing rate (breaths min⁻¹) × tidal 
 
 > **Unit trap**: tidal volume is often quoted in **cm³** (e.g. 500 cm³), so divide by 1000 first to get **dm³** (0.5 dm³). 1 dm³ = 1 L = 1000 cm³.
 
-> **Consistent with 11.1.8.3**: the procedure in 11.1.8.3 says “count for a full 1 min”, which is also correct — either method works, **but the two groups within one experiment must be counted over the same length of time**. For the count taken **immediately** after exercise, 20 s is preferable: the rate is falling fast, so a full minute flattens the peak.
+> A longer counting window gives an average over more of the recovery period. Use the same window before and after exercise and convert both counts to breaths per minute.
 
 **③ Table: resting vs immediately after exercise (work it out first, then check)**
 
@@ -541,23 +528,18 @@ minute ventilation (dm³ min⁻¹) = breathing rate (breaths min⁻¹) × tidal 
 
 **11.1.8.5 Reading a spirogram (breathing trace)**
 
-A spirogram plots **the volume of air in the lungs against time**. Reading one takes only four steps:
+A spirogram shows changes in **air volume against time**. Read the units and scales on both axes before interpreting the trace.
 
 | What to read | How to read it off the trace | Trap |
 | :--- | :--- | :--- |
-| **Breathing rate** | count the **peaks (or the troughs) in 1 min** = number of breaths | breaths min⁻¹; count **one or the other**, never both |
+| **Breathing rate** | count complete cycles in a known time or measure the time between adjacent peaks | for a time in seconds, `breaths min⁻¹ = 60 × cycles ÷ seconds` |
 | **Tidal volume** | the **vertical height between one peak and the next trough** = volume moved per breath | read the y-axis scale first, then convert the unit (cm³ / dm³) |
 | **Change in rate** | a **shorter horizontal distance between peaks = faster**; longer = slower | distance and rate are **inversely** related – never quote the distance as the rate |
 | **Change in depth** | a **larger up-and-down swing = deeper breaths** | swing and rate are separate: bigger swing with unchanged spacing = deeper only, not faster |
 
-**Worked example**: the y-axis has 0.5 dm³ per small square and the x-axis 5 s per small square. Over 60 s the trace shows 20 peaks; the peaks read 3.0 dm³ and the troughs 2.5 dm³.
+![Two example spirograms with the same scales, trace A with shallow and slower breaths and trace B with deeper and faster breaths](images/t11-spirogram.svg)
 
-- Breathing rate = 20 peaks in 60 s = **20 breaths min⁻¹**
-- Tidal volume = 3.0 − 2.5 = **0.5 dm³** (= 500 cm³)
-- Minute ventilation = 20 × 0.5 = **10 dm³ min⁻¹** (back to the formula in 11.1.8.4)
-- If a later part of the trace has peaks closer together **and** a bigger swing, then rate and depth have increased **together** – the typical pattern after exercise.
-
-> Two common errors: ① treating the **absolute height** of the trace as "how big this person's lungs are" – it is only the volume in the lungs **at that moment**; ② reading the spacing as min⁻¹ when the x-axis is in s, forgetting the ×60.
+**Worked example.** In A, the peak interval is **4 s**. The rate is `60 ÷ 4 = 15 breaths min⁻¹` and tidal volume is `3.0 − 2.5 = 0.5 dm³`. Minute ventilation is `15 × 0.5 = 7.5 dm³ min⁻¹`. In B, the peak interval is **2 s** and the tidal volume is `4.5 − 2.5 = 2.0 dm³`. This gives **30 breaths min⁻¹** and **60 dm³ min⁻¹**. Both the closer peaks and larger vertical changes support identifying B as the trace after exercise.
 
 **11.1.8.6 Safety and methodological points**
 
@@ -565,8 +547,6 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 - **Same subject, before-and-after comparison**: the resting and post-exercise values come from **the same person**, so individual differences (lung capacity, fitness, age, sex) cancel out. Do **not** compare one student's resting value with another student's post-exercise value.
 - **Repeat three times and average**: run the whole sequence (rest → exercise → immediate count) **3 times**, allowing full recovery to the resting rate in between, then average (and quote the range so the spread is visible).
 - **Safety**: warm up first; anyone with asthma, a heart condition or a fever must **not** take part; keep the intensity at "can talk but slightly breathless", never an all-out sprint; use a non-slip floor with clear space around the subject; do not sit or lie down immediately after the test.
-
----
 
 </details>
 
@@ -622,7 +602,6 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 | 运动时呼吸加快是因为缺氧 | 主要驱动信号是 **CO₂ 增加**，不是直接因缺氧 | 11.1.8 |
 | 肺主要由肌肉组成 | 肺主要由弹性组织构成；呼吸的动力来自膈肌和肋间肌 | 11.1.5 |
 | 肺泡干燥 | 肺泡表面一直保持 **湿润**，帮助气体溶解 | 11.1.2 |
-| 吸烟只会影响呼吸系统 | 吸烟影响呼吸系统（肺癌、肺气肿、慢性支气管炎）和心血管系统（心脏病） | 附录 E 超纲拓展 |
 
 ---
 
@@ -632,7 +611,7 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 - [ ] 能说出气体交换表面的四个特征，并能用肺部举例说明
 - [ ] 能解释为什么大表面积、薄壁、良好通气和良好血液供应能促进快速气体交换
 - [ ] 能解释“浓度梯度”的含义以及在气体交换中的作用
-- [ ] （**Supplement**）能解释“良好的血液供应”如何帮助维持气体交换的浓度梯度
+- [ ] 能解释血流怎样维持氧气和二氧化碳各自的浓度梯度
 - [ ] 能识别肺泡的适应特征并联系其对气体交换的帮助
 
 <details markdown="1">
@@ -641,14 +620,14 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 - [ ] State the four features of a gas exchange surface and illustrate each with the lungs
 - [ ] Explain why a large surface area, a thin surface, good ventilation and a good blood supply speed up gas exchange
 - [ ] Explain what a "concentration gradient" is and what it does in gas exchange
-- [ ] (**Supplement**) Explain how a good blood supply helps maintain the concentration gradient
+- [ ] Explain how blood flow maintains both the oxygen and carbon dioxide concentration gradients
 - [ ] Identify the adaptations of alveoli and link each to faster gas exchange
 
 </details>
 
 ### 呼吸系统结构与识别
 - [ ] 在图中识别并标注：肺、膈肌、肋骨、肋间肌、喉、气管、支气管、细支气管、肺泡及相关毛细血管
-- [ ] 能描述空气进出呼吸道的路径（鼻/口 → 气管 → 支气管 → 细支气管 → 肺泡）
+- [ ] 能描述空气进出呼吸道的路径（鼻/口 → 喉 → 气管 → 支气管 → 细支气管 → 肺泡）
 - [ ] 能说出 C 形软骨在气管中的功能
 - [ ] （**Supplement**）能识别内肋间肌和外肋间肌，并说明它们在通气和用力呼气中的功能
 - [ ] 能区分**潮气量**（每次呼吸进出的气量）与**每分钟通气量**（每分钟的总量），并注意 cm³ 与 dm³ 的换算
@@ -657,7 +636,7 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 <summary>English version — Structure and identification of the breathing system</summary>
 
 - [ ] Identify and label in a diagram: lungs, diaphragm, ribs, intercostal muscles, larynx, trachea, bronchi, bronchioles, alveoli and associated capillaries
-- [ ] Describe the path of air (nose/mouth → trachea → bronchi → bronchioles → alveoli)
+- [ ] Describe the path of air (nose/mouth → larynx → trachea → bronchi → bronchioles → alveoli)
 - [ ] State the function of the C-shaped cartilage in the trachea
 - [ ] (**Supplement**) Identify the internal and external intercostal muscles and state their roles in ventilation and in forced exhalation
 - [ ] Distinguish **tidal volume** (air moved per breath) from **minute ventilation** (volume per minute), including cm³ ↔ dm³ conversion
@@ -679,32 +658,32 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 </details>
 
 ### 吸入气与呼出气
-- [ ] 能列出吸入气和呼出气的主要成分及其典型百分比
+- [ ] 能比较吸入气和呼出气中的氧气、二氧化碳和水蒸气含量
 - [ ] （**Supplement**）能解释吸入气和呼出气成分差异的原因（O₂ 减少，CO₂ 增加，水蒸气增加）
 - [ ] 能描述检测 CO₂ 的石灰水试验及其阳性结果
-- [ ] 能设计**二管对照**实验比较吸入气与呼出气（等量等浓度石灰水、同人同装置、同样 10 次、比较变浑浊时间／气泡数）并写出 3 个控制变量
+- [ ] 能设计二管对照实验，保持石灰水条件和通气流速相同。定气量时比较浑浊程度，定浑浊终点时比较到达终点的时间。
 
 <details markdown="1">
 <summary>English version — Inspired and expired air</summary>
 
-- [ ] List the main components of inspired and expired air with typical percentages
+- [ ] Compare the amounts of oxygen, carbon dioxide and water vapour in inspired and expired air
 - [ ] (**Supplement**) Explain the differences in composition (O₂ falls, CO₂ and water vapour rise)
 - [ ] Describe the limewater test for CO₂ and its positive result
-- [ ] Design a **controlled two-tube** experiment comparing inspired and expired air (equal volume/concentration of limewater, same apparatus and equal gas volumes and flow rates, compare time to turn cloudy / bubble count) and state 3 controlled variables
+- [ ] Plan a two-tube comparison with identical limewater and gas flow rates. For a fixed gas volume, compare cloudiness at the end. For a fixed cloudiness endpoint, compare the time to reach it.
 
 </details>
 
-### 体力活动对呼吸的影响（Supplement）
-- [ ] 能说出体力活动对呼吸频率和深度的影响
+### 体力活动对呼吸的影响（Core 与 Supplement）
+- [ ] 能探究并描述体力活动对呼吸频率和深度的影响（Core）
 - [ ] 能由 20 s 计数 ×3 算出呼吸频率，并用 **每分钟通气量 = 呼吸频率 × 潮气量**（dm³ min⁻¹）计算总量与倍数／百分比增加
-- [ ] 能完整解释体力活动导致呼吸发生变化的机制
+- [ ] 能解释血液 CO₂ 增多如何导致呼吸加快、加深（Supplement）
 
 <details markdown="1">
-<summary>English version — Effect of physical activity on breathing (Supplement)</summary>
+<summary>English version — Effect of physical activity on breathing (Core and Supplement)</summary>
 
-- [ ] State the effect of physical activity on breathing rate and depth
+- [ ] Investigate and describe the effect of physical activity on breathing rate and depth (Core)
 - [ ] Calculate breathing rate from a 20 s count (× 3), then minute ventilation = breathing rate × tidal volume (dm³ min⁻¹) and express the change as a ratio or percentage increase
-- [ ] Explain the full mechanism by which physical activity changes breathing
+- [ ] Explain how a rise in blood CO₂ leads to faster, deeper breathing (Supplement)
 
 </details>
 
@@ -717,20 +696,6 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 
 - [ ] Describe the roles of goblet cells, mucus and ciliated cells in defending the respiratory system
 - [ ] Explain the function of the mucus–cilia escalator
-
-</details>
-
-### 吸烟的影响（超纲拓展，不在 0610 考纲内）
-- [ ] 能列出吸烟对呼吸系统的主要疾病及致病物质（慢性支气管炎、肺气肿、肺癌）
-- [ ] 能解释吸烟对心血管系统的影响（一氧化碳降低携氧能力；尼古丁升高血压）
-- [ ] 能解释一氧化碳如何降低血液的载氧能力
-
-<details markdown="1">
-<summary>English version — Smoking – checklist (Beyond syllabus – not in the 0610 statements)</summary>
-
-- [ ] List the main smoking-related diseases of the respiratory system with the causative substance (chronic bronchitis, emphysema, lung cancer)
-- [ ] Explain the effects of smoking on the cardiovascular system (CO lowers oxygen-carrying capacity; nicotine raises blood pressure)
-- [ ] Explain how carbon monoxide reduces the oxygen-carrying capacity of blood
 
 </details>
 
@@ -757,17 +722,16 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 | 高频考题类型 | 答题要点 |
 | :--- | :--- |
 | **Explain why the alveoli are adapted for efficient gas exchange.** | large surface area; thin walls (short diffusion distance); moist lining (gases dissolve); good blood supply (maintains concentration gradient); good ventilation (maintains concentration gradient). |
-| **Describe the differences in composition between inspired and expired air.** | O₂ decreases (21% → 16%) because oxygen is used in respiration; CO₂ increases (0.04% → 4%) because it is a waste product of respiration; water vapour increases because air is humidified in the airways; N₂ stays at 78%. |
+| **Describe the differences in composition between inspired and expired air.** | Expired air has less O₂, more CO₂ and usually more water vapour. For *explain*, link O₂ uptake and CO₂ release to respiration, and the added water vapour to evaporation from moist surfaces. |
 | **Explain the link between physical activity and increased breathing rate.** | Muscles respire more → more CO₂ produced → CO₂ diffuses into blood → blood pH decreases → chemoreceptors in medulla detect → send impulses to diaphragm and intercostal muscles → rate and depth of breathing increase → more O₂ absorbed, more CO₂ removed. |
 | **State the function of cartilage in the trachea.** | Keeps the trachea open (prevents collapse) during inhalation when pressure drops. |
-| **Explain how smoking causes lung disease.**（超出考纲，仅拓展） | Tar contains carcinogens (lung cancer); smoke inflames airways (chronic bronchitis); enzymes break down alveolar walls (emphysema). |
 
 ### Command words 对照（11.1 条文动词 → 该答到多深）
 
 | 条文动词（官方原文） | 要求你做什么 | 本主题的落点 | 常见失分 |
 | :--- | :--- | :--- | :--- |
 | **State** | 一句话给出事实，不要展开 | 软骨的功能；CO₂ 由肺排出 | 写了一堆机制，却漏掉那一句事实 |
-| **Describe** | 按顺序写出「是什么／怎么变」，关键词要在 | 吸气的膈肌‑肋间肌‑肋骨‑容积‑压力‑气流序列；吸入气与呼出气的成分差异 | 只写「变大／变小」，没写「低于／高于大气压」 |
+| **Describe** | 具体写出是什么、什么量怎样变化，过程题写清先后顺序 | 氧气、二氧化碳和水蒸气的成分差异，运动后呼吸频率和深度的变化 | 只写「空气变了」或「呼吸增强」，没有写清哪个量怎样变 |
 | **Explain** | 每一环都要落到「原因 → 结果」，缺一环就丢一环分 | 为什么通气能维持浓度梯度；为什么 CO₂ 升高使呼吸加快 | 写成 describe：只列现象没有 because |
 | **Identify (in diagrams)** | 在图或像上指认，并写出**名称** | 呼吸系统 10 项结构；内肋间肌与外肋间肌 | 用功能描述代替名称；内外肋间肌不分 |
 | **Investigate** | 写明自变量／因变量／控制变量／对照／结果 | 石灰水二管对照（11.1.7.4）；运动对频率与深度的影响（11.1.8.3–11.1.8.5） | 只写「做了实验」，漏对照、漏重复 |
@@ -780,12 +744,10 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 | Command word (as used in 11.1) | What it asks for | Where it lands in this topic | Typical mark loser |
 | :--- | :--- | :--- | :--- |
 | **State** | one fact, no explanation | function of cartilage; CO₂ excreted through the lungs | writing a mechanism but omitting the fact itself |
-| **Describe** | the sequence/what changes, with the keywords | diaphragm–intercostals–ribs–volume–pressure–airflow sequence; composition differences | "gets bigger/smaller" without "below/above atmospheric pressure" |
+| **Describe** | the sequence or what changes, with precise names | changes in oxygen, carbon dioxide and water vapour; breathing rate and depth after exercise | saying that air changes or breathing increases without specifying what changed and in which direction |
 | **Explain** | **cause → consequence**, every link stated | why ventilation maintains the gradient; why a rise in CO₂ speeds up breathing | answering as a description: phenomena listed with no "because" |
 | **Identify (in diagrams)** | point to it and give the **name** | the 10 breathing-system structures; internal vs external intercostals | giving a function instead of a name; not separating the two intercostal layers |
 | **Investigate** | independent / dependent / controlled variables, control, results | the two-tube limewater comparison (11.1.7.4); exercise and rate/depth of breathing (11.1.8.3–11.1.8.5) | "I did an experiment" with no control and no repeats |
-
----
 
 </details>
 
@@ -802,7 +764,7 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 
 ### 吸烟对气体交换系统的影响 (Effects of smoking)
 
-> 官方 0610（2026–2028）Topic 11 无 smoking 条目，以下为常见拓展内容。
+> ⛔ **OUT OF SYLLABUS**。吸烟对肺部的详细影响可在旧题中遇到（如 0610/42 F/M/20 Q1(b)）。吸烟作为冠心病风险因素属 Topic 9.2 Core 5。
 
 #### 吸烟对肺部的主要危害 (Main harmful effects on the lungs)
 
@@ -810,7 +772,7 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 | :--- | :--- | :--- |
 | **慢性支气管炎** | 焦油、烟气 | 焦油**麻痹并破坏气道纤毛**（对照 11.1.9 的粘液‑纤毛清除系统）→ 纤毛摆动减弱、**清除率下降** → 粘液与颗粒**滞留堆积**在气道 → 同时气道慢性炎症使杯状细胞增生、粘液分泌更多 → 长期咳嗽、痰多、易反复感染 |
 | **肺气肿** | 烟气中的颗粒物 | 炎症 → 巨噬细胞释放弹性蛋白酶 → 肺泡壁被破坏 → 肺泡融合 → 表面积减少 → 气体交换效率下降 |
-| **肺癌** | 焦油中的致癌物（如苯并芘） | 细胞 DNA 突变不受控制 → 癌细胞形成 → 肿瘤生长 |
+| **肺癌** | 焦油中的致癌物（如苯并芘） | 肺细胞 DNA 发生突变 → 细胞分裂失去控制 → 形成肿瘤 |
 | **心血管疾病** | 尼古丁、一氧化碳 | 一氧化碳与血红蛋白结合，降低携氧能力；尼古丁使血管收缩、心率加快、血压升高 |
 
 ####  烟草烟雾中的主要有害物质 (Harmful substances in tobacco smoke)
@@ -829,7 +791,7 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 <details markdown="1">
 <summary>English version — Effects of smoking</summary>
 
-> The 0610 (2026–2028) Topic 11 syllabus has no smoking statement; the following is commonly-taught extension material.
+> ⛔ **OUT OF SYLLABUS** for 11.1. The detailed effects of smoking on the lungs may appear in older questions (for example 0610/42 F/M/20 Q1(b)). Smoking as a risk factor for coronary heart disease is part of Topic 9.2 Core 5.
 
 **Main harmful effects on the lungs**
 
@@ -848,12 +810,6 @@ A spirogram plots **the volume of air in the lungs against time**. Reading one t
 - **Particulates**: irritate the alveoli, causing inflammation and reduced lung function.
 
 > *Note: The detailed effects of smoking are not examined in the 0610 (2026–2028) syllabus; they are kept here for background only.*
-
----
-
-> This document covers all IGCSE Biology Topic 11 content for the 2026–2028 syllabus (gas exchange only); cholera is covered in Topic 10 (10.1.9). For other topics, please refer to the corresponding notes.
-
----
 
 </details>
 

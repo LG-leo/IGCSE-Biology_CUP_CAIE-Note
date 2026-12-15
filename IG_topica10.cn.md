@@ -17,8 +17,9 @@
 
 ### 10.1.1 病原体与传染病 (Pathogens and transmissible diseases)
 
-- **病原体** 是指能引起疾病的生物。你需要了解的四种病原体类型是 **病毒 (virus)**、**细菌 (bacterium)**、**真菌 (fungus)** 和 **原生生物 (protoctist)**——注意是 **protoctist（原生生物）**，不是 protozoa（原生动物，只是原生生物里的一个类群）；疟疾的病原体*疟原虫*就是原生生物。病毒不被视为生物体，因为它们无法独立完成全部七种生命活动——它们必须侵入宿主细胞才能繁殖。
+- **病原体**是能引起疾病的生物。例子包括**病毒 (virus)**、**细菌 (bacterium)**、**真菌 (fungus)** 和**原生生物 (protoctist)**。病毒需要宿主细胞才能繁殖（见 Topic 1）。
 - **传染病** 是指病原体能够从一个宿主传播给另一个宿主的疾病。
+- **宿主 (host)** 是病原体寄居并可能繁殖的生物。**媒介 (vector)** 是把病原体从一个宿主传给另一个宿主的生物，例如传播疟原虫的蚊子。
 
 **传播方式：**
 - **直接接触**：包括通过血液及其他体液传播（例如 HIV、乙型肝炎）
@@ -27,8 +28,9 @@
 <details markdown="1">
 <summary>English version — 10.1.1</summary>
 
-- A **pathogen** is a disease‑causing organism. The four types of pathogens you need to know are **viruses**, **bacteria**, **fungi**, and **protoctists**. Viruses are not considered living organisms because they cannot carry out all seven life processes independently — they must invade a host cell to reproduce.
+- A **pathogen** is a disease-causing organism. Examples include **viruses**, **bacteria**, **fungi** and **protoctists**. Viruses need a host cell to reproduce (see Topic 1).
 - A **transmissible disease** is a disease in which the pathogen can be passed from one host to another.
+- A **host** is an organism in or on which a pathogen lives and may reproduce. A **vector** is a living organism that carries a pathogen from one host to another, such as a mosquito carrying the parasite that causes malaria.
 
 **Modes of transmission:**
 - **Direct contact**: including through blood and other body fluids (e.g. HIV, hepatitis B)
@@ -41,7 +43,7 @@
 | 方法 | 如何控制疾病传播 |
 | :--- | :--- |
 | **清洁的饮用水供应** | 通过去除饮用水中的病原微生物，防止经水传播的疾病（如霍乱、伤寒）的传播。这切断了粪‑口传播途径。 |
-| **卫生的食品制备** | ① **彻底煮熟（高温）** 能杀死食物中的病原体（如沙门氏菌、弯曲杆菌）——这才真正「杀死」病原体；② **冷藏、加盖、生熟分开** 不能杀菌，只能让病原体 **繁殖变慢**（抑制繁殖）并防止 **交叉污染**（如生肉汁液污染熟食）。两者合起来才能杜绝食源性感染。 |
+| **卫生的食品制备** | **彻底煮熟**可杀死许多食物中的病原体。**冷藏**可减慢它们的繁殖。**加盖、生熟分开**可减少污染，例如避免生肉汁液接触熟食。 |
 | **良好的个人卫生** | 洗手可在病原体被转移到口腔、鼻腔或眼睛之前将其从手部清除，从而切断传播链。 |
 | **废物处理** | 妥善处理生活垃圾和庭院垃圾可消除携带病原体的媒介（如苍蝇、老鼠）的滋生地。 |
 | **污水处理** | ① **去除／杀灭病原体** → 阻断病原体随排放水进入水源（与疾病传播直接相关，如霍乱、伤寒）；② **去除营养物质**（硝酸盐、磷酸盐）→ 防止排放水体 **富营养化**（藻类暴发、水中溶氧下降）——这是 **环境** 效益，不是控制疾病传播的原因。 |
@@ -54,7 +56,7 @@
 | Method | How it controls disease spread |
 | :--- | :--- |
 | **Clean water supply** | Prevents the transmission of water‑borne diseases (e.g. cholera, typhoid) by removing pathogenic microorganisms from drinking water. This interrupts the faecal‑oral route of infection. |
-| **Hygienic food preparation** | (1) **Cooking thoroughly (heat)** kills pathogens in the food (e.g. *Salmonella*, *Campylobacter*) – this is the only step that actually **kills** them; (2) **refrigeration, covering and keeping raw and cooked food apart** do **not** kill pathogens – they only **slow down their reproduction** and prevent **cross-contamination** (e.g. juices from raw meat dripping onto cooked food). Both are needed to prevent food‑borne infection. |
+| **Hygienic food preparation** | **Thorough cooking** kills many pathogens present in food. **Refrigeration** slows their growth. **Covering food** and **keeping raw and cooked food apart** reduce contamination, for example by keeping juices from raw meat away from cooked food. |
 | **Good personal hygiene** | Hand‑washing removes pathogens from hands before they can be transferred to the mouth, nose or eyes, breaking the chain of transmission. |
 | **Waste disposal** | Proper disposal of household and garden waste eliminates breeding sites for vectors (e.g. flies, rats) that carry pathogens. |
 | **Sewage treatment** | (1) **Removing/killing pathogens** → stops pathogens in the treated water from reaching water sources (directly relevant to disease spread, e.g. cholera, typhoid); (2) **removing nutrients** (nitrates, phosphates) → prevents **eutrophication** of the water it is released into (algal blooms, oxygen depletion) – an **environmental** benefit, **not** a reason why disease spread is reduced. |
@@ -67,42 +69,38 @@ All these methods are essential components of public health strategies to reduce
 
 **机体防御（物理屏障 / 化学屏障 / 细胞）：**
 
-> 官方 10.1 Core 4 只要求皮肤、鼻毛、黏液、胃酸与白细胞五项。前四项是 **非特异性** 的物理或化学屏障，**在病原体进入体内之前** 就起作用；白细胞属 **细胞防御**，其中吞噬细胞的吞噬作用仍是非特异性的，**淋巴细胞产生抗体则属特异性（第三层）防御**（见 10.1.4–10.1.6）。
+> 10.1 Core 4 列出皮肤、鼻毛、黏液、胃酸与白细胞。前四项提供**非特异性屏障**，作用部位包括体表和消化道。白细胞参与细胞防御。吞噬作用是非特异性的，淋巴细胞产生的抗体则针对特定抗原。
 
 | 防御机制 | 类型 | 作用原理 |
 | :--- | :--- | :--- |
 | **皮肤** | 物理屏障（非特异性） | 外层的死细胞坚韧且不透水，可阻止病原体进入。割伤和擦伤会破坏这道屏障。 |
 | **鼻毛** | 物理屏障（非特异性） | 在较大的灰尘颗粒和病原体进入呼吸系统之前将其捕获。 |
-| **黏液** | 物理屏障（非特异性） | 一种由杯状细胞产生的粘性物质，覆盖在气管和支气管内壁。它能捕获病原体和颗粒物。然后纤毛将黏液向上摆动至咽喉，在那里被吞咽或咳出。 |
-| **胃酸** | 化学屏障（非特异性） | 胃中的盐酸 (HCl) 因 pH 值极低（≈2），能杀死大多数被摄入的病原体。 |
+| **黏液** | 非特异性屏障 | 黏液靠黏性捕获病原体和颗粒物。纤毛将黏液推向咽喉，之后被吞咽或咳出。分泌物也可含抗微生物的成分。 |
+| **胃酸** | 化学屏障（非特异性） | 胃中的盐酸 (HCl) 造成强酸性环境，可杀死许多随食物摄入的病原体。 |
 | **白细胞** | 细胞防御：**吞噬细胞属非特异性**；**淋巴细胞属特异性（第三层）** | 吞噬细胞执行吞噬作用——非特异性地吞噬并消化病原体；淋巴细胞产生特定抗体，与病原体上的抗原结合（**特异性** 免疫应答，属第三层防御，不是第一道物理/化学屏障）。 |
 
-**吞噬作用的四个步骤（缺"囊泡 + 溶酶体"就答不全）**：
-1. 吞噬细胞靠**化学趋化**移向病原体，伸出**伪足**把病原体包住；
-2. 病原体被包进细胞内形成**囊泡（吞噬体, vesicle）**；
-3. 细胞内的**溶酶体 (lysosome)** 与囊泡**融合**，把水解酶倒进囊泡；
-4. 病原体被**酶水解消化**，残渣排出细胞外。
+**吞噬作用**是吞噬细胞包围、吞入病原体，再用酶将其消化的过程。问到抗体时，写明淋巴细胞产生的抗体与特定抗原结合（见 10.1.4）。
+
+**真题判分**。0610/42 F/M/21 Q5(b)(i) 将**黏液**和**胃酸**列为可接受的化学屏障。0610/42 F/M/19 Q6(b)(ii) 也接受**黏液**作为机械屏障。若题目问黏液怎样保护机体，应说明它能黏住病原体和颗粒物。
 
 <details markdown="1">
 <summary>English version — 10.1.3</summary>
 
 **Body defences (physical barriers / chemical barriers / cells):**
 
-> The 0610 statement for 10.1 Core 4 asks only for skin, hairs in the nose, mucus, stomach acid and white blood cells. The first four are **non-specific** physical or chemical barriers that act **before** the pathogen enters the body; white blood cells are **cellular** defences – phagocytosis is still non-specific, but **lymphocyte antibody production is specific (third line) immunity** (see 10.1.4–10.1.6).
+> 10.1 Core 4 lists skin, hairs in the nose, mucus, stomach acid and white blood cells. The first four provide **non-specific barriers**, including at body surfaces and inside the digestive tract. White blood cells provide cellular defences. Phagocytosis is non-specific, while lymphocytes produce antibodies specific to particular antigens.
 
 | Defence | Type | Mechanism |
 | :--- | :--- | :--- |
 | **Skin** | physical barrier (non-specific) | The outer layer of dead cells is tough and impermeable, preventing pathogen entry. Cuts and grazes can breach this barrier. |
 | **Hairs in the nose** | physical barrier (non-specific) | Trap larger dust particles and pathogens before they can enter the respiratory system. |
-| **Mucus** | physical barrier (non-specific) | A sticky substance lining the trachea and bronchi (produced by goblet cells). It traps pathogens and particles. Cilia then waft the mucus upwards to the throat, where it is swallowed or coughed out. |
-| **Stomach acid** | chemical barrier (non-specific) | Hydrochloric acid (HCl) in the stomach kills most ingested pathogens due to the very low pH (≈2). |
+| **Mucus** | non-specific barrier | Sticky mucus physically traps pathogens and particles. Cilia move it towards the throat, where it is swallowed or coughed out. Secretions can also contain antimicrobial substances. |
+| **Stomach acid** | chemical barrier (non-specific) | Hydrochloric acid (HCl) makes conditions in the stomach very acidic, killing many ingested pathogens. |
 | **White blood cells** | cellular: **phagocytes non-specific**; **lymphocytes specific (third line)** | Phagocytes carry out phagocytosis – they engulf and digest pathogens non-specifically; lymphocytes produce specific antibodies that bind to antigens on pathogens (a **specific** immune response, i.e. third line defence, not a first line physical/chemical barrier). |
 
-**The four steps of phagocytosis (skip the vesicle and the lysosome and the answer is incomplete)**:
-1. The phagocyte moves towards the pathogen by **chemotaxis** and puts out **pseudopodia** to surround it;
-2. The pathogen is taken into the cell inside a **vesicle (phagosome)**;
-3. A **lysosome** in the cell **fuses** with the vesicle and pours its hydrolytic enzymes into it;
-4. The pathogen is **digested by the enzymes** and the remains are expelled from the cell.
+**Phagocytosis**: a phagocyte surrounds and engulfs a pathogen, then digests it using enzymes. If asked about antibody production, identify lymphocytes and explain that the antibodies bind to specific antigens (10.1.4).
+
+**Past-paper wording**: 0610/42 F/M/21 Q5(b)(i) accepted **mucus** and **stomach acid** as chemical barriers. 0610/42 F/M/19 Q6(b)(ii) also accepted **mucus** as a mechanical barrier. For a question about how mucus protects the body, describe its trapping action.
 
 </details>
 
@@ -132,7 +130,7 @@ All these methods are essential components of public health strategies to reduce
 **主动免疫** 是通过 **体内产生抗体** 来防御病原体。
 
 - 它可在 **感染** 病原体后或通过 **接种疫苗** 获得。
-- 淋巴细胞会产生针对病原体抗原的特异性抗体，并同时产生 **记忆细胞**，这些细胞可在血液中存留很长时间（通常终身）。
+- 淋巴细胞会产生针对病原体抗原的特异性抗体。一部分淋巴细胞成为长寿命的**记忆细胞**，再次遇到同一抗原时能够作出反应。
 - 再次遇到同一种病原体时，记忆细胞会 **快速且强烈地** 作出反应，迅速产生大量抗体。
 
 **"为什么再次遇到同种病原体时反应又快又强"（这一步必须给链，不能只写结论）**：
@@ -143,12 +141,12 @@ All these methods are essential components of public health strategies to reduce
 
 | 比较项 | 初次应答 (primary response) | 再次应答 (secondary response) |
 | :--- | :--- | :--- |
-| 抗体来源 | 少数首次被抗原选中的淋巴细胞 | 初次留下的**记忆细胞** |
-| 起效快慢 | 慢（数天到 1–2 周） | 快（1–2 天内） |
-| 抗体峰值 | 低 | 高得多（可达初次的数倍至数十倍） |
-| 持续时间 | 短 | 长 |
-| 结果 | 常出现症状（发病） | 常无症状或很轻（病原体在造成疾病前被清除） |
-- 主动免疫是 **持久的**。
+| 抗体来源 | 淋巴细胞首次受激活后产生的抗体分泌细胞 | **记忆细胞**增殖并分化形成的抗体分泌细胞 |
+| 起效快慢 | 抗体浓度上升较慢 | 抗体浓度上升较快 |
+| 抗体峰值 | 较低 | 较高 |
+| 持续时间 | 通常较短 | 通常较长 |
+| 结果 | 抗体浓度升高前，病原体有较多时间繁殖 | 更快的防御可降低患病概率或减轻症状 |
+- 主动免疫可提供**长期保护**，持续时间因感染和疫苗而异。
 
 <details markdown="1">
 <summary>English version — 10.1.5</summary>
@@ -156,7 +154,7 @@ All these methods are essential components of public health strategies to reduce
 **Active immunity** is defence against a pathogen by **antibody production in the body**.
 
 - It is gained **after an infection** by a pathogen OR **by vaccination**.
-- Lymphocytes produce specific antibodies against the pathogen's antigens and also produce **memory cells** that remain in the blood for long periods (often a lifetime).
+- Lymphocytes produce specific antibodies against the pathogen's antigens. Some lymphocytes become long-lived **memory cells** that can respond on later exposure to the same antigen.
 - On re-encounter with the same pathogen, memory cells respond **rapidly and strongly**, so large quantities of antibodies are produced quickly.
 
 **Why the response to a second encounter is faster and stronger (give the chain, not just the conclusion)**:
@@ -167,12 +165,12 @@ All these methods are essential components of public health strategies to reduce
 
 | Feature | Primary response | Secondary response |
 | :--- | :--- | :--- |
-| Source of antibody | the few lymphocytes selected by the antigen for the first time | the **memory cells** left by the first exposure |
-| Speed | slow (days to 1–2 weeks) | fast (within 1–2 days) |
-| Peak antibody level | low | much higher (several to many times the primary level) |
-| Duration | short | long |
-| Outcome | symptoms usually appear (illness) | usually no symptoms or only mild ones (pathogen removed before it causes disease) |
-- Active immunity is **long‑lasting**.
+| Source of antibody | antibody-secreting cells produced after lymphocytes are first activated | antibody-secreting cells formed when **memory cells** divide and differentiate |
+| Speed | slower to rise | rises more quickly |
+| Peak antibody level | lower | higher |
+| Duration | usually shorter | usually longer |
+| Outcome | the pathogen has more time to multiply before antibody concentration rises | faster defence can reduce the chance or severity of illness |
+- Active immunity can give **long-term protection**. Its duration varies with the pathogen or vaccine.
 
 </details>
 
@@ -181,14 +179,16 @@ All these methods are essential components of public health strategies to reduce
 疫苗接种是一种无需真正患病即可诱导主动免疫的方法。
 
 **疫苗接种过程：**
-1. 将 **减毒的病原体** 或其 **抗原** 引入体内（通过注射或口服滴剂）。
+1. 将**减毒的病原体**或其**抗原**引入体内。0610/42 F/M/21 Q5(a)(iii) 的评分标准也接受灭活病原体（killed / inactivated pathogen）。
    - **减毒疫苗如何引发免疫**：减毒降低了病原体引起疾病的能力。淋巴细胞仍能识别疫苗中的抗原，产生抗体与记忆细胞。
 2. 抗原 **刺激淋巴细胞产生免疫反应**。
 3. 淋巴细胞产生与抗原互补的 **特异性抗体**。
-4. 产生 **记忆细胞** 并留存在血液中。
+4. 产生可在体内留存的**记忆细胞**。
 5. 当未来接触到真正的病原体时，记忆细胞会触发 **快速且强烈** 的二次反应——在病原体引起疾病前就产生大量抗体。
 
-**疫苗接种在控制疾病传播中的作用**：如果大部分人口都接种了疫苗（**群体免疫**），病原体就不易传播，因为易感宿主较少。这甚至能保护那些未接种疫苗的人。
+**疫苗接种在控制疾病传播中的作用**。接种后易感宿主减少，病原体更难在人群中传播，未接种者也可从**群体免疫**中获得间接保护。
+
+**真题读图（0610/42 F/M/21 Q5(a)(ii)，图 5.1）**。两条曲线分别读取各自的纵轴。1980 至 1990 年，接种率由约 **58% 升到 84%**，确诊数由 **140 000 例降到 14 000 例**。接种率升至约 1995 年后波动，病例数在 1995 年前下降较快，约 2000 年后在低位趋稳。答 *describe* 时写出两者的关系、各自的分段趋势，以及带年份和单位的一组数据。
 
 <details markdown="1">
 <summary>English version — 10.1.6</summary>
@@ -196,14 +196,16 @@ All these methods are essential components of public health strategies to reduce
 Vaccination is a method of inducing active immunity without the person suffering from the actual disease.
 
 **The vaccination process:**
-1. **Weakened pathogens** or their **antigens** are introduced into the body (via injection or oral drops).
+1. **Weakened pathogens** or their **antigens** are introduced into the body. For example, the MS for 0610/42 F/M/21 Q5(a)(iii) also accepts killed (inactivated) pathogens.
    - **How an attenuated vaccine triggers immunity**: attenuation reduces the pathogen’s ability to cause disease. Lymphocytes can still recognise the vaccine antigens, leading to antibody production and the formation of memory cells.
 2. The antigens **stimulate an immune response** by lymphocytes.
 3. Lymphocytes produce **specific antibodies** that are complementary to the antigens.
-4. **Memory cells** are produced that remain in the blood.
+4. **Memory cells** are produced and can persist in the body.
 5. On future exposure to the actual pathogen, memory cells trigger a **rapid and strong** secondary response — producing large numbers of antibodies before the pathogen can cause illness.
 
-**Role of vaccination in controlling disease spread**: If a large proportion of the population is vaccinated (**herd immunity**), the pathogen cannot easily spread, because there are fewer susceptible hosts. This protects even those who are not vaccinated.
+**Role of vaccination in controlling disease spread**: When vaccination leaves fewer susceptible hosts, the pathogen spreads less easily. This can also protect unvaccinated people through **herd immunity**.
+
+**Worked graph interpretation (0610/42 F/M/21 Q5(a)(ii), Fig. 5.1)**. Read each curve against its own vertical axis. Between 1980 and 1990, vaccination coverage rose from about **58% to 84%**, while confirmed cases fell from **140 000 to 14 000**. Coverage rose until about 1995 and then fluctuated. The number of cases fell steeply before 1995 and was much lower and fairly stable from about 2000. For *describe*, give the relationship, the trend in each series and a numerical comparison with years and units.
 
 </details>
 
@@ -218,16 +220,13 @@ Vaccination is a method of inducing active immunity without the person suffering
 
 **自然被动免疫：**
 - **通过胎盘**：母体抗体（主要是 IgG）在怀孕期间进入胎儿血液，为胎儿出生后的最初几个月提供保护。
-- **通过母乳（初乳）**：出生后最初几天分泌的乳汁中含有高浓度的抗体（主要是 IgA），可保护婴儿的肠道免受病原体侵害。
+- **通过母乳**：母乳（包括出生后最早分泌的初乳）含有抗体，可帮助婴儿防御病原体，尤其是肠道中的病原体。
 
 **被动免疫的主要特征：**
 - 提供 **即时** 但 **暂时** 的保护（抗体会逐渐被分解且不再被补充）。
-- **不产生记忆细胞**——因此，一旦抗体被分解，个体就不再具有免疫力。
-- 外来的抗体会逐渐被分解。被动免疫本身不产生记忆细胞，因此保护是短期的。
+- **通过被动免疫不会产生记忆细胞**。外来抗体逐渐分解，这部分保护随之减弱。
 
-**母乳喂养的重要性**：母乳喂养在婴儿自身免疫系统尚未完全发育成熟的时期，为其提供了至关重要的 **被动免疫**。
-- 母乳中的抗体（主要是 **IgA**）**不被吸收进血液**，而是留在婴儿**肠道内、覆盖肠黏膜**，就地结合病原体 → 所以它**直接保护的是胃肠道**（肠道感染、腹泻）。
-- 呼吸道方面的保护，在最初几个月主要来自**孕期经胎盘进入胎儿血液的 IgG**（见上一条）。IgG 在血液中、IgA 在黏膜表面，两者作用部位不同，答题时不要写反。
+**母乳喂养的重要性**。婴儿自身免疫系统仍在发育时，可从母乳获得现成的母体抗体。这些抗体能在婴儿肠道中结合病原体，提供即时、短期的被动保护。
 
 <details markdown="1">
 <summary>English version — 10.1.7</summary>
@@ -241,16 +240,13 @@ Vaccination is a method of inducing active immunity without the person suffering
 
 **Natural passive immunity:**
 - **Across the placenta**: maternal antibodies (mainly IgG) pass into the fetus’s blood during pregnancy, providing protection for the first few months after birth.
-- **In breast milk (colostrum)**: the first milk produced after birth contains high concentrations of antibodies (mainly IgA), which protect the infant’s gut from pathogens.
+- **In breast milk**: breast milk, including the first milk produced after birth (colostrum), supplies antibodies that help protect the infant against pathogens, especially in the gut.
 
 **Key features of passive immunity:**
 - Provides **immediate** but **temporary** protection (antibodies are eventually broken down and not replaced).
-- **Memory cells are NOT produced** — therefore, once the antibodies are broken down, the individual is no longer immune.
-- The transferred antibodies are gradually broken down. Passive immunisation itself produces no memory cells, so its protection is short-lived.
+- **Memory cells are not produced by passive immunisation**. Protection from the transferred antibodies fades as they are broken down.
 
-**Importance of breastfeeding**: Breastfeeding provides essential **passive immunity** to the infant at a time when the infant's own immune system is not yet fully developed.
-- The antibodies in breast milk (mainly **IgA**) are **not absorbed into the blood**; they stay in the **gut and coat its lining**, where they bind pathogens on the spot → so what they protect **directly is the gastrointestinal tract** (gut infections, diarrhoea).
-- Protection against respiratory infections in the first months comes mainly from **IgG that crossed the placenta into the fetal blood during pregnancy** (previous point). IgG acts in the blood, IgA acts on mucosal surfaces – do not swap the two in an answer.
+**Importance of breastfeeding**: A breastfed infant receives ready-made maternal antibodies while its own immune system is still developing. These antibodies can bind pathogens in the infant’s gut and provide immediate, temporary passive protection.
 
 </details>
 
@@ -261,7 +257,7 @@ Vaccination is a method of inducing active immunity without the person suffering
 | **获得方式** | 自然感染或接种疫苗 | 从其他来源（母亲、注射）获得抗体 |
 | **抗体由谁产生** | 个体自身的淋巴细胞 | 另一个体的淋巴细胞 |
 | **保护速度** | 较慢（需要数天形成） | 即时 |
-| **持续时间** | 长期（通常终身） | 短期（数周至数月） |
+| **持续时间** | 通常较长，具体时间因感染或疫苗而异 | 较短，取决于外来抗体在体内保留的时间 |
 | **是否产生记忆细胞？** | 是 | 否 |
 | **例子** | 麻疹痊愈后；MMR 疫苗 | 通过胎盘/母乳获得母体抗体；注射抗蛇毒血清 |
 
@@ -273,7 +269,7 @@ Vaccination is a method of inducing active immunity without the person suffering
 | **How acquired** | Natural infection or vaccination | Antibodies from another source (mother, injection) |
 | **Antibodies produced by** | The individual’s own lymphocytes | Another individual’s lymphocytes |
 | **Speed of protection** | Slower (takes days to develop) | Immediate |
-| **Duration** | Long‑term (often lifelong) | Short‑term (weeks to months) |
+| **Duration** | Usually longer-lasting, with duration depending on the infection or vaccine | Short-term, while transferred antibodies remain |
 | **Memory cells produced?** | Yes | No |
 | **Examples** | Recovery from measles; MMR vaccine | Maternal antibodies via placenta/breast milk; antivenom injection |
 
@@ -292,11 +288,6 @@ Vaccination is a method of inducing active immunity without the person suffering
 6. 当肠腔内的水势低于周围细胞和血液的水势时，水便通过渗透作用 **从细胞和血液中流入小肠**。
 7. 这种大规模的渗透失水导致了 **严重的水样腹泻**。
 8. 后果：**脱水**、氯离子流失、血液中其他必需离子的流失。若不及时治疗，可 **致命**。
-
-**治疗**：口服补液疗法 (ORT) —— 一种用清洁水、少量食盐（补充流失的离子）和糖配成的溶液。严重时，可能需要静脉输液。
-- **糖为什么必须加**：小肠上皮细胞的载体把 **Na⁺ 与葡萄糖一起（共转运）** 带入细胞；有葡萄糖时 Na⁺ 被"拉着"进入，水随 Na⁺ 一起被吸收，所以 ORT 比单纯喝盐水补水更快更有效。
-
-**对机体的影响**：大量失水导致 **血容量下降** → 低血压、休克；同时丢失 Na⁺、K⁺、Cl⁻ → **电解质紊乱**，影响神经与肌肉功能。若未及时补液可致死。
 
 **预防**：提供 **清洁饮用水** 与卫生设施、做好污水处理，必要时接种疫苗。
 
@@ -317,14 +308,7 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 7. This massive osmotic influx of water results in **severe watery diarrhoea**.
 8. Consequences: **dehydration**, loss of chloride ions, loss of other essential ions from the blood. If untreated, this can be **fatal**.
 
-**Treatment**: Oral rehydration therapy (ORT) – a solution of clean water with a small amount of salt (to replace lost ions) and sugar. In severe cases, intravenous fluids may be required.
-- **Why the sugar must be there**: a carrier protein in the intestinal epithelium takes up **Na⁺ and glucose together (co-transport)**; with glucose present the Na⁺ is "pulled" into the cells and water follows the Na⁺, so ORT replaces water faster and more effectively than salt water alone.
-
-**Effects on the body**: massive water loss → **fall in blood volume** → low blood pressure and shock; loss of Na⁺, K⁺ and Cl⁻ → **electrolyte imbalance** affecting nerve and muscle function. Death can follow if fluids are not replaced.
-
 **Prevention**: **clean water supply** and sanitation, proper sewage treatment, and vaccination where available.
-
----
 
 </details>
 
@@ -334,11 +318,13 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 | :--- | :--- |
 | **病原体 (Pathogen)** | 一种引起疾病的生物（病毒、细菌、真菌或原生生物 protoctist）。 |
 | **传染病 (Transmissible disease)** | 病原体能够从一个宿主传播给另一个宿主的疾病。 |
+| **宿主 (Host)** | 病原体在其体内或表面寄居并可能繁殖的生物。 |
+| **媒介 (Vector)** | 把病原体从一个宿主传给另一个宿主的生物。 |
 | **抗原 (Antigen)** | 病原体表面的一种分子（通常是蛋白质或多糖），能触发免疫反应。每种病原体都有其自身特定的、具有独特形状的抗原。 |
 | **抗体 (Antibody)** | 由淋巴细胞产生的一种蛋白质，其形状与特定抗原互补；抗体与抗原结合，导致病原体被消灭或被标记。 |
 | **吞噬作用 (Phagocytosis)** | 吞噬细胞非特异性地吞噬并消化病原体的过程。 |
 | **淋巴细胞 (Lymphocyte)** | 一种能产生针对抗原的特异性抗体的白细胞。 |
-| **记忆细胞 (Memory cell)** | 免疫反应中产生的一种长寿命淋巴细胞，存留在血液中，当再次接触同一抗原时能引发快速的二次反应。 |
+| **记忆细胞 (Memory cell)** | 免疫反应中形成的长寿命淋巴细胞，再次遇到同一抗原时能引发快速的二次应答。 |
 | **主动免疫 (Active immunity)** | 通过体内产生抗体来防御病原体，在感染后或接种疫苗后获得；产生记忆细胞；持久。 |
 | **被动免疫 (Passive immunity)** | 通过从另一个体获取抗体来进行的短期防御（例如通过胎盘或母乳）；不产生记忆细胞。 |
 | **疫苗接种 (Vaccination)** | 将减毒的病原体或其抗原引入体内，刺激淋巴细胞产生抗体并形成记忆细胞，从而在不致病的情况下提供长期免疫。 |
@@ -376,7 +362,7 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 | Describe | 说清"是什么 / 发生了什么"（过程、趋势），**不解释原因** |
 | Explain | 必须给**原因 → 结果**的机制链 |
 | Outline | 只给要点顺序，不展开机制 |
-| Compare | 逐项对照，至少写**相同点或不同点两方面** |
+| Compare | 按题目指定的特征逐项写出相对应的**相同点或不同点** |
 | Discuss | 多因素/正反都写，并给出**结论或评价** |
 | Suggest | 用已有知识推理新情境，无唯一答案 |
 
@@ -409,7 +395,7 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 | Describe | say “what it is / what happens” (process, trend), **no reasons** |
 | Explain | a **cause → effect** mechanism chain is required |
 | Outline | the sequence of key points only, no mechanism |
-| Compare | go through the features one by one, covering **similarities and/or differences** |
+| Compare | give corresponding **similarities and/or differences** according to the features the question asks about |
 | Discuss | cover the different factors / both sides and finish with a **conclusion or judgement** |
 | Suggest | apply known biology to a new situation; there is no single correct answer |
 
@@ -435,12 +421,6 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 - **Data analysis**: You may be given a graph showing primary vs. secondary immune response (antibody concentration over time after first and second exposure). The secondary response is faster, larger, and longer‑lasting — because memory cells are already present from the first exposure.
 - **Labelling diagrams**: You may be asked to identify a phagocyte on a diagram, or identify a lymphocyte producing antibodies, or antibodies binding to antigens on a pathogen.
 
----
-
-> Written against the CAIE 0610 (2026–2028) syllabus section by section: the main text and the Appendix D questions all fall within the Core and Supplement statements of 10.1, so there is **no** compulsory content that needs a *(Beyond syllabus)* label.
-
----
-
 </details>
 
 ## 附录 D 单点考题示例 (Single Examination Point Questions)
@@ -452,7 +432,7 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 | Name the disease caused by the bacterium *Vibrio cholerae*. | Cholera |
 | Which component of blood produces antibodies? | White blood cells / lymphocytes |
 | State the type of immunity gained by being vaccinated against a disease. | Active immunity |
-| Name one chemical barrier in the body. | Stomach acid (HCl)；黏液更宜算 **物理屏障**（粘住并捕获，本身不杀病原体） |
+| Name one chemical barrier in the body. | Stomach acid（胃酸／盐酸）。0610/42 F/M/21 Q5(b)(i) 也接受 mucus（黏液）。 |
 | What is the role of memory cells in immunity? | Enable rapid antibody production upon re‑infection (long‑term immunity) |
 | State the name of the bacterium that causes cholera. | *Vibrio cholerae* |
 | How is HIV transmitted? | Sexual contact / contact with infected blood / mother to child |
@@ -472,7 +452,7 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 
 ---
 
-> 本文档依据 CAIE 0610 (2026–2028) 考纲逐条编写：正文与附录 D 的题目均落在 10.1 的 Core 与 Supplement 条款范围内，**没有**需要标注为「（超纲拓展）」的必学内容。
+> 必学内容对应 CAIE 0610（2026–2028）10.1 的 Core 与 Supplement。真题例说明这些内容在具体题目中的用法。
 
 ---
 

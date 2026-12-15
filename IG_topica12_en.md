@@ -2,7 +2,7 @@
 
 > **Important Notes**
 
-This document is written strictly according to the **CAIE 2026–2028 syllabus** and focuses on a complete and detailed explanation of all knowledge points in Topic 12. It contains no practice questions or model answers, and is intended solely for thorough understanding of every aspect of respiration.
+This topic follows the **CAIE 2026–2028 syllabus** and includes worked examples on respiration in yeast and recovery after exercise.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -15,19 +15,18 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 
 #### 12.1.1.1 What is respiration?
 
-- **Respiration** is a series of **enzyme-catalysed** chemical reactions that take place in all living cells. Its central task is to release the energy stored in the chemical bonds of organic nutrients such as **glucose** and transfer it to **ATP (adenosine triphosphate)** molecules.
-- ATP is the only form of energy that cells can use directly, often called the cell’s “energy currency”. The energy released when ATP is hydrolysed can immediately drive a wide range of energy‑requiring activities inside the cell.
-- It is essential to stress that respiration is **not the same as breathing**. These terms must never be used interchangeably in an exam. **Respiration** is a chemical process inside cells, whereas **breathing** (or ventilation) is a physical process involving the movement of the ribcage and the flow of air into and out of the lungs. Confusing these two concepts is one of the most common causes of lost marks.
+- **Respiration** is the set of chemical reactions in cells that **break down nutrient molecules and release energy for metabolism**. Cells can transfer some of this energy through **ATP (adenosine triphosphate)** to processes such as muscle contraction and active transport.
+- **Breathing** (ventilation) is the movement of air into and out of the lungs. It supplies oxygen for cellular respiration and removes carbon dioxide.
 
 #### 12.1.1.2 The universality of respiration
 
 - Respiration occurs **continuously** in **all living cells**. Whether plant cells, animal cells, fungi or bacteria, every cell must carry out some form of respiration in order to stay alive.
-- During the day, plant cells carry out both **photosynthesis** and **respiration**. Photosynthesis occurs only in cells that contain chloroplasts, whereas respiration occurs in every living cell of the plant.
+- In sufficient light, plant cells with chloroplasts can **photosynthesise and respire at the same time**. Living cells without chloroplasts, such as root hair cells, also respire.
 - At night, photosynthesis stops but respiration continues. At this time the plant as a whole takes in oxygen and gives out carbon dioxide.
 
 ### 12.1.2 Uses of energy released by respiration
 
-The ATP produced by respiration is used in the following seven essential energy‑consuming processes. These processes are all required for building, maintaining and reproducing life.
+The syllabus names these seven uses of the energy released by respiration.
 
 #### 12.1.2.1 Muscle contraction
 
@@ -36,33 +35,27 @@ The ATP produced by respiration is used in the following seven essential energy�
 
 #### 12.1.2.2 Protein synthesis
 
-- On ribosomes, amino acids scattered throughout the cytoplasm are joined together in a specific order, as instructed by mRNA, to form long polypeptide chains — an **energy‑consuming** process. The formation of each peptide bond requires ATP.
-- Protein synthesis is the basis of cell growth, tissue repair and enzyme replacement.
+- Building proteins from amino acids requires energy. Cells use these proteins for growth, repair and enzyme production.
 
 #### 12.1.2.3 Cell division
 
-- Mitosis and meiosis both require cells to carry out a complex series of energy‑demanding steps: the accurate replication of DNA, the condensation of chromosomes, the assembly of the spindle, the separation of chromosomes and finally the division of the cytoplasm. All of these steps are driven by ATP.
+- Cells use energy to prepare for division and to divide, for example when separating chromosomes.
 
 #### 12.1.2.4 Active transport
 
-- Cells need to take up substances that are at a higher concentration inside the cell than outside (e.g. root hair cells absorbing nitrate ions from very dilute soil solutions), or to expel waste substances that are at a higher concentration outside the cell. This movement **against a concentration gradient** across membranes depends on carrier proteins and consumes ATP. Without active transport, cells could not obtain essential minerals or maintain their internal ion balance.
+- **Active transport** uses energy from respiration to move substances across cell membranes from a lower concentration to a higher concentration. For example, a root hair cell can take up nitrate ions even when the concentration is higher inside the cell than in the soil solution. When a cell actively pumps a substance out against a gradient, its concentration is lower inside and higher outside.
 
 #### 12.1.2.5 Growth
 
-- Growth is not a single chemical reaction but the combined result of **the synthesis of new materials** and **an increase in the number of cells**.
-- Synthesising complex organic molecules (such as polysaccharides, lipids, proteins and nucleic acids) requires energy. At the same time, increasing cell numbers through cell division also requires energy. Growth is therefore a process that is highly dependent on ATP.
+- Growth requires energy to build new cell material. Cells may enlarge, divide, or do both as an organism grows.
 
 #### 12.1.2.6 Passage of nerve impulses
 
-- Nerve cells must keep the ion concentration difference across their membranes and restore ions to their original positions after an impulse has passed; every one of these processes needs ATP. The brain and nervous system are among the most energy-demanding parts of the body.
+- Neurones use energy to maintain the ion concentration differences across their membranes that allow them to transmit electrical impulses.
 
 #### 12.1.2.7 Maintenance of a constant body temperature
 
-- Mammals and birds are **endotherms**. A significant proportion of the energy released by respiration in organs such as muscles and the liver is given off as heat.
-
-> **0610 用词 / 0610 wording**：考纲要的是 *maintenance of a constant body temperature*（insulation / sweating / shivering / vasodilation），**endotherm / endothermic** 一词考纲与 36 份 P4 卷都未出现。/ The syllabus asks for maintenance of a constant body temperature; the word endotherm is not used there or in the 36 Paper 4 papers (2020–2025).
-
-- This heat is used to maintain the core body temperature at around 37°C, thereby ensuring that the body’s enzymes always work at their optimum temperature. This stable, highly efficient metabolic environment makes complex life activities possible.
+- Respiration releases heat. In humans and other mammals, heat generated in tissues such as muscle helps maintain a stable internal temperature so cells can function normally (see Topic 14.4).
 
 ### 12.1.3 Effect of temperature on respiration in yeast
 
@@ -72,19 +65,18 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 - **Materials**: yeast suspension + glucose solution (substrate).
 - **Independent variable**: water-bath temperature (e.g. 20 °C, 30 °C, 40 °C, 50 °C, 60 °C).
 - **Dependent variable**: the rate of CO₂ production, measured as the change in gas volume per unit time with a gas syringe. Bubbles per minute give an estimate if bubble sizes are similar.
-- **Controlled variables**: concentration and volume of yeast suspension, concentration and volume of glucose, reaction time, pH.
-- **Control**: yeast that has been boiled and cooled (enzymes denatured) – expect almost no bubbles.
+- **Controlled variables**: concentration and volume of yeast suspension and glucose solution, pH, oxygen access, and the interval over which gas is collected.
+- **Controls depend on the question**. Boiled and cooled yeast provides a comparison for gas production that depends on living yeast. For a test of the effect of added sugar, use the same amount of living yeast in an equal volume of water for the comparison. 0610/42 M/J/24 Q1(c) used that second comparison at a fixed temperature. In a temperature comparison, keep the amount of sugar the same across temperature groups.
 
 **Expected results and explanation**
-- Rising temperature → faster molecular movement → more frequent enzyme–substrate collisions → rate **increases**.
-- The rate peaks at the **optimum temperature** (about 35–40 °C for yeast).
-- Above the optimum the rate **falls sharply**: high temperature **denatures** the enzyme, the active site changes shape and the substrate no longer fits – this is **irreversible**.
-- The curve is therefore **bell-shaped (rise then fall)**, not a continuous rise.
+- **Below the optimum**, rising temperature makes molecules move faster. Enzymes and substrates collide more often, so the respiration rate rises.
+- The rate peaks at the **optimum temperature**. Use the measured data to estimate that temperature for the yeast and conditions tested.
+- At sufficiently high temperatures, enzymes **denature**. Their active sites change shape and fewer successful enzyme–substrate complexes form, so the rate falls. A range of temperatures that spans the optimum can show both a rise and a fall.
 
 **Mark-scheme points**
-1. State the mechanism – temperature affects **enzyme activity**. "Hotter means faster" alone scores nothing.
-2. After the optimum, use the word **denaturation**; do not say the enzyme is "killed".
-3. "Why use the same volume of yeast suspension each time?" → to keep the **amount of enzyme** the same.
+1. Link a rise or fall in the rate to changes in **enzyme activity**.
+2. At sufficiently high temperatures, **denaturation** changes the shape of the enzyme's active site.
+3. Equal volumes of the same yeast suspension give each group a similar starting amount of yeast and enzyme.
 
 #### 12.1.3.1 Set-up: limiting oxygen entry and testing for CO₂
 
@@ -96,19 +88,19 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 #### 12.1.3.2 Equilibration and replicates: reach the set temperature first, then time; 3 repeats per temperature
 
 - **Equilibrate before timing**: bring the yeast suspension and glucose solution separately to the set water-bath temperature. Mix them, keep the vessel in the bath and start timing as soon as they are mixed.
-- **Repeat each temperature 3 times and average**: run **3 parallel set-ups** (3 repeats) at every temperature and plot/compare the **mean**. Purpose: to reduce **random error** and stop a single outlier (leaking seal, coalescing bubbles) from ruining the whole curve.
-- If one repeat is far from the other two, **find the cause and repeat the run** – do not simply delete the data that "looks wrong".
+- **Repeat each temperature 3 times and average**. Compare the mean rates to reduce the effect of random variation. Investigate an anomalous measurement, such as one from a leaking seal, and repeat the run if needed.
 
 #### 12.1.3.3 Units of rate (a very common mark-losing point)
 
 - A rate must be written as **a number plus a unit**, e.g. **2.5 cm³ min⁻¹** (2.5 cubic centimetres per minute) or **18 bubbles min⁻¹**.
-- **Mark-losing point: writing m instead of min.** `min` is minutes; `m` is metres – `cm³ m⁻¹` is not a rate at all in dimensional terms, and this kind of unit error scores no unit mark in Paper 4/6.
+- Write **cm³ min⁻¹** for cubic centimetres per minute. The symbol `m` means metres.
 - If the question asks for "per second", remember **1 min⁻¹ = 1/60 s⁻¹** (you must **divide** by 60, not multiply).
 
-**Past-paper example (0610/42 May/June 2024, Q1(c)(i)–(ii))**: the gas syringe readings in Fig. 1.2 are **11 cm³ at 10 min** and **19 cm³ at 15 min**.
+**Past-paper example (0610/42 M/J/24 Q1(c)(i)–(iii))**. The gas syringe readings in Fig. 1.2 are **11 cm³ at 10 min** and **19 cm³ at 15 min**.
 
 - Mean CO₂ production rate = (19 − 11) ÷ (15 − 10) = **1.6 cm³ min⁻¹**.
 - Q1(c)(i) awards three marks for the graph readings, calculation and unit. Q1(c)(ii) accepts preventing oxygen entry or allowing CO₂ to escape.
+- A horizontal part of the cumulative CO₂ curve means the volume no longer increases and the measured production rate is near zero. For Q1(c)(iii), the mark scheme gives **all the sugar has been used up** and also accepts that **the alcohol produced is toxic to the yeast**. The graph shows that production has levelled off. The suggested reasons explain that observation.
 
 #### 12.1.3.4 Methodological warning: net gas change ≈ 0 under aerobic conditions
 
@@ -119,28 +111,23 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 
 #### 12.1.3.5 Methylene blue decolourisation time
 
-Bubble counting only works for the **gas-producing** anaerobic respiration of yeast. When no gas is produced (or when you want to measure how intense respiration is in another system), **methylene blue** is used as the indicator: respiration **reduces** it and it changes from **blue to colourless**.
+> 12.1 Core 2 requires a temperature investigation in yeast. The method can be chosen for the apparatus and data in the question.
 
-- **Principle (why it works as an indicator)**: respiration removes hydrogen from the substrate and passes it to **dehydrogenase enzymes**, which pass it on to methylene blue; the reduced dye is colourless. So **the shorter the time taken to decolourise, the more dehydrogenation per unit time, i.e. the faster the respiration** (decolourisation time is the **reciprocal** of rate). (Beyond syllabus: the name of the dehydrogenase and the chemistry of the colourless reduced dye are not required – you only need "faster decolourisation = faster respiration".)
-- **Method**: at **one fixed temperature**, take **equal volumes of the same concentration** of yeast suspension plus an equal volume of glucose solution, add **an equal volume of the same concentration** of methylene blue, mix and start the clock immediately; view against white paper or a colour chart and record the **time (s) for the blue colour to disappear completely**.
-- **Variables**: independent variable = temperature (or substrate concentration, or yeast concentration); dependent variable = decolourisation time (s) – convert to a rate by using **1/t** or **1000/t**; controlled variables = concentrations and volumes of suspension and dye, total volume, tube diameter and viewing background, and the person deciding when "colourless" has been reached.
-- **Control**: yeast that has been **boiled and cooled** (enzymes denatured) → decolourises very slowly or not at all. If the boiled tube also decolourises quickly, the dye is being reduced by something other than enzymes and the results are unusable.
-- **Common error**: plotting "decolourisation time" as if it were the rate gives an **upside-down** curve (time is shortest at the optimum temperature). Time is not a rate, so report rates as a reciprocal with the unit **s⁻¹**.
+- **Principle**. Respiring yeast can reduce blue methylene blue to a colourless form. A shorter time to the same colour endpoint indicates greater activity under comparable conditions.
+- **Comparing temperature groups**. Use a different set temperature for each group. Keep that temperature constant during each run and its repeats. Use the same amounts and concentrations of yeast, glucose solution and dye, comparable exposure to oxygen, and the same start rule, visual background and endpoint. Record the time `t` in seconds.
+- **Interpreting the result**. With equal amounts of dye and the same endpoint, `1/t` (s⁻¹) is a **relative rate indicator**. The shorter the measured time, the higher the indicator. A comparison tube with boiled and cooled yeast helps check whether colour change depends on living yeast.
 ---
 
 ## 12.2 Aerobic respiration
 
 ### 12.2.1 Definition
 
-- **Aerobic respiration** is the form of cell respiration that takes place when **sufficient oxygen** is available. It breaks down **nutrient molecules** – most commonly **glucose** – **completely**, oxidising them to simple inorganic substances (carbon dioxide and water), and **releases a large amount of energy**.
-- “Complete oxidation” means that all the carbon–carbon and carbon–hydrogen bonds in the substrate molecule have been broken and all the extractable energy has been released. "Complete" is defined against the "incomplete" breakdown of anaerobic respiration, where the carbon skeleton is left inside lactic acid or ethanol.
-
-> The definition must say **nutrient molecules** (glucose is only the typical example): the syllabus does not restrict the substrate to glucose, so "it only breaks down glucose" misses the core of the definition.
+- **Aerobic respiration** is the set of chemical reactions in cells that **use oxygen to break down nutrient molecules and release energy**. When glucose is completely broken down by aerobic respiration, it forms carbon dioxide and water.
 
 ### 12.2.2 Where it occurs — the mitochondrion
 
-- Aerobic respiration takes place in **mitochondria** (see Topic 2, 2.1 Core 4: mitochondria are the **site of aerobic respiration**).
-- The more active a cell and the greater its demand for energy, the more mitochondria it contains – for example heart muscle cells and sperm cells are packed with them.
+- In animals, plants and fungi, most of the reactions of aerobic respiration take place in **mitochondria** (see Topic 2.1).
+- Cells with a high energy demand often have many mitochondria, for example heart muscle cells.
 
 ### 12.2.3 Equation(s)
 
@@ -148,31 +135,28 @@ Bubble counting only works for the **gas-producing** anaerobic respiration of ye
 
   **glucose + oxygen → carbon dioxide + water**
 
-> **One convention for every word equation in this file**: energy *is* released, but the syllabus word equation only shows the substances – **energy is not written into the equation** (adding it counts as writing a term that should not be there in an equation question). You may add "and releases a large amount of energy" as a separate sentence, but not on the right of the arrow.
+> Write the substances as in the syllabus equation. State the release of energy separately when explaining the process.
 
 - **Balanced chemical equation (Supplement)**:
 
   **C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O**
 
-- This equation is the exact reverse of the **photosynthesis** equation, but it is crucial to understand that they are two separate sets of reactions that take place in different organelles and are catalysed by completely different enzymes. If an exam question asks for the “equation for respiration”, you must never write the equation for photosynthesis.
-
-**Respiration vs photosynthesis (the pair most often confused – compare item by item)**:
+**Respiration and photosynthesis**
 
 | Feature | Aerobic respiration | Photosynthesis |
 | :--- | :--- | :--- |
 | **Word equation** | glucose + oxygen → carbon dioxide + water | carbon dioxide + water → glucose + oxygen |
 | **Energy** | **releases** energy (chemical energy of the substrate → ATP / heat) | **absorbs** light energy and stores it as chemical energy in glucose |
-| **Site** | mitochondria (anaerobic respiration: cytoplasm) | chloroplasts |
-| **Cells** | **every living cell**, day and night | **only cells with chloroplasts**, and only in light |
-| **Gas exchange** | takes in O₂, gives out CO₂ (when aerobic) | takes in CO₂, gives out O₂ |
+| **Site in plants** | Mainly mitochondria | Chloroplasts |
+| **Cells in a plant** | Cells carrying out aerobic respiration, including root cells and leaf cells, can do so day or night | Cells with chloroplasts photosynthesise in sufficient light |
+| **Gas exchange** | uses O₂ and releases CO₂ | uses CO₂ and releases O₂ |
 | **Light** | not required | required |
 
-> The two equations are the reverse of each other, but they are **not one process run backwards**: different enzymes, different organelles, opposite energy flow – and they can run at the same time (in daylight a mesophyll cell does both, and the net gas exchange depends on which rate is higher).
+> The overall equations have the same substances on opposite sides. The reactions use different enzymes and can run at the same time in a leaf cell. Net gas exchange depends on the relative rates.
 
-### 12.2.4 Efficiency
+### 12.2.4 Energy released per glucose molecule
 
-- Key point: **aerobic respiration is far more efficient than anaerobic respiration** – it breaks glucose down completely, whereas anaerobic respiration breaks it down only partly (see 12.3.4).
-- This is why almost all organisms rely on aerobic respiration almost all of the time.
+- **Aerobic respiration releases much more energy per molecule of glucose than anaerobic respiration**. Glucose is completely broken down to carbon dioxide and water (see 12.3.4).
 
 ---
 
@@ -180,77 +164,70 @@ Bubble counting only works for the **gas-producing** anaerobic respiration of ye
 
 ### 12.3.1 Basic definition and features
 
-- **Anaerobic respiration** is the form of cell respiration that takes place **in the absence of oxygen**. It breaks down **nutrient molecules** (usually glucose) **incompletely**; the products are still **organic** molecules (lactic acid or ethanol), so only a small amount of energy is released.
-- The two key features of anaerobic respiration must be remembered together: **(1) it does not require oxygen**; **(2) it releases much less energy than aerobic respiration**.
-- Another important feature is that all the reactions of anaerobic respiration take place in the **cytoplasm (cytosol)** and have nothing to do with mitochondria.
+- **Anaerobic respiration** is the set of chemical reactions in cells that **break down nutrient molecules to release energy without using oxygen**. It releases **much less energy per molecule of glucose** than aerobic respiration.
+- In the muscle and yeast examples below, anaerobic respiration takes place in the **cytoplasm**. Lactic acid or ethanol still contains some of the chemical energy originally available in glucose.
+
+> In 0610/12 M/J/18 Q21, the two clues are that anaerobic respiration **releases energy** and **does not require oxygen**.
 
 ### 12.3.2 Scenario 1: Anaerobic respiration in human muscles
 
-- **Trigger**: During high‑intensity exercise such as sprinting or weightlifting, the oxygen demand of the muscles soars. The blood cannot deliver enough oxygen to the muscle cells in time. To meet the urgent energy demand, muscle cells temporarily switch to anaerobic respiration.
+- **During vigorous exercise**, muscles need energy faster than aerobic respiration alone can supply it. **Anaerobic respiration contributes extra energy while aerobic respiration continues**. Lactic acid from anaerobic respiration builds up in the muscles and blood.
 - **Word equation**:
 
   **glucose → lactic acid**
 
   (energy released is stated in a separate sentence; it does not go into the equation)
 
-- **Physiological effects of lactic acid**:
-  - Lactic acid is an acidic substance. When it accumulates rapidly in the muscles and blood, it lowers the intracellular pH.
-  - The low pH inhibits the activity of many enzymes in the muscle cells. As for contraction itself, the extra **H⁺ ions compete with Ca²⁺ for binding sites on the contractile proteins**, so fewer cross-bridges form per unit time → less force and slower contraction (Beyond syllabus: the H⁺/Ca²⁺ competition for troponin is an A-Level detail; for 0610 it is enough to say "H⁺ interferes with the interaction of the contractile proteins, so the muscle generates less force"). The result is **soreness**, **weakness** and finally **fatigue**.
-  - Because lactic acid accumulation quickly impairs muscle function, vigorous exercise that depends on anaerobic respiration can only be sustained for a **very short time** (usually no more than one or two minutes).
+The accumulated lactic acid is the link between anaerobic respiration in muscles and **oxygen debt** (12.3.5).
 
 ### 12.3.3 Scenario 2: Anaerobic respiration in yeast (industrial fermentation)
 
-- **Biological background**: Yeast is a single‑celled fungus. When oxygen is present, yeast preferentially carries out aerobic respiration, but under anaerobic conditions (e.g. inside dough or at the bottom of a fermentation vessel) it switches to anaerobic respiration.
+- **Biological background**. Yeast is a single-celled fungus. In anaerobic respiration it breaks down sugar to make ethanol and carbon dioxide, without using oxygen.
 - **Word equation**:
 
   **glucose → alcohol + carbon dioxide**
 
   i.e. glucose → alcohol (ethanol) + carbon dioxide
 
-> **Wording point (Core 3 of 12.3 says *alcohol*)**: the syllabus statement is `glucose → alcohol + carbon dioxide` – the word used is **alcohol**. "Ethanol" and "alcohol" are the **same substance**; this file uses both. In a gap-fill do not hesitate when you see *alcohol*, and never replace it with "lactic acid".
+> In the 12.3 Core 3 word equation, **alcohol** refers to **ethanol**.
 
 - **Balanced chemical equation (Supplement)**:
 
   **C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂**
 
 - **Industrial applications**:
-  1. **Bread making**: The **carbon dioxide** produced by anaerobic respiration of yeast in the dough becomes trapped in the gluten network, causing the dough to rise and become light and spongy. The **ethanol** evaporates during baking and does not affect the flavour of the bread.
-  2. **Brewing**: In sealed fermentation vessels that exclude air, yeast converts the sugars in grape juice or malted barley into **ethanol**, producing wine, beer and other alcoholic beverages.
-  3. **Biofuel**: Large‑scale fermentation of sugars from sugar cane or maize produces ethanol, which can be used as a renewable motor fuel.
-- **Toxicity limitation (Beyond syllabus)**: Ethanol is itself toxic to yeast. When the ethanol concentration in the fermentation liquor reaches about 12–15%, the yeast's **enzymes are inhibited and then denatured**, so fermentation stops naturally (people often say "the yeast is killed", but the term to use is denatured – see the same point in 12.1.3). This is why naturally fermented alcoholic drinks have a maximum alcohol content of around this level.
+  1. **Bread making**. Bubbles of carbon dioxide produced by yeast are trapped in dough and make it rise (see Topic 21.2).
+  2. **Brewing**. Yeast converts sugars into **ethanol**.
+  3. **Biofuel**. Ethanol produced by yeast can be used as a fuel (see Topic 21.2).
 
 ### 12.3.4 Comparison of energy yields
 
-**The reason first (this is where the *explain* marks are)**: anaerobic respiration is an **incomplete** breakdown – a glucose molecule is split in two and the products (lactic acid or ethanol) are **still organic molecules holding most of the chemical energy**, which stays locked in their carbon skeletons and is not released. Aerobic respiration breaks the carbon skeleton all the way down to CO₂ and H₂O, so it can take almost all of the energy out. **How much energy is released depends on how far the molecule is taken apart.**
+Anaerobic respiration releases less energy per molecule of glucose because glucose is **only partly broken down**. Lactic acid and ethanol still contain chemical energy. Complete aerobic breakdown to carbon dioxide and water releases more energy overall.
 
-### 12.3.5 The mechanism of oxygen debt
-
-Oxygen debt is a central mechanism by which the body returns to its normal physiological state after vigorous exercise. It involves the coordinated work of the circulatory system, respiratory system and liver.
+### 12.3.5 Oxygen debt (Supplement)
 
 #### 12.3.5.1 Definition of oxygen debt
 
-- During vigorous exercise, muscles carry out anaerobic respiration because of a lack of oxygen, leading to an accumulation of lactic acid.
-- **Oxygen debt** is defined as the **additional volume of oxygen** that must be taken in **after** exercise to oxidise the accumulated lactic acid completely.
-- This can be thought of as oxygen that was “borrowed” during the exercise and must be “repaid” afterwards.
+- During vigorous exercise, anaerobic respiration contributes to the muscles’ energy supply when oxygen delivery does not meet demand. Lactic acid then accumulates in the muscles and blood.
+- **Oxygen debt** is the extra oxygen required **after exercise** to remove the accumulated lactic acid.
 
 #### 12.3.5.2 The process of repaying the oxygen debt
 
-When exercise stops, the following three processes occur simultaneously until the lactic acid has been completely removed:
+After exercise, the following processes help repay the oxygen debt:
 
 1. **Heart rate remains elevated**
    - The heart continues to beat rapidly, pumping blood quickly around the body.
    - This continually transports the lactic acid that has built up in the muscles to the **liver**.
 
 2. **Breathing remains deep and rapid**
-   - The lungs continue to ventilate at a high frequency, and the volume of air taken in with each breath (tidal volume) also increases.
-   - This brings far more oxygen into the blood than at rest, supplying the liver with the oxygen needed for aerobic respiration of the lactic acid.
+   - Breathing remains faster and each breath moves more air than at rest. This supplies additional oxygen for aerobic respiration of lactic acid in the liver.
 
 3. **The liver carries out aerobic respiration of lactic acid**
    - In liver cells, lactic acid is oxidised using oxygen.
    - Some of the lactic acid is completely broken down to **carbon dioxide and water**, releasing energy (some of which is used by the liver, the rest is given off as heat).
    - **Syllabus and marking**: 12.3 Supplement 7 specifies aerobic respiration of lactic acid in the liver. In 0610/43 Oct/Nov 2024 Q4(b)(iii), the mark scheme also accepted conversion of lactic acid to glucose for one marking point.
 
-This is why, after a sprint, even though you have stopped running, your heart rate and breathing remain rapid for some time — the body is actively repaying this “oxygen debt”. Only when the lactic acid has been cleared from the blood and all tissues have returned to their resting state can heart rate and breathing return to normal.
+Heart rate and breathing can remain elevated for a time after exercise as the body recovers and removes accumulated lactic acid. In 0610/42 F/M/21 Q3(b)(ii), the explanation links the higher heart rate and breathing rate to the supply of oxygen and aerobic breakdown of lactic acid in the liver.
 
 ### 12.3.6 Aerobic respiration vs anaerobic respiration
 
@@ -258,13 +235,13 @@ The following comparison table is essential for clearly distinguishing between t
 
 | Feature | Aerobic respiration | Anaerobic respiration (animal muscle) | Anaerobic respiration (yeast) |
 | :--- | :--- | :--- | :--- |
-| **Oxygen required?** | **Absolutely required** | **Not required** | **Not required** |
-| **Site** | **Mitochondria** | **Cytoplasm** | **Cytoplasm** |
+| **Uses oxygen?** | **Yes** | **No** | **No** |
+| **Site in these examples** | **Mainly in the mitochondria** in animal, plant and fungal cells | **Cytoplasm** | **Cytoplasm** |
 | **Degree of breakdown** | **Complete** | **Incomplete** | **Incomplete** |
 | **End products** | Carbon dioxide + water | **Lactic acid** | **Ethanol + carbon dioxide** |
-| **Gas change per glucose** | uses **6 O₂**, releases **6 CO₂** (net gas change ≈ 0 – see 12.1.3.4) | uses no O₂, **no gas produced** (so lactic acid must be measured by pH or a dye, not by bubbles) | uses no O₂, releases **2 CO₂** (which is why the rate can be measured by bubble counting) |
+| **Gas change per glucose** | uses **6 O₂**, releases **6 CO₂** (see 12.1.3.4) | uses no O₂ and produces **no gas** in this reaction | uses no O₂, releases **2 CO₂** |
 | **Energy released per glucose molecule** | **Much (complete breakdown)** | **Little (incomplete)** | **Little (incomplete)** |
-| **Effect on organism** | Provides continuous, efficient energy | Lactic acid accumulation causes muscle fatigue, limiting exercise duration | Ethanol accumulation is toxic to yeast, limiting fermentation concentration |
+| **Effect on organism** | Sustains energy supply when oxygen is available | Helps meet energy demand during intense exercise and adds lactic acid to the muscles and blood | Supplies energy without using oxygen. Accumulated ethanol can inhibit yeast. |
 | **Typical situation** | Normal resting state, sustained exercise | Short bursts of intense exercise (e.g. sprinting, weightlifting) | Anaerobic fermentation environments (e.g. brewing, bread making)|
 
 ---
@@ -273,18 +250,18 @@ The following comparison table is essential for clearly distinguishing between t
 
 ### Paper 2 (Multiple Choice)
 - **Definitions**: respiration (chemical reactions in cells) vs breathing/ventilation (a physical process); aerobic vs anaerobic; complete vs incomplete breakdown.
-- **Equation direction**: the respiration equation is the **reverse** of photosynthesis – never write it the wrong way round. Be able to write both the balanced aerobic equation **C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O** (Supplement) and the yeast anaerobic equation **C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂** (Supplement).
+- **Equations**. In the aerobic equation glucose and oxygen are the reactants. Know the balanced aerobic equation **C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O** and the balanced yeast anaerobic equation **C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂** (Supplement).
 - **Seven uses of energy**: match a context to a use – e.g. 'root hair cell absorbing very dilute nitrate ions' → **active transport**; 'heartbeat, peristalsis' → **muscle contraction**.
 - **End products**: animal muscle → **lactic acid**; yeast → **ethanol + carbon dioxide**.
-- **Site**: aerobic → **mitochondria**; anaerobic → **cytoplasm**.
+- **Site in the Topic 12 examples**. Aerobic respiration takes place mainly in **mitochondria**. Anaerobic respiration in muscles and yeast takes place in the **cytoplasm**.
 
 ### Paper 4 (Structured Questions)
 - **Yeast temperature investigation (Core 2)**: link water-bath temperature to the rate of CO₂ production. For planning questions, describe the controls and how you compare rates. When explaining a fall in rate at high temperature, link enzyme denaturation to the change in active-site shape.
 - **Oxygen debt (Supplement 7(a)–(c))**: for a question about recovery, use the points relevant to the question. Continued fast heart rate carries lactic acid in the blood to the liver. Continued deeper, faster breathing supplies oxygen. Lactic acid is respired aerobically in the liver.
-- **Aerobic vs anaerobic comparison**: cover at least oxygen requirement / site / degree of breakdown / end products / energy yield.
+- **Aerobic and anaerobic comparison**. Use the features asked for, such as oxygen use, end products or energy released per molecule of glucose.
 
 ### Common traps
-- Writing 'the enzyme is killed by high temperature' → write **denatured** (and **irreversible**).
+- Explain the effect of high temperature with **denaturation** and the change in the enzyme's active site.
 - Writing "anaerobic and aerobic respiration release the same amount of energy" → anaerobic releases **far less**, because glucose is not broken down completely.
 - Confusing 'respiration increases' with 'breathing gets faster' → the first is a chemical reaction in cells, the second is ventilation.
 

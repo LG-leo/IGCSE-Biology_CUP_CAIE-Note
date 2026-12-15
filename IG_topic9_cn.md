@@ -39,37 +39,26 @@
 
 ### 9.1.2 关键定义与辨析（按重要程度排序）
 
-1. **心房 vs 心室**：心房负责接收血液，心室负责把血液泵出心脏。
-2. **肺循环 vs 体循环**：肺循环 = 心脏 → 肺 → 心脏；体循环 = 心脏 → 全身 → 心脏。
-3. **缺氧血 vs 含氧血**：缺氧血 = O₂ 低、CO₂ 高；含氧血 = O₂ 高、CO₂ 低。（**与"动脉血／静脉血"是两套完全不同的分类，切勿混用**）
-4. **动脉血 vs 静脉血**：动脉血 = 动脉中的血（远离心脏）；静脉血 = 静脉中的血（回心脏）。（**与"含氧／缺氧"是两套完全不同的分类，切勿混用**）
-5. **单循环 vs 三腔心 vs 双循环**：单循环 = 每完成一次循环血液只经过心脏一次（鱼类）；三腔心 = 含氧血与缺氧血在心室中部分混合（爬行动物，超纲拓展）；双循环 = 每完成一次循环血液经过心脏两次（哺乳动物）——优势见 9.1.3.4。*（Paper 4 高频）*
-6. **心脏与静脉中的瓣膜** 都防止血液倒流。
-   - 心脏内的瓣膜：防止血液倒流回心房或心室（低压侧）。
-   - 静脉内的瓣膜：防止血液倒流，尤其下肢；因静脉血压极低，血液会在重力作用下倒流。
-   - 瓣膜的 **开与闭由瓣膜两侧的压力差决定**：一侧压力高于另一侧时瓣膜被推开，一侧压力低于另一侧时瓣膜关闭。
-7. **单循环 vs 双循环（再强调）**：单循环 = 血液每循环一周经过心脏一次；双循环 = 经过心脏两次。双循环效率更高：到肺的血流压力较低（利于气体交换），到全身的血流压力较高（流速更快）。
-8. **血浆 vs 血清**：血浆 = 含凝血因子的血液液体成分；血清 = 血浆除去凝血因子（主要是纤维蛋白原）后的液体（**超纲拓展**）。
-9. **冠状动脉**：为心肌提供氧气和营养物质。
+1. **心房与心室**。心房接收血液，心室把血液泵出心脏。
+2. **肺循环与体循环**。肺循环的路径是心脏 → 肺 → 心脏。体循环的路径是心脏 → 身体各处组织 → 心脏。
+3. **含氧血与缺氧血**。含氧血在气体交换表面获得氧气。缺氧血把部分氧气交给组织后，含氧量较低。
+4. **动脉与静脉**。动脉把血液从心脏送出，多数静脉将血液送回心脏。肝门静脉连接肠道与肝脏的两套毛细血管网（见 9.3.2）。
+5. **单循环与双循环**。每完成一次循环，鱼类的血液经过心脏一次，哺乳动物的血液经过心脏两次。双循环可以让肺部维持较低压力、全身组织获得较高压力的血流。
+6. **瓣膜**。心脏瓣膜阻止血液倒流回心房或心室。静脉瓣阻止倒流，帮助血液流向心脏。上游压力大于下游时瓣膜被推开，压力差方向逆转时瓣膜关闭。
+7. **冠状动脉**为心肌提供氧气和营养物质。
+8. **血浆与血清**。血浆是含纤维蛋白原等凝血因子的血液液体成分。血清是血液凝固后剩余的液体，可理解为去掉了纤维蛋白原和部分凝血因子的血浆。
 
 <details markdown="1">
 <summary>English version — 9.1.2</summary>
 
-1. atrium vs ventricle: atrium receives blood, ventricle pumps blood out.
-2. pulmonary vs systemic circulation: pulmonary = heart → lungs → heart; systemic = heart → body → heart.
-3. deoxygenated blood vs oxygenated blood: deoxygenated = low O₂, high CO₂; oxygenated = high O₂, low CO₂. (**it is huge different with classification of arterial and venous blood(aorta and vein)**)
-4. arterial blood(aorta, artery) vs venous blood(vein): arterial = blood in arteries (away from heart), venous = blood in veins (toward heart). (**it is huge different with classification of deoxygenated and oxygenated blood**)
-5. single vs three-chambered vs double circulation: 
-   - single= blood passes through heart once per circuit (fish); 
-   - three-chambered= partial mixing of oxygenated and deoxygenated blood (reptiles); 
-   - double circulation advantages: higher systemic blood pressure, faster flow, more efficient oxygen delivery, supports high metabolic rate. *//KEY OF PAPER 4*
-6. valves in the herts & veins pervent the blood flow back.
-   - valve in the hert: prevent the blood flow back to the atrium or ventricles to the heart(lower pressure).
-   - valve in the vein: prevent the blood flow back to the heart, especially in the leg vein, because the blood pressure is very low in the vein, and the blood can flow back due to the gravity.
-   - valves close & open is caused by direction of valve opening and the pressure difference between two sides of the valve. When the pressure on one side is higher than the other, the valve opens; when the pressure on one side is lower than the other, the valve closes.
-7. single vs double circulation: single = blood passes through heart once per circuit, double = blood passes through heart twice per circuit, more effeicency: lower pressure flow to the lungs(more oxygen), higher pressure flow to the body(faster).
-8. plasma vs serum: plasma = liquid component of blood with clotting factors; serum = plasma minus clotting factors (mainly fibrinogen)
-9.  coronary arteries: supply oxygen and nutrients to heart muscle.
+1. **Atrium and ventricle**. An atrium receives blood. A ventricle pumps blood out of the heart.
+2. **Pulmonary and systemic circulation**. The pulmonary circuit runs heart → lungs → heart. The systemic circuit runs heart → body tissues → heart.
+3. **Oxygenated and deoxygenated blood**. Oxygenated blood has picked up oxygen at a gas exchange surface. Deoxygenated blood has given up some of its oxygen to tissues and contains less oxygen.
+4. **Arteries and veins**. Arteries carry blood away from the heart. Most veins return blood to the heart. The hepatic portal vein connects the capillary beds of the gut and liver (9.3.2).
+5. **Single and double circulation**. Blood passes through the heart once per complete circuit in fish and twice per complete circuit in mammals. A double circulation allows lower pressure in the lungs and higher pressure in the body.
+6. **Valves**. Heart valves prevent blood from flowing back into the atria or ventricles. Valves in veins help blood move towards the heart by preventing backflow. A valve opens when the pressure on its upstream side exceeds the pressure downstream and closes if this pressure difference reverses.
+7. **Coronary arteries** supply oxygen and nutrients to the heart muscle.
+8. **Plasma and serum**. Plasma is the liquid component of blood and contains clotting factors, including fibrinogen. Serum is the liquid left after blood clots. It is comparable to plasma after removing fibrinogen and some other clotting factors.
 
 </details>
 
@@ -97,13 +86,13 @@
 #### 9.1.3.4 双循环的优势（高频考点）
 | 优势 | 解释（每条都要给出机制，只写结论不给分） |
 | :--- | :--- |
-| 全身血压更高 | 左心室**单独**为体循环加压，而且血液在到达组织**之前**不必再穿越另一套毛细血管（鱼类做不到这一点，见 9.1.3.1）→ 到达组织的压力高 → 组织灌流充足 |
-| 血流速度更快 | 左心室与组织之间的**压力差大、路径短** → 血液更快到达远端组织 → 循环时间缩短 |
-| **肺循环压力低 → 不损伤肺毛细血管** | 右心室只需把血泵到**紧邻**的肺，压力低；肺毛细血管壁只有**单层内皮**，低压使它不被撑破、也不会把过多液体滤进肺泡（否则肺内积液，气体交换膜变厚）→ 气体交换膜保持薄且不过度积液，同时表面保持湿润，扩散快 |
+| 全身血压更高 | 血液流过肺毛细血管后压力下降，随后回到心脏，再由左心室加压泵往全身组织。 |
+| 血流速度更快 | 左心室为体循环产生较大的压力差，帮助维持较快的血流，让氧气和营养物质较快到达组织。 |
+| 肺循环压力较低 | 右心室以较低压力把血液泵往肺，有助于保护薄壁的肺毛细血管，并减少过多液体渗入气体交换表面。 |
 | 氧气输送效率更高 | 氧合血与缺氧血由**室间隔**完全分开 → 体循环血中的氧分压始终较高 → 组织内外氧浓度梯度大 → 扩散进细胞的氧多 |
 | 满足高代谢率需求 | 哺乳动物为恒温动物，耗氧量大；上面「高压高速 + 高氧分压 + 肺内低压」三者合起来，才能支撑高代谢率 |
 
-> 与鱼类单循环相比，双循环避免了血液经过鳃（或肺）后压力大幅下降的问题，从而使组织获得高压、高速的血流。
+> 鱼类的血液流过鳃后压力已经下降，随后直接流往全身。哺乳动物从肺流出的血液先回到心脏，因此左心室能再次加压，将血液泵入体循环。
 
 ---
 
@@ -133,15 +122,13 @@
 
 | Advantage | Explanation (give the mechanism – a bare conclusion scores nothing) |
 | :--- | :--- |
-| Higher systemic blood pressure | The left ventricle pressurises the systemic circuit **on its own**, and the blood reaches the tissues **without** passing through a second set of capillaries first (which fish cannot manage – see 9.1.3.1) → high pressure at the tissues → good perfusion |
-| Faster blood flow | The **pressure difference** between the left ventricle and the tissues is large and the route is short → blood reaches distant tissues sooner → circulation time is shorter |
-| **Low pulmonary pressure → lung capillaries are not damaged** | The right ventricle only pumps to the **adjacent** lungs, so the pressure is low; lung capillary walls are a **single layer of endothelium**, and low pressure keeps them from bursting and prevents excessive fluid being filtered into the alveoli (which would make the gas exchange surface thick and wet) → the exchange surface stays thin and moist, so diffusion is fast |
+| Higher systemic blood pressure | Blood pressure falls as blood passes through lung capillaries. Blood then returns to the heart, where the left ventricle pumps it again at higher pressure to supply the tissues. |
+| Faster blood flow | The left ventricle generates a larger pressure difference across the systemic circulation, helping to maintain blood flow and deliver oxygen and nutrients to tissues quickly. |
+| Lower pulmonary pressure | The right ventricle pumps to the lungs at lower pressure. This protects the thin lung capillaries and limits excess fluid leaking into the gas exchange surface. |
 | More efficient oxygen delivery | Oxygenated and deoxygenated blood are kept apart by the **septum** → the oxygen partial pressure in the systemic blood stays high → a large oxygen concentration gradient between blood and tissue → more oxygen diffuses into cells |
 | Supports high metabolic rate | Mammals are endothermic with a high oxygen demand; only the combination of "high pressure and fast flow + high oxygen partial pressure + low pulmonary pressure" can support such a metabolic rate |
 
-> Compared to single circulation in fish, double circulation avoids the large pressure drop after blood passes through the gas exchange surface (gills or lungs), so tissues receive high‑pressure, fast‑flowing blood.
-
----
+> In fish, blood flows from the gills directly to the body after its pressure has fallen. In mammals, blood from the lungs returns to the heart first, allowing the left ventricle to raise its pressure for the systemic circuit.
 
 </details>
 
@@ -178,6 +165,12 @@
 > - **在图上认出半月瓣**：① 位置——**心室出口**，即主动脉根部和肺动脉根部。② 形状——**半月形（袋状）**的三片瓣，正面看像三条线汇于中心。③ 相邻关系——外侧紧接大动脉（主动脉在左心室上方、肺动脉在右心室上方）。④ 最容易混淆的是房室瓣（见上条）。
 > - **在图上认出冠状动脉**：① 位置——**心脏表面**（心肌外），从主动脉根部发出。② 形状——**走在心肌表面的细血管**，分枝成网。③ 相邻关系——**贴在心脏外面**，不在心腔里。④ 最容易混淆的是心腔内的血液与伴行的冠状静脉：冠状动脉是"挂在心脏表面的细线"，**不进入心腔**。
 
+**识图练习**。写出 A–K 的名称，再从右心房开始，沿血流方向经过心室和瓣膜，指出血液从哪条动脉流出。图左为心脏的右侧。F、G、J、K 对应 Supplement 的瓣膜识别。
+
+![带有 A 至 K 标记线的心脏结构练习图](images/t09-heart.svg)
+
+**核对**。A 右心房，B 右心室，C 左心房，D 左心室，E 室间隔，F 右房室瓣，G 肺动脉半月瓣，H 冠状动脉，I 心肌壁，J 左房室瓣，K 主动脉半月瓣。所问路径为 **A → F → B → G → 肺动脉 → 肺**。0610/43 M/J/19 Q4(d)(i) 要求在心脏图上沿这一路径画出箭头。
+
 <details markdown="1">
 <summary>English version — 9.2.1</summary>
 
@@ -210,6 +203,12 @@
 > - **Recognising the semilunar valves**: ① position – at the **outlet of a ventricle**, i.e. the root of the aorta and of the pulmonary artery. ② shape – **three half-moon (pocket-shaped) flaps**, seen face-on as three lines meeting at the centre. ③ neighbours – outside them lie the great arteries (aorta above the left ventricle, pulmonary artery above the right). ④ most easily confused with the atrioventricular valves (see above).
 > - **Recognising the coronary arteries**: ① position – **on the surface of the heart**, arising from the base of the aorta. ② shape – **thin vessels running over the muscle**, branching into a network. ③ neighbours – they **lie on the outside** of the heart, never inside a chamber. ④ most easily confused with blood inside the chambers and with the accompanying coronary veins: coronary arteries are "fine lines draped over the heart surface" that **do not enter the chambers**.
 
+**Diagram practice.** Name structures A–K, then trace the route of blood from the right atrium through the valve that opens into the pulmonary artery. The diagram shows the right side of the heart on the left of the page. F, G, J and K are the Supplement valve identifications.
+
+![Unlabelled schematic of the heart with leader lines A to K](images/t09-heart.svg)
+
+**Check**. A right atrium, B right ventricle, C left atrium, D left ventricle, E septum, F right atrioventricular valve, G pulmonary semilunar valve, H coronary artery, I muscular wall, J left atrioventricular valve, K aortic semilunar valve. The requested route is **A → F → B → G → pulmonary artery → lungs**. In 0610/43 M/J/19 Q4(d)(i), the arrows had to point along the route on the heart diagram.
+
 </details>
 
 ### 9.2.2 心脏的心音（lub‑dub）
@@ -218,38 +217,20 @@
 
 | 心音 | 产生原因 | 发生时间 | 意义 |
 | :--- | :--- | :--- | :--- |
-| **第一心音 (lub)** | **房室瓣（二尖瓣和三尖瓣）关闭**，血液冲击关闭的瓣膜产生振动 | 心室收缩期开始 | 标志心室收缩开始，血液从心室射入动脉 |
-| **第二心音 (dub)** | **半月瓣（主动脉瓣和肺动脉瓣）关闭**，阻止动脉血倒流回心室 | 心室舒张期开始 | 标志心室舒张开始，心室开始充盈血液 |
+| **第一心音 (lub)** | **房室瓣（二尖瓣和三尖瓣）关闭** | 心室收缩开始时 | 房室瓣先关闭，之后血液才射入动脉。 |
+| **第二心音 (dub)** | **半月瓣（主动脉瓣和肺动脉瓣）关闭** | 心室舒张开始时 | 半月瓣先关闭，之后血液才流入心室。 |
 
 **心音的产生机理**：瓣膜关闭时，血流突然减速或改变方向，引起瓣膜和附近血管壁振动，这种振动经组织传到胸壁，被听诊器听到。**心音异常（杂音）** 常提示瓣膜关闭不全（瓣膜不能完全闭合导致血液反流）或瓣膜狭窄（瓣膜开口过小，血流受阻产生湍流）。
 
-#### 9.2.2.1 心动周期 (cardiac cycle)
+#### 9.2.2.1 心动周期 (Cardiac cycle)（Supplement）
 
-**心动周期** 是一次完整心跳中依次发生的一系列事件，共 **四个阶段**（也可概括为**收缩期与舒张期**两大期，但心室收缩本身又分为「等容收缩」与「射血」两段——区别就在哪个瓣膜开着）：
+**心动周期**是一次心跳中依次发生的事件。9.2.10 要说明心房与心室怎样收缩，以及瓣膜怎样使血液单向流动。
 
-| 阶段 | 发生的变化 | 瓣膜动作 | 心音 |
-| :--- | :--- | :--- | :--- |
-| **0. 心房收缩（主动充盈）** | 心室舒张时室压已低于房压，房室瓣**已被动开放**并完成大部分充盈；心房收缩只把血**挤入**已开放的瓣口，补足最后约 20% 充盈 | 房室瓣 **保持开放**（其开闭完全由两侧压力差决定，不是被心房收缩推开的） | —（无明显心音） |
-| **1. 等容收缩 (isovolumetric contraction)** | 心室开始收缩，室压迅速升高：一旦 **室压 > 房压**，房室瓣立即被压关；但此时 **室压仍 < 动脉压**，半月瓣还打不开 → 四个瓣膜**全关**，心室内血量不变（"等容"），压力继续飙升 | 房室瓣 **关闭**（室压 > 房压）；半月瓣 **仍关闭**（室压 < 动脉压） | **lub**（房室瓣关闭） |
-| **2. 射血 (ejection)** | 室压继续升高，一旦 **室压 > 动脉压**，半月瓣被推开 → 血液射入动脉 | 半月瓣 **开放**（室压 > 动脉压）；房室瓣保持关闭 | —（无新心音） |
-| **3. 心室舒张 (diastole)** | 心室舒张 → 室压下降：**室压 < 动脉压**时动脉血回推 → 半月瓣关闭；室压继续降到 **低于房压** 时房室瓣开放 → 血液由心房流入心室 | 半月瓣 **关闭**（室压 < 动脉压）→ 房室瓣 **开放**（室压 < 房压，心室充盈） | **dub**（半月瓣关闭） |
-
-**逐步序列**：
-0. 心室舒张 → 室压低于房压 → 房室瓣被动开放 → 血液被动充盈心室；随后心房收缩再补足最后约 20%
-1. 心肌 (cardiac muscle) 收缩
-2. 心腔内压力升高，**室压 > 房压**（房压此时很低）
-3. 房室瓣关闭 → 产生 "lub" 音；室压仍 < 动脉压，半月瓣仍关闭 → **等容收缩**
-4. 室压继续升高至 **室压 > 动脉压** → 半月瓣开放 → 血液被射入动脉（射血）
-5. 心肌舒张
-6. 压力下降至 **室压 < 动脉压** → 半月瓣关闭 → 产生 "dub" 音
-7. 压力继续下降至 **室压 < 房压** → 房室瓣开放 → 血液由心房流入心室
-8. 循环重复
-
-**核心原理**：瓣膜不会主动开合，**开与闭完全由瓣膜两侧的压力差决定**——上游压力高于下游时瓣膜被推开，反之被压关。落到数字上就是三条阈值：**室压 > 房压 → 房室瓣关闭**；**室压 > 动脉压 → 半月瓣开放**；两者都不满足时四个瓣膜全关（**等容收缩**，心室容积不变而压力急升——这也是"心音之后压力才把血射出去"的中间一环）。这正是心音产生的根本原因。
-
-**心肌的关键特征**：
-- **有节律地** 收缩（无需神经信号即可自发节律）
-- 不易疲劳（含大量线粒体，并有冠状动脉提供丰富血液供应）
+| 过程 | 血液流动与瓣膜状态 |
+| :--- | :--- |
+| **心室充盈** | 心室舒张时，血液从心房经开放的房室瓣流入心室。随后心房收缩，把更多血液推入心室。 |
+| **心室收缩** | 室压升至房压以上时，房室瓣关闭。射血之前，同侧的房室瓣与半月瓣均短暂关闭，此时 `房压 < 室压 < 对应动脉压`。随后室压高于动脉压，半月瓣被推开，血液流入主动脉或肺动脉。 |
+| **心室舒张** | 室压降到低于动脉压，半月瓣关闭。室压继续降到低于房压后，房室瓣开放，心室重新充盈。 |
 
 <details markdown="1">
 <summary>English version — 9.2.2</summary>
@@ -258,40 +239,20 @@ Two heart sounds are produced during each cardiac cycle:
 
 | Sound | Cause | Timing | Significance |
 | :--- | :--- | :--- | :--- |
-| **First sound (lub)** | **Closure of atrioventricular valves** (mitral and tricuspid) | Beginning of ventricular systole | Marks the start of ventricular contraction; blood is ejected into arteries |
-| **Second sound (dub)** | **Closure of semilunar valves** (aortic and pulmonary) | Beginning of ventricular diastole | Marks the start of ventricular relaxation; ventricles begin to fill with blood |
+| **First sound (lub)** | **Closure of atrioventricular valves** (mitral and tricuspid) | Start of ventricular contraction | The atrioventricular valves close before blood is ejected. |
+| **Second sound (dub)** | **Closure of semilunar valves** (aortic and pulmonary) | Start of ventricular relaxation | The semilunar valves close before the ventricles begin to fill. |
 
 **Mechanism**: When valves close, the sudden deceleration or change in blood flow direction causes vibrations of the valves and adjacent vessel walls. These vibrations are transmitted to the chest wall and heard with a stethoscope. **Heart murmurs** (abnormal sounds) often indicate valve incompetence (leakage) or stenosis (narrowing).
 
-**9.2.2.1 how the heart beats: cardiac cycle**
-> **⛔ 范围提示 / Scope note**：把心脏周期拆成四期（等容收缩 → 射血 → 等容舒张 → 充盈）属于 A Level 内容，2026–2028 考纲 9.2.10 只要求「心房与心室肌肉收缩 + 瓣膜作用」，36 份 P4 卷（2020–2025）中 **isovolumetric** 一次未出现。看懂有益，答题只需写「ventricle contracts → AV valves close → pressure rises → semilunar valves open → blood leaves」。
-> Splitting the cardiac cycle into four phases (isovolumetric contraction → ejection → isovolumetric relaxation → filling) is A Level. Syllabus 9.2.10 only requires contraction of the atrial and ventricular muscle plus the action of the valves; "isovolumetric" never appears in the 36 Paper 4 papers (2020–2025).
+**9.2.2.1 The cardiac cycle (Supplement)**
 
-The cardiac cycle is the sequence of events in one complete heartbeat. It has **four stages** (often summarised as the two main phases, systole and diastole – but note that ventricular contraction itself has two stages, isovolumetric contraction and ejection, distinguished by which valve is open):
+The **cardiac cycle** is the sequence of events in one heartbeat. In 9.2.10, describe how the atria and ventricles contract and how the valves keep blood flowing in one direction.
 
-| Phase | What happens | Valve movements | Sound |
-|:---|:---|:---|:---|
-| **0. Atrial contraction (active filling)** | During ventricular relaxation ventricular pressure is already below atrial pressure, so the AV valves have **opened passively** and filled most of the ventricle; atrial contraction only squeezes blood through the open valve, adding the last ~20% | AV valves **stay open** (their opening/closing is decided solely by the pressure difference, not by atrial contraction pushing them open) | — |
-| **1. Isovolumetric contraction** | The ventricles begin to contract and ventricular pressure rises fast: as soon as **ventricular pressure > atrial pressure** the AV valves are forced shut; but **ventricular pressure is still < arterial pressure**, so the semilunar valves cannot open → all four valves are shut, the volume of blood in the ventricle does not change ("isovolumetric") and the pressure keeps climbing | AV valves **closed** (ventricular > atrial pressure); semilunar valves **still closed** (ventricular < arterial pressure) | **Lub** (AV valves closing) |
-| **2. Ejection** | Ventricular pressure keeps rising; as soon as **ventricular pressure > arterial pressure** the semilunar valves are pushed open → blood is ejected into the arteries | Semilunar valves **open** (ventricular > arterial pressure); AV valves stay closed | — (no new sound) |
-| **3. Ventricular relaxation (diastole)** | The ventricles relax and pressure falls: when **ventricular pressure < arterial pressure** blood in the arteries pushes back and closes the semilunar valves; when pressure falls **below atrial pressure** the AV valves open and blood flows from the atria into the ventricles | Semilunar valves **close** (ventricular < arterial pressure) → AV valves **open** (ventricular < atrial pressure; ventricles fill) | **Dub** (semilunar valves closing) |
-
-**Step-by-step sequence**:
-0. Ventricles relax → ventricular pressure falls below atrial pressure → AV valves open passively → blood fills the ventricles passively; atrial contraction then adds the last ~20%
-1. Heart muscle (cardiac muscle) contracts
-2. Pressure inside the chambers increases until **ventricular pressure > atrial pressure**
-3. AV valves close → "lub"; ventricular pressure is still < arterial pressure, so the semilunar valves stay shut → **isovolumetric contraction**
-4. Pressure rises further until **ventricular pressure > arterial pressure** → semilunar valves open → blood is ejected into the arteries (ejection)
-5. Heart muscle relaxes
-6. Pressure falls to **below arterial pressure** → semilunar valves close → "dub"
-7. Pressure falls further to **below atrial pressure** → AV valves open → blood flows from the atria into the ventricles
-8. Cycle repeats.
-
-**Key principle**: valves never open or close actively – **their state is decided entirely by the pressure difference across them**: when the upstream pressure is higher the valve is pushed open, when it is lower the valve is forced shut. In numbers this means three thresholds: **ventricular pressure > atrial pressure → AV valves close**; **ventricular pressure > arterial pressure → semilunar valves open**; when neither holds, all four valves are shut (**isovolumetric contraction**, in which the ventricular volume is constant while the pressure shoots up – the missing link between the heart sound and the ejection of blood). This is the root cause of the heart sounds.
-
-**Key feature of cardiac muscle**:
-- Contracts **rhythmically** (without nerve signal)
-- Never gets tired (has many mitochondria + rich blood supply from coronary arteries)
+| Event | What happens to the blood and valves |
+| :--- | :--- |
+| **The ventricles fill** | As the ventricles relax, blood flows from the atria through the open atrioventricular valves. The atria then contract and push more blood into the ventricles. |
+| **The ventricles contract** | When ventricular pressure rises above atrial pressure, the atrioventricular valves close. Both valves on that side are briefly closed while `atrial pressure < ventricular pressure < arterial pressure`. Once ventricular pressure exceeds pressure in the artery, the semilunar valve opens and blood is pumped into the aorta or pulmonary artery. |
+| **The ventricles relax** | Ventricular pressure falls below arterial pressure, closing the semilunar valves. It then falls below atrial pressure, opening the atrioventricular valves, so filling can start again. |
 
 </details>
 
@@ -315,6 +276,12 @@ Systemic capillaries (deoxygenated) → venules → superior/inferior vena cava 
 - **脉搏率**：在腕部或颈部触摸动脉搏动
 - **听诊**：用听诊器听取心音，评估瓣膜功能
 
+**读 ECG（心电图）**。从横轴读相邻两个高峰之间的时间，即**一次心跳的时长**。比较时每个波形都取同一位置。若测了多个峰间隔，用所跨时间除以间隔数，可得到较稳定的每搏用时。
+
+![相同时间刻度下静息与运动时的两条心电图练习曲线](images/t09-ecg.svg)
+
+A 的相邻峰间隔为 **0.80 s**，心率为 `60 ÷ 0.80 = 75 次 min⁻¹`。B 的间隔为 **0.50 s**，心率为 `60 ÷ 0.50 = 120 次 min⁻¹`。B 在相同时间内的心搏更多，对应运动。运动中的肌肉收缩消耗更多能量，血流加快可为呼吸作用更快地运送氧气和葡萄糖，并带走二氧化碳。0610/42 F/M/21 Q3(a)(i)–(ii) 分别考查读图和解释。
+
 ---
 
 <details markdown="1">
@@ -324,7 +291,11 @@ Systemic capillaries (deoxygenated) → venules → superior/inferior vena cava 
 - **Pulse rate**: felt at wrist (radial artery) or neck (carotid artery)
 - **Auscultation**: using a stethoscope to listen to heart sounds and assess valve function
 
----
+**Read an ECG trace.** Measure the horizontal time between two successive tall peaks. This is the time for **one heartbeat**. Use the same point on each wave. For a steadier estimate from a longer trace, divide the time across several peak-to-peak intervals by the number of intervals.
+
+![Two practice ECG traces on the same time scale, one at rest and one during exercise](images/t09-ecg.svg)
+
+Trace A has a peak interval of **0.80 s**, so the heart rate is `60 ÷ 0.80 = 75 beats min⁻¹`. On trace B the interval is **0.50 s**, giving `60 ÷ 0.50 = 120 beats min⁻¹`. B represents exercise because it shows more beats per unit time. Exercising muscles need more energy for contraction, so faster blood flow supplies more oxygen and glucose for respiration and removes carbon dioxide faster. This combines the reading and explanation assessed in 0610/42 F/M/21 Q3(a)(i)–(ii).
 
 </details>
 
@@ -463,7 +434,7 @@ Part of heart muscle dies (irreversible)
 4. 交感神经与肾上腺素共同作用于心肌 → **心率加快、收缩更有力**。
 5. 结果：血液更快地把 **O₂ 与葡萄糖** 送到肌肉，并更快把 **CO₂** 带走 → 供氧与排废速率与肌肉代谢率相匹配。
 
-> **Paper 4 答题主线**：运动时肌肉收缩需要更多能量 → 有氧呼吸加快 → 心率升高，让血液更快地运送氧气和葡萄糖、带走二氧化碳。肾上腺素可使心率加快，见 0610/43 O/N/25 Q4(b)(i)。血液 CO₂ 增多是 Topic 11 解释呼吸加快、加深的考纲主线。
+> **Paper 4 答题主线**。运动时肌肉收缩需要更多能量 → 有氧呼吸加快 → 心率升高，血液更快地运送氧气和葡萄糖、带走二氧化碳（0610/42 F/M/21 Q3(a)(ii)）。肾上腺素加快心率见 Topic 14.3，血液 CO₂ 增多使呼吸加快、加深见 Topic 11.1。
 
 ---
 
@@ -499,9 +470,7 @@ Part of heart muscle dies (irreversible)
 4. Sympathetic impulses and adrenaline act on cardiac muscle → **heart rate increases and contraction becomes more forceful**.
 5. Result: blood delivers **O₂ and glucose** to the muscles faster and carries **CO₂** away faster, so the rate of supply and removal matches the metabolic rate of the muscles.
 
-> **Paper 4 answer**: Working muscles need more energy for contraction, so aerobic respiration increases. A faster heart rate increases blood flow, delivering oxygen and glucose and removing carbon dioxide faster. Adrenaline increasing heart rate was accepted in 0610/43 O/N/25 Q4(b)(i). Increased blood CO₂ is the syllabus link to faster, deeper breathing in Topic 11.
-
----
+> **Paper 4 answer**. Working muscles need more energy for contraction, so aerobic respiration increases. A faster heart rate increases blood flow, delivering oxygen and glucose and removing carbon dioxide faster (0610/42 F/M/21 Q3(a)(ii)). The effect of adrenaline on heart rate is covered in Topic 14.3. Topic 11.1 explains how rising blood CO₂ increases breathing rate and depth.
 
 </details>
 
@@ -509,20 +478,20 @@ Part of heart muscle dies (irreversible)
 
 ### 9.3.1 血管结构与功能（含血压）
 
+**管腔 (lumen)** 是血管内部供血液流过的空腔。比较动脉与静脉的管腔和管壁时，可选外径相近的典型血管。
+
 | 特征 | **动脉** | **毛细血管** | **静脉** |
 | :--- | :--- | :--- | :--- |
 | **管壁厚度** | 厚 | 极薄（单层内皮细胞） | 薄 |
 | **管腔直径** | 小 | 极窄（仅容单个红细胞通过） | 大 |
 | **弹性纤维** | 丰富 | 极少 | 较少 |
 | **平滑肌** | 丰富 | 无 | 少量 |
-| **瓣膜** | 无 | 无 | **有**（最重要特征） |
+| **瓣膜** | 无 | 无 | **许多静脉有**，尤其是四肢静脉 |
 | **血流速度** | 快 | 极慢 | 慢 |
-| **血压（典型值）** | 很高（主动脉收缩压约 120 mmHg，舒张压约 80 mmHg） | 低（动脉端约 30 mmHg，静脉端约 10 mmHg） | 很低（近 0–10 mmHg） |
-
-> 上表的血压数值是**静息状态下的健康成年人**的典型值，只用于**比较大小**；随年龄、个体、运动状态而变，不要当常数背诵。
+| **相对血压** | 高 | 低于给它供血的动脉 | 低 |
 | **功能** | 将血液从心脏输送出去 | 物质交换 | 将血液送回心脏 |
 
-**毛细血管的"结构 → 功能"因果链（Supplement 5，Paper 4 必背三条）**：
+**毛细血管的结构与功能（Supplement 5）**：
 
 1. **管壁极薄（仅单层内皮细胞）→ 扩散距离短**：O₂、CO₂、葡萄糖、尿素只需穿过极薄的壁即可在血液与组织细胞之间通过，扩散速率高。
 2. **管腔极窄（仅容单个红细胞通过）→ 红细胞必须贴壁单列通过 → 扩散距离短、交换充分**：红细胞被挤成单列、紧贴管壁，气体和溶质只需跨过极近的距离。**注意：管腔窄不是血流变慢的原因**（见下条）。
@@ -530,7 +499,7 @@ Part of heart muscle dies (irreversible)
 4. **数目极多、分支成网 → 管壁总表面积大 → 扩散快**：毛细血管遍布全身组织，血液与组织接触的**总表面积**极大，物质交换的总量因此最大。
    - **两个量不要混**：**总横截面积**（垂直于血流方向的各管截面之和）决定**流速**；**管壁总表面积**（血液与组织的接触面）决定**扩散速率**。二者都很大，但是不同的量，答题时不要用同一个词代替。
 
-**功能展开**：毛细血管是血液与组织细胞之间交换物质的唯一场所——O₂、葡萄糖由血液进入组织细胞，CO₂、尿素由组织细胞进入血液。
+**功能**。毛细血管是血液与组织交换物质的主要场所。氧气、葡萄糖由血液流向正在进行呼吸作用的组织细胞，细胞产生的二氧化碳则扩散回血液。
 
 **血压在血管系统中的变化**：
 - **主动脉** 直接承接左心室高压射血，血压最高。
@@ -539,12 +508,14 @@ Part of heart muscle dies (irreversible)
 
 **动脉与静脉的主要差异**：
 - 动脉管壁厚、富含弹性纤维和肌肉，能承受高压并维持血流；静脉壁薄、管腔大，容纳较多血液作为“容量血管”。
-- 动脉内无瓣膜（除半月瓣在心室出口）；静脉内有瓣膜，防止低压下血液倒流。
+- 许多静脉有瓣膜，可防止低压下血液倒流。半月瓣位于心室出口。
 
 ---
 
 <details markdown="1">
 <summary>English version — 9.3.1</summary>
+
+The **lumen** is the open space inside a blood vessel through which blood flows. Compare the lumen and wall thickness of a typical artery and vein of similar overall size.
 
 | Feature | **Arteries** | **Capillaries** | **Veins** |
 | :--- | :--- | :--- | :--- |
@@ -552,14 +523,12 @@ Part of heart muscle dies (irreversible)
 | **Lumen diameter** | small | very narrow (only one red blood cell at a time) | large |
 | **Elastic fibres** | abundant | very few | few |
 | **Smooth muscle** | abundant | none | little |
-| **Valves** | none | none | **present** (key feature) |
+| **Valves** | absent | absent | **present in many veins**, especially those in the limbs |
 | **Blood flow speed** | fast | very slow | slow |
-| **Typical blood pressure** | high (aortic systolic ~120 mmHg, diastolic ~80 mmHg) | low (arterial end ~30 mmHg, venous end ~10 mmHg) | very low (~0–10 mmHg) |
-
-> The pressures in the table are **typical values for a resting, healthy adult**; they are given only for **comparison of magnitude** and change with age, individual and exercise state – do not learn them as constants.
+| **Relative blood pressure** | high | lower than in arteries supplying them | low |
 | **Function** | carry blood away from heart | site of exchange | return blood to heart |
 
-**Structure → function causal chains for capillaries (Supplement 5 – the three chains examiners want)**:
+**Structure → function in capillaries (Supplement 5)**:
 
 1. **Wall only one cell thick (single layer of endothelium) → short diffusion distance**: O₂, CO₂, glucose and urea cross an extremely thin wall between blood and tissue cells, so diffusion is fast.
 2. **Very narrow lumen (only one red blood cell wide) → red cells must pass in single file against the wall → short diffusion distance, complete exchange**: the cells are squeezed into a single line hugging the endothelium, so gases and solutes cross a very short distance. **Note: the narrow lumen is NOT why the blood flows slowly** (see next point).
@@ -567,18 +536,16 @@ Part of heart muscle dies (irreversible)
 4. **Very numerous and branching into networks → large total wall surface area → fast diffusion**: capillaries penetrate every tissue, so the **total surface area** of capillary wall in contact with tissue is enormous, which maximises the total rate of exchange.
    - **Do not merge the two quantities**: the **total cross-sectional area** (sum of the lumens at right angles to the flow) sets the **velocity of flow**; the **total wall surface area** (the blood–tissue contact area) sets the **rate of diffusion**. Both are large, but they are different quantities – do not use one term for the other in an answer.
 
-**Function in full**: capillaries are the only site of exchange between blood and tissue cells – O₂ and glucose move from blood into tissue cells, while CO₂ and urea move from tissue cells into blood.
+**Function**. Capillaries are the main sites of exchange between blood and tissues. Oxygen and glucose move from blood towards respiring cells. Carbon dioxide produced by cells moves back into the blood.
 
 **Blood pressure changes along the circulation**:
 - **Aorta** receives high‑pressure ejection from the left ventricle – highest pressure.
 - Pressure gradually decreases as blood flows into smaller arteries and capillaries due to increased resistance.
-- **Veins** carry blood at low pressure. **Venous valves** prevent backflow.
+- **Veins** have very low pressure, so blood can flow backwards under gravity (especially in the legs). **Venous valves** prevent backflow.
 
 **Major differences between arteries and veins**:
 - Arteries have thick walls with abundant elastic fibres and smooth muscle to withstand high pressure and maintain flow; veins have thin walls and large lumens to serve as capacitance vessels.
-- Arteries contain no valves (except semilunar valves at heart exits); veins contain valves to prevent backflow under low pressure.
-
----
+- Many veins have valves to prevent backflow under low pressure. The semilunar valves sit at the exits of the ventricles.
 
 </details>
 
@@ -597,7 +564,15 @@ Part of heart muscle dies (irreversible)
 | **肝门静脉** | 静脉 | 富含营养的缺氧血 | 小肠 → 肝脏 |
 | **肝静脉** | 静脉 | 缺氧血 | 肝脏 → 下腔静脉 |
 
-> ⚠️ 动静脉的分类依据是 **血流方向**（离心脏为动脉，回心脏为静脉），而不是血液含氧量。肺动脉输送缺氧血，肺静脉输送含氧血，这是 Paper 2 高频陷阱。
+> **按血管的连接和血流方向识别**。动脉把血液从心脏送出，多数静脉将血液送回心脏。肺动脉把缺氧血送往肺，肺静脉把含氧血送回心脏。
+
+**肝门静脉**连接两套毛细血管网。它携带来自肠道、富含营养物质的血液，先流入肝内的毛细血管网。血液随后经**肝静脉**流入下腔静脉，再返回心脏。
+
+**识图练习**。沿箭头判断每条血管连接的器官及血流方向，为 A–I 填上表中的名称。图中 G–I 为 Supplement 要求识别的肝脏血管。
+
+![连接心脏、肺、肾、肠道及肝脏的主要血管识图练习，标记 A 至 I](images/t09-major-vessels.svg)
+
+**核对**。A 腔静脉，B 主动脉，C 肺动脉，D 肺静脉，E 肾动脉，F 肾静脉，G 肝动脉，H 肝门静脉，I 肝静脉。
 
 ---
 
@@ -617,9 +592,15 @@ Part of heart muscle dies (irreversible)
 | **Hepatic portal vein** | vein | nutrient‑rich, deoxygenated | transports absorbed nutrients from small intestine to liver |
 | **Hepatic vein** | vein | deoxygenated | returns blood from liver to inferior vena cava |
 
-> ⚠️ **Common trap**: Arteries and veins are classified by **direction of blood flow relative to the heart** (arteries carry blood away, veins carry blood back), NOT by oxygen content. The pulmonary artery carries deoxygenated blood, and the pulmonary vein carries oxygenated blood – a frequent Paper 2 trap.
+> **Identify vessels by where they lead**. Arteries carry blood away from the heart and most veins carry blood back. The pulmonary artery takes deoxygenated blood to the lungs, and the pulmonary vein returns oxygenated blood to the heart.
 
----
+The **hepatic portal vein** is a special route between two capillary beds. It takes nutrient-rich blood from capillaries in the gut to a second capillary bed in the liver. The **hepatic vein** then drains blood from the liver towards the heart via the vena cava.
+
+**Diagram practice.** Match A–I to the vessels in the table using the arrows and the organs they connect. G–I are the liver vessels required at Supplement level.
+
+![Diagram linking the heart, lungs, kidney, gut and liver by vessels A to I](images/t09-major-vessels.svg)
+
+**Check**. A vena cava, B aorta, C pulmonary artery, D pulmonary vein, E renal artery, F renal vein, G hepatic artery, H hepatic portal vein, I hepatic vein.
 
 </details>
 
@@ -672,24 +653,20 @@ Part of heart muscle dies (irreversible)
 
 </details>
 
-### 9.4.2 血清 (Blood Serum)（超纲拓展）
-
-> 官方 0610（2026–2028）Topic 9 的 9.4 条文 **没有** "serum" 条目；以下内容超纲，仅用于帮助区分血浆与血清。
+### 9.4.2 血清 (Blood Serum)
 
 **定义**：血液凝固后，血浆中的 **纤维蛋白原** 转变成不溶的 **纤维蛋白**，血块形成。剩余未凝固的淡黄色液体就是 **血清**。
 
-- 血清 = 血浆 – 凝血因子（主要是纤维蛋白原）
+- 凝血时纤维蛋白原转化为纤维蛋白，部分其他凝血因子也被消耗。
 - 血清含有抗体、激素、离子、营养素等，但不含纤维蛋白原（已消耗）
 - 常用于诊断检测（如血清学检测抗体）
 
 <details markdown="1">
 <summary>English version — 9.4.2</summary>
 
-> The 0610 (2026–2028) Topic 9 syllabus has **no** serum statement in 9.4; the following is beyond the syllabus and is kept only to help you distinguish plasma from serum.
-
 **Definition**: After blood clots, **fibrinogen** in plasma is converted to insoluble **fibrin**, forming a clot. The remaining straw‑coloured liquid is **serum**.
 
-- Serum = plasma – clotting factors (mainly fibrinogen)
+- Fibrinogen is converted to fibrin during clotting, and some other clotting factors are also used up.
 - Serum contains antibodies, hormones, ions, nutrients etc., but no fibrinogen (it has been consumed)
 - Used in diagnostic tests (e.g., serological tests for antibodies)
 
@@ -710,7 +687,15 @@ Part of heart muscle dies (irreversible)
 > - **在图上认出淋巴细胞 (lymphocyte)**：① 位置——视野中**少量**散布。② 形状——**一个大而圆的深色核几乎占满整个细胞**，胞质只剩**极薄的一圈**。③ 相邻关系——核位于细胞**正中**，外面只剩一圈淡蓝色的薄胞质。④ 最容易混淆的是吞噬细胞（核分叶、不规则）与红细胞（无核）。
 > - **在图上认出吞噬细胞 (phagocyte)**：① 位置——少量散布。② 形状——**核分叶或不规则（肾形、多叶）**，染色比淋巴细胞的核**浅**。③ 相邻关系——**胞质多**、整体比淋巴细胞大，形状可变形。④ 最容易混淆的是淋巴细胞：口诀"**核占满 = 淋巴，胞质多、核分叶 = 吞噬**"。
 > - **在图上认出血小板 (platelets)**：① 位置——散布在细胞之间的空隙里。② 形状——**极小、深紫色、无核的碎片**，形状不规则。③ 相邻关系——常**成堆**聚集（尤其靠近血块边缘）。④ 最容易混淆的是染料沉淀/杂质：血小板**成堆出现且大小一致**，杂质通常孤立、大小悬殊。
-> - **在图上认出背景血浆**：① 位置——细胞之间的**背景**。② 形状——**淡黄/浅灰的均匀底色**，没有任何结构。③ 相邻关系——填满全部细胞之间的空隙。④ 最容易混淆的是**玻片上的气泡**（边缘黑而粗、圆得过完美、内部全空）。
+> 干燥染色的血涂片主要靠细胞形状、相对大小和细胞核识别。玻片的背景颜色不能用来识别血浆。
+
+**识图练习**。辨认 A–D。先找有核的细胞，再比较两种白细胞的细胞核形状。下图展示染色血涂片中常见的细胞特征。
+
+![血涂片练习示意图，A 至 D 分别指向红细胞、淋巴细胞、吞噬细胞和血小板](images/t09-blood-smear.svg)
+
+**核对**。A 红细胞（无核，中央较浅），B 淋巴细胞（圆而大的核，胞质边缘窄），C 吞噬细胞（核分叶，胞质较多），D 血小板（更小的细胞碎片）。
+
+**显微照片练习**。0610/42 O/N/18 Q5(a) 要从照片比较三种已标注血细胞的外观和功能。0610/22 F/M/21 Q20 要从显微照片找出能吞噬病原体的细胞。
 
 <details markdown="1">
 <summary>English version — 9.4.3</summary>
@@ -728,7 +713,15 @@ Part of heart muscle dies (irreversible)
 > - **Recognising a lymphocyte**: ① position – a **few** scattered across the field. ② shape – **one large round dark nucleus filling almost the whole cell**, leaving only a **very thin rim** of cytoplasm. ③ neighbours – nucleus central, cytoplasm a thin pale-blue ring around it. ④ most easily confused with a phagocyte (lobed, irregular nucleus) and with red cells (no nucleus).
 > - **Recognising a phagocyte**: ① position – a few scattered cells. ② shape – **lobed or irregular nucleus (kidney-shaped, multi-lobed)**, staining less darkly than a lymphocyte nucleus. ③ neighbours – **plenty of cytoplasm**, the whole cell larger than a lymphocyte and able to change shape. ④ most easily confused with a lymphocyte: "**nucleus filling the cell = lymphocyte; lots of cytoplasm with a lobed nucleus = phagocyte**".
 > - **Recognising platelets**: ① position – scattered in the gaps between cells. ② shape – **tiny dark-purple fragments**, no nucleus, irregular. ③ neighbours – often gathered in **clumps** (especially near the edge of a clot). ④ most easily confused with stain deposits/debris: platelets **appear in clumps and are all about the same size**, whereas debris is isolated and wildly variable.
-> - **Recognising the plasma background**: ① position – the **background** between the cells. ② shape – a **uniform pale yellow/grey ground** with no structure. ③ neighbours – it fills every gap between the cells. ④ most easily confused with an **air bubble on the slide** (thick black edge, too perfectly round, completely empty inside).
+> In a dried, stained blood smear, use the cells’ shape, relative size and nuclei to identify them. The colour of the slide background does not identify plasma.
+
+**Diagram practice.** Identify A–D. Start with the presence or absence of a nucleus, then compare the shapes of the two white cell nuclei. The drawing shows the typical features of cells in a stained blood smear.
+
+![Practice blood smear drawing with a red blood cell, lymphocyte, phagocyte and platelets marked A to D](images/t09-blood-smear.svg)
+
+**Check**. A red blood cell (no nucleus, paler in the centre), B lymphocyte (large round nucleus, thin rim of cytoplasm), C phagocyte (lobed nucleus and more cytoplasm), D platelets (much smaller cell fragments).
+
+**Photomicrograph practice.** In 0610/42 O/N/18 Q5(a), compare the appearance and roles of the three labelled blood cells in the photograph. In 0610/22 F/M/21 Q20, find the cell that can carry out phagocytosis.
 
 </details>
 
@@ -750,24 +743,18 @@ Part of heart muscle dies (irreversible)
 </details>
 
 ### 9.4.5 凝血过程
-1. **血小板** 在受损血管处聚集并释放凝血因子 → 触发一串**级联反应**
-2. **凝血酶原 (prothrombin，血浆中无活性的前体)** → **凝血酶 (thrombin，有活性的酶)**——凝血酶不会凭空出现，它是由凝血酶原被激活后转变来的
-3. 可溶性 **纤维蛋白原 (fibrinogen)** →（由**凝血酶**催化）不溶性 **纤维蛋白 (fibrin)**
-4. 纤维蛋白形成网状结构，捕获血细胞，形成血凝块
-5. 血凝块变干形成 **痂 (scab)**，防止进一步出血和病原体入侵
+**Core**。血小板参与伤口处的凝血。血凝块有助于防止失血及病原体进入。
+
+**Supplement**。血小板在受损处聚集并帮助启动凝血。可溶性**纤维蛋白原 (fibrinogen)** 转化成不溶性**纤维蛋白 (fibrin)**，纤维蛋白成网，捕获血细胞形成血凝块。皮肤表面的血凝块可干燥形成痂。0610/42 F/M/21 Q5(b)(ii) 的得分点是血小板参与、纤维蛋白原变成纤维蛋白，以及形成网或痂。
 
 ---
 
 <details markdown="1">
 <summary>English version — 9.4.5</summary>
 
-1. **Platelets** aggregate at the damaged vessel site and release clotting factors → this triggers a **cascade** of reactions.
-2. **Prothrombin** (an inactive precursor protein in the plasma) → **thrombin** (the active enzyme) – thrombin does not appear from nowhere; it is formed when prothrombin is activated.
-3. Soluble **fibrinogen** → (catalysed by **thrombin**) insoluble **fibrin**.
-4. Fibrin forms a mesh that traps blood cells and platelets, forming a clot.
-5. The clot dries to form a **scab**, preventing further bleeding and pathogen entry.
+**Core**. Platelets help blood clot at a wound. The clot helps prevent blood loss and the entry of pathogens.
 
----
+**Supplement**. Platelets gather at the damaged site and help trigger clotting. Soluble **fibrinogen** is converted into insoluble **fibrin**. The fibrin threads form a **mesh** that traps blood cells and forms a clot. A surface clot can dry to form a scab. The three points in 0610/42 F/M/21 Q5(b)(ii) are platelet involvement, fibrinogen converted to fibrin, and a mesh or scab.
 
 </details>
 
@@ -782,10 +769,10 @@ Part of heart muscle dies (irreversible)
 | 红细胞有细胞核 | 哺乳动物成熟红细胞无核 |
 | 血红蛋白在组织里「结合」O₂ | 组织内是 **解离**：氧合血红蛋白 → Hb + O₂；肺内才是 Hb + O₂ → 氧合血红蛋白（可逆结合） |
 | 双循环是指两次泵血 | 双循环指血液 **两次经过心脏** |
-| 血清就是血浆 | 血清是血浆除去纤维蛋白原 |
+| 血清就是血浆 | 血浆含纤维蛋白原。血清是血液凝固后剩余的液体，其中的纤维蛋白原已转化成纤维蛋白。 |
 | 静脉压力高 | 静脉压力 **很低**，依靠瓣膜和肌肉泵 |
 | 肝门静脉输送含氧血 | 肝门静脉输送从消化管吸收的营养丰富的 **缺氧血** |
-| 毛细血管也有瓣膜 | 毛细血管**没有瓣膜**；瓣膜只出现在**静脉内**和**心脏的出口**（房室瓣、半月瓣） |
+| 毛细血管也有瓣膜 | 毛细血管**没有瓣膜**。心脏瓣膜和许多静脉中的瓣膜可防止倒流。 |
 | 心房壁比心室壁厚 | **心房壁最薄**：心房只把血推入紧邻的心室，距离短、阻力小；心室要泵到肺或全身，所以更厚 |
 | 毛细血管血流慢是因为"管腔太窄" | 慢是因为**毛细血管床的总横截面积最大**（大量并联管道）；管腔窄的作用是**缩短扩散距离**、迫使红细胞单列贴壁 |
 | 毛细血管的总横截面积 = 管壁总表面积 | 两个量不同：**总横截面积**决定**流速**，**管壁总表面积**决定**扩散速率** |
@@ -795,13 +782,14 @@ Part of heart muscle dies (irreversible)
 ## 附录 B 学习自检清单
 
 - [ ] 能定义循环系统及心脏作为泵的核心功能
-- [ ] 能比较鱼类单循环、爬行动物三腔心（超纲拓展）、哺乳动物双循环
+- [ ] 能比较鱼类单循环与哺乳动物双循环
 - [ ] 能列出双循环的四条优势（全身血压更高、血流速度更快、氧气输送效率更高、满足高代谢率需求）
 - [ ] 在图中标注心脏四腔、室间隔、瓣膜、冠状动脉
 - [ ] 背诵完整血流路径（含氧量变化）
 - [ ] 解释 lub‑dub 心音的成因（房室瓣关闭、半月瓣关闭）
 - [ ] 比较主动脉和静脉的压力差异，解释静脉瓣的作用
-- [ ] 区别血浆和血清（血清属 **超纲拓展**，只需了解）
+- [ ] 列出血浆运输的物质
+- [ ] 根据血液是否已经凝固以及纤维蛋白原的变化，区分血浆和血清
 - [ ] 描述红细胞、吞噬细胞、淋巴细胞、血小板的功能与适应
 - [ ] 解释血红蛋白在肺内与 O₂ **可逆结合** 成氧合血红蛋白、在低氧组织 **解离** 释放 O₂（9.4 Core 3(a)）
 - [ ] 列举冠心病危险因素及预防
@@ -820,7 +808,7 @@ Part of heart muscle dies (irreversible)
 
 ---
 
-> 本文档覆盖 IGCSE Biology Topic 9 全部考纲内容，按 CAIE 0610 (2026–2028) 考纲逐条对照。其中 **血清、爬行动物三腔心** 已明确标注为超纲拓展，仅供理解，不属 0610（2026–2028）考点。如需其他 Topic 笔记，请参考相应专题。
+> 本文档按 CAIE 0610（2026–2028）Topic 9 考纲编写。爬行动物的三腔心已标注为超纲拓展。
 
 ---
 

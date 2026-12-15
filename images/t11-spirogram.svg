@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Reading a breathing trace</title>
+  <desc id="desc">Two original breathing traces with the same axes: zero to twelve seconds and two to five cubic decimetres.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="20" x="80" y="38" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V20" fill="none" stroke="#dae7e8" stroke-width="1"/>
+    </pattern>
+    <path id="slow-breath" d="M0 0 C28 0 51 -20 80 -20 C109 -20 132 0 160 0"/>
+    <path id="deep-breath" d="M0 0 C14 0 26 -80 40 -80 C54 -80 66 0 80 0"/>
+  </defs>
+  <rect width="600" height="420" rx="16" fill="#fff"/>
+  <g fill="url(#grid)" stroke="#92aab0" stroke-width="1">
+    <rect x="80" y="38" width="480" height="120"/>
+    <rect x="80" y="218" width="480" height="120"/>
+  </g>
+  <g fill="none" stroke="#66878e" stroke-width="1.4">
+    <path d="M80 158 V163 M160 158 V163 M240 158 V163 M320 158 V163 M400 158 V163 M480 158 V163 M560 158 V163 M80 38 H75 M80 58 H75 M80 78 H75 M80 98 H75 M80 118 H75 M80 138 H75 M80 158 H75"/>
+    <path d="M80 338 V343 M160 338 V343 M240 338 V343 M320 338 V343 M400 338 V343 M480 338 V343 M560 338 V343 M80 218 H75 M80 238 H75 M80 258 H75 M80 278 H75 M80 298 H75 M80 318 H75 M80 338 H75"/>
+  </g>
+  <g fill="none" stroke-width="2.8" stroke-linecap="round">
+    <g stroke="#086d72">
+      <use href="#slow-breath" x="80" y="138"/><use href="#slow-breath" x="240" y="138"/><use href="#slow-breath" x="400" y="138"/>
+    </g>
+    <g stroke="#a13e55">
+      <use href="#deep-breath" x="80" y="318"/><use href="#deep-breath" x="160" y="318"/><use href="#deep-breath" x="240" y="318"/>
+      <use href="#deep-breath" x="320" y="318"/><use href="#deep-breath" x="400" y="318"/><use href="#deep-breath" x="480" y="318"/>
+    </g>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1c3643">
+    <g font-size="19" font-weight="700"><text x="92" y="30">A</text><text x="92" y="210">B</text></g>
+    <g font-size="14" text-anchor="end">
+      <text x="69" y="43">5.0</text><text x="69" y="63">4.5</text><text x="69" y="83">4.0</text><text x="69" y="103">3.5</text><text x="69" y="123">3.0</text><text x="69" y="143">2.5</text><text x="69" y="163">2.0</text>
+      <text x="69" y="223">5.0</text><text x="69" y="243">4.5</text><text x="69" y="263">4.0</text><text x="69" y="283">3.5</text><text x="69" y="303">3.0</text><text x="69" y="323">2.5</text><text x="69" y="343">2.0</text>
+    </g>
+    <g font-size="14" text-anchor="middle">
+      <text y="181"><tspan x="80">0</tspan><tspan x="160">2</tspan><tspan x="240">4</tspan><tspan x="320">6</tspan><tspan x="400">8</tspan><tspan x="480">10</tspan><tspan x="560">12</tspan></text>
+      <text y="361"><tspan x="80">0</tspan><tspan x="160">2</tspan><tspan x="240">4</tspan><tspan x="320">6</tspan><tspan x="400">8</tspan><tspan x="480">10</tspan><tspan x="560">12</tspan></text>
+      <text x="320" y="389">Time (s)</text>
+      <text transform="translate(26 188) rotate(-90)">Air volume (dm³)</text>
+    </g>
+  </g>
+</svg>

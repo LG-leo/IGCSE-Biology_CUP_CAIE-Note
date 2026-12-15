@@ -37,7 +37,7 @@
 
 - **The arrow shows the direction of energy flow**, i.e. "**is eaten by**": `A → B` reads "**A is eaten by B**" and energy flows from A to B. **Never draw the arrow as "who eats whom"** – writing `cat → mouse` is wrong.
 - **It must start with a producer** (an organism that makes its own organic nutrients), because a food chain describes energy being transferred **beginning with a producer**.
-- **The arrows never point backwards or branch**: one food chain is a **single line**; the moment it branches it is a food web.
+- A food chain follows one path. Draw each arrow from the food to the organism that eats it.
 
 **Three standard examples (write `construct` answers in this format, naming the trophic level at each step)**
 
@@ -53,7 +53,7 @@
 2. **Name the role**: what each organism is (producer / primary / secondary / tertiary consumer / herbivore / carnivore).
 3. **Predict a change when asked.** Use the feeding links provided to explain how the populations may change.
 
-> **A trophic level is not a fixed property of a species** (a very common trap): the level depends on **what it eats in that chain**, so **the same species can occupy different trophic levels in different chains**. For example **humans**: eating vegetables makes us **primary consumers (trophic level 2)**, eating beef makes us **secondary consumers (trophic level 3)**; a **bird**: eating seeds it is a primary consumer, eating insects it is a secondary consumer. If a question asks "which trophic level is organism X", you must **say which food chain you mean**.
+> An organism's trophic level depends on what it eats in the chain. A bird eating seeds is a **primary consumer (trophic level 2)**. When it eats a plant-eating insect, it is a **secondary consumer (trophic level 3)**. Use the feeding links in the question to identify the role.
 
 ### 19.2.2 🔹 Classification of Organisms
 
@@ -61,7 +61,7 @@
 |------|-----------|
 | **Producer** | An organism that makes its own organic nutrients, usually using **energy from sunlight** through **photosynthesis** |
 | **Consumer** | An organism that gets its energy by **feeding on other organisms** |
-| **Primary consumer** | An animal that eats producers (plants) |
+| **Primary consumer** | A consumer that feeds on producers such as plants or algae |
 | **Secondary consumer** | An animal that eats primary consumers |
 | **Tertiary consumer** | An animal that eats secondary consumers |
 | **Quaternary consumer** | An animal that eats tertiary consumers |
@@ -69,11 +69,23 @@
 | **Carnivore** | An animal that gets its energy by **eating other animals** |
 | **Decomposer** | An organism that gets its energy from **dead or waste organic material** (e.g. bacteria, fungi) |
 
+**Worked example · Construct a food web.** Rabbits and grasshoppers eat grass. Frogs eat grasshoppers. Hawks eat rabbits and frogs. Start with `grass → rabbit → hawk` and `grass → grasshopper → frog → hawk`, then use a single grass node and a single hawk node to connect the two chains.
+
+~~~text
+                     grass
+                   ↙       ↘
+              rabbit       grasshopper
+                   ↘             ↓
+                     hawk ←──── frog
+~~~
+
+Check that each organism appears once and that the five arrows match the given feeding relationships, from food to feeder. The hawk is a secondary consumer along the rabbit chain and a tertiary consumer along the frog chain. In 0610/42 M/J/23 Q4(a)(i), the mark scheme checks that the chains form one food web, the arrows point in the right direction and there are no extra links.
+
 ### 19.2.3 🔹 Human Impact on Food Chains/Webs
 
 | Human Activity | Impact |
 |---------------|--------|
-| **Overharvesting** | Overharvesting a food species disrupts the balance of food chains/webs, potentially causing population explosions or extinction of other species (causal chain below) |
+| **Overharvesting** | Taking organisms faster than their population can replace them changes food chains and food webs. Overfishing is one example. |
 | **Introducing foreign species** | Foreign species may become new predators or competitors, disrupting the original food web structure, causing native species to decline or go extinct |
 
 **Worked example of overharvesting in a simplified food chain**
@@ -121,27 +133,26 @@ Taking `phytoplankton → small fish → large fish → seals` and assuming huma
 
 #### 19.2.4.2 Pyramid of Biomass
 
-**① How to draw it**: bar length = the **total biomass (dry mass)** of that trophic level; unit **g or kg dry mass per m²** ("dry mass" because water content varies enormously between species).
+**① How to draw it**: bar length = the **total biomass (dry mass)** of that trophic level. A common unit is **g or kg dry mass per m²**. Dry mass allows for differences in water content between species.
 
 ```
 【Usually upright】e.g. grass → locust → frog
 
-  frog       ▎                  smallest dry mass
-  locust     ███
-  grass      ██████████████
+  frog       █           20     g m⁻²
+  locust     ███         60
+  grass      ██████████  200
 
-【Can invert】e.g. aquatic: phytoplankton → zooplankton → small fish
+【Can invert】e.g. aquatic: phytoplankton → zooplankton
 
-  small fish     ▎
-  zooplankton    ██████████    at one moment the standing crop exceeds that of the phytoplankton
-  phytoplankton  ████          small standing crop, but very rapid turnover and high production
+  zooplankton    ██████████   10     g m⁻²
+  phytoplankton  ████          4
 ```
 
 **② Describe**: shows the **total dry mass of organisms** at each trophic level (the **standing crop at one moment in time**).
 
 **③ Interpret – three questions**:
 1. **What is at the bottom?** Still the **producer**.
-2. **Why can it invert in water?** Because a pyramid of biomass measures **"how much is standing there at one moment" (standing crop)**, not "how much was produced over a period". Phytoplankton **reproduce extremely fast and are grazed extremely fast** (turnover measured in days), so their **standing crop** at any moment can be smaller than that of the zooplankton while their **annual production** is far larger. **The inversion comes from "standing crop ≠ production"**, not from energy flowing backwards.
+2. **Why can it invert in water?** In the example above, the dry mass of phytoplankton is **4 g m⁻²** and that of their consumers, the zooplankton, is **10 g m⁻²** at the same moment. Phytoplankton are eaten quickly and also replaced quickly by reproduction. Their mass can be small when sampled, while new phytoplankton continue to supply food over time. The producers stay at the bottom of the diagram, with the shorter bar.
 3. **What can and cannot be deduced?** You can deduce "how much organic matter is present at one moment at each level"; you **cannot** use it directly as a pyramid of energy (it has no time dimension).
 
 #### 19.2.4.3 Pyramid of Energy (Supplement)
@@ -161,10 +172,10 @@ Taking `phytoplankton → small fish → large fish → seals` and assuming huma
 
 **③ Interpret – three questions**:
 1. **What is at the bottom?** The producer. On a scale drawing, divide the upper bar length by the lower bar length and multiply by 100 to find the percentage transferred.
-2. **Why can it never invert?** See "the underlying reason" below.
+2. **Why does it narrow towards the top?** Some energy at each level is unavailable to the next, for example because respiration transfers energy to the environment as heat.
 3. **What can and cannot be deduced?** You can deduce "which level receives more energy and why a food chain cannot be long"; you **cannot** deduce "which level has more individuals" (energy and numbers are different quantities).
 
-A pyramid of energy narrows upwards because energy is lost between trophic levels. Each level is measured over the same area and time so comparisons reflect energy flow.
+**Comparing energy and biomass pyramids (Supplement).** Biomass records dry mass at one point in time. An energy pyramid shows energy transfer and losses between levels directly. Measuring energy over the same area and period can account for reproduction or seasonal changes during that period and can support comparisons across ecosystems. In 0610/41 M/J/25 Q1(a)(iv), two distinct advantages were required.
 
 #### 19.2.4.4 Comparing the three pyramids (the core of multiple-choice and Paper 4 comparison questions)
 
@@ -174,7 +185,7 @@ A pyramid of energy narrows upwards because energy is lost between trophic level
 | **Unit** | individuals (dimensionless) | g or kg dry mass m⁻² | **kJ m⁻² yr⁻¹** |
 | **Can it invert?** | **Can be inverted** (one tree → many insects) | **Can invert** (aquatic: phytoplankton → zooplankton) | **Never inverted** |
 | **Cause of inversion** | Enormous differences in **individual size** | **Standing crop ≠ production** (different turnover rates) | — (no inversion possible, see above) |
-| **Biggest advantage** | Easiest to count, most intuitive | Takes **individual size** into account, more reliable than numbers | Reflects **energy flow** directly, unaffected by size, number or turnover |
+| **Biggest advantage** | Easiest to count, most intuitive | Takes **individual size** into account, more reliable than numbers | Shows **energy transfer and loss** directly over a common area and time period |
 | **Syllabus requirement** | Core 11: draw, describe, interpret | Core 11: draw, describe, interpret; Core 12: discuss its advantage over numbers | Supp 15: draw, describe, interpret; Supp 16: discuss its advantage over the other two |
 
 > **How to choose, in one line**: comparing "**how many**" → pyramid of numbers; comparing "**how much organic matter**" → pyramid of biomass; comparing "**how energy flows and why the chain cannot be longer**" → **pyramid of energy** (the diagram that represents energy flow directly).
@@ -205,8 +216,7 @@ Crops → humans involves one energy transfer. Crops → livestock → humans in
 
     energy transfer efficiency = (energy in the next trophic level ÷ energy in this trophic level) × 100%
 
-**Worked example**: producers 5000 kJ m⁻² yr⁻¹, primary consumers 600 kJ m⁻² yr⁻¹
-→ 600 ÷ 5000 × 100% = **12%**. Round as requested by the question.
+In 0610/41 M/J/25 Q1(a)(ii), trophic level 2 had 9 804 J and trophic level 3 had 822 J. The percentage transferred is **822 ÷ 9 804 × 100% ≈ 8.38%**. The question asks for one significant figure, giving **8%**. For percentage lost, subtract the unrounded percentage transferred from 100% and then round as requested.
 
 | How the question asks it | What to do |
 |:---|:---|
@@ -230,11 +240,11 @@ The carbon cycle describes the flow of carbon between living organisms and the n
 | Process | Who does it (organism group / non-living) | Direction | Explanation |
 |---------|-----------|-------------|-------------|
 | **Photosynthesis** | **Producers** (plants, algae, some bacteria) | Atmospheric CO₂ → organic matter | Uses light energy to incorporate CO₂ into organic compounds |
-| **Respiration** | **Producers, consumers and decomposers** | Organic matter → atmospheric CO₂ | Aerobic respiration releases CO₂ |
+| **Respiration** | **Producers, consumers and decomposers** | Organisms → atmospheric CO₂ | Aerobic respiration releases CO₂ |
 | **Feeding** | **Consumers** | One organism → another organism | Carbon passes along the food chain and does **not** go straight back to the air |
-| **Decomposition** | **Decomposers** (bacteria, fungi) | Dead bodies/faeces → decomposers → atmospheric CO₂ | Decomposers break organic matter down and release CO₂ in their own respiration |
-| **Formation of fossil fuels** | **Non-living process** (no organism involved; needs anaerobic burial) | Remains → coal/oil/natural gas | Ancient remains buried **without oxygen** over millions of years |
-| **Combustion** | **Burning fuels or biomass** | Fossil fuels or biomass → atmospheric CO₂ | Burning releases carbon that had been **locked away** for millions of years |
+| **Decomposition** | **Decomposers** (bacteria, fungi) | Dead bodies/faeces → decomposers | Decomposers break down dead organic matter and waste |
+| **Formation of fossil fuels** | **Geological processes** | Some buried ancient remains → coal, oil or natural gas | Buried organic material can change into fossil fuels over millions of years |
+| **Combustion** | **Burning fuels or biomass** | Fossil fuels or biomass → atmospheric CO₂ | Burning transfers carbon from the fuel to the atmosphere as CO₂ |
 
 > Follow each arrow from its source to its destination. Feeding transfers carbon between organisms and fossil fuel formation stores carbon in buried material.
 
@@ -242,22 +252,22 @@ The carbon cycle describes the flow of carbon between living organisms and the n
 
 ```
 ATMOSPHERE (CO2)
-  (1) photosynthesis:  atmospheric CO2     -->  organic matter (organisms)   [the only entry point into the biosphere]
-  (2) respiration:     organic matter      -->  atmospheric CO2             [releasing energy from organic molecules]
-  (3) decomposition:   dead bodies/faeces  -->  decomposers  -->  atmospheric CO2
-  (4) combustion:      fossil fuels        -->  atmospheric CO2             [fossil fuels formed from buried remains]
+  (1) photosynthesis:  atmospheric CO2       -->  organic matter in producers
+  (2) respiration:     organisms             -->  atmospheric CO2
+  (3) decomposition:   dead bodies/faeces    -->  decomposers
+  (4) combustion:      fossil fuels/biomass  -->  atmospheric CO2
   (5) feeding:         organism A          -->  organism B                  [carbon passes along the food chain, never to the air]
   (6) death/egestion:  organisms           -->  dead bodies, faeces         [feeds the decomposer branch]
-  (7) burial:          dead bodies         -->  fossil fuels                [anaerobic, over millions of years]
+  (7) fossil fuel formation: some buried ancient remains --> coal, oil or natural gas
 ```
 
 **How to read it:**
 
 1. **Photosynthesis** transfers carbon from atmospheric CO₂ into organic substances in producers.
-2. **Respiration / decomposition / combustion**: three **separate** routes that each return CO2 to the atmosphere; do not merge them into one arrow when answering.
+2. **Respiration and combustion** both return carbon to the atmosphere as CO₂. Match the label to the arrow's starting point.
 3. **Feeding**: carbon passes **between organisms** only and never goes straight back to the air, so it is not an arrow into or out of the atmosphere.
-4. **Decomposition**: dead bodies/faeces --> decomposers --> atmospheric CO2; the decomposers' own respiration belongs to the "respiration" class.
-5. **Fossil fuels**: formed from remains buried under anaerobic conditions over millions of years; carbon only returns to the atmosphere on combustion.
+4. **Decomposition** breaks down dead matter and waste. Decomposers release CO₂ through their own **respiration**, the label for the arrow from decomposers to atmospheric CO₂ in 0610/42 O/N/19 Q6(a).
+5. Some buried ancient remains become fossil fuels over millions of years. Burning these fuels releases their stored carbon as CO₂. Burning wood also releases CO₂ from the carbon in the wood.
 6. In an exam you are given a **cycle diagram**: first count the arrows entering and leaving the atmosphere, then match each one against the table above (process -> from -> to). Do not guess from the drawing's layout.
 ### 19.3.2 🔹 Nitrogen Cycle (Supplement)
 
@@ -265,15 +275,15 @@ The nitrogen cycle describes the transformation of nitrogen in the environment. 
 
 | Order | Process | Participants (who does it) | Transformation (substrate → product) |
 |-------|---------|----------------------------|---------------------------------------|
-| **① Entry** | **Nitrogen fixation** | Nitrogen-fixing bacteria (e.g. Rhizobium in root nodules of legumes; free-living fixers also exist) | Atmospheric nitrogen (N₂) → **nitrogen compounds** (e.g. ammonia / ammonium ions) |
+| **① Entry** | **Nitrogen fixation** | Nitrogen-fixing bacteria, including those in root nodules | Atmospheric nitrogen (N₂) → **nitrogen compounds** (e.g. ammonia / ammonium ions) |
 | **① Entry** | **Nitrogen fixation by lightning** | No microorganisms needed – the high energy of lightning | N₂ reacts with O₂ to form nitrogen oxides → dissolve in rain as **nitrates (NO₃⁻)** |
 | **② Ammonium pool** | **Decomposition** | Decomposers (bacteria, fungi) | Proteins and other organic matter in dead bodies → **ammonium ions (NH₄⁺)** |
-| **③ Nitrate pool ↑** | **Nitrification** | Nitrifying bacteria | Ammonium ions (NH₄⁺) → **nitrites (NO₂⁻)** → **nitrates (NO₃⁻)** |
+| **③ Nitrate pool ↑** | **Nitrification** | Nitrifying bacteria | Ammonium ions (NH₄⁺) → **nitrates (NO₃⁻)** |
 | **③ Nitrate pool ↓** | **Denitrification** | Denitrifying bacteria (anaerobic conditions) | Nitrates (NO₃⁻) → nitrogen gas (N₂) released back into the atmosphere |
 | **④ Absorption** | **Absorption** | Plant roots (root hair cells) | Nitrate ions (NO₃⁻) from the soil → into the plant |
 | **⑤ Synthesis** | **Protein synthesis** | Plants | Nitrates → **amino acids → proteins** |
 | **⑥ Feeding** | **Feeding and digestion** | Animals (consumers) | Plant proteins → animal proteins (digested to amino acids, then built up again) |
-| **⑦ Deamination** | **Deamination** | Animals | Excess amino acids → **nitrogenous waste (e.g. urea)** → handed back to decomposers |
+| **⑦ Deamination** | **Deamination** | Animals (in the liver in humans) | The nitrogen-containing part is removed from excess amino acids. In humans, this nitrogen is used to make **urea**. Once excreted, urea can be decomposed by soil microorganisms to form ammonium ions. |
 
 > Follow each arrow separately. **Nitrification** converts ammonium ions to nitrate ions. **Denitrification** converts nitrate ions to nitrogen gas in the atmosphere. Bacteria fix atmospheric nitrogen into nitrogen compounds. Lightning can also lead to nitrate formation.
 
@@ -282,11 +292,11 @@ The nitrogen cycle describes the transformation of nitrogen in the environment. 
 | Role of Microorganisms | Transformation |
 |------------------------|---------------|
 | **Decomposition** | Organic matter → ammonium ions (NH₄⁺) |
-| **Nitrification** | Ammonium ions → nitrites → nitrates |
+| **Nitrification** | Ammonium ions → nitrates |
 | **Nitrogen fixation** | Nitrogen gas (N₂) → nitrogen compounds |
 | **Denitrification** | Nitrates → nitrogen gas (N₂) |
 
-> ⚠️ Specific names of individual bacteria (e.g. Rhizobium) are **not required**.
+> **Examples (Beyond syllabus).** *Rhizobium* is an example of a nitrogen-fixing bacterium found in root nodules. Nitrite (NO₂⁻) is an intermediate in nitrification.
 
 ---
 
@@ -334,6 +344,10 @@ Population Size
   |
   └────────────────────────→ Time
 ```
+
+**Carrying capacity** is the largest population size an environment can support in the long term under given conditions. Changes in food supply or predation can change the size the environment can support.
+
+**Reading a change in population size.** In 0610/22 M/J/25 Q38, the number of water fleas levels off, falls at Y and then levels off again at a lower value. Adding predators can temporarily raise the death rate above the birth rate, causing the fall. The new plateau shows that births and deaths are again roughly balanced under the new conditions.
 
 ### 19.4.4 🔹 Limiting Factors (Supplement)
 
@@ -384,8 +398,8 @@ Organisms and Their Environment
 | **Confusing nitrification, nitrogen fixation and denitrification** | Nitrification: NH₄⁺ → NO₃⁻; nitrogen fixation: N₂ → NH₃; denitrification: NO₃⁻ → N₂. | Options that state “denitrification converts N₂ to NO₃⁻”. |
 | **Energy loss** | Name the number of causes requested, such as heat from respiration, parts not eaten or undigested material in faeces. | Writing only “energy is lost” without a cause. |
 | **Confusing decomposers and consumers** | Decomposers (bacteria, fungi) break down dead organic matter; consumers feed on other organisms. | Options that state “decomposers are primary consumers”. |
-| **Misunderstanding the stationary phase of a sigmoid curve** | In the stationary phase the population fluctuates around the carrying capacity; it is not completely constant. | Options that state “population stops growing completely”. |
-| **Confusing the processes that add and remove CO₂** | Respiration, combustion and decomposition → CO₂ ↑; photosynthesis → CO₂ ↓. | Options that state “respiration decreases atmospheric CO₂”. |
+| **Misunderstanding the stationary phase of a sigmoid curve** | Birth and death rates are approximately equal, so net growth is close to zero even though individuals are still born and die. | Options that say reproduction or death stops during the stationary phase. |
+| **Confusing the processes that add and remove CO₂** | Respiration (including respiration by decomposers) and combustion release CO₂. Photosynthesis removes CO₂ from the air. | Options that state “respiration decreases atmospheric CO₂”. |
 | **Energy transfer efficiency** | Divide the energy at the destination level by the energy at the starting level and multiply by 100 when the question gives data. | Using 10% without checking the figures in the question. |
 | **Confusing recyclable and non-recyclable nutrients** | Carbon and nitrogen are recycled within ecosystems; **energy** flows one way and is not recycled. | Options that state “energy is recycled in ecosystems”. |
 

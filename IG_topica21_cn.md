@@ -12,7 +12,7 @@
 | **生物技术 (Biotechnology) 基础** | 定义、微生物（特别是细菌）在生物技术中的应用优势。 |
 | **生物技术的应用** | 面包制作（酵母发酵产 CO₂）、果汁生产（果胶酶）、生物燃料（酵母无氧呼吸产乙醇）、生物酶洗衣粉（酶分解污渍）。 |
 | **基因改造 (Genetic Modification)** | 定义、载体（质粒）、关键酶（限制性内切酶、DNA 连接酶）、生产人胰岛素等应用。 |
-| **工业发酵 (Industrial Fermenter)** | 需控制的**条件**（温度、pH、氧气、养分、废物产物）、目的 **以及怎么控制**（水套控温、搅拌+通无菌空气、探针加酸碱、定期补料、分批收获）（见 21.2.6.1）。 |
+| **工业发酵 (Industrial Fermenter)** | 控制温度、pH、氧气、养分和废物，使微生物能大规模生长并产生所需产品。见 21.2.6。 |
 | **转基因生物 (GMO) 的应用与争议** | **应用**：抗虫/抗除草剂作物、增加营养（如黄金大米）。<br>**争议**：生态影响、伦理问题等。 |
 
 ---
@@ -71,7 +71,7 @@ They reproduce rapidly. They contain plasmids that can carry genes. 还可写 Th
 - **酵母菌 (Yeast)** 在 **无氧条件 (anaerobic conditions)** 下进行 **无氧呼吸 (anaerobic respiration)**，将糖转化为 **乙醇 (ethanol)** 和 **二氧化碳 (CO₂)**。
 - 乙醇可用作 **生物燃料 (biofuel)**（如生物乙醇，可添加到汽油中作为汽车燃料）。
 - **和有氧呼吸对比**：考点是酵母**无氧呼吸**产生乙醇和 CO₂。有氧呼吸的产物是 CO₂ 和水。
-- **工业背景（拓展）**：用含糖原料让酵母生产乙醇，之后可蒸馏分离乙醇。考点是无氧呼吸与乙醇的用途。
+- **工艺背景（超纲拓展）。** 酵母利用糖产生乙醇后，可以用蒸馏分离乙醇。
 
 > 反应式（词方程）：**葡萄糖 → 乙醇 + 二氧化碳（+ 能量）**。
 > 官方 12.3 Core 3 的词方程原文是 `glucose → alcohol + carbon dioxide`，**不含能量项**；括号里的"+能量"只是提示能量释放，不写也不算错。
@@ -82,7 +82,7 @@ They reproduce rapidly. They contain plasmids that can carry genes. 还可写 Th
 - **Yeast** carries out **anaerobic respiration** under **anaerobic conditions**, converting sugar into **ethanol** and **carbon dioxide (CO₂)**.
 - Ethanol can be used as a **biofuel** (e.g. bioethanol, which can be added to petrol as a vehicle fuel).
 - **Compare with aerobic respiration:** yeast produces ethanol and carbon dioxide during anaerobic respiration. Complete aerobic respiration produces carbon dioxide and water.
-- **Industrial context:** yeast produces ethanol from sugars. Distillation can then separate the ethanol. The syllabus focus is anaerobic respiration and the use of ethanol as a fuel.
+- **Industrial background (Beyond syllabus).** Distillation can separate the ethanol after yeast has produced it from sugars.
 
 > Word equation: **glucose → ethanol + carbon dioxide (+ energy)**.
 > The wording in the 12.3 Core 3 statement is `glucose → alcohol + carbon dioxide` and it contains **no energy term**; the "(+ energy)" only reminds you that energy is released, and omitting it is not wrong.
@@ -106,20 +106,18 @@ They reproduce rapidly. They contain plasmids that can carry genes. 还可写 Th
 
 ### 21.2.3 🔹 果胶酶 (Pectinase) 在果汁生产中的应用
 
-- **果胶酶** 是一种酶，用于分解 **果胶 (pectin)**。
-- **为什么果胶会让果汁出不来、还浑浊**：果胶是**细胞壁中层（胞间层）的胶结物质**，把相邻细胞粘在一起；它又是能悬浮在水里的多糖，使果汁**浑浊、黏稠**。
-- 使用果胶酶可以：
-  - **提高果汁产量** — 果胶被分解 → 细胞之间的"胶"松开、组织软化 → 压榨时更多细胞破裂、更多液泡里的果汁流出
-  - **使果汁更清澈** — 果胶被分解 → 悬浮颗粒失去胶体保护而沉降、黏度降低 → 果汁澄清、也更容易过滤
+- **果胶酶（pectinase）**是一种分解**果胶**的酶。
+- **果胶（pectin）**是一种多糖，存在于相邻植物细胞壁之间的**胞间层（middle lamella）**，帮助细胞黏在一起。果胶会使果汁变黏稠，让细小的果肉颗粒不易沉下去。
+- **出汁更多。** 果胶被分解后，细胞之间的黏附减弱，果肉组织变软，压榨时有更多果汁流出。
+- **果汁更清澈。** 果胶被分解后，果汁黏度下降，细小果肉颗粒更容易沉降或被过滤掉。
 
 <details markdown="1">
 <summary>English version — 21.2.3</summary>
 
-- **Pectinase** is an enzyme used to break down **pectin**.
-- **Why pectin traps the juice and makes it cloudy**: pectin is the **cement of the middle lamella** that sticks neighbouring cells together, and it is a polysaccharide that stays suspended in water, making the juice **cloudy and viscous**.
-- Using pectinase can:
-  - **Increase juice yield** — pectin is broken down → the "glue" between cells loosens and the tissue softens → pressing bursts more cells and releases more juice from the vacuoles
-  - **Make the juice clearer** — pectin is broken down → suspended particles lose their colloidal protection and settle, and viscosity falls → the juice clears and filters more easily
+- **Pectinase** is an enzyme that breaks down **pectin**.
+- **Pectin** is a polysaccharide in the layer between neighbouring plant cell walls, called the **middle lamella**. It helps the cells stick together. In juice, pectin makes the liquid thicker and helps keep small pieces of pulp suspended.
+- **More juice.** Breaking down pectin weakens the attachment between cells and softens the fruit tissue, so more juice comes out when the fruit is pressed.
+- **Clearer juice.** Once pectin is broken down, the juice is less viscous and small pieces of pulp can settle or be filtered out more easily.
 
 </details>
 
@@ -139,16 +137,17 @@ They reproduce rapidly. They contain plasmids that can carry genes. 还可写 Th
 
 官方 21.2 Core 4 要求 **"Investigate and describe the use of biological washing powders"**——所以除了背优点，还要能**设计并描述**一个比较实验。
 
-**实验设计（可直接抄进卷面）**：
+**实验设计示例**
 
 1. **布片 (cloth squares)**：同一材质（如棉布）、同一大小（如 5 cm × 5 cm），剪成若干片，编号。
 2. **涂污渍**：每片涂**同量、同一种**污渍——蛋白类（如 1 cm³ 蛋清 / 牛奶）**或**脂肪类（如 1 滴食用油），用玻璃棒涂成相同面积，晾干。
 3. **自变量（二选一）**：
    - **温度**：在 **20 ℃ / 40 ℃ / 60 ℃** 的水浴中洗，其余条件完全相同（同一品牌、同一种、同浓度洗衣粉）；
    - **洗衣粉种类**：**含酶洗衣粉 vs 不含酶（普通）洗衣粉**，同一温度（如 40 ℃）、同一浓度。
-4. **控制变量（必须逐条写出来）**：水量（如 100 cm³）、洗衣粉质量 / 浓度、洗涤时间（如 10 min）、搅动方式与速度（同一搅拌器、同一转速）、布片材质与大小、污渍种类与用量、水的 pH 与硬度。
+4. **控制变量。** 按题意选择要保持相同的条件，例如水量、洗衣粉浓度、洗涤时间、搅动方式和速度、布片材质与大小、污渍种类与用量，以及水的 pH 和硬度。
 5. **测因变量（去污程度）**：(i) 晾干后比较**污渍残留面积**（用方格纸描图数格子，得 mm²）；或 (ii) 与**标准灰度卡**比对，按 1–5 级**灰度评分**。两种都要在**同一光照条件**下判读。
 6. **重复与处理数据**：每个条件**重复 3 次**取平均；以自变量为横轴、去污程度（残留面积或评分）为纵轴作表 / 作图。
+7. **安全措施。** 处理洗衣液时戴护目镜，防止液体飞溅入眼。0610/63 O/N/24 第 1(c) 题的评分标准接受与实验相关的安全措施。
 
 | 变量类型 | 具体内容 |
 | :--- | :--- |
@@ -179,16 +178,17 @@ They reproduce rapidly. They contain plasmids that can carry genes. 还可写 Th
 
 Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological washing powders"**, so besides learning the advantages you must be able to **design and describe** a comparison experiment.
 
-**Experimental design (ready to copy into an exam)**:
+**Example investigation plan**
 
 1. **Cloth squares**: same fabric (e.g. cotton), same size (e.g. 5 cm × 5 cm), cut several and label them.
 2. **Add the stain**: put the **same amount of the same** stain on each square – a protein stain (e.g. 1 cm³ of egg white or milk) **or** a fat stain (e.g. 1 drop of cooking oil) – spread it over an equal area with a glass rod and let it dry.
 3. **Independent variable (choose one)**:
    - **Temperature**: wash in water baths at **20 ℃ / 40 ℃ / 60 ℃**, everything else identical (same brand, same type, same concentration of powder);
    - **Type of powder**: **biological (enzyme) powder vs non-biological powder**, at the same temperature (e.g. 40 ℃) and the same concentration.
-4. **Controlled variables (list them one by one)**: volume of water (e.g. 100 cm³), mass/concentration of powder, washing time (e.g. 10 min), method and speed of agitation (same stirrer, same setting), fabric and size of the cloth, type and amount of stain, pH and hardness of the water.
+4. **Controlled variables.** Choose relevant variables to keep the same, such as the volume of water, detergent concentration, washing time, method and speed of agitation, fabric and size of the cloth, type and amount of stain, and water pH and hardness.
 5. **Measure the dependent variable (cleanliness)**: (i) after drying, compare the **area of stain remaining** (trace the patch on graph paper and count squares → mm²); or (ii) compare with a **standard grey scale** and give a **score from 1 to 5**. Both must be judged under the **same lighting**.
 6. **Repeat and process the data**: **repeat each condition 3 times** and average; tabulate/plot cleanliness (remaining area or score) against the independent variable.
+7. **Safety.** Wear safety goggles to protect the eyes from splashes of washing solution. 0610/63 O/N/24 Q1(c) accepts a relevant safety precaution.
 
 | Variable type | Detail |
 | :--- | :--- |
@@ -206,6 +206,8 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 
 ### 21.2.5 🔹 乳糖酶 (Lactase) 生产无乳糖牛奶（Supplement）
 
+**水解（hydrolysis）**是一种利用水把分子分解成较小分子的反应。
+
 - **乳糖酶 (lactase)** 把乳糖（牛奶中的糖，一种**双糖**）水解为 **葡萄糖 (glucose)** 和 **半乳糖 (galactose)** 两种**单糖**。
 - 用途：生产 **无乳糖牛奶 (lactose-free milk)**，供 **乳糖不耐受 (lactose intolerant)** 的人饮用。
 
@@ -216,10 +218,12 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 3. **乳糖酶怎么解决**：生产时把乳糖酶加入牛奶 → 乳糖被**预先水解**成葡萄糖和半乳糖 → 这两种单糖**能被小肠直接吸收** → 到达大肠时已无乳糖可供细菌发酵 → **症状不出现**。
 4. **为什么这样处理更好**：酶是加在牛奶里的，喝的时候乳糖已经分解完，**不依赖人体自身产生乳糖酶**；同时**钙和蛋白质仍留在牛奶中**，不影响营养价值。
 
-- 方法（超纲拓展）：将乳糖酶固定在藻酸盐珠 (alginate beads) 上，牛奶流过时乳糖被分解——固定化的酶可**重复使用**，也不会混进产品里。
+- **工艺背景（超纲拓展）。** 有些加工方法把乳糖酶固定在藻酸盐珠（alginate beads）上，便于回收并重复使用。
 
 <details markdown="1">
 <summary>English version — 21.2.5</summary>
+
+**Hydrolysis** is a reaction that uses water to split a molecule into smaller molecules.
 
 - **Lactase** hydrolyses lactose (the sugar in milk, a **disaccharide**) into **glucose** and **galactose**, two **monosaccharides**.
 - Use: to produce **lactose-free milk** for people who are **lactose intolerant**.
@@ -231,7 +235,7 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 3. **How lactase solves it**: lactase is added to the milk during production → the lactose is **hydrolysed in advance** into glucose and galactose → these monosaccharides **can be absorbed directly by the small intestine** → by the time the milk reaches the large intestine there is no lactose left to be fermented → **the symptoms do not occur**.
 4. **Why this is the better solution**: the enzyme is added to the milk, so the lactose is already broken down by the time it is drunk – it does **not rely on the person making their own lactase**; and the **calcium and protein remain in the milk**, so the nutritional value is unchanged.
 
-- Method (Beyond syllabus): lactase is immobilised on alginate beads; as milk flows over the beads the lactose is broken down – immobilised enzymes can be **reused** and do not contaminate the product.
+- **Industrial background (Beyond syllabus).** Some processes immobilise lactase on alginate beads so the enzyme can be recovered and reused.
 
 </details>
 
@@ -245,32 +249,33 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 |------|---------------|
 | **温度 (Temperature)** | 微生物有最适生长温度；温度过高会杀死微生物，过低会减慢生长 |
 | **pH 值** | 微生物有最适 pH 值；偏离最适 pH 会抑制酶活性和生长 |
-| **氧气 (Oxygen)** | 好氧工艺：**有氧呼吸每分子葡萄糖释放的能量远多于无氧呼吸**，所以供氧才能让微生物快速生长、单位时间产物更多（青霉素等次级代谢产物合成也需要氧）。厌氧工艺（乙醇、面包）：必须**隔氧**，否则酵母改走有氧呼吸，乙醇产量骤降 |
-| **营养供应 (Nutrient supply)** | 微生物需要营养物质（糖、氮源等）来生长和合成产品 |
-| **废物产物 (Waste products)** | 废物积累会抑制微生物生长，需要定期清除 |
+| **氧气 (Oxygen)** | 生产青霉素时，供氧让真菌进行有氧呼吸，释放能量供生长使用。生产生物燃料乙醇时，酵母通过无氧呼吸产生乙醇 |
+| **养分供应 (Nutrient supply)** | 微生物需要养分来生长并形成产品 |
+| **废物 (Waste products)** | 废物积累会使环境变得不利于微生物生长。例如溶解的二氧化碳可能使 pH 下降 |
 
 #### 21.2.6.1 🔹 这些条件怎么控制？(How the conditions are controlled)
 
-官方要求的不只是「要控制什么」，还有「**怎样控制**」(describe **how** fermenters can be used / describe **and explain** the conditions)。答题必须写出 **装置或手段**，只写「保持在最适温度」不得分。
+21.2 Supplement 7 要求说出控制哪些条件，并说明控制的原因。题目问怎样控制时，把手段和相应条件连起来。0610/43 M/J/25 第 5(c)(iii) 题中，写出温度是一项得分点，说明用水套控温是另一项。
 
 | 条件 | 控制手段 (How it is controlled) |
 |------|-------------------------------|
-| **温度 (Temperature)** | 罐壁的 **水套 (water jacket)** 通 **冷水** 带走发酵产生的热（微生物呼吸放热，必须持续冷却），需要升温时改通温水或用加热器；罐内 **温度探针 (temperature probe/sensor)** 连续监测，信号回传给控制器自动开关阀门 |
-| **氧气 (Oxygen)** | 好氧工艺：从罐底通入 **无菌空气 (sterile air)**，同时用 **搅拌器 (stirrer/paddle)** 把气泡打散（有的罐另加 **气体分布器 sparger** 产生细小气泡——sparger 属**超纲拓展**，条文只要求"如何通气"），增大气液接触面积，使氧气溶入培养液；厌氧工艺（乙醇、面包面团）则 **密封、不通气** |
-| **pH** | 罐内 **pH 探针 (pH probe)** 连续监测，偏离最适 pH 时控制器 **自动滴加酸或碱**（如 HCl / NaOH） |
-| **养分 (Nutrient supply)** | 开始前配好培养基，发酵过程中 **定期补加培养液**（补糖源、氮源等），维持微生物生长与产物合成。→ 这种"边补料边收获"的方式叫 **补料分批 (fed-batch)**（超纲拓展）；课本说的 **分批培养 (batch culture)** 是**一次性投料、结束时一次收获**，两者别混 |
-| **产物/废物积累 (Waste products)** | **定期排出** 含废物的培养液或产物，避免废物抑制生长；长到一定程度后整罐 **收获 (harvest)**，即 **分批培养 (batch culture)（超纲拓展）**，然后清洗、灭菌、重新接种开始下一批 |
-| **无菌 (Aseptic conditions)（超纲拓展）** | 罐体、管道先 **灭菌 (sterilise)**，通入的空气经过滤除菌，防止杂菌与目标微生物竞争养分 |
+| **温度 (Temperature)** | 用温度计或探针监测温度。用 **水套 (water jacket)** 带走微生物呼吸产生的热 |
+| **氧气 (Oxygen)** | 好氧生产时通入无菌空气，用 **搅拌器 (stirrer)** 让氧气和养分分布更均匀。用酵母生产乙醇时，低氧条件有利于无氧呼吸 |
+| **pH** | 用 **pH 探针 (pH probe)** 监测，按需加入酸或碱，使 pH 保持在合适范围 |
+| **养分 (Nutrient supply)** | 由培养基提供碳源、氮源等养分，按工艺需要调整供应 |
+| **废物 (Waste products)** | 按需排出废物，例如从排气口排出多余的 CO₂ |
 
-> **产物类型决定通气与否**：对照下面的产品表——**青霉素** 由青霉菌（真菌，**好氧**）生产，必须 **通气 + 搅拌**；**乙醇（生物燃料）和面包** 利用酵母的 **无氧呼吸**，必须 **隔氧**。所以「氧气」这一条没有统一答案，要看生产的是什么产品。
+**防止污染。** 封闭罐体有助于减少杂菌进入。需氧的培养仍可从进气口通入无菌空气。0610/43 M/J/25 第 5(c)(iii) 题的评分标准接受用密闭罐体防止污染。
 
-**发酵罐生产的产品示例：**
+**工艺背景（超纲拓展）。** 分批培养（batch culture）在开始时提供培养基，结束时收获。补料分批（fed-batch）在培养过程中补充养分，通常在结束时收获。有些发酵罐用气体分布器（sparger）分散通入的空气。
 
-| 产品 | 使用的微生物 | 用途 |
-|------|-------------|------|
-| **胰岛素 (Insulin)** | 基因改造细菌 | 治疗糖尿病 |
-| **青霉素 (Penicillin)** | 青霉菌 (Penicillium fungus) | 抗生素，治疗细菌感染 |
-| **菌蛋白 (Mycoprotein)** | 真菌 | 高蛋白食品（如 Quorn） |
+**三个大规模生产实例。** 发酵罐让微生物在受控条件下大量生长。收集什么取决于微生物产生的产品。
+
+| 产品 | 怎样获得 | 用途 |
+|------|---------|------|
+| **胰岛素 (Insulin)** | 经基因改造的细菌生长时制造人胰岛素，随后收集并纯化胰岛素 | 治疗糖尿病 |
+| **青霉素 (Penicillin)** | 青霉菌生长并产生青霉素，随后从培养液中回收青霉素 | 抗生素，治疗细菌感染 |
+| **菌蛋白 (Mycoprotein)** | 真菌在发酵罐中生长，收集富含蛋白质的真菌菌体制成食品 | 高蛋白食品（如 Quorn） |
 
 ---
 
@@ -285,32 +290,33 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 |-----------|-------------------------------|
 | **Temperature** | Microorganisms have an optimum growth temperature; too high will kill them, too low will slow growth |
 | **pH** | Microorganisms have an optimum pH; deviation inhibits enzyme activity and growth |
-| **Oxygen** | Aerobic processes: **aerobic respiration releases far more energy per glucose molecule than anaerobic respiration**, so supplying oxygen allows rapid growth and a higher yield of product per unit time (the synthesis of secondary metabolites such as penicillin also needs oxygen). Anaerobic processes (ethanol, bread): the culture must be **sealed from air**, otherwise the yeast respires aerobically and the ethanol yield falls sharply |
-| **Nutrient supply** | Microorganisms need nutrients (sugar, nitrogen sources, etc.) for growth and product synthesis. Continuous topping-up while the vessel is running makes this a **fed-batch** process (beyond syllabus); textbook **batch culture** means **one batch of medium, harvested once at the end** – do not mix the two |
-| **Waste products** | Accumulation of waste products inhibits microbial growth and needs to be removed regularly |
+| **Oxygen** | In penicillin production, oxygen allows the fungus to respire aerobically and release energy for growth. Yeast makes ethanol for biofuels by anaerobic respiration. |
+| **Nutrient supply** | Microorganisms need nutrients for growth and product formation. |
+| **Waste products** | Waste products can build up and make conditions less suitable for growth. For example, dissolved carbon dioxide may lower the pH. |
 
 **21.2.6.1 🔹 How are these conditions controlled?**
 
-The syllabus asks not only **what** must be controlled but **how** fermenters are used to control it (describe **how** fermenters can be used; describe **and explain** the conditions). Marks are for the **apparatus or method**, so "keep the temperature at the optimum" alone scores nothing.
+For 21.2 Supplement 7, identify the condition and explain why it matters. When a question asks how it is controlled, name a method and link it to the condition. In 0610/43 M/J/25 Q5(c)(iii), naming temperature and describing a water jacket could earn separate marks.
 
 | Condition | How it is controlled |
 |-----------|----------------------|
-| **Temperature** | A **water jacket** around the vessel carries **cold water** to remove the heat produced by respiration (microbial growth releases heat, so cooling must be continuous); warm water or a heater is used if the vessel needs warming. A **temperature probe/sensor** inside the vessel monitors continuously and feeds back to a controller that opens and closes the valves |
-| **Oxygen** | Aerobic processes: **sterile air** is pumped in at the base of the vessel while a **stirrer (paddle)** breaks the air into small bubbles (some vessels add a **sparger** to make finer bubbles – the sparger is **beyond syllabus**; the statement only asks how air is supplied); this increases the surface area for gas exchange so oxygen dissolves in the culture. Anaerobic processes (ethanol, bread dough) are **sealed and not aerated** |
-| **pH** | A **pH probe** monitors continuously and, when the pH drifts from the optimum, the controller **automatically adds acid or alkali** (e.g. HCl / NaOH) |
-| **Nutrient supply** | The medium is made up at the start and **fresh culture medium is added periodically** during the fermentation (more sugar and nitrogen source) to keep growth and product synthesis going |
-| **Waste products** | Waste-containing medium or product is **run off periodically** so that waste does not inhibit growth; after a certain time the whole vessel is **harvested** — this is **batch culture (Beyond syllabus)** — then cleaned, sterilised and re-inoculated for the next batch |
-| **Aseptic conditions (Beyond syllabus)** | The vessel and pipework are **sterilised** first and the incoming air is filtered, so that contaminating microorganisms cannot compete for nutrients |
+| **Temperature** | A thermometer or probe monitors temperature. A water jacket can carry away heat from microbial respiration. |
+| **Oxygen** | Supply sterile air for aerobic production. Stirring distributes oxygen and nutrients through the culture. Low oxygen favours anaerobic respiration when yeast makes ethanol. |
+| **pH** | A pH probe monitors pH. Add acid or alkali as needed to keep it in a suitable range. |
+| **Nutrient supply** | The culture medium supplies nutrients such as a carbon source and a nitrogen source. The supply can be adjusted for the process. |
+| **Waste products** | Remove waste as needed, for example by venting excess carbon dioxide. |
 
-> **The type of product decides whether air is supplied.** Compare the product table below: **penicillin** is made by *Penicillium* (a fungus, **aerobic**), so air **and** stirring are needed; **ethanol (biofuel) and bread** rely on the **anaerobic** respiration of yeast, so the culture must be **kept sealed from air**. There is therefore no single answer for "oxygen" — it depends on the product.
+**Preventing contamination.** A closed vessel helps keep unwanted microorganisms out. An aerobic culture can still receive sterile air through an inlet. The mark scheme for 0610/43 M/J/25 Q5(c)(iii) accepts sealing the vessel to prevent contamination.
 
-**Examples of products made using fermenters:**
+**Industrial background (Beyond syllabus).** In batch culture, the culture medium is supplied at the start and the culture is harvested at the end. Fed-batch culture adds nutrients during growth and is usually harvested at the end. Some vessels use a sparger to disperse incoming air.
 
-| Product | Microorganism Used | Use |
-|---------|-------------------|-----|
-| **Insulin** | Genetically modified bacteria | Treatment of diabetes |
-| **Penicillin** | Penicillium fungus | Antibiotic, treats bacterial infections |
-| **Mycoprotein** | Fungus | High-protein food (e.g. Quorn) |
+**Examples of large-scale production.** A fermenter allows a large culture to grow under controlled conditions. The organism and the product determine what is collected.
+
+| Product | How it is made | Use |
+|---------|---------------|-----|
+| **Insulin** | Genetically modified bacteria make human insulin as they grow. The insulin is collected and purified. | Treatment of diabetes |
+| **Penicillin** | The fungus *Penicillium* grows and produces penicillin, which is recovered from the culture liquid. | Antibiotic, treats bacterial infections |
+| **Mycoprotein** | A fungus grows in the fermenter. The protein-rich fungal biomass is harvested and used as food. | High-protein food (e.g. Quorn) |
 
 ---
 
@@ -325,12 +331,25 @@ The syllabus asks not only **what** must be controlled but **how** fermenters ar
 
 </details>
 
-**自己试。** 发酵罐图上标出冷却水套和搅拌器。分别解释它们有什么用。
+**自己试。** 在下面的发酵罐切面图中，说出 A 和 B 各是什么，并解释它们的作用。
 
-<details>
+~~~text
+               ┌───────────────────┐
+               │         │         │
+         ┌─────┤         │         ├─────┐
+  A ·····│··▶  │~~~~~~~~~│~~~~~~~~~│     │
+         │     │     ────┴──── ◀···│·····│··· B
+         │     │                   │     │
+         │     └───────────────────┘     │
+         └───────────────────────────────┘
+~~~
+
+<details markdown="1">
 <summary>看答案</summary>
 
-**水套**带走微生物呼吸产生的热，使温度保持在适合酶工作的范围。**搅拌器**使罐内温度、养分或氧气分布更均匀。答哪一种分布要结合题目。
+**A 是冷却水套。** 它带走微生物呼吸产生的热，使温度保持在适合酶工作的范围。
+
+**B 是搅拌器。** 它使培养液的温度和养分分布更均匀。通气时，搅拌也帮助氧气均匀分布。
 
 </details>
 
@@ -381,7 +400,9 @@ The syllabus asks not only **what** must be controlled but **how** fermenters ar
 | **(c) 插入人类 DNA** | 使用 **DNA 连接酶 (DNA ligase)** 将人类 DNA 插入细菌质粒 DNA，形成 **重组质粒 (recombinant plasmid)** |
 | **(d) 将重组质粒插入细菌** | 重组质粒进入细菌。考纲只要求说明这一步。 |
 | **(e) 细菌增殖** | 含有重组质粒的细菌通过 **二分裂 (binary fission)** 增殖，大量繁殖，重组质粒随之复制 |
-| **(f) 表达人类基因** | 细菌表达人类基因，**生产人类蛋白质**（如胰岛素） |
+| **(f) 表达人类基因** | 细菌利用该基因携带的信息，**生产人类蛋白质**（如胰岛素） |
+
+**基因表达（gene expression）**是利用基因中的信息产生具有功能的产物。本例的产物是人类蛋白质。
 
 **分清两种酶的作用。**
 
@@ -415,7 +436,9 @@ Using **bacterial production of a human protein** as an example:
 | **(c) Insertion of human DNA** | Use **DNA ligase** to join the human DNA into the bacterial plasmid DNA, forming a **recombinant plasmid** |
 | **(d) Insertion of recombinant plasmids into bacteria** | The recombinant plasmids are introduced into bacteria. |
 | **(e) Multiplication of bacteria** | Bacteria containing the recombinant plasmid multiply by **binary fission**, producing many copies of the plasmid |
-| **(f) Expression of the human gene** | Bacteria express the human gene and **produce the human protein** (e.g. insulin) |
+| **(f) Expression of the human gene** | Bacteria use the information in the human gene to **make the corresponding protein**, for example insulin |
+
+**Gene expression** is the use of information in a gene to make a functional product. In this example, the product is a human protein such as insulin.
 
 **Distinguish the two enzymes.**
 
@@ -441,56 +464,60 @@ In 0610/42 M/J/25 Q3(b)(ii), credit was given for checking whether offspring inh
 
 ### 21.3.4 🔹 基因改造作物的优点与缺点（Supplement）
 
-以 **大豆 (soya)、玉米 (maize)、水稻 (rice)** 为例：
-
-条文动词是 **Discuss**（Paper 4 通常 4 分），所以**每一条都要走完"断言 → 机制 → 因此的后果"**，只写左边那半句"减少农药使用"通常只给 1 分。
+| 作物和性状 | 可能的优点 | 可能的缺点或限制 |
+|---|---|---|
+| **抗除草剂大豆（soya）** | 使用相应除草剂清除杂草时，大豆仍能生长，与杂草争夺光、水和矿质离子的竞争减少 | 如果大豆与可杂交的野生近缘种发生异花传粉，后代可能继承抗性，变得难以用同一种除草剂控制 |
+| **抗虫玉米（maize）** | 虫害减少，产量可能提高，也可能少用针对该害虫的杀虫剂 | 如果有抗性的害虫历经多代存活、繁殖，这一性状的防虫效果可能下降 |
+| **黄金大米（含较多 β-胡萝卜素的水稻，rice）** | 人体可把米粒中的 β-胡萝卜素转化为维生素 A，有助于膳食中摄入不足的人群补充维生素 A | 营养效益取决于有需要的人能否获得并食用足量的大米 |
 
 | 优点 (Advantages) | 展开：为什么是优点 → 因此… |
 |-------------------|---------------------|
-| **提高产量** | 抗虫、抗除草剂 → 虫害与杂草的竞争减少 → 更多光合产物进入籽粒 → **因此单位面积产量更高** |
-| **减少农药使用** | 作物自身抗虫 → 喷药次数减少 → 农药流入水体与土壤的量减少 → **因此对水生生物和非靶标昆虫的伤害减轻，食品残留也降低** |
-| **改善营养价值** | 插入合成 β-胡萝卜素的基因 → 米粒中积累维生素 A 的前体 → **因此以大米为主食的人群可减少维生素 A 缺乏（夜盲、免疫力下降）** |
+| **提高产量** | 抗虫性可减少取食损伤。种植抗除草剂作物时，除草可减轻对光、水和矿质离子的竞争。这两种情况都可能提高产量 |
+| **减少杀虫剂使用** | 作物自身抗虫，可能少用针对该害虫的杀虫剂，从而减少杀虫剂流入水体，也减少其他生物接触到杀虫剂的机会 |
+| **改善营养价值** | 作物中某种营养成分或其前体的含量可以提高，例如黄金大米中的 β-胡萝卜素 |
 | **提高抗逆性（应用例子）** | 转入抗旱/抗盐基因 → 在干旱或盐渍的边际土地上也能生长 → **因此可扩大可耕地面积** |
 | **降低生产成本** | 农药与劳动力投入减少 → **因此单位产品的成本下降** |
 | **解决粮食短缺** | 单产提高 → 同样面积能供养更多人口 → **因此缓解粮食压力** |
 
 | 缺点 (Disadvantages) | 展开：为什么是缺点 → 因此… |
 |-------------------|---------------------|
-| **可能引起过敏反应** | 转入的基因来自其他物种 → 它编码的蛋白对人体可能是**新的过敏原** → **因此部分人食用后可能出现过敏** |
-| **基因流动到野生近缘种** | 花粉传播到野生近缘种 → 杂交后代获得抗性基因 → **因此出现难以用除草剂清除的"超级杂草"** |
-| **降低生物多样性** | 大面积单一种植同一品种 → 田间遗传背景高度一致 → **因此一旦出现新病虫害，可能大面积同时失收** |
+| **可能引起过敏反应** | 作物新表达的蛋白质可能是某些人的过敏原 |
+| **基因流动到野生近缘种** | 作物与可杂交的野生近缘种发生异花传粉时，后代可能继承改造性状。若继承了除草剂抗性，可能更难用该除草剂控制 |
+| **作物遗传变异减少** | 大面积只种同一种品种，作物的遗传背景较一致。若出现该品种易受的新病虫害，可能造成大面积减产 |
 | **伦理问题** | 有些人认为跨物种转移基因"违背自然"、或担心对生命被"改造"缺少知情同意 → **因此引发公众反对与监管争议** |
 | **种子成本** | 有些 GM 种子更贵，或农户要购买新一季的种子，成本可能增加。 |
 
-**讨论题**：若题目同时问利弊，分别写出符合题目情境的优点和缺点。0610/43 O/N/24 Q6(c) 共 4 分，单写一面最多 3 分。
+题目用 **Discuss** 问利弊时，结合给出的性状或情境写出双方要点。0610/43 O/N/24 第 6(c) 题共 4 分，每一方面最多得 3 分。
 
 ---
 
 <details markdown="1">
 <summary>English version — 21.3.4</summary>
 
-Using **soya, maize, and rice** as examples:
-
-The command word is **Discuss** (usually 4 marks on Paper 4), so **every point must run "assertion → mechanism → therefore the consequence"**. Writing only the left-hand half ("reduced pesticide use") normally earns 1 mark.
+| Crop and trait | Possible advantage | Possible drawback or limitation |
+|---|---|---|
+| **Herbicide-tolerant soya** | A matching herbicide can control weeds while the crop survives. Soya plants face less competition for light, water and mineral ions. | If the crop cross-pollinates with a compatible wild relative, the offspring may inherit the tolerance and become harder to control with that herbicide. |
+| **Insect-resistant maize** | Less feeding damage can increase yield and reduce the need for insecticides against the target pest. | If resistant pests survive and reproduce over several generations, the trait may become less effective at controlling them. |
+| **Golden Rice (rice rich in β-carotene)** | The body converts β-carotene in the grain into vitamin A, which can help improve intake where diets contain too little vitamin A. | The nutritional benefit depends on the rice reaching the people who need it and being eaten in sufficient amounts. |
 
 | Advantage | Development: why it is an advantage → therefore… |
 |------------|---------------|
-| **Increased yield** | Pest and herbicide resistance → less competition from insects and weeds → more photosynthetic product goes into the grain → **therefore the yield per hectare is higher** |
-| **Reduced pesticide use** | The crop is itself insect-resistant → fewer sprays → less pesticide running into water and soil → **therefore less harm to aquatic life and non-target insects, and less residue in food** |
-| **Improved nutritional value** | Genes for β-carotene synthesis are inserted → vitamin A precursors accumulate in the grain → **therefore populations living mainly on rice suffer less vitamin A deficiency (night blindness, weaker immunity)** |
+| **Increased yield** | Insect resistance can reduce feeding damage. In a herbicide-tolerant crop, weed control can reduce competition for light, water and mineral ions. Both can help improve yield. |
+| **Reduced insecticide use** | An insect-resistant crop may need fewer insecticide sprays against the target pest. This can reduce insecticide runoff and exposure of non-target organisms. |
+| **Improved nutritional value** | A crop can contain more of a nutrient or nutrient precursor, for example β-carotene in Golden Rice. |
 | **Increased stress tolerance (application example)** | Drought- or salt-tolerance genes → the crop can grow on marginal land → **therefore the area of usable farmland increases** |
 | **Lower production costs** | Less pesticide and less labour → **therefore the cost per unit of produce falls** |
 | **Addressing food shortages** | Higher yield per hectare → the same area feeds more people → **therefore pressure on food supply is reduced** |
 
 | Disadvantage | Development: why it is a disadvantage → therefore… |
 |------------|---------------|
-| **Possible allergic reactions** | The inserted gene comes from another species → the protein it codes for may be a **new allergen** → **therefore some people may react allergically** |
-| **Gene flow to wild relatives** | Pollen spreads to wild relatives → the hybrids inherit the resistance gene → **therefore "superweeds" appear that are hard to kill with herbicide** |
-| **Reduced biodiversity** | Large areas are planted with a single variety → the genetic background in the field is uniform → **therefore a new pest or disease could destroy the whole crop at once** |
+| **Possible allergic reactions** | A protein newly produced by the crop could be an allergen for some people. |
+| **Gene flow to wild relatives** | If a crop cross-pollinates with a compatible wild relative, some offspring may inherit the trait. Herbicide tolerance could make them harder to control with that herbicide. |
+| **Reduced crop genetic variation** | Growing one variety over a large area makes the crop more genetically uniform. A new pest or disease to which that variety is susceptible can cause widespread losses. |
 | **Ethical concerns** | Some people regard moving genes between species as "unnatural", or object that life is being "engineered" without consent → **therefore public opposition and regulatory disputes arise** |
 | **Seed costs** | Some GM seeds can cost more, or may need to be bought again for the next crop. |
 
-**Discussion questions:** give relevant advantages and disadvantages when both are requested. In 0610/43 O/N/24 Q6(c), either side could earn up to three of the four marks.
+For **Discuss**, give relevant points on both sides when asked for advantages and disadvantages. Use the trait or situation in the question. In 0610/43 O/N/24 Q6(c), either side could earn up to three of the four marks.
 
 ---
 
@@ -518,9 +545,8 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 │   ├── 果胶酶 → 果汁产量提高、更清澈
 │   ├── 生物洗衣粉 → 蛋白酶、脂肪酶去污；探究：改变水温，或在其他成分相同时改变有无酶，比较残留污渍
 │   ├── 乳糖酶 → 无乳糖牛奶（Supplement）
-│   ├── 发酵罐 → 控制温度、pH、氧气、营养、废物
-│   │   └── 怎么控制：水套/探针控温、搅拌+无菌空气、pH 探针加酸碱、补料、分批收获
-│   │       └── 产品：胰岛素、青霉素、菌蛋白
+│   ├── 发酵罐 → 控制温度、pH、氧气、养分、废物
+│   │   └── 微生物在受控条件下生长 → 收集胰岛素、青霉素或富含蛋白质的真菌菌体
 └── 21.3 基因改造 (Genetic Modification)
     ├── 定义：移除、改变或插入基因
     ├── 示例：细菌产人蛋白、抗除草剂、抗虫、改善营养
@@ -528,8 +554,8 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
     │   限制酶切割 → 黏性末端 → DNA 连接酶 → 重组质粒 → 插入细菌 → 表达
     ├── 为何先繁育多代：核实目标性状能否遗传和表达，检查产量、品质和意外表现
     └── 优缺点（Supplement）：
-        ├── 优点：高产、少农药、营养好、抗逆
-        └── 缺点：健康未知、过敏、基因流动、生物多样性降低、伦理问题
+        ├── 优点：产量可能提高、少用某些杀虫剂、改善营养、提高抗逆性
+        └── 可能的缺点：过敏、基因流动、作物遗传变异减少、伦理问题、种子成本增加
 ```
 
 ---
@@ -541,7 +567,7 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 *   **细菌在生物技术中的优势**：
     *   **关键词**：rapid reproduction rate, produce complex molecules, contain plasmids (Supplement), few ethical concerns。
     *   **答案要点**：繁殖速度快，能大量生产产品；能产生复杂的分子（如抗生素）；含有质粒，便于进行基因改造；伦理争议少。
-    *   **（超纲拓展·机制解释）遗传密码通用**：细菌能表达插入的人类基因，是因为**遗传密码在不同生物间通用**。但这一点**不在** 21.1 Supplement 2 的 `limited to` (a)(b) 清单内（官方只限"伦理问题少"与"含质粒"），所以**不要把它当官方关键词背**；它的用处是解释 21.3.3(f)「expression in bacteria of the human gene」。
+    *   **真题给分例子。** 0610/43 O/N/24 第 6(b)(v) 题还接受「细菌与其他生物共享遗传密码」。这有助于解释细菌能制造人类蛋白质。21.1 列举的理由是繁殖快、能制造复杂分子、伦理顾虑少和含有质粒。
 *   **面包制作**：
     *   **关键词**：Yeast (Saccharomyces cerevisiae), anaerobic respiration, carbon dioxide (CO₂)。
     *   **答案要点**：酵母菌在无氧条件下，利用糖进行无氧呼吸，产生二氧化碳气体，使面团膨胀。
@@ -566,7 +592,7 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 *   **Advantages of bacteria in biotechnology**:
     *   **Keywords**: rapid reproduction rate, produce complex molecules, contain plasmids (Supplement), few ethical concerns.
     *   **Answer points**: they reproduce rapidly, so large quantities of product can be made; they can make complex molecules (e.g. antibiotics); they contain plasmids, which makes genetic modification easier; there are few ethical concerns.
-    *   **(Beyond syllabus – mechanism only) A universal genetic code**: bacteria can express an inserted human gene because the genetic code is shared across organisms. This is **not** in the 21.1 Supplement 2 list (`limited to` (a) few ethical concerns and (b) plasmids), so **do not learn it as an official keyword**; its use is to explain 21.3.3(f) "expression in bacteria of the human gene".
+    *   **Past-paper answer.** 0610/43 O/N/24 Q6(b)(v) also accepts that bacteria share a genetic code with other organisms. This helps explain how bacteria can make a human protein. For the reasons listed in syllabus 21.1, learn rapid reproduction, production of complex molecules, few ethical concerns and the presence of plasmids.
 *   **Bread-making**:
     *   **Keywords**: Yeast (Saccharomyces cerevisiae), anaerobic respiration, carbon dioxide (CO₂).
     *   **Answer points**: under anaerobic conditions yeast respires anaerobically using sugar, producing carbon dioxide gas, which makes the dough rise.
@@ -598,11 +624,11 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 *   **关键概念**：Vector (plasmid), Restriction enzyme, DNA ligase, Sticky ends, Recombinant DNA。
 *   **转基因作物的应用**：
     *   **关键词**：Herbicide resistance, pest resistance (e.g., Bt toxin), increased yield, improved nutritional qualities (e.g., Golden Rice)。
-    *   **答案要点**：抗除草剂、抗虫害、增加产量、改善营养品质（如黄金大米增加维生素A）。
+    *   **答案要点**：抗除草剂、抗虫害、增加产量、改善营养品质（如黄金大米含有 β-胡萝卜素，它是维生素 A 的前体）。
 *   **细菌在基因工程中的优势**：
     *   **关键词**：Contain plasmids, rapid reproduction。
     *   **答案要点**：含质粒（理想载体）、繁殖快、伦理争议少。
-    *   **（超纲拓展·机制解释）遗传密码通用**：同上——细菌能"读"人类基因，靠的是遗传密码通用；本条不属官方关键词，只作机制解释。
+    *   遗传密码通用的真题用法见附录 B.1。
 
 <details markdown="1">
 <summary>English version — Appendix B.2 Genetic Modification 基因改造</summary>
@@ -622,47 +648,36 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 *   **Advantages of bacteria in genetic engineering**:
     *   **Keywords**: contain plasmids, rapid reproduction.
     *   **Answer points**: they contain plasmids (ideal vectors), reproduce rapidly, and raise few ethical concerns.
-    *   **(Beyond syllabus – mechanism only) A universal genetic code**: as above – bacteria can "read" a human gene because the genetic code is shared; not an official keyword, only an explanation.
+    *   See Appendix B.1 for the past-paper answer about the shared genetic code.
 
 </details>
 
 ### 附录 B.3 工业发酵罐 (Industrial Fermenter)
-*   **控制的**条件**及原因**：
-    *   **关键词**：Temperature, pH, oxygen, nutrient supply, aseptic conditions（超纲拓展）。
-    *   **答案要点**：
-        *   **Temperature**：控制温度在最适范围，防止酶失活；发酵过程产热，需冷却。
-        *   **pH**：维持最适pH，防止酶变性。
-        *   **Oxygen**：根据需要提供充足氧气（好氧发酵）或无氧环境（厌氧发酵）。
-        *   **Nutrients**：提供足量碳源、氮源等，保证微生物生长和产物合成。
-        *   **Aseptic conditions（超纲拓展）**：防止杂菌污染，避免与目标微生物竞争营养或产生有害物质。
-*   **怎么控制（条件 → 手段，见 21.2.6.1）**：
-    *   **Temperature**：水套 (water jacket) 通冷水冷却 + 温度探针反馈控制加热/冷却。
-    *   **Oxygen**：罐底通无菌空气 + 搅拌器 (stirrer) 打散气泡（sparger）；厌氧产品（乙醇、面包）密封隔氧。
-    *   **pH**：pH 探针 + 自动滴加酸/碱。
-    *   **Nutrients**：定期补加培养液（碳源、氮源）。
-    *   **Waste products**：定期排出；分批培养 (batch) 到一定时间整罐收获 (harvest)。
-    *   **通气与否由产物决定**：青霉素（真菌，好氧）→ 通气；乙醇 / 面包（酵母厌氧）→ 隔氧。
+
+| 条件 | 手段与目的 |
+|---|---|
+| **Temperature** | 用探针监测，水套带走呼吸产生的热，使温度适合酶工作 |
+| **pH** | 用探针监测，按需加酸或碱，使 pH 保持在适合酶工作的范围 |
+| **Oxygen** | 生产青霉素时通入无菌空气，支持有氧呼吸。生产乙醇时限制供氧，以利于无氧呼吸 |
+| **Nutrient supply** | 培养基供应碳源、氮源等，使微生物能生长并形成产品 |
+| **Waste products** | 按需排出废物，避免积累使培养条件变差 |
+
+罐体封闭有助于防止杂菌污染。评分示例见 21.2.6.1。
 
 ---
 
 <details markdown="1">
 <summary>English version — Appendix B.3 Industrial Fermenter 工业发酵罐</summary>
 
-*   **Conditions controlled and the reasons for controlling them**:
-    *   **Keywords**: temperature, pH, oxygen, nutrient supply, aseptic conditions (Beyond syllabus).
-    *   **Answer points**:
-        *   **Temperature**: keep the temperature at the optimum so that enzymes are not denatured; fermentation produces heat, so cooling is needed.
-        *   **pH**: maintain the optimum pH to prevent enzyme denaturation.
-        *   **Oxygen**: supply oxygen for aerobic fermentation, or keep the conditions anaerobic for anaerobic fermentation.
-        *   **Nutrients**: supply enough carbon and nitrogen sources for microbial growth and product synthesis.
-        *   **Aseptic conditions (Beyond syllabus)**: prevent contamination by unwanted microorganisms, which would compete for nutrients or produce harmful substances.
-*   **How the conditions are controlled (condition → method, see 21.2.6.1)**:
-    *   **Temperature**: a water jacket carrying cold water, plus a temperature probe that feeds back to the heating/cooling system.
-    *   **Oxygen**: sterile air pumped in at the base + a stirrer (and sparger) to disperse the bubbles; anaerobic products (ethanol, bread) are sealed from air.
-    *   **pH**: a pH probe + automatic addition of acid/alkali.
-    *   **Nutrients**: fresh culture medium added periodically (carbon and nitrogen sources).
-    *   **Waste products**: removed periodically; in batch culture the whole vessel is harvested.
-    *   **Aeration depends on the product**: penicillin (fungus, aerobic) → aerated; ethanol / bread (yeast, anaerobic) → sealed from air.
+| Condition | Method and purpose |
+|---|---|
+| **Temperature** | Monitor with a probe and use a water jacket to carry away heat from respiration, keeping the temperature suitable for enzymes |
+| **pH** | Monitor with a probe and add acid or alkali as needed to maintain a suitable pH for enzymes |
+| **Oxygen** | Supply sterile air for aerobic respiration in penicillin production. Limit oxygen for anaerobic respiration in ethanol production |
+| **Nutrient supply** | The medium supplies nutrients such as carbon and nitrogen sources for growth and product formation |
+| **Waste products** | Remove waste as needed to prevent it from building up and making conditions less suitable |
+
+A closed vessel helps prevent contamination. See 21.2.6.1 for a marking example.
 
 ---
 
@@ -672,6 +687,7 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 > **常用定义（非考纲条文）**：biotechnology 生物技术 - The use of living organisms to produce products that are useful to humans。
 > 官方 Topic 21 没有给"生物技术"下定义的条文（21.1 Core 1 只说细菌有用），此定义供理解用。
 *   **Genetic modification (GM)**: 基因改造 - Changing the genetic material of an organism by removing, changing or inserting individual genes。
+*   **Gene expression（基因表达）** is the use of information in a gene to make a functional product such as a protein.
 *   **Transgenic organism**: 转基因生物（术语补充，非条文用词） - An organism that contains DNA from another organism。
 *   **Recombinant DNA**: 重组DNA - DNA that contains genetic material from different sources。
 *   **Plasmid**: 质粒 - A small, circular piece of extra-chromosomal DNA found in bacteria。
@@ -682,8 +698,9 @@ The command word is **Discuss** (usually 4 marks on Paper 4), so **every point m
 *   **Recombinant plasmid**: 重组质粒 - A plasmid into which foreign DNA has been inserted。
 *   **Mycoprotein**: 菌蛋白 - Protein from fungal cells used as a high-protein food (e.g. Quorn)。
 *   **Biofuel**: 生物燃料 - Fuel made from biological material (e.g. ethanol from yeast fermentation)。
-*   **Pectin**: 果胶 - A polysaccharide in the middle lamella of plant cell walls; it makes fruit juice cloudy and traps juice in the tissue。
+*   **Pectin（果胶）** is a polysaccharide in the layer between neighbouring plant cell walls. It thickens fruit juice and helps keep small pieces of pulp suspended.
 *   **Lactose**: 乳糖 - The disaccharide sugar in milk, hydrolysed by lactase to glucose and galactose。
+*   **Hydrolysis（水解）** is a reaction that uses water to split a molecule into smaller molecules.
 *   **Fermenter**: 发酵罐 - A vessel used to grow microorganisms on a large scale under controlled conditions。
 *   **Pectinase**: 果胶酶 - An enzyme that breaks down pectin, used in fruit juice production to release more juice and make it clearer。
 *   **Lactase**: 乳糖酶 - An enzyme that breaks down lactose into glucose and galactose, used to produce lactose-free milk。

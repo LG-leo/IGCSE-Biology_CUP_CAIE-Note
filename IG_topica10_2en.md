@@ -18,8 +18,9 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 
 ### 10.1.1 Pathogens and Transmissible Diseases
 
-- A **pathogen** is a disease‑causing organism. The four types of pathogens you need to know are **viruses**, **bacteria**, **fungi**, and **protoctists**. Viruses are not considered living organisms because they cannot carry out all seven life processes independently — they must invade a host cell to reproduce.
+- A **pathogen** is a disease-causing organism. Examples include **viruses**, **bacteria**, **fungi** and **protoctists**. Viruses need a host cell to reproduce (see Topic 1).
 - A **transmissible disease** is a disease in which the pathogen can be passed from one host to another.
+- A **host** is an organism in or on which a pathogen lives and may reproduce. A **vector** is a living organism that carries a pathogen from one host to another, such as a mosquito carrying the parasite that causes malaria.
 
 **Modes of transmission:**
 - **Direct contact**: including through blood and other body fluids (e.g. HIV, hepatitis B)
@@ -30,7 +31,7 @@ This document is written strictly according to the **CAIE 2026–2028 syllabus**
 | Method | How it controls disease spread |
 | :--- | :--- |
 | **Clean water supply** | Prevents the transmission of water‑borne diseases (e.g. cholera, typhoid) by removing pathogenic microorganisms from drinking water. This interrupts the faecal‑oral route of infection. |
-| **Hygienic food preparation** | (1) **Cooking thoroughly (heat)** kills pathogens in the food (e.g. *Salmonella*, *Campylobacter*) – this is the only step that actually **kills** them; (2) **refrigeration, covering and keeping raw and cooked food apart** do **not** kill pathogens – they only **slow down their reproduction** and prevent **cross-contamination** (e.g. juices from raw meat dripping onto cooked food). Both are needed to prevent food‑borne infection. |
+| **Hygienic food preparation** | **Thorough cooking** kills many pathogens present in food. **Refrigeration** slows their growth. **Covering food** and **keeping raw and cooked food apart** reduce contamination, for example by keeping juices from raw meat away from cooked food. |
 | **Good personal hygiene** | Hand‑washing removes pathogens from hands before they can be transferred to the mouth, nose or eyes, breaking the chain of transmission. |
 | **Waste disposal** | Proper disposal of household and garden waste eliminates breeding sites for vectors (e.g. flies, rats) that carry pathogens. |
 | **Sewage treatment** | (1) **Removing/killing pathogens** → stops pathogens in the treated water from reaching water sources (directly relevant to disease spread, e.g. cholera, typhoid); (2) **removing nutrients** (nitrates, phosphates) → prevents **eutrophication** of the water it is released into (algal blooms, oxygen depletion) – an **environmental** benefit, **not** a reason why disease spread is reduced. |
@@ -41,21 +42,19 @@ All these methods are essential components of public health strategies to reduce
 
 **Body defences (physical barriers / chemical barriers / cells):**
 
-> The 0610 statement for 10.1 Core 4 asks only for skin, hairs in the nose, mucus, stomach acid and white blood cells. The first four are **non-specific** physical or chemical barriers that act **before** the pathogen enters the body; white blood cells are **cellular** defences – phagocytosis is still non-specific, but **lymphocyte antibody production is specific (third line) immunity** (see 10.1.4–10.1.6).
+> 10.1 Core 4 lists skin, hairs in the nose, mucus, stomach acid and white blood cells. The first four provide **non-specific barriers**, including at body surfaces and inside the digestive tract. White blood cells provide cellular defences. Phagocytosis is non-specific, while lymphocytes produce antibodies specific to particular antigens.
 
 | Defence | Type | Mechanism |
 | :--- | :--- | :--- |
 | **Skin** | physical barrier (non-specific) | The outer layer of dead cells is tough and impermeable, preventing pathogen entry. Cuts and grazes can breach this barrier. |
 | **Hairs in the nose** | physical barrier (non-specific) | Trap larger dust particles and pathogens before they can enter the respiratory system. |
-| **Mucus** | physical barrier (non-specific) | A sticky substance lining the trachea and bronchi (produced by goblet cells). It traps pathogens and particles. Cilia then waft the mucus upwards to the throat, where it is swallowed or coughed out. |
-| **Stomach acid** | chemical barrier (non-specific) | Hydrochloric acid (HCl) in the stomach kills most ingested pathogens due to the very low pH (≈2). |
+| **Mucus** | non-specific barrier | Sticky mucus physically traps pathogens and particles. Cilia move it towards the throat, where it is swallowed or coughed out. Secretions can also contain antimicrobial substances. |
+| **Stomach acid** | chemical barrier (non-specific) | Hydrochloric acid (HCl) makes conditions in the stomach very acidic, killing many ingested pathogens. |
 | **White blood cells** | cellular: **phagocytes non-specific**; **lymphocytes specific (third line)** | Phagocytes carry out phagocytosis – they engulf and digest pathogens non-specifically; lymphocytes produce specific antibodies that bind to antigens on pathogens (a **specific** immune response, i.e. third line defence, not a first line physical/chemical barrier). |
 
-**The four steps of phagocytosis (skip the vesicle and the lysosome and the answer is incomplete)**:
-1. The phagocyte moves towards the pathogen by **chemotaxis** and puts out **pseudopodia** to surround it;
-2. The pathogen is taken into the cell inside a **vesicle (phagosome)**;
-3. A **lysosome** in the cell **fuses** with the vesicle and pours its hydrolytic enzymes into it;
-4. The pathogen is **digested by the enzymes** and the remains are expelled from the cell.
+**Phagocytosis**: a phagocyte surrounds and engulfs a pathogen, then digests it using enzymes. If asked about antibody production, identify lymphocytes and explain that the antibodies bind to specific antigens (10.1.4).
+
+**Past-paper wording**: 0610/42 F/M/21 Q5(b)(i) accepted **mucus** and **stomach acid** as chemical barriers. 0610/42 F/M/19 Q6(b)(ii) also accepted **mucus** as a mechanical barrier. For a question about how mucus protects the body, describe its trapping action.
 
 ### 10.1.4 Antigens, Antibodies, and Specificity (Supplement)
 
@@ -71,7 +70,7 @@ All these methods are essential components of public health strategies to reduce
 **Active immunity** is defence against a pathogen by **antibody production in the body**.
 
 - It is gained **after an infection** by a pathogen OR **by vaccination**.
-- Lymphocytes produce specific antibodies against the pathogen's antigens and also produce **memory cells** that remain in the blood for long periods (often a lifetime).
+- Lymphocytes produce specific antibodies against the pathogen's antigens. Some lymphocytes become long-lived **memory cells** that can respond on later exposure to the same antigen.
 - On re-encounter with the same pathogen, memory cells respond **rapidly and strongly**, so large quantities of antibodies are produced quickly.
 
 **Why the response to a second encounter is faster and stronger (give the chain, not just the conclusion)**:
@@ -82,26 +81,28 @@ All these methods are essential components of public health strategies to reduce
 
 | Feature | Primary response | Secondary response |
 | :--- | :--- | :--- |
-| Source of antibody | the few lymphocytes selected by the antigen for the first time | the **memory cells** left by the first exposure |
-| Speed | slow (days to 1–2 weeks) | fast (within 1–2 days) |
-| Peak antibody level | low | much higher (several to many times the primary level) |
-| Duration | short | long |
-| Outcome | symptoms usually appear (illness) | usually no symptoms or only mild ones (pathogen removed before it causes disease) |
-- Active immunity is **long‑lasting**.
+| Source of antibody | antibody-secreting cells produced after lymphocytes are first activated | antibody-secreting cells formed when **memory cells** divide and differentiate |
+| Speed | slower to rise | rises more quickly |
+| Peak antibody level | lower | higher |
+| Duration | usually shorter | usually longer |
+| Outcome | the pathogen has more time to multiply before antibody concentration rises | faster defence can reduce the chance or severity of illness |
+- Active immunity can give **long-term protection**. Its duration varies with the pathogen or vaccine.
 
 ### 10.1.6 Vaccination (Supplement)
 
 Vaccination is a method of inducing active immunity without the person suffering from the actual disease.
 
 **The vaccination process:**
-1. **Weakened pathogens** or their **antigens** are introduced into the body (via injection or oral drops).
+1. **Weakened pathogens** or their **antigens** are introduced into the body. For example, the MS for 0610/42 F/M/21 Q5(a)(iii) also accepts killed (inactivated) pathogens.
    - **How an attenuated vaccine triggers immunity**: attenuation reduces the pathogen’s ability to cause disease. Lymphocytes can still recognise the vaccine antigens, leading to antibody production and the formation of memory cells.
 2. The antigens **stimulate an immune response** by lymphocytes.
 3. Lymphocytes produce **specific antibodies** that are complementary to the antigens.
-4. **Memory cells** are produced that remain in the blood.
+4. **Memory cells** are produced and can persist in the body.
 5. On future exposure to the actual pathogen, memory cells trigger a **rapid and strong** secondary response — producing large numbers of antibodies before the pathogen can cause illness.
 
-**Role of vaccination in controlling disease spread**: If a large proportion of the population is vaccinated (**herd immunity**), the pathogen cannot easily spread, because there are fewer susceptible hosts. This protects even those who are not vaccinated.
+**Role of vaccination in controlling disease spread**: When vaccination leaves fewer susceptible hosts, the pathogen spreads less easily. This can also protect unvaccinated people through **herd immunity**.
+
+**Worked graph interpretation (0610/42 F/M/21 Q5(a)(ii), Fig. 5.1)**. Read each curve against its own vertical axis. Between 1980 and 1990, vaccination coverage rose from about **58% to 84%**, while confirmed cases fell from **140 000 to 14 000**. Coverage rose until about 1995 and then fluctuated. The number of cases fell steeply before 1995 and was much lower and fairly stable from about 2000. For *describe*, give the relationship, the trend in each series and a numerical comparison with years and units.
 
 ### 10.1.7 Passive Immunity (Supplement)
 
@@ -114,16 +115,13 @@ Vaccination is a method of inducing active immunity without the person suffering
 
 **Natural passive immunity:**
 - **Across the placenta**: maternal antibodies (mainly IgG) pass into the fetus’s blood during pregnancy, providing protection for the first few months after birth.
-- **In breast milk (colostrum)**: the first milk produced after birth contains high concentrations of antibodies (mainly IgA), which protect the infant’s gut from pathogens.
+- **In breast milk**: breast milk, including the first milk produced after birth (colostrum), supplies antibodies that help protect the infant against pathogens, especially in the gut.
 
 **Key features of passive immunity:**
 - Provides **immediate** but **temporary** protection (antibodies are eventually broken down and not replaced).
-- **Memory cells are NOT produced** — therefore, once the antibodies are broken down, the individual is no longer immune.
-- The transferred antibodies are gradually broken down. Passive immunisation itself produces no memory cells, so its protection is short-lived.
+- **Memory cells are not produced by passive immunisation**. Protection from the transferred antibodies fades as they are broken down.
 
-**Importance of breastfeeding**: Breastfeeding provides essential **passive immunity** to the infant at a time when the infant's own immune system is not yet fully developed.
-- The antibodies in breast milk (mainly **IgA**) are **not absorbed into the blood**; they stay in the **gut and coat its lining**, where they bind pathogens on the spot → so what they protect **directly is the gastrointestinal tract** (gut infections, diarrhoea).
-- Protection against respiratory infections in the first months comes mainly from **IgG that crossed the placenta into the fetal blood during pregnancy** (previous point). IgG acts in the blood, IgA acts on mucosal surfaces – do not swap the two in an answer.
+**Importance of breastfeeding**: A breastfed infant receives ready-made maternal antibodies while its own immune system is still developing. These antibodies can bind pathogens in the infant’s gut and provide immediate, temporary passive protection.
 
 ### 10.1.8 Active vs. Passive Immunity Comparison
 
@@ -132,7 +130,7 @@ Vaccination is a method of inducing active immunity without the person suffering
 | **How acquired** | Natural infection or vaccination | Antibodies from another source (mother, injection) |
 | **Antibodies produced by** | The individual’s own lymphocytes | Another individual’s lymphocytes |
 | **Speed of protection** | Slower (takes days to develop) | Immediate |
-| **Duration** | Long‑term (often lifelong) | Short‑term (weeks to months) |
+| **Duration** | Usually longer-lasting, with duration depending on the infection or vaccine | Short-term, while transferred antibodies remain |
 | **Memory cells produced?** | Yes | No |
 | **Examples** | Recovery from measles; MMR vaccine | Maternal antibodies via placenta/breast milk; antivenom injection |
 
@@ -150,11 +148,6 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 7. This massive osmotic influx of water results in **severe watery diarrhoea**.
 8. Consequences: **dehydration**, loss of chloride ions, loss of other essential ions from the blood. If untreated, this can be **fatal**.
 
-**Treatment**: Oral rehydration therapy (ORT) – a solution of clean water with a small amount of salt (to replace lost ions) and sugar. In severe cases, intravenous fluids may be required.
-- **Why the sugar must be there**: a carrier protein in the intestinal epithelium takes up **Na⁺ and glucose together (co-transport)**; with glucose present the Na⁺ is "pulled" into the cells and water follows the Na⁺, so ORT replaces water faster and more effectively than salt water alone.
-
-**Effects on the body**: massive water loss → **fall in blood volume** → low blood pressure and shock; loss of Na⁺, K⁺ and Cl⁻ → **electrolyte imbalance** affecting nerve and muscle function. Death can follow if fluids are not replaced.
-
 **Prevention**: **clean water supply** and sanitation, proper sewage treatment, and vaccination where available.
 
 ---
@@ -165,11 +158,13 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 | :--- | :--- |
 | **Pathogen** | A disease‑causing organism (virus, bacterium, fungus, or protoctist). |
 | **Transmissible disease** | A disease in which the pathogen can be passed from one host to another. |
+| **Host** | An organism in or on which a pathogen lives and may reproduce. |
+| **Vector** | A living organism that carries a pathogen from one host to another. |
 | **Antigen** | A molecule (usually protein or polysaccharide) on the surface of a pathogen that triggers an immune response. Each pathogen has its own specific antigens with unique shapes. |
 | **Antibody** | A protein produced by lymphocytes that is complementary in shape to a specific antigen; antibodies bind to antigens and lead to destruction or marking of pathogens. |
 | **Phagocytosis** | The process by which phagocytes engulf and digest pathogens non‑specifically. |
 | **Lymphocyte** | A type of white blood cell that produces specific antibodies against antigens. |
-| **Memory cell** | A long‑lived lymphocyte produced during an immune response that remains in the blood and enables a rapid secondary response upon re‑exposure to the same antigen. |
+| **Memory cell** | A long-lived lymphocyte produced during an immune response that enables a rapid secondary response to the same antigen. |
 | **Active immunity** | Defence against a pathogen by antibody production in the body, gained after infection or vaccination; memory cells are produced; long‑lasting. |
 | **Passive immunity** | Short‑term defence against a pathogen by antibodies acquired from another individual (e.g. across placenta or in breast milk); no memory cells produced. |
 | **Vaccination** | The introduction of weakened pathogens or their antigens into the body to stimulate lymphocyte antibody production and memory cell formation, providing long‑term immunity without causing the disease. |
@@ -207,7 +202,7 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 | Describe | say “what it is / what happens” (process, trend), **no reasons** |
 | Explain | a **cause → effect** mechanism chain is required |
 | Outline | the sequence of key points only, no mechanism |
-| Compare | go through the features one by one, covering **similarities and/or differences** |
+| Compare | give corresponding **similarities and/or differences** according to the features the question asks about |
 | Discuss | cover the different factors / both sides and finish with a **conclusion or judgement** |
 | Suggest | apply known biology to a new situation; there is no single correct answer |
 
@@ -221,20 +216,20 @@ Cholera is a disease caused by the bacterium ***Vibrio cholerae***, which is tra
 
 ---
 
-> Written against the CAIE 0610 (2026–2028) syllabus section by section: the main text and the Appendix D questions all fall within the Core and Supplement statements of 10.1, so there is **no** compulsory content that needs a *(Beyond syllabus)* label.
+> The required content follows 10.1 Core and Supplement. Past-paper examples show how that content has been used in specific questions.
 
 ---
 
 ## Appendix D Single-point Questions
 
-| 单点考题 | 答案 |
+| Single-point question | Answer |
 | :--- | :--- |
 | Name the four types of pathogen. | Virus, bacterium, fungus, protoctist |
 | State one way in which a pathogen can be transmitted. | Direct contact / through contaminated water / through air (droplets) / by a vector |
 | Name the disease caused by the bacterium *Vibrio cholerae*. | Cholera |
 | Which component of blood produces antibodies? | White blood cells / lymphocytes |
 | State the type of immunity gained by being vaccinated against a disease. | Active immunity |
-| Name one chemical barrier in the body. | Stomach acid (HCl); mucus is better classed as a **physical** barrier (it traps, it does not kill) |
+| Name one chemical barrier in the body. | Stomach acid (hydrochloric acid). Mucus was also accepted in 0610/42 F/M/21 Q5(b)(i). |
 | What is the role of memory cells in immunity? | Enable rapid antibody production upon re‑infection (long‑term immunity) |
 | State the name of the bacterium that causes cholera. | *Vibrio cholerae* |
 | How is HIV transmitted? | Sexual contact / contact with infected blood / mother to child |

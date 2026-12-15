@@ -2,7 +2,7 @@
 
 > **Important Notes**
 
-> This document is written strictly according to the **CAIE 2026–2028 syllabus** (Section 14, pages 30–33) and covers every point in 14.1–14.5: the **Core** statements are examined in Paper 1 (multiple choice) and Paper 3 (theory), and the **Supplement** statements additionally in Paper 2 (multiple choice) and Paper 4 (theory). This resource is designed for first‑time study and deep understanding, providing thorough explanations, common misconceptions, and real‑world connections.
+> This topic follows the **CAIE 0610 (2026–2028) syllabus**. Papers 1 and 3 assess **Core**. Papers 2 and 4 assess **Core and Supplement**.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -25,7 +25,7 @@ The nervous system is the body's fast communication system. It detects stimuli (
 **Central Nervous System (CNS)**:
 - Consists of the **brain** and **spinal cord**.
 - The brain acts as the control centre: it processes information, stores memories, makes decisions, and coordinates complex responses.
-- The spinal cord connects the brain to the rest of the body and coordinates **reflex actions** (rapid, automatic responses).
+- The spinal cord carries impulses between the brain and the rest of the body and coordinates spinal reflexes such as withdrawal.
 - The CNS is protected by the skull (brain) and the vertebrae (spinal cord).
 
 **Peripheral Nervous System (PNS)**:
@@ -38,34 +38,36 @@ The role of the nervous system is the **coordination and regulation of body func
 
 ### 14.1.2 Neurones and Electrical Impulses
 
-- **Electrical impulses** travel along **neurones** (nerve cells) to transmit information rapidly around the body.
-- Neurones are specialised cells adapted to carry nerve impulses quickly and precisely.
-- Impulses travel in one direction: from **dendrites → cell body → axon → axon terminals**.
-- **Why only one direction**: neurones are not joined directly – there is a **synapse** between them (see 14.1.4). Only the presynaptic ending contains vesicles of neurotransmitter, and only the postsynaptic membrane carries the complementary receptor proteins, so the signal can pass from the first neurone to the next but not backwards: the one-way traffic comes from this **structural asymmetry**, not from the neurone "deciding" which way to fire.
+- A **neurone** is a specialised cell that carries electrical **nerve impulses**. A **nerve** is a bundle of nerve fibres from many neurones that run together outside the CNS.
+- A **dendrite** is a branching projection that receives signals. In diagrams of a sensory neurone from the skin, **dendron** labels the long fibre between the receptor and the region of the cell body. The cell body is on a short branch beside the main fibre. In a motor neurone, the **axon** carries impulses away from the cell body towards the effector.
 
 **Three Types of Neurones**:
 
 | Neurone Type | Function | Features |
 | :--- | :--- | :--- |
-| **Sensory neurone** | Carries impulses from a **receptor** (e.g. in skin, eye) **to the CNS** | Long dendron, cell body located outside the CNS |
+| **Sensory neurone** | Carries impulses from a **receptor** **to the CNS** | In a typical skin sensory neurone, a long dendron and a cell body off to the side, outside the CNS |
 | **Relay neurone** | Found **inside the CNS**; connects sensory neurone to motor neurone | Short axon, many dendrites |
 | **Motor neurone** | Carries impulses **from the CNS to an effector** (muscle or gland) | Long axon, cell body inside the CNS |
 
-> **Identifying the three neurones in a diagram (this is where the 14.1 Core 4 *identify* statement lands)**: use only two features – **where the cell body sits** and **how long the processes are**. ① **Sensory neurone**: the cell body lies **outside the CNS** (in a dorsal root ganglion, drawn as a rounded swelling at the side), with a long dendron coming in from the receptor and a short axon entering the CNS; ② **Relay neurone**: cell body and all processes **inside the CNS** (spinal grey matter), short axon; ③ **Motor neurone**: cell body **inside the CNS** with one **long axon** running all the way out to a muscle or gland. A long axon leaving the CNS = motor neurone; a cell body hanging outside the CNS = sensory neurone.
+**Diagram practice.** Identify neurones A–C by the position of each cell body, the length of its fibres and the direction in which it carries an impulse.
+
+![Three neurones with their cell bodies, fibres and directions of impulse travel labelled for practice](images/t14-neurones.svg)
+
+**Check.** A sensory neurone, with its cell body off to the side of the fibre coming from a receptor. B relay neurone, with short fibres within the CNS. C motor neurone, with a long axon leading from the CNS to an effector.
 
 ### 14.1.3 The Reflex Arc
 
-A **reflex action** is a means of **automatically and rapidly** integrating and coordinating stimuli with the responses of effectors (muscles and glands). Reflexes are involuntary, fast, and protective.
+A **reflex action** is a rapid, automatic response that coordinates a stimulus with the action of an effector. An **effector** is a muscle or gland that carries out a response.
 
-A **simple reflex arc** consists of five components in this exact sequence:
+A **reflex arc** is the pathway followed by impulses in a reflex. The withdrawal reflex uses this pathway:
 
-1. **Receptor** — detects the stimulus (e.g. temperature receptors in skin detect heat from a hot object)
+1. **Receptor** — detects the stimulus, such as damaging heat at the skin
 2. **Sensory neurone** — carries the impulse from the receptor to the CNS (spinal cord)
 3. **Relay neurone** — inside the spinal cord; passes the impulse from the sensory neurone to the motor neurone
 4. **Motor neurone** — carries the impulse from the spinal cord to the effector
 5. **Effector** — a muscle or gland that brings about the response (e.g. biceps muscle contracts to pull hand away)
 
-**Why are reflex arcs important?** Reflexes are fast because the pathway passes through the spinal cord rather than going all the way to the brain — this saves vital time in dangerous situations. The brain is informed afterwards.
+The spinal cord coordinates this rapid withdrawal without a conscious decision. Other reflexes can use different parts of the CNS. For example, the brain coordinates the pupil reflex (14.2.3).
 
 ### 14.1.4 The Synapse
 
@@ -78,7 +80,7 @@ A **simple reflex arc** consists of five components in this exact sequence:
 
 **Events at a synapse (Supplement 9):**
 1. An electrical **impulse** arrives at the end of the presynaptic neurone.
-2. The impulse **stimulates the release of neurotransmitter molecules** from **vesicles** into the synaptic gap (vesicles fuse with the cell membrane and release their contents by exocytosis).
+2. The impulse **stimulates the release of neurotransmitter molecules** from **vesicles** into the synaptic gap.
 3. The neurotransmitter molecules **diffuse across** the narrow synaptic gap.
 4. The neurotransmitter molecules **bind with receptor proteins** on the membrane of the postsynaptic neurone.
 5. This binding **stimulates a new electrical impulse** in the postsynaptic neurone.
@@ -86,8 +88,9 @@ A **simple reflex arc** consists of five components in this exact sequence:
 
 **One-way transmission (Supplement 10):**
 - Synapses ensure that impulses travel in **one direction only**.
-- This is because only the presynaptic neurone contains vesicles with neurotransmitter, and only the postsynaptic neurone has the complementary receptor proteins.
-- This one‑way transmission is essential for the nervous system to function as an organised, directional communication network.
+- At this junction, the presynaptic ending releases neurotransmitter and the postsynaptic membrane has the complementary receptor proteins. Their positions determine the direction in which the signal passes.
+
+> In 0610/42 M/J/24 Q2(b)(ii), identify what leaves the vesicles, how it crosses the synaptic gap and what it binds to on the next neurone.
 
 ---
 
@@ -95,17 +98,17 @@ A **simple reflex arc** consists of five components in this exact sequence:
 
 ### 14.2.1 Sense Organs and Receptor Cells
 
-**Sense organs** are groups of **receptor cells** that respond to **specific stimuli**.
+**Sense organs** are groups of **receptor cells** that respond to **specific stimuli**. A **stimulus** is a change in the internal or external environment that a receptor can detect.
 
 | Sense Organ | Stimulus Detected | Type of Receptor |
 | :--- | :--- | :--- |
 | **Eye** | Light | Light receptors (photoreceptors) in the retina |
-| **Ear** | Sound and balance | Sound receptors |
+| **Ear** | Sound | Sound receptors |
 | **Skin** | Touch, pressure, temperature | Touch and temperature receptors |
 | **Nose** | Chemicals in the air (smell) | Olfactory receptors |
 | **Tongue** | Chemicals in food (taste) | Taste receptors |
 
-Each receptor cell is specialised to detect one specific type of stimulus. When a receptor detects its stimulus, it generates an electrical impulse that travels along sensory neurones to the CNS.
+When a receptor detects a stimulus, this can trigger electrical impulses along a sensory neurone towards the CNS.
 
 ### 14.2.2 The Human Eye — Structure and Function
 
@@ -115,11 +118,15 @@ Each receptor cell is specialised to detect one specific type of stimulus. When 
 | **Iris** | Coloured ring around the pupil | **Controls how much light enters the pupil** by adjusting pupil size |
 | **Pupil** | Central black hole within the iris | The opening through which light passes into the eye |
 | **Lens** | Just behind the iris and pupil | **Focuses light onto the retina** by changing shape |
-| **Retina** | Lining at the back of the eye | Contains light‑sensitive cells (**rods** and **cones**) that detect light and generate impulses |
+| **Retina** | Lining at the back of the eye | Contains light-sensitive cells (**rods** and **cones**). Their signals lead to impulses that travel along the optic nerve |
 | **Optic nerve** | Extends from the back of the eye to the brain | **Carries electrical impulses** from the retina to the brain |
 | **Blind spot** | Where the optic nerve leaves the retina | No photoreceptor cells here; no image is detected in this small area |
 
-> **Identifying the eye structures in a diagram (14.2 Core 2 *identify*)**: ① **cornea** – the **transparent, outwardly bulging** layer at the very front (it meets the white sclera at a clear boundary); ② **iris** – the **coloured** ring of muscle around the pupil, showing muscle fibres; ③ **pupil** – the **hole** in the middle of the iris (not a solid structure: in a diagram it is the blank circle inside the iris); ④ **lens** – the biconvex transparent body **behind** the iris/pupil, held by the **suspensory ligaments**; ⑤ **retina** – the **dark inner layer** lining the back of the eyeball; ⑥ **optic nerve** – the thick nerve bundle leaving the back of the eye **slightly to one side**; **where it leaves is the blind spot**; ⑦ **blind spot** – the small patch of retina **with no light receptors** at that exit point, drawn as a gap in the retina.
+**Diagram practice.** Identify A–G (Core). Then find H, the area of sharpest vision, and identify I and J for the accommodation question in 14.2.4 (Supplement).
+
+![Cross-section of an eye with labels A to J for identification](images/t14-eye.svg)
+
+**Check.** A cornea, B iris, C pupil, D lens, E retina, F optic nerve, G blind spot, H fovea, I ciliary muscle, J suspensory ligament.
 
 ### 14.2.3 The Pupil Reflex
 
@@ -140,8 +147,10 @@ Each receptor cell is specialised to detect one specific type of stimulus. When 
 
 **Accommodation** is the process by which the eye adjusts to focus on objects at different distances. It involves changes in the shape of the **lens**, controlled by the **ciliary muscles** and **suspensory ligaments**.
 
+Light rays from a nearby point spread out more by the time they reach the eye than rays from a distant point do. A more convex lens bends the more divergent rays further so they meet on the retina.
+
 **Viewing a distant object:**
-- **Ciliary muscles relax** (they become wider, increasing the diameter of the ring of ciliary muscle).
+- **Ciliary muscles relax**. The diameter of the ring of ciliary muscle increases.
 - This pulls the **suspensory ligaments tight** (taut).
 - The tight suspensory ligaments pull the lens into a **thin (flatter), less convex shape**.
 - Light is refracted (bent) less, and the image of the distant object is focused on the retina.
@@ -151,6 +160,10 @@ Each receptor cell is specialised to detect one specific type of stimulus. When 
 - This **releases tension** on the **suspensory ligaments**, which become slack.
 - The lens, being elastic, becomes **thicker and more convex (rounded)**.
 - Light is refracted more strongly, and the image of the near object is focused on the retina.
+
+**Apply it to the diagram.** Explain how labelled parts I, J and D allow the eye to focus on a near object. In 0610/42 M/J/24 Q2(b)(iii), one mark was for matching all three diagram letters to the correct structures.
+
+**Check.** The **ciliary muscle (I) contracts**, so the **suspensory ligaments (J) slacken**. The **lens (D)** becomes more convex and refracts the light more strongly, focusing it on the retina.
 
 ### 14.2.5 Rods and Cones (Supplement)
 
@@ -176,22 +189,22 @@ The retina contains two types of photoreceptor cells: **rods** and **cones**.
 
 A **hormone** is a **chemical substance**, produced by an **endocrine gland**, carried by the **blood**, which alters the activity of **one or more specific target organs**.
 
-Key characteristics of hormones:
-- They are chemical messengers secreted directly into the bloodstream.
-- They travel throughout the body but only affect **specific target organs** that have complementary receptor proteins for that hormone.
-- They produce responses that are generally **slower but longer‑lasting** than nervous impulses.
-- They help control processes like growth, metabolism, mood, reproduction and homeostasis.
+An **endocrine gland** releases hormones into the blood. A **target organ** responds to a hormone because its cells have receptors that can bind that hormone. For example, glucagon acts on liver cells to increase blood glucose concentration (see 14.4.3).
 
 ### 14.3.2 Endocrine Glands and Their Hormones
 
-| Gland | Location | Hormone Secreted | Main Function | Target organ |
-| :--- | :--- | :--- | :--- | :--- |
-| **Adrenal glands** | On top of each kidney | **Adrenaline** | Prepares body for 'fight or flight' response | **Heart** (raises heart rate), **breathing muscles / respiratory centre** (raises breathing rate), **radial muscles of the iris** (widens the pupil), **liver** (breaks glycogen down to raise blood glucose) |
-| **Pancreas** | Behind the stomach, in the upper abdomen | **Insulin** and **glucagon** (Supplement) | Lowers blood glucose concentration (insulin); raises blood glucose (glucagon) | **Liver and muscle cells** (insulin: take up glucose, build glycogen); **liver** (glucagon: break glycogen down) |
-| **Testes** | In the scrotum (male) | **Testosterone** | Controls development of male secondary sexual characteristics (voice deepening, muscle growth, body hair) | Many tissues (e.g. reproductive organs, muscle, bone, skin and hair) |
-| **Ovaries** | One on each side of the uterus (female) | **Oestrogen** | Controls development of female secondary sexual characteristics and regulates the menstrual cycle | **Uterus**, the ovaries themselves, mammary glands and other tissues |
+| Gland | Location | Hormone | Example of an effect |
+| :--- | :--- | :--- | :--- |
+| **Adrenal glands** | On top of the kidneys | **Adrenaline** | Increases heart rate in the fight-or-flight response |
+| **Pancreas** | Behind the stomach in the upper abdomen | **Insulin**, and **glucagon** (Supplement) | Insulin lowers blood glucose concentration. Glucagon raises it |
+| **Testes** | In the scrotum | **Testosterone** | Promotes development of male secondary sexual characteristics (see Topic 16) |
+| **Ovaries** | One on either side of the uterus | **Oestrogen** | Promotes development of female secondary sexual characteristics (see Topic 16) |
 
-> **"Target organ" is a keyword inside the Core 1 definition and cannot be dropped**: a hormone is carried everywhere in the blood, but **only target organs with complementary receptor proteins respond** – so "where does this hormone act?" must be answered with actual organs, never "on the whole body" (see 14.3.1).
+**Diagram practice.** Identify glands A–D and give one hormone secreted by each.
+
+![Endocrine gland locations in two body outlines, with glands A to D marked](images/t14-endocrine-glands.svg)
+
+**Check.** A adrenal glands → adrenaline. B pancreas → insulin, and glucagon (Supplement). C testes → testosterone. D ovaries → oestrogen.
 
 ### 14.3.3 Adrenaline — The 'Fight or Flight' Hormone
 
@@ -200,20 +213,19 @@ Key characteristics of hormones:
 - Its effects include:
   1. **Increased breathing rate** — delivers more oxygen to muscle cells for respiration.
   2. **Increased heart rate** — pumps blood (carrying oxygen and glucose) around the body faster.
-  3. **Increased pupil diameter** — allows more light into the eye for sharper vision.
+  3. **Increased pupil diameter** — allows more light into the eye.
 
-**Supplement 6 — the role of adrenaline in the control of metabolic activity (both items are required)**:
+**Supplement 6 — the role of adrenaline in the control of metabolic activity**
 - **(a) Increases blood glucose concentration** — adrenaline stimulates the **liver** to break down glycogen into glucose and release it into the blood, providing extra fuel for muscle contraction.
-- **(b) Increases heart rate** — a faster heartbeat carries the glucose just released (and O₂) to the skeletal muscles more quickly, and removes CO₂ and lactic acid more quickly. Only (a) + (b) together amount to "the metabolism is prepared for intense activity".
-- Both are needed: giving only blood glucose says "there is more fuel" but never says how that fuel reaches the muscles in time.
+- **(b) Increases heart rate** — blood carries glucose and oxygen to active muscles more quickly, supporting respiration.
 
 ### 14.3.4 Comparing Nervous and Hormonal Control
 
 | Feature | Nervous System | Hormonal (Endocrine) System |
 | :--- | :--- | :--- |
 | **Signal type** | Electrical impulses | Chemical substances (hormones) |
-| **Speed of action** | **Very fast** (milliseconds) | **Slower** (seconds to hours) |
-| **Duration of effect** | **Short‑lived** (stops when impulse stops) | **Longer‑lasting** (hormones remain in blood for longer) |
+| **Speed of action** | Generally faster | Generally slower |
+| **Duration of effect** | Generally shorter | Generally longer |
 | **Transmission** | Via neurones | Via the bloodstream |
 | **Specificity** | Impulses travel to a specific location | Hormones travel everywhere but only affect target organs with specific receptors |
 
@@ -225,6 +237,8 @@ Key characteristics of hormones:
 
 **Homeostasis** is the **maintenance of a constant internal environment** within the body, even when external conditions change.
 
+Conditions such as temperature and blood glucose concentration fluctuate within a range around their usual levels.
+
 **Why is homeostasis important?**
 - All cells need a stable environment to work efficiently.
 - **Enzymes** — which control metabolism — only work optimally at specific conditions (right temperature, right pH).
@@ -234,86 +248,73 @@ Key characteristics of hormones:
 
 | Controlled Variable | Why It Is Important | How It Is Controlled |
 | :--- | :--- | :--- |
-| **Body temperature** | Enzymes work best at ~37°C | Thermoregulation (sweating, shivering, vasodilation/vasoconstriction) |
-| **Blood glucose level** | Supplies energy for respiration; must be kept steady | Controlled by insulin and glucagon |
+| **Body temperature** | Stable temperature helps cells and enzymes function. Human core temperature is usually close to 37 °C | Thermoregulation (sweating, shivering, vasodilation and vasoconstriction) |
+| **Blood glucose level** | Cells use glucose as a substrate in respiration | Controlled by insulin and glucagon |
 | **Water content** | Cells need correct water balance for osmosis | Controlled by kidneys (osmoregulation) |
 
 ### 14.4.2 Negative Feedback (Supplement)
 
-Homeostasis is controlled using a **negative feedback** system:
-1. A change from the normal level (the **set point**) is detected by **receptors**.
-2. Information is sent to a **coordination centre** (such as the brain, spinal cord, or pancreas).
-3. The coordination centre sends instructions to **effectors** (muscles or glands).
-4. The effectors produce a response that **reverses the original change**, bringing the condition back to the set point.
+In **negative feedback**, a change in a variable triggers a response that **counteracts that change** and returns the variable towards its **set point**, the target level. The response decreases as the variable approaches its target.
 
-**Key principle**: When a change happens, the body responds in a way that **counteracts** the change and restores normal conditions. Negative feedback is the fundamental mechanism underlying all homeostatic control.
+For example, when body temperature rises, temperature receptors detect the change. The brain sends signals to effectors such as sweat glands, which increase cooling. As body temperature returns towards the set point, sweating decreases.
 
 ### 14.4.3 Control of Blood Glucose Concentration (Supplement)
 
-Blood glucose concentration must be kept constant to ensure a steady supply of glucose for respiration by cells.
+The pancreas helps keep blood glucose within a normal range. At **Core** level, state that **insulin decreases blood glucose concentration**. The feedback pathways below are **Supplement**.
 
 **When blood glucose rises (e.g. after eating):**
 1. The **pancreas** detects the rise in blood glucose.
 2. The pancreas releases **insulin** into the blood.
-3. Insulin stimulates the **liver** and **muscle cells** to absorb glucose from the blood.
-4. In the liver, excess glucose is converted into **glycogen** (an insoluble storage carbohydrate) and stored.
-5. Blood glucose concentration decreases back to normal.
+3. Insulin stimulates cells such as **muscle cells** to take up more glucose and the **liver** to convert glucose to **glycogen**, a storage carbohydrate made from glucose.
+4. Blood glucose concentration falls towards the set point, and insulin secretion decreases.
 
 **When blood glucose falls (e.g. during exercise, between meals):**
 1. The **pancreas** detects the fall in blood glucose.
 2. The pancreas releases **glucagon** into the blood.
 3. Glucagon stimulates the **liver** to break down **glycogen** back into **glucose**.
 4. The glucose is released into the blood.
-5. Blood glucose concentration rises back to normal.
+5. Blood glucose concentration rises towards the set point, and glucagon secretion decreases.
 
-**Insulin and glucagon work as an antagonistic pair — insulin lowers, glucagon raises.**
+> In 0610/42 M/J/22 Q2(c)(ii), trace low blood glucose through glucagon release from the pancreas, glycogen breakdown in the liver and the release of glucose into the blood.
 
 **Treatment of Type 1 diabetes (Supplement)**:
 
-- **Cause**: in Type 1 diabetes the pancreas (the islets) produces little or **no insulin**.
-- **The links in between (never skip these)**: no insulin → **liver and muscle cells stop taking glucose out of the blood**, and the liver **stops converting glucose into glycogen for storage** → the glucose absorbed after a meal **has nowhere to go**, so it stays in the blood → blood glucose stays too high and, once it exceeds what the kidney can reabsorb, **glucose appears in the urine (glycosuria)**; meanwhile the cells are short of fuel, so fat and protein are broken down and body mass falls.
-- **Treatment**: regular **insulin injections** (usually self‑administered) restore the missing link – cells take glucose up again, the liver builds glycogen again, and blood glucose returns towards normal.
-- **Supporting management**: control the carbohydrate in the diet and monitor blood glucose regularly; the insulin dose must match the food eaten (too much causes hypoglycaemia).
-- **Why it must be injected rather than swallowed**: insulin is a protein, so taken by mouth it would be hydrolysed by proteinases in the digestive tract before it could act.
-
-> Order of magnitude (the syllabus does not require the numbers, but knowing the range stops absurd answers): normal fasting blood glucose is about **4–6 mmol dm⁻³** (roughly 0.7–1.1 g dm⁻³), normally kept within **4–7 mmol dm⁻³**; below about 3.5 mmol dm⁻³ the symptoms of hypoglycaemia appear, and untreated Type 1 diabetes can be far above this range (clinical diagnostic cut-offs are a medical detail and are not examined in 0610).
+- **Cause**. The pancreas produces very little or no insulin. Glucose uptake by insulin-responsive cells falls and the liver stores less glucose as glycogen, so blood glucose stays too high.
+- **Treatment**. Regular **insulin injections** replace the missing insulin and help bring blood glucose back towards the normal range. Blood glucose monitoring and managing carbohydrate intake help control it.
+- **Beyond syllabus**. Insulin is a protein. Digestive enzymes break it down when it is swallowed, so injecting it lets it enter the body without passing through the digestive tract.
 
 ### 14.4.4 Temperature Regulation (Thermoregulation) (Supplement)
 
-Mammals maintain a core body temperature of approximately **37°C**, which is the optimum temperature for the body's enzymes. Temperature regulation involves the **brain** and the **skin**.
+Mammals regulate their core body temperature. In humans it is usually close to **37 °C**. The **brain** coordinates responses to changes in temperature.
 
-**The role of the brain has three links in this pathway – an answer that omits one is incomplete**:
+1. **Thermoreceptors** in the skin detect changes in skin temperature, and receptors in the brain detect changes in the temperature of the blood.
+2. The brain coordinates a response based on whether body temperature has risen above or fallen below the set point.
+3. Nerve impulses reach effectors such as sweat glands, the muscles in arteriole walls and skeletal muscles. Their responses in the tables below help restore body temperature.
 
-1. **Sensing**: thermoreceptors in the **hypothalamus** (Beyond syllabus name) detect the **temperature of the blood flowing through the brain** (thermoreceptors in the skin also send information in), and compare it with the **set point of 37 °C**;
-2. **Deciding the direction of the deviation**: the brain works out whether the body is **too hot or too cold** – this decision is what selects the set of responses below, rather than "switching on a few random responses";
-3. **Sending out instructions**: the hypothalamus sends impulses along **motor neurones** to the **effectors** – **sweat glands**, the **smooth muscle of the arterioles supplying skin surface capillaries**, **skeletal muscles** (shivering) and the **hair erector muscles** – which then carry out the response (see the two tables below).
+**Diagram practice.** Identify A–G in the skin section. Trace the sweat gland to the surface and find the sensory neurone connected to the receptor.
 
-> Writing only "the hypothalamus is the thermostat and contains thermoreceptors" earns the "sensing" link and nothing else. **The link "impulses pass along motor neurones to the sweat glands / arterioles / skeletal muscles" has to be written out**: it is what joins "the brain has detected a deviation" to "the body actually responds".
+![Cross-section of skin with seven lettered structures and a vessel network near the surface](images/t14-skin.svg)
 
-**Structures of the skin** (to be identified in diagrams): hairs, hair erector muscles, sweat glands, **receptors**, sensory neurones, blood vessels (arterioles supplying surface capillaries), and fatty tissue.
-
-> The syllabus statement says **receptors**, so do not narrow it to "temperature receptors": the skin contains **more than temperature receptors** (touch, pressure and pain receptors as well), and temperature regulation uses only the temperature-sensitive ones – writing "receptors in the skin (thermoreceptors)" covers both.
-
-> **Identifying these structures in a section through the skin (14.4 Supplement 6 *identify*)**: ① **hairs** – slender rods passing obliquely out of a **hair follicle** through the skin surface; ② **hair erector muscle** – a **small bundle of smooth muscle** joining the follicle to the epidermis (contraction pulls the hair upright); ③ **sweat gland** – a **coiled tube** in the dermis with a duct opening at the skin surface; ④ **receptors** – small bodies in the dermis (often drawn as little circles or branched endings); ⑤ **sensory neurones** – fine lines running from the receptors into the deeper tissue; ⑥ **blood vessels** – **arterioles** deep in the dermis branching into a **capillary network near the skin surface** (these arterioles are what "vasodilation/vasoconstriction" refers to); ⑦ **fatty tissue** – the **honeycomb layer of fat cells** at the very bottom (subcutaneous).
+**Check.** A hair, B hair erector muscle, C sweat gland, D receptor, E sensory neurone, F blood vessels, G fatty tissue. Skin receptors can detect stimuli such as touch, pressure or temperature.
 
 **When body temperature rises (too hot):**
 
 | Response | Mechanism |
 | :--- | :--- |
-| **Sweating** | Sweat glands secrete sweat onto the skin surface. As the sweat **evaporates**, it removes heat energy from the skin, cooling the body down. (Evaporation uses the body's heat — latent heat of vaporisation.) |
-| **Vasodilation** | **Arterioles** supplying the skin surface capillaries **dilate** (widen), allowing more blood to flow close to the skin surface. Heat from the blood is lost to the surroundings by radiation. |
+| **Sweating** | Sweat glands secrete sweat onto the skin surface. As the sweat **evaporates**, it takes heat from the skin. |
+| **Vasodilation** | The **arterioles** supplying skin surface capillaries **widen**. More blood flows close to the surface, increasing heat transfer to cooler surroundings. |
 | **Hairs lie flat** | Hair erector muscles **relax** so hairs lie flat against the skin; this reduces the insulating layer of air trapped against the skin, allowing more heat to escape. |
 
 **When body temperature falls (too cold):**
 
 | Response | Mechanism |
 | :--- | :--- |
-| **Shivering** | Skeletal muscles contract and relax **rapidly and involuntarily**. These contractions require respiration, which releases heat as a by‑product, warming the body. |
-| **Vasoconstriction** | **Arterioles** supplying the skin surface capillaries **constrict** (narrow), diverting blood away from the skin surface. Less heat is lost from the blood to the surroundings. |
-| **Hairs stand up (piloerection)** | Hair erector muscles **contract**, pulling hairs upright. This traps a thicker layer of insulating **air** against the skin, reducing heat loss. (In humans this has limited effectiveness but is a vestigial reflex.) |
+| **Shivering** | Skeletal muscles contract **rapidly and involuntarily**. Increased muscle activity and respiration release heat. |
+| **Vasoconstriction** | The **arterioles** supplying skin surface capillaries **narrow**. Less blood flows close to the surface, so less heat is lost to the surroundings. |
+| **Hairs stand up (piloerection)** | Hair erector muscles **contract**, pulling hairs upright. In a furry mammal this traps a layer of insulating **air**, reducing heat loss. |
 | **Insulation** | The layer of **fatty tissue** in the hypodermis provides thermal insulation, reducing heat loss from the body core. |
 
-Additional warming mechanisms include increased metabolic rate (stimulated by adrenaline and thyroxine (Beyond syllabus)), and in extreme cold, voluntary behaviours such as putting on extra clothing and seeking shelter.
+> In 0610/42 M/J/20 Q1(a)(iv), E is the arteriole supplying surface capillaries and D is a **shunt vessel**, a route that bypasses those capillaries. In the cold, E constricts and D widens, so less blood flows near the surface and less heat is lost. Shunt vessels are context from this past question. The current 14.4 Supplement 8 specifies the arterioles supplying skin surface capillaries.
 
 ---
 
@@ -321,7 +322,7 @@ Additional warming mechanisms include increased metabolic rate (stimulated by ad
 
 ### 14.5.1 What are Tropic Responses?
 
-A **tropism** is a directional growth response of a plant, in which the direction of the stimulus determines the direction of growth. Tropisms are controlled by plant hormones (chemical signals), primarily **auxins**.
+A **tropism** is a growth response in which the direction of the stimulus determines the direction of growth. **Positive** means growth towards the stimulus and **negative** means growth away from it. Core covers the responses of roots and shoots. Supplement explains how auxin controls the direction of shoot growth.
 
 ### 14.5.2 Phototropism
 
@@ -345,7 +346,7 @@ A **tropism** is a directional growth response of a plant, in which the directio
 
 ### 14.5.4 The Role of Auxin in Controlling Shoot Growth (Supplement)
 
-**Auxin** is a plant hormone that controls growth by stimulating **cell elongation**. The four points below are not a random list to memorise – they follow from what a chemical signal must be able to do in order to bend a shoot: it must **have a source** (①), it must be **able to travel to where it acts** (②), it must be able to **become unequally distributed according to the direction of the stimulus** (③ – otherwise both sides grow equally and nothing bends), and it must **actually change cell length** (④).
+**Auxin** is a plant hormone. It promotes **cell elongation**, an increase in cell length, in shoots. A shoot bends when cells on one side elongate more than cells on the other.
 
 1. **Auxin is made in the shoot tip** (the apical meristem).
 2. **Auxin diffuses** through the plant from the shoot tip down the stem.
@@ -362,7 +363,7 @@ A **tropism** is a directional growth response of a plant, in which the directio
 - The higher auxin concentration on the lower side stimulates faster cell elongation there.
 - This causes the shoot to bend **upwards**, away from gravity.
 
-**Note on roots (Beyond syllabus)**: In roots, the response to auxin is different — high auxin concentrations **inhibit** cell elongation in root cells. This is why roots bend **towards** gravity (the lower side has high auxin → inhibited growth → the upper side grows faster → root bends downward). The syllabus focuses on shoot responses; root details provide helpful context.
+**Beyond syllabus.** In a horizontal root, more auxin on the lower side can **inhibit** cell elongation there. The upper side grows faster and the root bends downwards. Core 3 asks for the observed response of the root, while Supplement 4–5 specify the auxin explanation for a shoot.
 
 ### 14.5.5 Investigating tropisms
 
@@ -371,16 +372,16 @@ A **tropism** is a directional growth response of a plant, in which the directio
 **Experiment 1: one‑sided light (phototropism)**
 
 - **Set‑up**: place several germinating seeds (or a potted seedling) inside a **light‑proof box** that has a single small hole on one side, so light enters from **one direction only**; keep the box warm and away from other light sources.
-- **Independent variable**: direction of light (one‑sided illumination).
+- **Independent variable**: direction of illumination (one side or symmetric).
 - **Dependent variable**: direction of shoot bending; a quantitative measure is the angle the shoot axis makes with the incoming light, or the angle of bending per day.
 - **Controlled variables**: temperature, water supply, species and age of the seeds/seedlings, size of the box, number of days (e.g. 3–5), no other light leaks apart from the hole.
-- **Control**: an identical box with **no hole** (complete darkness), or with an even light source directly above the shoot → the seedling grows **straight up** without bending.
-- **Expected result**: the shoot in the experimental box **bends towards the hole (the light)**; the control shoot stays straight.
-- **Conclusion**: shoots grow **towards light** – the shoot shows **positive phototropism** (mechanism in 14.5.4: more auxin on the shaded side, so those cells elongate more).
+- **Control**: give a matched group of seedlings symmetric illumination of comparable intensity. This gives a comparison for any sideways bending.
+- **Expected result**: the shoots with one-sided illumination bend **towards the source**. The symmetrically lit shoots show no consistent sideways bending.
+- **Conclusion**: the shoots show **positive phototropism**. See 14.5.7 for a comparison of shoots and roots.
 
 **Experiment 2: horizontal position (gravitropism)**
 
-- **Set‑up**: fix germinating seeds on **moist cotton wool/filter paper** with the radicle and plumule pointing the same way, place the whole set‑up **horizontally** (e.g. flat in a Petri dish) and keep it **in the dark** for 3–5 days so that light cannot interfere.
+- **Set‑up**: secure seedlings on **moist cotton wool or filter paper** with their roots and shoots initially horizontal. Keep the seedlings **in the dark** to isolate the response to gravity.
 - **Independent variable**: the direction of gravity relative to the plant axis (horizontal placement → gravity acts at right angles to the shoot axis).
 - **Dependent variable**: direction of bending of the root and of the shoot.
 - **Controlled variables**: temperature, moisture (keep it damp), duration, species and germinating state of the seeds, **complete darkness** (rules out phototropism).
@@ -390,9 +391,11 @@ A **tropism** is a directional growth response of a plant, in which the directio
 
 **Alternative control using a clinostat**
 
-Mount initially horizontal seedlings on a board that turns slowly about a horizontal axis. Compare with an identical stationary board. Keep both in darkness or give both even illumination from all directions. As the board rotates, gravity acts on each side in turn, so there is no sustained upper or lower side and little consistent gravitropic bending.
+Mount initially horizontal seedlings in a dish held on its side and turn it slowly about a horizontal axis. Keep an identical dish stationary. Keep both in the dark. As the dish rotates, gravity acts on each side in turn, so no side remains downwards and the shoots show little consistent gravitropic bending.
 
-In **0610/41 May/June 2025 Q6(a)**, rotation averaged the effect of gravity across the maize roots. Auxin from root tips was distributed evenly, so the roots elongated without consistent downward bending. When rotation stopped, the roots grew downwards. The question also identifies both **shoot tips and root tips** as sites of auxin production.
+**Worked example, 0610/42 M/J/23 Q6(a)(iii) (Supplement).** Auxin made at each shoot tip diffuses to the region where cells elongate. In the **stationary** dish, more auxin accumulates on the lower side of shoot B, so that side elongates faster and the shoot bends upwards. In the **rotating** dish, the side facing down keeps changing. Auxin is distributed evenly in shoot E, so the sides elongate equally and the shoot grows straight.
+
+> For comparison, 0610/41 M/J/25 Q6(a) used rotating **maize roots** and supplied the root auxin context. Use the tissues and results specified in the question.
 
 > **Exam points**: (1) you must state the independent → dependent variable link, the controlled variables and the control group; "I shone light from one side" alone rarely earns full marks. (2) Keeping the gravitropism set‑up **in the dark** removes phototropism as a confounding factor – a favourite exam point. (3) The conclusion must name which tropism the root and the shoot each show; "it bent" is not enough.
 
@@ -437,8 +440,8 @@ In **0610/41 May/June 2025 Q6(a)**, rotation averaged the effect of gravity acro
 | **Central Nervous System (CNS)** | The brain and spinal cord; processes information and coordinates responses. |
 | **Peripheral Nervous System (PNS)** | All nerves outside the brain and spinal cord; carries impulses to and from the CNS. |
 | **Reflex arc** | The pathway of neurones involved in a reflex action: receptor → sensory neurone → relay neurone → motor neurone → effector. |
-| **Reflex action** | An automatic, rapid, involuntary response to a stimulus that protects the body from harm. |
-| **Synapse** | A junction between two neurones where a neurotransmitter is released to transmit an impulse. |
+| **Reflex action** | A rapid, automatic response that coordinates a stimulus with the action of an effector. |
+| **Synapse** | A junction between two neurones. |
 | **Neurotransmitter** | A chemical messenger released at a synapse; diffuses across the synaptic gap and binds to receptor proteins on the next neurone. |
 | **Sense organ** | A group of receptor cells that respond to a specific stimulus (e.g. eye, ear, skin). |
 | **Pupil reflex** | The automatic adjustment of pupil size in response to light intensity, controlled by antagonistic muscles in the iris. |
@@ -448,17 +451,19 @@ In **0610/41 May/June 2025 Q6(a)**, rotation averaged the effect of gravity acro
 | **Fovea** | A depression at the centre of the retina with a very high density of cones; the region of sharpest colour vision. |
 | **Hormone** | A chemical substance produced by an endocrine gland, carried by the blood, that alters the activity of one or more specific target organs. |
 | **Endocrine gland** | A gland that secretes hormones directly into the bloodstream. |
+| **Target organ** | An organ whose cells have receptors for a particular hormone and respond to it. |
 | **Adrenaline** | The 'fight or flight' hormone secreted by the adrenal glands; increases heart rate, breathing rate, pupil diameter, and blood glucose concentration. |
 | **Insulin** | A hormone secreted by the pancreas that decreases blood glucose concentration by stimulating the liver to convert glucose into glycogen. |
 | **Glucagon** | A hormone secreted by the pancreas that increases blood glucose concentration by stimulating the liver to break down glycogen into glucose. |
 | **Homeostasis** | The maintenance of a constant internal environment within the body. |
+| **Set point** | The target level of a variable that the body regulates. |
 | **Negative feedback** | A homeostatic mechanism by which a change from the set point triggers a response that reverses the change, restoring normal conditions. |
 | **Vasodilation** | The widening (dilation) of arterioles supplying skin surface capillaries, increasing blood flow near the skin surface to lose heat. |
 | **Vasoconstriction** | The narrowing (constriction) of arterioles supplying skin surface capillaries, reducing blood flow near the skin surface to conserve heat. |
 | **Tropism** | A directional growth response of a plant, determined by the direction of the stimulus. |
 | **Phototropism** | A growth response in which parts of a plant grow towards or away from light. |
 | **Gravitropism (Geotropism)** | A growth response in which parts of a plant grow towards or away from gravity. |
-| **Auxin** | A plant hormone made in the shoot tip; diffuses through the plant; unequally distributed in response to light and gravity; stimulates cell elongation. |
+| **Auxin** | A plant hormone made in the shoot tip that diffuses into growing tissues and stimulates cell elongation in the shoot. |
 
 ---
 
@@ -467,13 +472,13 @@ In **0610/41 May/June 2025 Q6(a)**, rotation averaged the effect of gravity acro
 | Common Error | Correct Answer |
 | :--- | :--- |
 | Confusing the pupil and the iris | The **iris** is the coloured ring of muscle; the **pupil** is the central hole that lets light through |
-| Writing "the lens moves" during accommodation | The lens **changes shape** (thicker for near, thinner for distant); it does not move |
+| Writing "the lens moves" during accommodation | The lens **changes shape**, becoming thicker for near objects and thinner for distant objects |
 | Confusing vasodilation and vasoconstriction | **Vasodilation**: arterioles widen → more blood near skin surface → heat lost (when hot). **Vasoconstriction**: arterioles narrow → less blood near skin surface → heat conserved (when cold) |
-| Saying "the brain controls all reflexes" | The **integration site differs**: withdrawal reflexes are integrated in the **spinal cord** (the cortex is only informed afterwards), the pupil reflex in the **brain**, thermoregulation in the **hypothalamus**. What they share is that **no conscious decision by the cortex** is involved – not that they "must pass through the spinal cord" |
+| Assigning every reflex to the same part of the CNS | The **spinal cord** coordinates the withdrawal reflex. The **brain** coordinates the pupil reflex |
 | Saying "hormones travel to a specific organ" | Hormones travel **everywhere in the blood** but only affect target organs that have **complementary receptors** |
 | Confusing rods and cones | **Rods** = dim light, black/white, spread **across the retina (no rods at the fovea, none at all at the blind spot)**. **Cones** = bright light, colour, concentrated at the fovea |
 | Writing "the ciliary muscles contract to focus on distant objects" | The opposite is true: ciliary muscles **relax** for distant objects and **contract** for near objects |
-| Confusing auxin effects in shoots and roots | In **shoots**, auxin **stimulates** growth (cells elongate more). In **roots**, auxin **inhibits** growth (this root response lies outside the official 14.5 auxin item; background only) |
+| Using the shoot's auxin response to explain root growth | In a horizontal **shoot**, the lower side elongates faster and the shoot bends upwards. For a root observation, describe the downward bend as positive gravitropism |
 | Saying "insulin raises blood sugar" | **Insulin lowers** blood glucose; **glucagon raises** it |
 | Calling a reflex a "voluntary action" | Reflexes are **involuntary** and **automatic** |
 
@@ -496,7 +501,7 @@ In **0610/41 May/June 2025 Q6(a)**, rotation averaged the effect of gravity acro
 | Synapse definition | Describe a synapse as a junction between two neurones |
 | (S) Synaptic transmission | (S) Describe structure (vesicles, neurotransmitter, gap, receptor proteins); events at a synapse; one-way travel |
 | Sense organs | Describe receptor cells responding to light, sound, touch, temperature, chemicals |
-| Label the eye | Identify cornea, iris, pupil, lens, retina, optic nerve, blind spot; state each function |
+| Label the eye | Identify seven structures. Describe how the cornea, iris, lens, retina and optic nerve work |
 | Pupil reflex | Explain pupil reflex (changes in light intensity and pupil diameter) |
 | (S) Pupil reflex muscles | (S) Antagonistic circular and radial muscles |
 | (S) Accommodation | (S) Explain near and distant viewing: ciliary muscles, suspensory ligaments, lens shape, refraction |

@@ -36,7 +36,7 @@
 | Efficient to plant, manage, and harvest large areas | **Reduces biodiversity** — only one species/variety is grown |
 | Standardised harvesting can improve efficiency | **More vulnerable to disease** — a disease can spread quickly among susceptible plants |
 | Easier to use machinery | **Soil exhaustion** — growing the same crop repeatedly depletes specific nutrients from the soil |
-| | **Increased need for fertilisers and pesticides** — a susceptible crop may need more pest control |
+| | **May need more fertiliser and pesticide** — growing the same crop repeatedly depletes particular nutrients, and pests can spread among many susceptible plants |
 
 ### 20.1.3 🔹 Intensive Livestock Production (集约化畜牧业) — Advantages & Disadvantages
 
@@ -81,6 +81,8 @@
 | **Flooding** | Without trees to absorb water, rainwater runs off quickly, causing floods |
 | **Increase of CO₂ in the atmosphere** | Trees absorb CO₂ through photosynthesis; deforestation releases stored carbon and reduces CO₂ absorption, contributing to climate change |
 
+**What happens after soil erosion.** The loss of topsoil removes mineral nutrients and reduces soil fertility. Plants may grow less well, leaving less food for herbivores and disrupting food chains. Eroded soil can build up as silt in rivers, reducing the amount of water channels can hold and increasing the risk of flooding. 0610/42 O/N/20 Q3(c)(ii) asks about the effects of soil erosion on ecosystems.
+
 ---
 
 ## 20.3 Pollution
@@ -95,6 +97,8 @@ In fields, fertilisers supply mineral ions needed for plant growth and can impro
 
 ### 20.3.2 🔹 Eutrophication (富营养化) (Supplement)
 
+**Eutrophication** is the enrichment of a body of water with excess nutrients, such as nitrate and phosphate ions. An **algal bloom** is a rapid increase in the amount of algae in the water.
+
 | Step | What happens |
 |---|---|
 | 1 | **More nitrate and other ions** are available in the water, for example after fertiliser runs off fields. |
@@ -108,14 +112,14 @@ A dense algal bloom can block light from reaching submerged plants, reducing the
 
 ### 20.3.3 🔹 Non-biodegradable Plastics
 
-Non-biodegradable plastics persist because microorganisms do not readily break them down. A plastic object can fragment into smaller pieces that remain in the environment.
+Non-biodegradable plastics persist because microorganisms do not readily break them down. Physical wear can fragment plastic into microplastics that remain in the environment.
 
 | Ecosystem | Examples of effects |
 |---|---|
 | **Aquatic** | Animals can swallow plastic, which may block the gut, or become entangled and struggle to move, feed or surface to breathe. Small particles can pass along food chains after being eaten. |
 | **Terrestrial** | Plastic litter accumulates on land and in soil. Land animals can swallow it or become entangled. |
 
-If the question asks about both ecosystems, give a relevant example for each.
+If the question asks about both ecosystems, give a relevant example for each. 0610/42 M/J/19 Q3(d) accepted plastic passing along a food chain as an effect in a terrestrial ecosystem.
 
 ### 20.3.4 🔹 Air Pollution — Methane & Carbon Dioxide
 
@@ -140,7 +144,7 @@ If the question asks about both ecosystems, give a relevant example for each.
 ### 20.4.1 🔹 Sustainable Resource (可持续资源)
 
 - **Sustainable resource**: a resource that is **produced as rapidly as it is removed from the environment** so that it does not run out.
-- Examples: sustainable forestry (replanting trees as fast as they are cut), sustainable fishing (catching fish at a rate that allows populations to recover).
+- In sustainable forestry, forest growth replaces the timber removed. In sustainable fishing, stocks can replenish at the rate fish are caught.
 
 ### 20.4.2 🔹 Resources That Can Be Conserved Sustainably
 
@@ -150,6 +154,9 @@ If the question asks about both ecosystems, give a relevant example for each.
 | **Fish stocks** | Education, closed seasons, protected areas, controlled net types and mesh size, quotas, monitoring |
 
 ### 20.4.3 🔹 Why Organisms Become Endangered or Extinct
+
+- An **endangered species** is one at high risk of extinction.
+- A species is **extinct** when its last living individual has died.
 
 | Cause | Explanation |
 |-------|-------------|
@@ -175,8 +182,10 @@ If the question asks about both ecosystems, give a relevant example for each.
 |--------|-------------|
 | **Education** | Teaching sustainable forestry practices and the importance of forests |
 | **Protected areas** | Establishing national parks and reserves where logging is prohibited |
-| **Quotas** | Limiting the amount of timber that can be harvested |
-| **Replanting** | Planting new trees to replace those that have been cut down |
+| **Quotas** | Limit timber harvest to a rate that forest regrowth can replace |
+| **Replanting** | Replant trees and allow time for them to grow, so the forest resource is replenished |
+
+Suppose a forest adds 100 m³ of timber over one year and 130 m³ is harvested that year. Its timber stock falls by 30 m³. The annual quota needs to reflect how much timber the forest can replace. Newly planted trees take years to replace the timber that was removed.
 
 ### 20.4.6 🔹 Fish Stock Conservation Methods (Supplement)
 
@@ -185,9 +194,11 @@ If the question asks about both ecosystems, give a relevant example for each.
 | **Education** | Teaching fishermen about sustainable fishing practices |
 | **Closed seasons** | Banning fishing during breeding seasons to allow fish populations to recover |
 | **Protected areas** | Creating marine reserves where fishing is not allowed |
-| **Controlled net types and mesh size** | Using nets that allow young/juvenile fish to escape (larger mesh size) |
-| **Quotas** | Limiting the number of fish that can be caught |
-| **Monitoring** | Tracking fish populations to ensure they are not being overfished |
+| **Controlled net types and mesh size** | Larger mesh lets young fish escape, reach maturity and reproduce, helping replenish the stock |
+| **Quotas** | Limit the catch to leave enough adults to breed and replenish the stock |
+| **Monitoring** | Estimate the size of the stock regularly and adjust the catch limit. For example, lower the quota if the stock keeps declining. |
+
+**Minimum catch size.** A size limit can be set for a particular species. Taking fish only once they reach that size gives younger fish time to mature and reproduce, helping replenish the stock. In 0610/22 M/J/25 Q39, the reason is that the smaller fish are too young to breed.
 
 ### 20.4.7 🔹 Reasons for Conservation Programmes (Supplement)
 
@@ -211,9 +222,9 @@ If the question asks about both ecosystems, give a relevant example for each.
 
 - When a species' **population size decreases**, its **genetic variation** may decrease.
 - **Risks include**:
-  - **Inbreeding** — closely related individuals breed, increasing the chance of harmful recessive alleles being expressed
-  - **Reduced ability to adapt** — with less genetic variation, the population is less able to adapt to environmental changes (e.g. new diseases, climate change)
-  - **Increased extinction risk** — a small, genetically uniform population is much more vulnerable to extinction
+  - **Inbreeding** — a small population may have few unrelated mates. If relatives breed, their offspring are more likely to inherit two copies of the same harmful recessive allele.
+  - **Reduced ability to adapt** — when genetic variation falls, the population may lack individuals with alleles that help them survive new diseases or other environmental changes.
+  - **Increased extinction risk** — inbreeding and reduced adaptability can lower survival. In a small population, difficulty finding mates and chance events can also threaten survival.
 
 > ⚠️ Knowledge of genetic drift is **not required**.
 
@@ -244,18 +255,19 @@ If the question asks about both ecosystems, give a relevant example for each.
 
 | Question type | Question keyword | Answer template (according to the mark scheme) |
 | :--- | :--- | :--- |
-| **Effects of deforestation** | Explain the undesirable effects of deforestation. | **Reduced biodiversity**: loss of habitats for many species, leading to extinction. **Loss of soil**: tree roots hold soil together; without them, soil is easily eroded by rain and wind. **Flooding**: less water absorbed by trees and soil, increased surface runoff leads to flooding. **Increase in atmospheric CO₂**: fewer trees for photosynthesis and burning/rotting trees release CO₂. |
+| **Effects of deforestation** | Explain the undesirable effects of deforestation. | Habitat loss reduces biodiversity and can lead to extinction. Fewer roots hold the soil in place, so more topsoil is eroded. Increased surface runoff makes rivers more likely to overflow. Fewer trees take up CO₂ by photosynthesis, and burning or rotting trees release CO₂. |
+| **Effects of soil erosion** | Explain the effects of soil erosion on ecosystems. | Loss of fertile topsoil reduces plant growth and can disrupt food chains. Eroded soil can form silt in rivers, increasing flood risk. |
 | **Eutrophication (Supplement)** | Explain the process of eutrophication. | Nutrient ions increase → producers grow → dead producers are decomposed → decomposers respire more aerobically → dissolved oxygen falls → organisms that need it may die. |
 | **Enhanced greenhouse effect** | Explain the enhanced greenhouse effect and how it leads to climate change. | Human activities (burning fossil fuels, deforestation, agriculture) release greenhouse gases (CO₂, methane). These gases trap infrared (thermal) radiation in the atmosphere. This causes the enhanced greenhouse effect, leading to global warming and climate change (rising sea levels, extreme weather). |
-| **Sustainable forest management** | Describe how forests can be conserved sustainably. | **Education**: teaching the importance of forests and sustainable use. **Protected areas**: establishing national parks and reserves. **Quotas**: limiting the amount of timber harvested. **Replanting**: planting new trees to replace those cut down. |
-| **Sustainable management of fish stocks** | Describe how fish stocks can be conserved sustainably. | **Education**: educating fishermen about sustainable practices. **Closed seasons**: banning fishing during breeding seasons. **Protected areas**: creating marine protected areas. **Controlled net types and mesh size**: using nets that allow small/young fish to escape. **Quotas**: setting limits on total catch. **Monitoring**: regularly assessing fish populations. |
+| **Sustainable forest management** | Explain how forests can be conserved sustainably. | Education helps people use forests sustainably. Protected areas prevent logging in selected habitats. Quotas keep harvest within the rate of regrowth. Replanted trees replace felled trees as they mature. |
+| **Sustainable management of fish stocks** | Explain how fish stocks can be conserved sustainably. | Education encourages sustainable fishing. Closed seasons protect breeding fish and protected areas give fish a place to breed. Larger mesh lets young fish escape and reproduce later. Quotas leave enough adults to breed. Monitoring shows when quotas need adjusting. |
 | **Effects of overfishing** | Explain how overfishing affects the ecosystem. | Removing a large number of fish reduces food availability for predators (e.g., seabirds, larger fish). It may cause population increase in prey species (e.g., zooplankton). This disrupts the balance of the food web and can lead to collapse of fish stocks. |
 | **Methods of conserving endangered species** | Describe how endangered species can be conserved. | **Monitoring and protecting species and habitats**; **Education** to raise awareness; **Captive breeding programmes** to increase population numbers; **Seed banks** to preserve genetic diversity of plant species. |
-| **Advantages and disadvantages of monocultures** | Discuss the advantages and disadvantages of large-scale monocultures of crop plants. | **Advantages**: efficient for planting, management, and harvesting using machinery; high yields. **Disadvantages**: lack of genetic variation makes crops vulnerable to disease or pests; reduces biodiversity; depletes soil nutrients. |
-| **Advantages and disadvantages of intensive livestock production** | Discuss the advantages and disadvantages of intensive livestock production. | **Advantages**: **higher productivity** (animals grow faster, more meat/milk/eggs per unit time); **lower cost** (scale and automation cut the cost per unit, so food is cheaper); **year-round production** (a controlled environment removes seasonal limits); **less land needed** (the same output uses less land, indirectly sparing habitats). **Disadvantages**: **poor animal welfare** (crowded, unnatural conditions, natural behaviours impossible); **disease spreads faster** (high density → pathogens pass quickly between individuals, which often means routine prophylactic drugs → worsening antibiotic resistance); **high energy use** (heating, lighting, ventilation, feed transport → high carbon emissions); **waste disposal** (large amounts of manure concentrated in one place → nitrate/phosphate leaching → eutrophication, plus methane release). |
+| **Advantages and disadvantages of monocultures** | Describe the advantages and disadvantages of large-scale monocultures of crop plants. | **Advantages**: efficient for planting, management, and harvesting using machinery; high yields. **Disadvantages**: lack of genetic variation makes crops vulnerable to disease or pests; reduces biodiversity; depletes soil nutrients. |
+| **Advantages and disadvantages of intensive livestock production** | Describe the advantages and disadvantages of intensive livestock production. | **Advantages**: **higher productivity** (animals grow faster, more meat/milk/eggs per unit time); **lower cost** (scale and automation cut the cost per unit, so food is cheaper); **year-round production** (a controlled environment removes seasonal limits); **less land needed** (the same output uses less land, indirectly sparing habitats). **Disadvantages**: **poor animal welfare** (crowded, unnatural conditions, natural behaviours impossible); **disease spreads faster** (high density → pathogens pass quickly between individuals, which often means routine prophylactic drugs → worsening antibiotic resistance); **high energy use** (heating, lighting, ventilation, feed transport → high carbon emissions); **waste disposal** (large amounts of manure concentrated in one place → nitrate/phosphate leaching → eutrophication, plus methane release). |
 | **Non-biodegradable plastics in water and on land** | Describe the effects in both ecosystems. | Aquatic animals may swallow plastic or become entangled. On land, plastic persists in soil or harms animals that eat it. |
 | **Why organisms become endangered or extinct** | Explain why organisms become endangered or extinct. | Six causes, each with one mechanism: **climate change** (temperature and weather patterns shift → the habitat falls outside the species' physiological tolerance); **habitat destruction** (habitat cleared or fragmented → nowhere to live, and a small fragment cannot support a breeding population); **hunting** (killed directly for meat, fur, ivory or "sport" → death rate > birth rate); **overharvesting** (removal rate > reproduction rate); **pollution** (toxic substances kill directly, or make the habitat unsuitable); **introduced species** (aliens compete with or prey on natives, or bring diseases to which natives have no immunity). **In every case the route is one of three: death rate up / birth rate down / genetic variation down.** |
-| **Genetic risks to a small population** | Explain the risks to a species if its population size decreases, reducing genetic variation. | The chain: **smaller population → fewer individuals breeding → less genetic variation (fewer kinds of allele)** → ① **inbreeding**: related individuals mate → **harmful recessive alleles become paired** (aa) and are expressed → deformed young, low survival; ② **reduced ability to adapt**: against a **new disease or climate change** the population **may simply lack** the necessary alleles → natural selection has nothing to work on; ③ **higher extinction risk**: a small population is also hit by **chance events** (disease, fire, skewed sex ratio) – one disaster can finish it. **Note: you do not need genetic drift.** |
+| **Genetic risks to a small population** | Explain the risks to a species if its population size decreases, reducing genetic variation. | **Inbreeding** is more likely when a small population has few unrelated mates. Offspring are more likely to express harmful recessive traits. **Reduced adaptability** can result if a shrinking population loses alleles that would help some individuals survive environmental change. **Extinction risk** rises if fewer individuals survive and reproduce following a change or a chance event. |
 
 ---
 
@@ -270,7 +282,7 @@ If the question asks about both ecosystems, give a relevant example for each.
 | **Confusing artificial insemination and in vitro fertilisation** | **AI**: sperm is collected and inserted into the female's reproductive tract, so **fertilisation occurs inside the female's body**; **IVF**: the egg and sperm are brought together in the laboratory, so **fertilisation occurs outside the body (in vitro**, literally "in glass"), and the embryo is then implanted into the uterus. (0610 does not use the terms "internal/external fertilisation" – describe *where* fertilisation happens instead of labelling it.) | Options that mix up the two definitions, or that say "in IVF the embryo develops outside the mother for the whole pregnancy". |
 | **Confusing insecticides and herbicides** | **Insecticides** kill insects; **herbicides** kill weeds/plants. | Options that state “insecticides kill weeds”. |
 | **Confusing the causes of extinction** | Habitat destruction, overharvesting, pollution, climate change and introduced species can all cause extinction. | Options that give only one cause, or list unrelated causes. |
-| **Assuming all pollutants are non-biodegradable** | Some pollutants (e.g. organic matter in sewage) can be **broken down** by microorganisms; plastics and heavy metals are **non-biodegradable**. | Options that state “all pollutants are non-biodegradable”. |
+| **Assuming all pollutants are non-biodegradable** | Microorganisms can break down organic matter in sewage. Non-biodegradable plastics persist in the environment. The persistence of heavy metals is additional background (Beyond syllabus). | Options that state “all pollutants are non-biodegradable”. |
 | **Reading "biodiversity" as "number of individuals"** | **Biodiversity = the number of different species in an area**, not the total number of organisms and not genetic variation. Test: **a field with 10 000 locusts of one species has very low biodiversity**; a wetland with 50 species of a few dozen each has high biodiversity. | Options that state “biodiversity is the total number of organisms in an area” or “a field with many locusts has high biodiversity”. |
 | **Shading during eutrophication** | A bloom can reduce light for submerged plants and reduce their photosynthesis. Some plants may die and provide material for decomposers. | Explain the fall in dissolved oxygen through decomposers’ aerobic respiration. |
 
@@ -290,7 +302,7 @@ Human Influences on Ecosystems
 │   └── Deforestation effects: biodiversity loss, extinction, soil erosion, flooding, CO₂ increase
 ├── 20.3 Pollution
 │   ├── Water: sewage & fertiliser → eutrophication (algal bloom → O₂ depletion → fish death)
-│   ├── Plastics: non-biodegradable → ingestion, entanglement and death (Core); microplastics passing along the food chain (Beyond syllabus)
+│   ├── Non-biodegradable plastics (Core): ingestion, entanglement and transfer of small fragments along food chains
 │   └── Air: CO₂ & methane → enhanced greenhouse effect → climate change
 └── 20.4 Conservation
     ├── Sustainable resource = used as fast as replaced
@@ -299,7 +311,9 @@ Human Influences on Ecosystems
     ├── Forest conservation: education, protected areas, quotas, replanting
     ├── Fish conservation: closed seasons, protected areas, net types, quotas, monitoring
     ├── AI & IVF in captive breeding
-    └── Risk of low population size: reduced genetic variation → inbreeding, less adaptability
+    └── Risks of a small population
+        ├── Fewer unrelated mates → greater risk of inbreeding
+        └── Possible loss of genetic variation → reduced ability to adapt
 ```
 
 ---
@@ -326,10 +340,9 @@ Human Influences on Ecosystems
 
 | Command word (syllabus wording) | What it asks you to do | Where it lands in this topic | Typical mark loser |
 | :--- | :--- | :--- | :--- |
-| **Describe** | Give the **sequence or the categories** as a chain of key words; no explanation of causes | How humans have increased food production (a)–(e) (20.1 **Core 1**); biodiversity = the number of different species (20.2 **Core 1**); effects of non-biodegradable plastics in aquatic and terrestrial ecosystems (20.3 **Core 2**); sources and effects of methane and CO₂ (20.3 **Core 3**); definition of a sustainable resource (20.4 **Core 1**); the four ways of conserving endangered species (20.4 **Core 4**); reasons for conservation programmes (a)–(d) (20.4 **Supp 7**); use of AI and IVF (20.4 **Supp 8**) | Writing only the aquatic effect of plastics and omitting the terrestrial one; giving only 2 conservation methods when the syllabus lists 4 |
+| **Describe** | Give the main features, facts or steps that the question asks for. | Ways to increase food production and the advantages and disadvantages of large-scale monocultures and intensive livestock production (20.1 **Core 1–3**). Other examples include defining biodiversity (20.2 **Core 1**), describing plastic pollution and the sources and effects of methane and CO₂ (20.3 **Core 2–3**), sustainable resources and endangered species conservation (20.4 **Core 1, 4**), reasons for conservation programmes and uses of AI and IVF (20.4 **Supp 7–8**). | Omitting advantages or disadvantages when both are requested, or missing one of the ecosystems named in the question. |
 | **State** | One sentence giving a fact – **no "because" needed** | Through altering food webs and food chains humans can have a negative impact on habitats (20.2 **Core 3**); forests and fish stocks can be conserved and managed sustainably (20.4 **Core 2**) | Turning a `state` answer into an explanation |
 | **Explain** | Every link needs a **cause → effect** | The five undesirable effects of deforestation (20.2 **Core 4**); the whole eutrophication process (20.3 **Supp 4**); why organisms become endangered or extinct (20.4 **Core 3**); how forests can be conserved sustainably (20.4 **Supp 5**); how fish stocks can be conserved sustainably (20.4 **Supp 6**); genetic risks of a small population (20.4 **Supp 9**) | Giving only the conclusion ("it causes eutrophication") without the six links "nutrients ↑ → producers ↑ → decomposers ↑ → oxygen used up → dissolved oxygen ↓ → fish die"; or writing 4 links instead of 6 |
-| **Discuss** | Give reasoned points about the aspect asked for | Advantages and disadvantages of large-scale monocultures (20.1 **Core 2**); of intensive livestock production (20.1 **Core 3**) | Listing only the disadvantages; or mixing advantages and disadvantages in one sentence so the examiner cannot separate them |
 
 **Use the command word.** Describe the relevant features or steps. For explain, link each cause to its effect. Give the number of points requested.
 

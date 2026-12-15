@@ -138,6 +138,8 @@ def summary_of(parsed: dict, lang: str, limit: int = 4) -> str:
 def stage(target: Path, title: str, description: str, body: str) -> None:
     for url, local in IMG_MAP.items():
         body = body.replace(url, local)
+    # Source notes link to images/ at the repo root; staged pages live one level below docs/.
+    body = body.replace("](images/", "](../assets/images/")
     fm = '---\ntitle: "%s"\ndescription: "%s"\n---\n\n' % (
         title.replace('"', "'"), description.replace('"', "'").replace("\n", " "))
     target.parent.mkdir(parents=True, exist_ok=True)

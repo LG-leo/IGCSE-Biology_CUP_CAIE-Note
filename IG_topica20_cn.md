@@ -56,7 +56,7 @@
 | 种植、管理和收割大面积土地效率高 | **降低生物多样性** — 只种植一个物种/品种 |
 | 可按统一时间管理和收割 | **更容易受到疾病影响** — 一株植物感染，整个作物可能被摧毁 |
 | 更容易使用机械 | **土壤枯竭** — 反复种植同一种作物会耗尽土壤中的特定养分 |
-| | **对肥料和农药的需求增加** — 单一作物吸引更多害虫，需要更多化学投入 |
+| | **可能需要更多肥料和农药** — 反复种植同种作物会消耗特定养分，害虫也容易在大量易感植株间蔓延 |
 
 <details markdown="1">
 <summary>English version — 20.1.2</summary>
@@ -66,7 +66,7 @@
 | Efficient to plant, manage, and harvest large areas | **Reduces biodiversity** — only one species/variety is grown |
 | Standardised harvesting can improve efficiency | **More vulnerable to disease** — a disease can spread quickly among susceptible plants |
 | Easier to use machinery | **Soil exhaustion** — growing the same crop repeatedly depletes specific nutrients from the soil |
-| | **Increased need for fertilisers and pesticides** — a susceptible crop may need more pest control |
+| | **May need more fertiliser and pesticide** — growing the same crop repeatedly depletes particular nutrients, and pests can spread among many susceptible plants |
 
 </details>
 
@@ -169,6 +169,8 @@
 | **洪水** | 没有树木吸收水分，雨水迅速流走，导致洪水 |
 | **大气中二氧化碳增加** | 树木通过光合作用吸收 CO₂；森林砍伐释放储存的碳并减少 CO₂ 吸收，加剧气候变化 |
 
+**土壤流失之后。** 表土被冲走会带走矿质养分，使土壤肥力下降。植物生长受阻，植食动物可获得的食物减少，影响食物链。泥沙进入河流会淤积，河道能容纳的水量减少，洪水风险也会升高。0610/42 O/N/20 第 3(c)(ii) 题考查土壤流失对生态系统的影响。
+
 ---
 
 <details markdown="1">
@@ -181,6 +183,8 @@
 | **Loss of soil** | Tree roots hold soil in place; without trees, soil is eroded by wind and rain |
 | **Flooding** | Without trees to absorb water, rainwater runs off quickly, causing floods |
 | **Increase of CO₂ in the atmosphere** | Trees absorb CO₂ through photosynthesis; deforestation releases stored carbon and reduces CO₂ absorption, contributing to climate change |
+
+**What happens after soil erosion.** The loss of topsoil removes mineral nutrients and reduces soil fertility. Plants may grow less well, leaving less food for herbivores and disrupting food chains. Eroded soil can build up as silt in rivers, reducing the amount of water channels can hold and increasing the risk of flooding. 0610/42 O/N/20 Q3(c)(ii) asks about the effects of soil erosion on ecosystems.
 
 ---
 
@@ -218,6 +222,8 @@ In fields, fertilisers supply mineral ions needed for plant growth and can impro
 
 ### 20.3.2 🔹 富营养化 (Eutrophication)（Supplement）
 
+**富营养化（eutrophication）**是水体中硝酸盐、磷酸盐等营养盐过量富集的过程。**藻华（algal bloom）**指水中藻类在短时间内大量生长。
+
 | 步骤 | 发生了什么 |
 |---|---|
 | 1 | **硝酸盐和其他离子增加**，例如肥料被雨水冲入水体。 |
@@ -231,6 +237,8 @@ In fields, fertilisers supply mineral ions needed for plant growth and can impro
 
 <details markdown="1">
 <summary>English version — 20.3.2</summary>
+
+**Eutrophication** is the enrichment of a body of water with excess nutrients, such as nitrate and phosphate ions. An **algal bloom** is a rapid increase in the amount of algae in the water.
 
 | Step | What happens |
 |---|---|
@@ -247,26 +255,26 @@ A dense algal bloom can block light from reaching submerged plants, reducing the
 
 ### 20.3.3 🔹 不可生物降解塑料 (Non-biodegradable Plastics)
 
-不可生物降解的塑料难以被微生物分解，会长期留在环境中。塑料可以碎裂成更小的碎片，这些碎片仍会留在环境里。
+不可生物降解的塑料难以被微生物分解，会长期留在环境中。塑料可因磨损等原因碎裂成微塑料，小碎片仍会留在环境里。
 
 | 生态系统 | 影响示例 |
 |---|---|
 | **水生** | 动物误食塑料后，消化道可能堵塞；被缠绕会妨碍移动、觅食或浮到水面呼吸。小碎片被吃进后可能沿食物链传递。 |
 | **陆地** | 塑料废物会在地面和土壤中积累；陆生动物可能误食塑料或被缠绕。 |
 
-问到两种生态系统时，各写一个与题目情境相符的例子。
+问到两种生态系统时，各写一个与题目情境相符的例子。0610/42 M/J/19 第 3(d) 题接受「塑料沿食物链传递」作为陆地生态系统受影响的例子。
 
 <details markdown="1">
 <summary>English version — 20.3.3</summary>
 
-Non-biodegradable plastics persist because microorganisms do not readily break them down. A plastic object can fragment into smaller pieces that remain in the environment.
+Non-biodegradable plastics persist because microorganisms do not readily break them down. Physical wear can fragment plastic into microplastics that remain in the environment.
 
 | Ecosystem | Examples of effects |
 |---|---|
 | **Aquatic** | Animals can swallow plastic, which may block the gut, or become entangled and struggle to move, feed or surface to breathe. Small particles can pass along food chains after being eaten. |
 | **Terrestrial** | Plastic litter accumulates on land and in soil. Land animals can swallow it or become entangled. |
 
-If the question asks about both ecosystems, give a relevant example for each.
+If the question asks about both ecosystems, give a relevant example for each. 0610/42 M/J/19 Q3(d) accepted plastic passing along a food chain as an effect in a terrestrial ecosystem.
 
 </details>
 
@@ -323,13 +331,13 @@ If the question asks about both ecosystems, give a relevant example for each.
 ### 20.4.1 🔹 可持续资源 (Sustainable Resource)
 
 - **可持续资源**：一种资源 **被从环境中取出的速度与其再生的速度一样快**，因此不会耗尽。
-- 示例：可持续林业（砍伐树木的速度与重新种植的速度相同）、可持续渔业（捕捞速度允许鱼类种群恢复）。
+- 可持续林业让森林的生长补得上采伐损失。可持续渔业将捕捞速度控制在鱼类种群能自然补充的范围内。
 
 <details markdown="1">
 <summary>English version — 20.4.1</summary>
 
 - **Sustainable resource**: a resource that is **produced as rapidly as it is removed from the environment** so that it does not run out.
-- Examples: sustainable forestry (replanting trees as fast as they are cut), sustainable fishing (catching fish at a rate that allows populations to recover).
+- In sustainable forestry, forest growth replaces the timber removed. In sustainable fishing, stocks can replenish at the rate fish are caught.
 
 </details>
 
@@ -352,6 +360,9 @@ If the question asks about both ecosystems, give a relevant example for each.
 
 ### 20.4.3 🔹 生物濒危或灭绝的原因
 
+- **濒危物种（endangered species）**是指面临较高灭绝风险的物种。
+- **灭绝（extinct）**指一个物种的最后一个存活个体已经死亡。
+
 | 原因 | 解释 |
 |------|------|
 | **气候变化** | 温度和天气模式的变化使栖息地不再适合生存 |
@@ -363,6 +374,9 @@ If the question asks about both ecosystems, give a relevant example for each.
 
 <details markdown="1">
 <summary>English version — 20.4.3</summary>
+
+- An **endangered species** is one at high risk of extinction.
+- A species is **extinct** when its last living individual has died.
 
 | Cause | Explanation |
 |-------|-------------|
@@ -402,8 +416,10 @@ If the question asks about both ecosystems, give a relevant example for each.
 |------|------|
 | **教育** | 教授可持续林业实践和森林的重要性 |
 | **保护区** | 建立禁止伐木的国家公园和保护区 |
-| **配额** | 限制可以采伐的木材数量 |
-| **重新种植** | 种植新树以替代被砍伐的树木 |
+| **配额** | 根据森林的再生速度限制采伐量，使新长成的木材能补回损失 |
+| **重新种植** | 补种树木并留出足够时间让幼树长成，逐步补充森林资源 |
+
+假设同一年内，林地新增长了 100 m³ 木材，却采伐了 130 m³，木材存量就会减少 30 m³。年度配额要参考森林实际能补回的木材量。刚补种的幼树通常要生长多年才能补回砍掉的木材。
 
 <details markdown="1">
 <summary>English version — 20.4.5</summary>
@@ -412,8 +428,10 @@ If the question asks about both ecosystems, give a relevant example for each.
 |--------|-------------|
 | **Education** | Teaching sustainable forestry practices and the importance of forests |
 | **Protected areas** | Establishing national parks and reserves where logging is prohibited |
-| **Quotas** | Limiting the amount of timber that can be harvested |
-| **Replanting** | Planting new trees to replace those that have been cut down |
+| **Quotas** | Limit timber harvest to a rate that forest regrowth can replace |
+| **Replanting** | Replant trees and allow time for them to grow, so the forest resource is replenished |
+
+Suppose a forest adds 100 m³ of timber over one year and 130 m³ is harvested that year. Its timber stock falls by 30 m³. The annual quota needs to reflect how much timber the forest can replace. Newly planted trees take years to replace the timber that was removed.
 
 </details>
 
@@ -424,9 +442,11 @@ If the question asks about both ecosystems, give a relevant example for each.
 | **教育** | 教育渔民了解可持续捕捞实践 |
 | **禁渔期** | 在繁殖季节禁止捕鱼，让鱼类种群恢复 |
 | **保护区** | 建立禁止捕鱼的海洋保护区 |
-| **控制渔网类型和网眼尺寸** | 使用允许幼鱼逃脱的渔网（更大的网眼尺寸） |
-| **配额** | 限制可以捕捞的鱼的数量 |
-| **监测** | 追踪鱼类种群以确保不被过度捕捞 |
+| **控制渔网类型和网眼尺寸** | 较大的网眼让幼鱼逃走，使它们有机会长到繁殖年龄并产生后代，补充种群 |
+| **配额** | 限制捕捞量，留足能繁殖的成鱼，让新生个体有机会补回捕捞损失 |
+| **监测** | 定期估计种群数量，根据变化调整捕捞量。例如鱼群持续减少时，下调配额。 |
+
+**最低可捕尺寸。** 可以按鱼种设定最低可捕体长。只捕达到规定体长的鱼，让较小的鱼有时间成熟并繁殖，补充种群。0610/22 M/J/25 第 39 题的理由是小鱼还没长到繁殖年龄。
 
 <details markdown="1">
 <summary>English version — 20.4.6</summary>
@@ -436,9 +456,11 @@ If the question asks about both ecosystems, give a relevant example for each.
 | **Education** | Teaching fishermen about sustainable fishing practices |
 | **Closed seasons** | Banning fishing during breeding seasons to allow fish populations to recover |
 | **Protected areas** | Creating marine reserves where fishing is not allowed |
-| **Controlled net types and mesh size** | Using nets that allow young/juvenile fish to escape (larger mesh size) |
-| **Quotas** | Limiting the number of fish that can be caught |
-| **Monitoring** | Tracking fish populations to ensure they are not being overfished |
+| **Controlled net types and mesh size** | Larger mesh lets young fish escape, reach maturity and reproduce, helping replenish the stock |
+| **Quotas** | Limit the catch to leave enough adults to breed and replenish the stock |
+| **Monitoring** | Estimate the size of the stock regularly and adjust the catch limit. For example, lower the quota if the stock keeps declining. |
+
+**Minimum catch size.** A size limit can be set for a particular species. Taking fish only once they reach that size gives younger fish time to mature and reproduce, helping replenish the stock. In 0610/22 M/J/25 Q39, the reason is that the smaller fish are too young to breed.
 
 </details>
 
@@ -488,9 +510,9 @@ If the question asks about both ecosystems, give a relevant example for each.
 
 - 当一个物种的 **种群规模减小** 时，其 **遗传变异可能减少**。
 - **风险包括**：
-  - **近亲繁殖** — 近亲个体交配，增加有害隐性等位基因表达的机会
-  - **适应能力降低** — 遗传变异减少，种群适应环境变化（如新疾病、气候变化）的能力下降
-  - **灭绝风险增加** — 小型、遗传上单一的种群更容易灭绝
+  - **近亲繁殖**（inbreeding）。小种群中可选择的非近亲配偶较少。近亲交配时，后代更有可能继承同一种有害隐性等位基因的两个拷贝。
+  - **适应能力降低**。遗传变异减少后，种群里可能缺少携带能应对新疾病或其他环境变化的等位基因的个体。
+  - **灭绝风险增加**。近亲繁殖和适应能力降低可能影响存活。种群很小时，难以找到配偶及偶发事件也可能威胁种群的存续。
 
 > ⚠️ 不需要掌握遗传漂变 (genetic drift) 的知识。
 
@@ -501,9 +523,9 @@ If the question asks about both ecosystems, give a relevant example for each.
 
 - When a species' **population size decreases**, its **genetic variation** may decrease.
 - **Risks include**:
-  - **Inbreeding** — closely related individuals breed, increasing the chance of harmful recessive alleles being expressed
-  - **Reduced ability to adapt** — with less genetic variation, the population is less able to adapt to environmental changes (e.g. new diseases, climate change)
-  - **Increased extinction risk** — a small, genetically uniform population is much more vulnerable to extinction
+  - **Inbreeding** — a small population may have few unrelated mates. If relatives breed, their offspring are more likely to inherit two copies of the same harmful recessive allele.
+  - **Reduced ability to adapt** — when genetic variation falls, the population may lack individuals with alleles that help them survive new diseases or other environmental changes.
+  - **Increased extinction risk** — inbreeding and reduced adaptability can lower survival. In a small population, difficulty finding mates and chance events can also threaten survival.
 
 > ⚠️ Knowledge of genetic drift is **not required**.
 
@@ -516,7 +538,7 @@ If the question asks about both ecosystems, give a relevant example for each.
 <details>
 <summary>看答案</summary>
 
-**幼鱼能穿过较大的网眼逃走 → 有机会长到繁殖年龄 → 繁殖产生后代 → 种群可以补充。** 英文可写：Larger mesh allows young fish to escape, reach maturity and reproduce.
+**幼鱼能穿过较大的网眼逃走 → 有机会长到繁殖年龄 → 繁殖产生后代 → 种群可以补充。** Larger mesh lets young fish escape, reach maturity and reproduce, helping replenish the stock.
 
 </details>
 
@@ -538,7 +560,7 @@ If the question asks about both ecosystems, give a relevant example for each.
 | **单一栽培负面影响** | 大规模单一栽培 (monoculture) 的缺点是什么？ | 降低遗传多样性 / 增加病虫害风险 / 耗竭土壤养分 / 降低生物多样性。 |
 | **森林砍伐的影响** | 以下哪项最不可能 (least likely) 是森林砍伐 (deforestation) 的结果？ | **生物多样性增加** (An increase in biodiversity)。 |
 | **森林砍伐的直接原因** | 森林砍伐的主要原因是什么？ | 农业用地扩张 / 城市化 / 伐木。 |
-| **不可生物降解塑料的影响** | 塑料污染对水生和陆地生态系统的影响包括？ | 动物摄入或缠绕 / 分解为微塑料 / 释放毒素。 |
+| **不可生物降解塑料的影响** | 塑料污染对水生和陆地生态系统的影响包括？ | 动物误食塑料或被缠绕。塑料可碎裂成微塑料，小碎片被吃进后可沿食物链传递。 |
 | **污染物识别** | 以下哪种污染物会导致水体富营养化 (eutrophication)？ | 未经处理的污水 / 化肥 (富含硝酸盐和磷酸盐)。 |
 | **可持续资源的定义** | 什么是可持续资源 (sustainable resource)？ | A resource which is produced as rapidly as it is removed from the environment so that it does not run out。 |
 | **保护渔业的方法** | 以下哪项有助于维持鱼类资源 (fish stocks)？ | 建立保护区 / 设置禁渔期 / 控制网眼大小 / 配额管理。 |
@@ -554,18 +576,19 @@ If the question asks about both ecosystems, give a relevant example for each.
 
 | 题型 | 真题关键词 | 答题模板 (按评分标准) |
 | :--- | :--- | :--- |
-| **森林砍伐的影响** | Explain the undesirable effects of deforestation. | **Reduced biodiversity**: loss of habitats for many species, leading to extinction. **Loss of soil**: tree roots hold soil together; without them, soil is easily eroded by rain and wind. **Flooding**: less water absorbed by trees and soil, increased surface runoff leads to flooding. **Increase in atmospheric CO₂**: fewer trees for photosynthesis and burning/rotting trees release CO₂. |
+| **森林砍伐的影响** | Explain the undesirable effects of deforestation. | Habitat loss reduces biodiversity and can lead to extinction. Fewer roots hold the soil in place, so more topsoil is eroded. Increased surface runoff makes rivers more likely to overflow. Fewer trees take up CO₂ by photosynthesis, and burning or rotting trees release CO₂. |
+| **土壤流失的后果** | Explain the effects of soil erosion on ecosystems. | Loss of fertile topsoil reduces plant growth and can disrupt food chains. Eroded soil can form silt in rivers, increasing flood risk. |
 | **富营养化（Extended）** | Explain the process of eutrophication. | Nutrient ions increase → producers grow → dead producers are decomposed → decomposers respire more aerobically → dissolved oxygen falls → organisms that need it may die. |
 | **温室效应增强** | Explain the enhanced greenhouse effect and how it leads to climate change. | Human activities (burning fossil fuels, deforestation, agriculture) release greenhouse gases (CO₂, methane). These gases trap infrared (thermal) radiation in the atmosphere. This causes the enhanced greenhouse effect, leading to global warming and climate change (rising sea levels, extreme weather). |
-| **可持续森林管理** | Describe how forests can be conserved sustainably. | **Education**: teaching the importance of forests and sustainable use. **Protected areas**: establishing national parks and reserves. **Quotas**: limiting the amount of timber harvested. **Replanting**: planting new trees to replace those cut down. |
-| **可持续渔业管理** | Describe how fish stocks can be conserved sustainably. | **Education**: educating fishermen about sustainable practices. **Closed seasons**: banning fishing during breeding seasons. **Protected areas**: creating marine protected areas. **Controlled net types and mesh size**: using nets that allow small/young fish to escape. **Quotas**: setting limits on total catch. **Monitoring**: regularly assessing fish populations. |
+| **可持续森林管理** | Explain how forests can be conserved sustainably. | Education helps people use forests sustainably. Protected areas prevent logging in selected habitats. Quotas keep harvest within the rate of regrowth. Replanted trees replace felled trees as they mature. |
+| **可持续渔业管理** | Explain how fish stocks can be conserved sustainably. | Education encourages sustainable fishing. Closed seasons protect breeding fish and protected areas give fish a place to breed. Larger mesh lets young fish escape and reproduce later. Quotas leave enough adults to breed. Monitoring shows when quotas need adjusting. |
 | **过度捕捞的影响** | Explain how overfishing affects the ecosystem. | Removing a large number of fish reduces food availability for predators (e.g., seabirds, larger fish). It may cause population increase in prey species (e.g., zooplankton). This disrupts the balance of the food web and can lead to collapse of fish stocks. |
 | **保护濒危物种的方法** | Describe how endangered species can be conserved. | **Monitoring and protecting species and habitats**; **Education** to raise awareness; **Captive breeding programmes** to increase population numbers; **Seed banks** to preserve genetic diversity of plant species. |
-| **单一栽培的优缺点** | Discuss the advantages and disadvantages of large-scale monocultures of crop plants. | **Advantages**: efficient for planting, management, and harvesting using machinery; high yields. **Disadvantages**: lack of genetic variation makes crops vulnerable to disease or pests; reduces biodiversity; depletes soil nutrients. |
-| **集约化畜牧业的优缺点** | Discuss the advantages and disadvantages of intensive livestock production. | **优点**：**productivity higher**（动物生长更快，单位时间产出的肉/奶/蛋更多）；**cost lower**（规模化、自动化 → 单位产品成本下降 → 食品价格更低）；**year-round production**（可控环境不受季节限制）；**land use smaller**（同样的产量占用土地更少，间接减少对栖息地的占用）。**缺点**：**animal welfare poor**（拥挤、不自然的环境，无法表现自然行为）；**disease spreads faster**（高密度 → 病原体在个体间迅速传播，常需预防性用药 → 又加剧抗生素耐药性）；**energy use high**（供暖、照明、通风、饲料运输耗能 → 碳排放高）；**waste disposal**（大量粪便集中 → 硝酸盐/磷酸盐淋洗 → 富营养化；并释放甲烷）。 |
+| **单一栽培的优缺点** | Describe the advantages and disadvantages of large-scale monocultures of crop plants. | **Advantages**: efficient for planting, management, and harvesting using machinery; high yields. **Disadvantages**: lack of genetic variation makes crops vulnerable to disease or pests; reduces biodiversity; depletes soil nutrients. |
+| **集约化畜牧业的优缺点** | Describe the advantages and disadvantages of intensive livestock production. | **优点**：**productivity higher**（动物生长更快，单位时间产出的肉/奶/蛋更多）；**cost lower**（规模化、自动化 → 单位产品成本下降 → 食品价格更低）；**year-round production**（可控环境不受季节限制）；**land use smaller**（同样的产量占用土地更少，间接减少对栖息地的占用）。**缺点**：**animal welfare poor**（拥挤、不自然的环境，无法表现自然行为）；**disease spreads faster**（高密度 → 病原体在个体间迅速传播，常需预防性用药 → 又加剧抗生素耐药性）；**energy use high**（供暖、照明、通风、饲料运输耗能 → 碳排放高）；**waste disposal**（大量粪便集中 → 硝酸盐/磷酸盐淋洗 → 富营养化；并释放甲烷）。 |
 | **不可生物降解塑料（水生和陆地）** | Describe the effects in both ecosystems. | Aquatic animals may swallow plastic or become entangled. On land, plastic persists in soil or harms animals that eat it. |
 | **濒危与灭绝的原因** | Explain why organisms become endangered or extinct. | 六个原因各配一句机制：**climate change**（温度与天气模式改变 → 栖息地不再适合该物种的生理耐受范围）；**habitat destruction**（栖息地被清除/分割 → 无立足之地，且小片栖息地养不活可繁殖的种群）；**hunting**（因肉、皮毛、象牙或"运动"被直接杀死 → 死亡率 > 出生率）；**overharvesting**（取走速度 > 繁殖速度）；**pollution**（有毒物质直接致死，或使栖息地不再适合生物生存）；**introduced species**（外来种竞争、捕食本地种，或带来本地种没有免疫力的疾病）。**共同点：都是"死亡率升高 / 出生率降低 / 遗传变异减少"三条路径之一。** |
-| **小种群的遗传风险** | Explain the risks to a species if its population size decreases, reducing genetic variation. | 链条：**种群变小 → 参与繁殖的个体数少 → 遗传变异（等位基因种类）减少** → ① **近亲繁殖 (inbreeding)**：亲缘个体交配 → **有害隐性等位基因配成对**（aa）而被表现 → 幼体畸形、成活率低；② **适应能力下降**：面对 **新疾病、气候变化** 等新压力时，种群里 **可能本来就缺少** 能应对的等位基因 → 无法通过自然选择适应；③ **灭绝风险升高**：小种群还易受 **随机事件**（疾病、火灾、性别比失衡）打击，"一灾即灭"。**注意：不需要写 genetic drift（遗传漂变）**。 |
+| **小种群的遗传风险** | Explain the risks to a species if its population size decreases, reducing genetic variation. | **近亲繁殖**。种群变小，可选择的非近亲配偶较少，近亲繁殖风险升高，后代更可能表现有害隐性性状。**适应能力下降**。种群变小可能损失一些等位基因，携带有利性状的个体可能减少。**灭绝风险增加**。当环境变化或灾害发生时，较少个体可能存活并繁殖。 |
 
 ---
 
@@ -580,7 +603,7 @@ If the question asks about both ecosystems, give a relevant example for each.
 | **混淆人工授精和体外受精** | **人工授精 (AI)**：收集精子后注入雌性的生殖道，**受精发生在雌性体内**；**体外受精 (IVF)**：把卵子与精子在实验室里放在一起，**受精发生在体外（in vitro，字面意思"在玻璃器皿中"）**，然后把胚胎植入子宫。（0610 不使用 "internal/external fertilisation" 这套术语，答题时说明"受精发生在哪儿"即可，不要生造标签。） | 选项中混淆两者定义，或写成"IVF 的胚胎在整个孕期都在母体外发育"。 |
 | **混淆杀虫剂和除草剂** | **杀虫剂** (insecticides) 杀死昆虫；**除草剂** (herbicides) 杀死杂草/植物。 | 选项中写“insecticides kill weeds”。 |
 | **混淆灭绝的原因** | 栖息地破坏、过度捕捞、污染、气候变化、引入外来物种都可能导致灭绝。 | 选项中只列出一个原因，或列出无关原因。 |
-| **错误认为所有污染物都不可生物降解** | 一些污染物（如污水中的有机物）可被微生物**分解**；塑料和重金属**不可生物降解**。 | 选项中写“all pollutants are non-biodegradable”。 |
+| **错误认为所有污染物都不可生物降解** | 污水中的有机物可被微生物**分解**。不可生物降解的塑料会长期留在环境中。重金属的环境持久性是补充背景（超纲拓展）。 | 选项中写“all pollutants are non-biodegradable”。 |
 | **把"生物多样性"理解成"个体数量"** | **生物多样性 = 一个区域内不同物种的数目 (the number of different species)**，不是个体总数，也不是遗传变异。判断依据：**一个只有 1 万只同种蝗虫的农田，生物多样性很低**；一个只有 50 个物种各几十只的湿地，生物多样性高。 | 选项中写“biodiversity is the total number of organisms in an area”或“a field with many locusts has high biodiversity”。 |
 | **富营养化中的遮光** | 藻华可减少水下的光照，影响沉水植物的光合作用，使部分植物死亡并为分解者提供有机物。 | 解释低氧时还应写出分解者的有氧呼吸。 |
 
@@ -613,7 +636,7 @@ If the question asks about both ecosystems, give a relevant example for each.
 │   └── 森林砍伐的影响：生物多样性丧失、灭绝、水土流失、洪水、CO₂增加
 ├── 20.3 污染 (Pollution)
 │   ├── 水污染：污水和肥料 → 富营养化（藻华 → 氧气耗尽 → 鱼类死亡）
-│   ├── 塑料：不可生物降解 → 摄入、缠绕致死（Core 必考）；小塑料碎片可沿食物链传递
+│   ├── 不可生物降解塑料（Core）：误食、缠绕、小碎片可沿食物链传递
 │   └── 空气污染：CO₂和甲烷 → 增强温室效应 → 气候变化
 └── 20.4 保护 (Conservation)
     ├── 可持续资源 = 使用速度与再生速度相同
@@ -622,7 +645,9 @@ If the question asks about both ecosystems, give a relevant example for each.
     ├── 森林保护：教育、保护区、配额、重新种植
     ├── 鱼类保护：禁渔期、保护区、渔网类型、配额、监测
     ├── AI 和 IVF 在圈养繁殖中的应用
-    └── 种群规模减小的风险：遗传变异减少 → 近亲繁殖、适应能力降低
+    └── 小种群的风险
+        ├── 非近亲配偶较少 → 近亲繁殖风险升高
+        └── 遗传变异可能减少 → 适应能力降低
 ```
 
 ---
@@ -659,10 +684,9 @@ If the question asks about both ecosystems, give a relevant example for each.
 
 | 条文动词（官方原文） | 要求你做什么 | 本主题的落点 | 常见失分 |
 | :--- | :--- | :--- | :--- |
-| **Describe** | 按 **顺序或类别** 写关键词链，不要求解释原因 | 人类如何增加食物产量 (a)–(e)（20.1 **Core 1**）；生物多样性 = 不同物种的数目（20.2 **Core 1**）；不可降解塑料在水生与陆地生态系统中的影响（20.3 **Core 2**）；甲烷与 CO₂ 的来源与影响（20.3 **Core 3**）；可持续资源的定义（20.4 **Core 1**）；濒危物种的 4 种保护方法（20.4 **Core 4**）；保护计划的理由 (a)–(d)（20.4 **Supp 7**）；AI 与 IVF 的使用（20.4 **Supp 8**） | 塑料只写水生、漏掉陆地；保护方法只写 2 种（官方列 4 种） |
+| **Describe** | 写出题目要求的主要特征、事实或步骤 | 提高食物产量的方法、单一栽培的优缺点、集约化畜牧业的优缺点（20.1 **Core 1–3**）。其他例子包括生物多样性的定义（20.2 **Core 1**）、塑料污染的影响及甲烷和 CO₂ 的来源与影响（20.3 **Core 2–3**）、可持续资源和濒危物种保护方法（20.4 **Core 1、4**）、保护计划的原因及 AI 与 IVF 的用途（20.4 **Supp 7–8**）。 | 题目要求优缺点时漏掉一方面，或漏掉题目指明的一类生态系统。 |
 | **State** | 一句话给事实，**不需要 because** | 通过改变食物链/食物网，人类可对栖息地产生负面影响（20.2 **Core 3**）；森林与鱼类资源可以可持续管理（20.4 **Core 2**） | 把 `state` 写成一段解释 |
 | **Explain** | 每一环都要有"**原因 → 结果**" | 森林砍伐的五项不良影响（20.2 **Core 4**）；富营养化的全过程（20.3 **Supp 4**）；生物濒危/灭绝的原因（20.4 **Core 3**）；森林如何可持续保护（20.4 **Supp 5**）；鱼类资源如何可持续保护（20.4 **Supp 6**）；小种群的遗传风险（20.4 **Supp 9**） | 只写结论（"会富营养化"）不写"营养盐↑→生产者↑→分解者↑→耗氧→溶解氧↓→鱼死"六环；或把 6 条写成 4 条 |
-| **Discuss** | 围绕题目要求给出有依据的要点 | 大规模单一栽培的优缺点（20.1 **Core 2**）；集约化畜牧业的优缺点（20.1 **Core 3**） | 只写缺点；或优缺点混在同一句，评卷无法分辨 |
 
 **看题目动词。** Describe 写有关特征或步骤，Explain 把原因和结果连起来。按题目要求给出相应数量的要点。
 

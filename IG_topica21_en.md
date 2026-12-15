@@ -30,7 +30,7 @@
 - **Yeast** carries out **anaerobic respiration** under **anaerobic conditions**, converting sugar into **ethanol** and **carbon dioxide (CO₂)**.
 - Ethanol can be used as a **biofuel** (e.g. bioethanol, which can be added to petrol as a vehicle fuel).
 - **Compare with aerobic respiration:** yeast produces ethanol and carbon dioxide during anaerobic respiration. Complete aerobic respiration produces carbon dioxide and water.
-- **Industrial context:** yeast produces ethanol from sugars. Distillation can then separate the ethanol. The syllabus focus is anaerobic respiration and the use of ethanol as a fuel.
+- **Industrial background (Beyond syllabus).** Distillation can separate the ethanol after yeast has produced it from sugars.
 
 > Word equation: **glucose → ethanol + carbon dioxide (+ energy)**.
 > The wording in the 12.3 Core 3 statement is `glucose → alcohol + carbon dioxide` and it contains **no energy term**; the "(+ energy)" only reminds you that energy is released, and omitting it is not wrong.
@@ -43,11 +43,10 @@
 
 ### 21.2.3 🔹 Use of Pectinase in Fruit Juice Production
 
-- **Pectinase** is an enzyme used to break down **pectin**.
-- **Why pectin traps the juice and makes it cloudy**: pectin is the **cement of the middle lamella** that sticks neighbouring cells together, and it is a polysaccharide that stays suspended in water, making the juice **cloudy and viscous**.
-- Using pectinase can:
-  - **Increase juice yield** — pectin is broken down → the "glue" between cells loosens and the tissue softens → pressing bursts more cells and releases more juice from the vacuoles
-  - **Make the juice clearer** — pectin is broken down → suspended particles lose their colloidal protection and settle, and viscosity falls → the juice clears and filters more easily
+- **Pectinase** is an enzyme that breaks down **pectin**.
+- **Pectin** is a polysaccharide in the layer between neighbouring plant cell walls, called the **middle lamella**. It helps the cells stick together. In juice, pectin makes the liquid thicker and helps keep small pieces of pulp suspended.
+- **More juice.** Breaking down pectin weakens the attachment between cells and softens the fruit tissue, so more juice comes out when the fruit is pressed.
+- **Clearer juice.** Once pectin is broken down, the juice is less viscous and small pieces of pulp can settle or be filtered out more easily.
 
 ### 21.2.4 🔹 Biological Washing Powders
 
@@ -65,16 +64,17 @@
 
 Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological washing powders"**, so besides learning the advantages you must be able to **design and describe** a comparison experiment.
 
-**Experimental design (ready to copy into an exam)**:
+**Example investigation plan**
 
 1. **Cloth squares**: same fabric (e.g. cotton), same size (e.g. 5 cm × 5 cm), cut several and label them.
 2. **Add the stain**: put the **same amount of the same** stain on each square – a protein stain (e.g. 1 cm³ of egg white or milk) **or** a fat stain (e.g. 1 drop of cooking oil) – spread it over an equal area with a glass rod and let it dry.
 3. **Independent variable (choose one)**:
    - **Temperature**: wash in water baths at **20 ℃ / 40 ℃ / 60 ℃**, everything else identical (same brand, same type, same concentration of powder);
    - **Type of powder**: **biological (enzyme) powder vs non-biological powder**, at the same temperature (e.g. 40 ℃) and the same concentration.
-4. **Controlled variables (list them one by one)**: volume of water (e.g. 100 cm³), mass/concentration of powder, washing time (e.g. 10 min), method and speed of agitation (same stirrer, same setting), fabric and size of the cloth, type and amount of stain, pH and hardness of the water.
+4. **Controlled variables.** Choose relevant variables to keep the same, such as the volume of water, detergent concentration, washing time, method and speed of agitation, fabric and size of the cloth, type and amount of stain, and water pH and hardness.
 5. **Measure the dependent variable (cleanliness)**: (i) after drying, compare the **area of stain remaining** (trace the patch on graph paper and count squares → mm²); or (ii) compare with a **standard grey scale** and give a **score from 1 to 5**. Both must be judged under the **same lighting**.
 6. **Repeat and process the data**: **repeat each condition 3 times** and average; tabulate/plot cleanliness (remaining area or score) against the independent variable.
+7. **Safety.** Wear safety goggles to protect the eyes from splashes of washing solution. 0610/63 O/N/24 Q1(c) accepts a relevant safety precaution.
 
 | Variable type | Detail |
 | :--- | :--- |
@@ -90,10 +90,9 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 
 ### 21.2.5 🔹 Use of Lactase to Produce Lactose-free Milk (Supplement)
 
+**Hydrolysis** is a reaction that uses water to split a molecule into smaller molecules.
+
 - **Lactase** hydrolyses lactose (the sugar in milk, a **disaccharide**) into **glucose** and **galactose**, two **monosaccharides**.
-
-> **0610 用词 / 0610 wording**：4.1 只说 *starch / glycogen / cellulose from glucose* 与 *amylase breaks starch down to simple reducing sugars*，不用 **mono- / di- / polysaccharide**；36 份 P4 卷同样不用。/ Statement 4.1 uses “from glucose” and “simple reducing sugars”; mono- / di- / polysaccharide never appear in the syllabus or in the 36 Paper 4 papers.
-
 - Use: to produce **lactose-free milk** for people who are **lactose intolerant**.
 
 **Background on lactose intolerance.** The exam explanation links lactase breaking lactose into glucose and galactose to producing lactose-free milk.
@@ -103,7 +102,7 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 3. **How lactase solves it**: lactase is added to the milk during production → the lactose is **hydrolysed in advance** into glucose and galactose → these monosaccharides **can be absorbed directly by the small intestine** → by the time the milk reaches the large intestine there is no lactose left to be fermented → **the symptoms do not occur**.
 4. **Why this is the better solution**: the enzyme is added to the milk, so the lactose is already broken down by the time it is drunk – it does **not rely on the person making their own lactase**; and the **calcium and protein remain in the milk**, so the nutritional value is unchanged.
 
-- Method (Beyond syllabus): lactase is immobilised on alginate beads; as milk flows over the beads the lactose is broken down – immobilised enzymes can be **reused** and do not contaminate the product.
+- **Industrial background (Beyond syllabus).** Some processes immobilise lactase on alginate beads so the enzyme can be recovered and reused.
 
 ### 21.2.6 🔹 Fermenters — Large-scale Production (Supplement)
 
@@ -115,32 +114,55 @@ Syllabus 21.2 Core 4 requires **"Investigate and describe the use of biological 
 |-----------|-------------------------------|
 | **Temperature** | Microorganisms have an optimum growth temperature; too high will kill them, too low will slow growth |
 | **pH** | Microorganisms have an optimum pH; deviation inhibits enzyme activity and growth |
-| **Oxygen** | Aerobic processes: **aerobic respiration releases far more energy per glucose molecule than anaerobic respiration**, so supplying oxygen allows rapid growth and a higher yield of product per unit time (the synthesis of secondary metabolites such as penicillin also needs oxygen). Anaerobic processes (ethanol, bread): the culture must be **sealed from air**, otherwise the yeast respires aerobically and the ethanol yield falls sharply |
-| **Nutrient supply** | Microorganisms need nutrients (sugar, nitrogen sources, etc.) for growth and product synthesis. Continuous topping-up while the vessel is running makes this a **fed-batch** process (beyond syllabus); textbook **batch culture** means **one batch of medium, harvested once at the end** – do not mix the two |
-| **Waste products** | Accumulation of waste products inhibits microbial growth and needs to be removed regularly |
+| **Oxygen** | In penicillin production, oxygen allows the fungus to respire aerobically and release energy for growth. Yeast makes ethanol for biofuels by anaerobic respiration. |
+| **Nutrient supply** | Microorganisms need nutrients for growth and product formation. |
+| **Waste products** | Waste products can build up and make conditions less suitable for growth. For example, dissolved carbon dioxide may lower the pH. |
 
 #### 21.2.6.1 🔹 How are these conditions controlled?
 
-The syllabus asks not only **what** must be controlled but **how** fermenters are used to control it (describe **how** fermenters can be used; describe **and explain** the conditions). Marks are for the **apparatus or method**, so "keep the temperature at the optimum" alone scores nothing.
+For 21.2 Supplement 7, identify the condition and explain why it matters. When a question asks how it is controlled, name a method and link it to the condition. In 0610/43 M/J/25 Q5(c)(iii), naming temperature and describing a water jacket could earn separate marks.
 
 | Condition | How it is controlled |
 |-----------|----------------------|
-| **Temperature** | A **water jacket** around the vessel carries **cold water** to remove the heat produced by respiration (microbial growth releases heat, so cooling must be continuous); warm water or a heater is used if the vessel needs warming. A **temperature probe/sensor** inside the vessel monitors continuously and feeds back to a controller that opens and closes the valves |
-| **Oxygen** | Aerobic processes: **sterile air** is pumped in at the base of the vessel while a **stirrer (paddle)** breaks the air into small bubbles (some vessels add a **sparger** to make finer bubbles – the sparger is **beyond syllabus**; the statement only asks how air is supplied); this increases the surface area for gas exchange so oxygen dissolves in the culture. Anaerobic processes (ethanol, bread dough) are **sealed and not aerated** |
-| **pH** | A **pH probe** monitors continuously and, when the pH drifts from the optimum, the controller **automatically adds acid or alkali** (e.g. HCl / NaOH) |
-| **Nutrient supply** | The medium is made up at the start and **fresh culture medium is added periodically** during the fermentation (more sugar and nitrogen source) to keep growth and product synthesis going |
-| **Waste products** | Waste-containing medium or product is **run off periodically** so that waste does not inhibit growth; after a certain time the whole vessel is **harvested** — this is **batch culture (Beyond syllabus)** — then cleaned, sterilised and re-inoculated for the next batch |
-| **Aseptic conditions (Beyond syllabus)** | The vessel and pipework are **sterilised** first and the incoming air is filtered, so that contaminating microorganisms cannot compete for nutrients |
+| **Temperature** | A thermometer or probe monitors temperature. A water jacket can carry away heat from microbial respiration. |
+| **Oxygen** | Supply sterile air for aerobic production. Stirring distributes oxygen and nutrients through the culture. Low oxygen favours anaerobic respiration when yeast makes ethanol. |
+| **pH** | A pH probe monitors pH. Add acid or alkali as needed to keep it in a suitable range. |
+| **Nutrient supply** | The culture medium supplies nutrients such as a carbon source and a nitrogen source. The supply can be adjusted for the process. |
+| **Waste products** | Remove waste as needed, for example by venting excess carbon dioxide. |
 
-> **The type of product decides whether air is supplied.** Compare the product table below: **penicillin** is made by *Penicillium* (a fungus, **aerobic**), so air **and** stirring are needed; **ethanol (biofuel) and bread** rely on the **anaerobic** respiration of yeast, so the culture must be **kept sealed from air**. There is therefore no single answer for "oxygen" — it depends on the product.
+**Preventing contamination.** A closed vessel helps keep unwanted microorganisms out. An aerobic culture can still receive sterile air through an inlet. The mark scheme for 0610/43 M/J/25 Q5(c)(iii) accepts sealing the vessel to prevent contamination.
 
-**Examples of products made using fermenters:**
+**Industrial background (Beyond syllabus).** In batch culture, the culture medium is supplied at the start and the culture is harvested at the end. Fed-batch culture adds nutrients during growth and is usually harvested at the end. Some vessels use a sparger to disperse incoming air.
 
-| Product | Microorganism Used | Use |
-|---------|-------------------|-----|
-| **Insulin** | Genetically modified bacteria | Treatment of diabetes |
-| **Penicillin** | Penicillium fungus | Antibiotic, treats bacterial infections |
-| **Mycoprotein** | Fungus | High-protein food (e.g. Quorn) |
+**Examples of large-scale production.** A fermenter allows a large culture to grow under controlled conditions. The organism and the product determine what is collected.
+
+| Product | How it is made | Use |
+|---------|---------------|-----|
+| **Insulin** | Genetically modified bacteria make human insulin as they grow. The insulin is collected and purified. | Treatment of diabetes |
+| **Penicillin** | The fungus *Penicillium* grows and produces penicillin, which is recovered from the culture liquid. | Antibiotic, treats bacterial infections |
+| **Mycoprotein** | A fungus grows in the fermenter. The protein-rich fungal biomass is harvested and used as food. | High-protein food (e.g. Quorn) |
+
+**Try it.** Identify A and B in the cross-section of a fermenter and explain the function of each part.
+
+~~~text
+               ┌───────────────────┐
+               │         │         │
+         ┌─────┤         │         ├─────┐
+  A ·····│··▶  │~~~~~~~~~│~~~~~~~~~│     │
+         │     │     ────┴──── ◀···│·····│··· B
+         │     │                   │     │
+         │     └───────────────────┘     │
+         └───────────────────────────────┘
+~~~
+
+<details markdown="1">
+<summary>Show the answer</summary>
+
+**A is the cooling water jacket.** It removes heat released by microbial respiration and helps keep the temperature suitable for enzyme activity.
+
+**B is the stirrer.** It distributes nutrients and heat through the culture. When air is supplied, stirring also helps distribute oxygen.
+
+</details>
 
 ---
 
@@ -171,7 +193,9 @@ Using **bacterial production of a human protein** as an example:
 | **(c) Insertion of human DNA** | Use **DNA ligase** to join the human DNA into the bacterial plasmid DNA, forming a **recombinant plasmid** |
 | **(d) Insertion of recombinant plasmids into bacteria** | The recombinant plasmids are introduced into bacteria. |
 | **(e) Multiplication of bacteria** | Bacteria containing the recombinant plasmid multiply by **binary fission**, producing many copies of the plasmid |
-| **(f) Expression of the human gene** | Bacteria express the human gene and **produce the human protein** (e.g. insulin) |
+| **(f) Expression of the human gene** | Bacteria use the information in the human gene to **make the corresponding protein**, for example insulin |
+
+**Gene expression** is the use of information in a gene to make a functional product. In this example, the product is a human protein such as insulin.
 
 **Distinguish the two enzymes.**
 
@@ -195,28 +219,30 @@ In 0610/42 M/J/25 Q3(b)(ii), credit was given for checking whether offspring inh
 
 ### 21.3.4 🔹 Advantages and Disadvantages of Genetically Modified Crops (Supplement)
 
-Using **soya, maize, and rice** as examples:
-
-The command word is **Discuss** (usually 4 marks on Paper 4), so **every point must run "assertion → mechanism → therefore the consequence"**. Writing only the left-hand half ("reduced pesticide use") normally earns 1 mark.
+| Crop and trait | Possible advantage | Possible drawback or limitation |
+|---|---|---|
+| **Herbicide-tolerant soya** | A matching herbicide can control weeds while the crop survives. Soya plants face less competition for light, water and mineral ions. | If the crop cross-pollinates with a compatible wild relative, the offspring may inherit the tolerance and become harder to control with that herbicide. |
+| **Insect-resistant maize** | Less feeding damage can increase yield and reduce the need for insecticides against the target pest. | If resistant pests survive and reproduce over several generations, the trait may become less effective at controlling them. |
+| **Golden Rice (rice rich in β-carotene)** | The body converts β-carotene in the grain into vitamin A, which can help improve intake where diets contain too little vitamin A. | The nutritional benefit depends on the rice reaching the people who need it and being eaten in sufficient amounts. |
 
 | Advantage | Development: why it is an advantage → therefore… |
 |------------|---------------|
-| **Increased yield** | Pest and herbicide resistance → less competition from insects and weeds → more photosynthetic product goes into the grain → **therefore the yield per hectare is higher** |
-| **Reduced pesticide use** | The crop is itself insect-resistant → fewer sprays → less pesticide running into water and soil → **therefore less harm to aquatic life and non-target insects, and less residue in food** |
-| **Improved nutritional value** | Genes for β-carotene synthesis are inserted → vitamin A precursors accumulate in the grain → **therefore populations living mainly on rice suffer less vitamin A deficiency (night blindness, weaker immunity)** |
+| **Increased yield** | Insect resistance can reduce feeding damage. In a herbicide-tolerant crop, weed control can reduce competition for light, water and mineral ions. Both can help improve yield. |
+| **Reduced insecticide use** | An insect-resistant crop may need fewer insecticide sprays against the target pest. This can reduce insecticide runoff and exposure of non-target organisms. |
+| **Improved nutritional value** | A crop can contain more of a nutrient or nutrient precursor, for example β-carotene in Golden Rice. |
 | **Increased stress tolerance (application example)** | Drought- or salt-tolerance genes → the crop can grow on marginal land → **therefore the area of usable farmland increases** |
 | **Lower production costs** | Less pesticide and less labour → **therefore the cost per unit of produce falls** |
 | **Addressing food shortages** | Higher yield per hectare → the same area feeds more people → **therefore pressure on food supply is reduced** |
 
 | Disadvantage | Development: why it is a disadvantage → therefore… |
 |------------|---------------|
-| **Possible allergic reactions** | The inserted gene comes from another species → the protein it codes for may be a **new allergen** → **therefore some people may react allergically** |
-| **Gene flow to wild relatives** | Pollen spreads to wild relatives → the hybrids inherit the resistance gene → **therefore "superweeds" appear that are hard to kill with herbicide** |
-| **Reduced biodiversity** | Large areas are planted with a single variety → the genetic background in the field is uniform → **therefore a new pest or disease could destroy the whole crop at once** |
+| **Possible allergic reactions** | A protein newly produced by the crop could be an allergen for some people. |
+| **Gene flow to wild relatives** | If a crop cross-pollinates with a compatible wild relative, some offspring may inherit the trait. Herbicide tolerance could make them harder to control with that herbicide. |
+| **Reduced crop genetic variation** | Growing one variety over a large area makes the crop more genetically uniform. A new pest or disease to which that variety is susceptible can cause widespread losses. |
 | **Ethical concerns** | Some people regard moving genes between species as "unnatural", or object that life is being "engineered" without consent → **therefore public opposition and regulatory disputes arise** |
 | **Seed costs** | Some GM seeds can cost more, or may need to be bought again for the next crop. |
 
-**Discussion questions:** give relevant advantages and disadvantages when both are requested. In 0610/43 O/N/24 Q6(c), either side could earn up to three of the four marks.
+For **Discuss**, give relevant points on both sides when asked for advantages and disadvantages. Use the trait or situation in the question. In 0610/43 O/N/24 Q6(c), either side could earn up to three of the four marks.
 
 ---
 
@@ -234,17 +260,16 @@ Biotechnology and Genetic Modification
 │   ├── Biological washing powders → proteases, lipases; investigation: several temperatures or enzyme vs non-enzyme powder, compare cleanliness
 │   ├── Lactase → lactose-free milk (Supplement)
 │   ├── Fermenters → control temperature, pH, oxygen, nutrients, waste
-│   │   └── How: water jacket + probe, stirrer + sterile air, pH probe + acid/alkali, fresh medium, batch harvest
-│   │       └── Products: insulin, penicillin, mycoprotein
+│   │   └── Grow microorganisms under controlled conditions → collect insulin, penicillin or protein-rich fungal biomass
 └── 21.3 Genetic Modification
     ├── Definition: removing, changing, or inserting genes
     ├── Examples: human proteins in bacteria, herbicide resistance, pest resistance, improved nutrition
     ├── Process (Supplement):
     │   Restriction enzymes → sticky ends → DNA ligase → recombinant plasmid → into bacteria → expression
-    ├── Why breed for several generations: homozygous → stable inheritance; remove non-expressing lines; uniform phenotype before release
+    ├── Why breed for several generations: check inheritance and expression of the trait, yield, quality and unexpected effects
     └── Advantages & Disadvantages (Supplement):
-        ├── Advantages: higher yield, less pesticide, better nutrition, stress tolerance
-        └── Disadvantages: unknown health effects, allergies, gene flow, reduced biodiversity, ethics
+        ├── Possible advantages: higher yield, less use of some insecticides, better nutrition, stress tolerance
+        └── Possible disadvantages: allergies, gene flow, reduced crop genetic variation, ethics, higher seed costs
 ```
 
 ---
@@ -256,7 +281,7 @@ Biotechnology and Genetic Modification
 *   **Advantages of bacteria in biotechnology**:
     *   **Keywords**: rapid reproduction rate, produce complex molecules, contain plasmids (Supplement), few ethical concerns.
     *   **Answer points**: they reproduce rapidly, so large quantities of product can be made; they can make complex molecules (e.g. antibiotics); they contain plasmids, which makes genetic modification easier; there are few ethical concerns.
-    *   **(Beyond syllabus – mechanism only) A universal genetic code**: bacteria can express an inserted human gene because the genetic code is shared across organisms. This is **not** in the 21.1 Supplement 2 list (`limited to` (a) few ethical concerns and (b) plasmids), so **do not learn it as an official keyword**; its use is to explain 21.3.3(f) "expression in bacteria of the human gene".
+    *   **Past-paper answer.** 0610/43 O/N/24 Q6(b)(v) also accepts that bacteria share a genetic code with other organisms. This helps explain how bacteria can make a human protein. For the reasons listed in syllabus 21.1, learn rapid reproduction, production of complex molecules, few ethical concerns and the presence of plasmids.
 *   **Bread-making**:
     *   **Keywords**: Yeast (Saccharomyces cerevisiae), anaerobic respiration, carbon dioxide (CO₂).
     *   **Answer points**: under anaerobic conditions yeast respires anaerobically using sugar, producing carbon dioxide gas, which makes the dough rise.
@@ -290,24 +315,19 @@ Biotechnology and Genetic Modification
 *   **Advantages of bacteria in genetic engineering**:
     *   **Keywords**: contain plasmids, rapid reproduction.
     *   **Answer points**: they contain plasmids (ideal vectors), reproduce rapidly, and raise few ethical concerns.
-    *   **(Beyond syllabus – mechanism only) A universal genetic code**: as above – bacteria can "read" a human gene because the genetic code is shared; not an official keyword, only an explanation.
+    *   See Appendix B.1 for the past-paper answer about the shared genetic code.
 
 ### Appendix B.3 Industrial Fermenter 工业发酵罐
-*   **Conditions controlled and the reasons for controlling them**:
-    *   **Keywords**: temperature, pH, oxygen, nutrient supply, aseptic conditions (Beyond syllabus).
-    *   **Answer points**:
-        *   **Temperature**: keep the temperature at the optimum so that enzymes are not denatured; fermentation produces heat, so cooling is needed.
-        *   **pH**: maintain the optimum pH to prevent enzyme denaturation.
-        *   **Oxygen**: supply oxygen for aerobic fermentation, or keep the conditions anaerobic for anaerobic fermentation.
-        *   **Nutrients**: supply enough carbon and nitrogen sources for microbial growth and product synthesis.
-        *   **Aseptic conditions (Beyond syllabus)**: prevent contamination by unwanted microorganisms, which would compete for nutrients or produce harmful substances.
-*   **How the conditions are controlled (condition → method, see 21.2.6.1)**:
-    *   **Temperature**: a water jacket carrying cold water, plus a temperature probe that feeds back to the heating/cooling system.
-    *   **Oxygen**: sterile air pumped in at the base + a stirrer (and sparger) to disperse the bubbles; anaerobic products (ethanol, bread) are sealed from air.
-    *   **pH**: a pH probe + automatic addition of acid/alkali.
-    *   **Nutrients**: fresh culture medium added periodically (carbon and nitrogen sources).
-    *   **Waste products**: removed periodically; in batch culture the whole vessel is harvested.
-    *   **Aeration depends on the product**: penicillin (fungus, aerobic) → aerated; ethanol / bread (yeast, anaerobic) → sealed from air.
+
+| Condition | Method and purpose |
+|---|---|
+| **Temperature** | Monitor with a probe and use a water jacket to carry away heat from respiration, keeping the temperature suitable for enzymes |
+| **pH** | Monitor with a probe and add acid or alkali as needed to maintain a suitable pH for enzymes |
+| **Oxygen** | Supply sterile air for aerobic respiration in penicillin production. Limit oxygen for anaerobic respiration in ethanol production |
+| **Nutrient supply** | The medium supplies nutrients such as carbon and nitrogen sources for growth and product formation |
+| **Waste products** | Remove waste as needed to prevent it from building up and making conditions less suitable |
+
+A closed vessel helps prevent contamination. See 21.2.6.1 for a marking example.
 
 ---
 
@@ -316,6 +336,7 @@ Biotechnology and Genetic Modification
 > **Common definition (not a syllabus statement)**: biotechnology 生物技术 — The use of living organisms to produce products that are useful to humans.
 > Topic 21 contains no statement defining biotechnology (21.1 Core 1 only says bacteria are useful); this definition is for understanding only.
 *   **Genetic modification (GM)** 基因改造: Changing the genetic material of an organism by removing, changing or inserting individual genes.
+*   **Gene expression（基因表达）** is the use of information in a gene to make a functional product such as a protein.
 *   **Transgenic organism** 转基因生物 (term supplement – not a syllabus word): An organism that contains DNA from another organism.
 *   **Recombinant DNA** 重组DNA: DNA that contains genetic material from different sources.
 *   **Plasmid** 质粒: A small, circular piece of extra-chromosomal DNA found in bacteria.
@@ -326,8 +347,9 @@ Biotechnology and Genetic Modification
 *   **Recombinant plasmid** 重组质粒: A plasmid into which foreign DNA has been inserted.
 *   **Mycoprotein** 菌蛋白: Protein from fungal cells used as a high-protein food (e.g. Quorn).
 *   **Biofuel** 生物燃料: Fuel made from biological material (e.g. ethanol from yeast fermentation).
-*   **Pectin** 果胶: A polysaccharide in the middle lamella of plant cell walls; it makes fruit juice cloudy and traps juice in the tissue.
+*   **Pectin（果胶）** is a polysaccharide in the layer between neighbouring plant cell walls. It thickens fruit juice and helps keep small pieces of pulp suspended.
 *   **Lactose** 乳糖: The disaccharide sugar in milk, hydrolysed by lactase to glucose and galactose.
+*   **Hydrolysis（水解）** is a reaction that uses water to split a molecule into smaller molecules.
 *   **Fermenter** 发酵罐: A vessel used to grow microorganisms on a large scale under controlled conditions.
 *   **Pectinase** 果胶酶: An enzyme that breaks down pectin, used in fruit juice production to release more juice and make it clearer.
 *   **Lactase** 乳糖酶: An enzyme that breaks down lactose into glucose and galactose, used to produce lactose-free milk.

@@ -23,23 +23,16 @@
 - Distribute heat and maintain body temperature
 - Transport white blood cells and antibodies for immune defence
 
-### 9.1.2 KEY definition - ice break (from more important to less important)
+### 9.1.2 Key definitions and distinctions
 
-1. atrium vs ventricle: atrium receives blood, ventricle pumps blood out.
-2. pulmonary vs systemic circulation: pulmonary = heart → lungs → heart; systemic = heart → body → heart.
-3. deoxygenated blood vs oxygenated blood: deoxygenated = low O₂, high CO₂; oxygenated = high O₂, low CO₂. (**it is huge different with classification of arterial and venous blood(aorta and vein)**)
-4. arterial blood(aorta, artery) vs venous blood(vein): arterial = blood in arteries (away from heart), venous = blood in veins (toward heart). (**it is huge different with classification of deoxygenated and oxygenated blood**)
-5. single vs three-chambered vs double circulation: 
-   - single= blood passes through heart once per circuit (fish); 
-   - three-chambered= partial mixing of oxygenated and deoxygenated blood (reptiles); 
-   - double circulation advantages: higher systemic blood pressure, faster flow, more efficient oxygen delivery, supports high metabolic rate. *//KEY OF PAPER 4*
-6. valves in the herts & veins pervent the blood flow back.
-   - valve in the hert: prevent the blood flow back to the atrium or ventricles to the heart(lower pressure).
-   - valve in the vein: prevent the blood flow back to the heart, especially in the leg vein, because the blood pressure is very low in the vein, and the blood can flow back due to the gravity.
-   - valves close & open is caused by direction of valve opening and the pressure difference between two sides of the valve. When the pressure on one side is higher than the other, the valve opens; when the pressure on one side is lower than the other, the valve closes.
-7. single vs double circulation: single = blood passes through heart once per circuit, double = blood passes through heart twice per circuit, more effeicency: lower pressure flow to the lungs(more oxygen), higher pressure flow to the body(faster).
-8. plasma vs serum: plasma = liquid component of blood with clotting factors; serum = plasma minus clotting factors (mainly fibrinogen)
-9.  coronary arteries: supply oxygen and nutrients to heart muscle.
+1. **Atrium and ventricle**. An atrium receives blood. A ventricle pumps blood out of the heart.
+2. **Pulmonary and systemic circulation**. The pulmonary circuit runs heart → lungs → heart. The systemic circuit runs heart → body tissues → heart.
+3. **Oxygenated and deoxygenated blood**. Oxygenated blood has picked up oxygen at a gas exchange surface. Deoxygenated blood has given up some of its oxygen to tissues and contains less oxygen.
+4. **Arteries and veins**. Arteries carry blood away from the heart. Most veins return blood to the heart. The hepatic portal vein connects the capillary beds of the gut and liver (9.3.2).
+5. **Single and double circulation**. Blood passes through the heart once per complete circuit in fish and twice per complete circuit in mammals. A double circulation allows lower pressure in the lungs and higher pressure in the body.
+6. **Valves**. Heart valves prevent blood from flowing back into the atria or ventricles. Valves in veins help blood move towards the heart by preventing backflow. A valve opens when the pressure on its upstream side exceeds the pressure downstream and closes if this pressure difference reverses.
+7. **Coronary arteries** supply oxygen and nutrients to the heart muscle.
+8. **Plasma and serum**. Plasma is the liquid component of blood and contains clotting factors, including fibrinogen. Serum is the liquid left after blood clots. It is comparable to plasma after removing fibrinogen and some other clotting factors.
 
 ### 9.1.3 Single vs Double Circulation
 
@@ -66,13 +59,13 @@
 
 | Advantage | Explanation (give the mechanism – a bare conclusion scores nothing) |
 | :--- | :--- |
-| Higher systemic blood pressure | The left ventricle pressurises the systemic circuit **on its own**, and the blood reaches the tissues **without** passing through a second set of capillaries first (which fish cannot manage – see 9.1.3.1) → high pressure at the tissues → good perfusion |
-| Faster blood flow | The **pressure difference** between the left ventricle and the tissues is large and the route is short → blood reaches distant tissues sooner → circulation time is shorter |
-| **Low pulmonary pressure → lung capillaries are not damaged** | The right ventricle only pumps to the **adjacent** lungs, so the pressure is low; lung capillary walls are a **single layer of endothelium**, and low pressure keeps them from bursting and prevents excessive fluid being filtered into the alveoli (which would make the gas exchange surface thick and wet) → the exchange surface stays thin and free from excess fluid while remaining moist, so diffusion is fast |
+| Higher systemic blood pressure | Blood pressure falls as blood passes through lung capillaries. Blood then returns to the heart, where the left ventricle pumps it again at higher pressure to supply the tissues. |
+| Faster blood flow | The left ventricle generates a larger pressure difference across the systemic circulation, helping to maintain blood flow and deliver oxygen and nutrients to tissues quickly. |
+| Lower pulmonary pressure | The right ventricle pumps to the lungs at lower pressure. This protects the thin lung capillaries and limits excess fluid leaking into the gas exchange surface. |
 | More efficient oxygen delivery | Oxygenated and deoxygenated blood are kept apart by the **septum** → the oxygen partial pressure in the systemic blood stays high → a large oxygen concentration gradient between blood and tissue → more oxygen diffuses into cells |
 | Supports high metabolic rate | Mammals are endothermic with a high oxygen demand; only the combination of "high pressure and fast flow + high oxygen partial pressure + low pulmonary pressure" can support such a metabolic rate |
 
-> Compared to single circulation in fish, double circulation avoids the large pressure drop after blood passes through the gas exchange surface (gills or lungs), so tissues receive high‑pressure, fast‑flowing blood.
+> In fish, blood flows from the gills directly to the body after its pressure has fallen. In mammals, blood from the lungs returns to the heart first, allowing the left ventricle to raise its pressure for the systemic circuit.
 
 ---
 
@@ -109,46 +102,32 @@
 > - **Recognising the semilunar valves**: ① position – at the **outlet of a ventricle**, i.e. the root of the aorta and of the pulmonary artery. ② shape – **three half-moon (pocket-shaped) flaps**, seen face-on as three lines meeting at the centre. ③ neighbours – outside them lie the great arteries (aorta above the left ventricle, pulmonary artery above the right). ④ most easily confused with the atrioventricular valves (see above).
 > - **Recognising the coronary arteries**: ① position – **on the surface of the heart**, arising from the base of the aorta. ② shape – **thin vessels running over the muscle**, branching into a network. ③ neighbours – they **lie on the outside** of the heart, never inside a chamber. ④ most easily confused with blood inside the chambers and with the accompanying coronary veins: coronary arteries are "fine lines draped over the heart surface" that **do not enter the chambers**.
 
+**Diagram practice.** Name structures A–K, then trace the route of blood from the right atrium through the valve that opens into the pulmonary artery. The diagram shows the right side of the heart on the left of the page. F, G, J and K are the Supplement valve identifications.
+
+![Unlabelled schematic of the heart with leader lines A to K](images/t09-heart.svg)
+
+**Check**. A right atrium, B right ventricle, C left atrium, D left ventricle, E septum, F right atrioventricular valve, G pulmonary semilunar valve, H coronary artery, I muscular wall, J left atrioventricular valve, K aortic semilunar valve. The requested route is **A → F → B → G → pulmonary artery → lungs**. In 0610/43 M/J/19 Q4(d)(i), the arrows had to point along the route on the heart diagram.
+
 ### 9.2.2 Heart Sounds (lub‑dub)
 
 Two heart sounds are produced during each cardiac cycle:
 
 | Sound | Cause | Timing | Significance |
 | :--- | :--- | :--- | :--- |
-| **First sound (lub)** | **Closure of atrioventricular valves** (mitral and tricuspid) | Beginning of ventricular systole | Marks the start of ventricular contraction; blood is ejected into arteries |
-| **Second sound (dub)** | **Closure of semilunar valves** (aortic and pulmonary) | Beginning of ventricular diastole | Marks the start of ventricular relaxation; ventricles begin to fill with blood |
+| **First sound (lub)** | **Closure of atrioventricular valves** (mitral and tricuspid) | Start of ventricular contraction | The atrioventricular valves close before blood is ejected. |
+| **Second sound (dub)** | **Closure of semilunar valves** (aortic and pulmonary) | Start of ventricular relaxation | The semilunar valves close before the ventricles begin to fill. |
 
 **Mechanism**: When valves close, the sudden deceleration or change in blood flow direction causes vibrations of the valves and adjacent vessel walls. These vibrations are transmitted to the chest wall and heard with a stethoscope. **Heart murmurs** (abnormal sounds) often indicate valve incompetence (leakage) or stenosis (narrowing).
 
-#### 9.2.2.1 how the heart beats: cardiac cycle
-> **⛔ 范围提示 / Scope note**：把心脏周期拆成四期（等容收缩 → 射血 → 等容舒张 → 充盈）属于 A Level 内容，2026–2028 考纲 9.2.10 只要求「心房与心室肌肉收缩 + 瓣膜作用」，36 份 P4 卷（2020–2025）中 **isovolumetric** 一次未出现。看懂有益，答题只需写「ventricle contracts → AV valves close → pressure rises → semilunar valves open → blood leaves」。
-> Splitting the cardiac cycle into four phases (isovolumetric contraction → ejection → isovolumetric relaxation → filling) is A Level. Syllabus 9.2.10 only requires contraction of the atrial and ventricular muscle plus the action of the valves; "isovolumetric" never appears in the 36 Paper 4 papers (2020–2025).
+#### 9.2.2.1 The cardiac cycle (Supplement)
 
-The cardiac cycle is the sequence of events in one complete heartbeat. It has **four stages** (often summarised as the two main phases, systole and diastole – but note that ventricular contraction itself has two stages, isovolumetric contraction and ejection, distinguished by which valve is open):
+The **cardiac cycle** is the sequence of events in one heartbeat. In 9.2.10, describe how the atria and ventricles contract and how the valves keep blood flowing in one direction.
 
-| Phase | What happens | Valve movements | Sound |
-|:---|:---|:---|:---|
-| **0. Atrial contraction (active filling)** | During ventricular relaxation ventricular pressure is already below atrial pressure, so the AV valves have **opened passively** and filled most of the ventricle; atrial contraction only squeezes blood through the open valve, adding the last ~20% | AV valves **stay open** (their opening/closing is decided solely by the pressure difference, not by atrial contraction pushing them open) | — |
-| **1. Isovolumetric contraction** | The ventricles begin to contract and ventricular pressure rises fast: as soon as **ventricular pressure > atrial pressure** the AV valves are forced shut; but **ventricular pressure is still < arterial pressure**, so the semilunar valves cannot open → all four valves are shut, the volume of blood in the ventricle does not change ("isovolumetric") and the pressure keeps climbing | AV valves **closed** (ventricular > atrial pressure); semilunar valves **still closed** (ventricular < arterial pressure) | **Lub** (AV valves closing) |
-| **2. Ejection** | Ventricular pressure keeps rising; as soon as **ventricular pressure > arterial pressure** the semilunar valves are pushed open → blood is ejected into the arteries | Semilunar valves **open** (ventricular > arterial pressure); AV valves stay closed | — (no new sound) |
-| **3. Ventricular relaxation (diastole)** | The ventricles relax and pressure falls: when **ventricular pressure < arterial pressure** blood in the arteries pushes back and closes the semilunar valves; when pressure falls **below atrial pressure** the AV valves open and blood flows from the atria into the ventricles | Semilunar valves **close** (ventricular < arterial pressure) → AV valves **open** (ventricular < atrial pressure; ventricles fill) | **Dub** (semilunar valves closing) |
-
-**Step-by-step sequence**:
-0. Ventricles relax → ventricular pressure falls below atrial pressure → AV valves open passively → blood fills the ventricles passively; atrial contraction then adds the last ~20%
-1. Heart muscle (cardiac muscle) contracts
-2. Pressure inside the chambers increases until **ventricular pressure > atrial pressure**
-3. AV valves close → "lub"; ventricular pressure is still < arterial pressure, so the semilunar valves stay shut → **isovolumetric contraction**
-4. Pressure rises further until **ventricular pressure > arterial pressure** → semilunar valves open → blood is ejected into the arteries (ejection)
-5. Heart muscle relaxes
-6. Pressure falls to **below arterial pressure** → semilunar valves close → "dub"
-7. Pressure falls further to **below atrial pressure** → AV valves open → blood flows from the atria into the ventricles
-8. Cycle repeats.
-
-**Key principle**: valves never open or close actively – **their state is decided entirely by the pressure difference across them**: when the upstream pressure is higher the valve is pushed open, when it is lower the valve is forced shut. In numbers this means three thresholds: **ventricular pressure > atrial pressure → AV valves close**; **ventricular pressure > arterial pressure → semilunar valves open**; when neither holds, all four valves are shut (**isovolumetric contraction**, in which the ventricular volume is constant while the pressure shoots up – the missing link between the heart sound and the ejection of blood). This is the root cause of the heart sounds.
-
-**Key feature of cardiac muscle**:
-- Contracts **rhythmically** (without nerve signal)
-- Never gets tired (has many mitochondria + rich blood supply from coronary arteries)
+| Event | What happens to the blood and valves |
+| :--- | :--- |
+| **The ventricles fill** | As the ventricles relax, blood flows from the atria through the open atrioventricular valves. The atria then contract and push more blood into the ventricles. |
+| **The ventricles contract** | When ventricular pressure rises above atrial pressure, the atrioventricular valves close. Both valves on that side are briefly closed while `atrial pressure < ventricular pressure < arterial pressure`. Once ventricular pressure exceeds pressure in the artery, the semilunar valve opens and blood is pumped into the aorta or pulmonary artery. |
+| **The ventricles relax** | Ventricular pressure falls below arterial pressure, closing the semilunar valves. It then falls below atrial pressure, opening the atrioventricular valves, so filling can start again. |
 
 ### 9.2.3 Blood Flow Pathway Through the Heart
 
@@ -160,6 +139,12 @@ Systemic capillaries (deoxygenated) → venules → superior/inferior vena cava 
 - **ECG (electrocardiogram)**: records electrical activity, detects abnormal rhythms
 - **Pulse rate**: felt at wrist (radial artery) or neck (carotid artery)
 - **Auscultation**: using a stethoscope to listen to heart sounds and assess valve function
+
+**Read an ECG trace.** Measure the horizontal time between two successive tall peaks. This is the time for **one heartbeat**. Use the same point on each wave. For a steadier estimate from a longer trace, divide the time across several peak-to-peak intervals by the number of intervals.
+
+![Two practice ECG traces on the same time scale, one at rest and one during exercise](images/t09-ecg.svg)
+
+Trace A has a peak interval of **0.80 s**, so the heart rate is `60 ÷ 0.80 = 75 beats min⁻¹`. On trace B the interval is **0.50 s**, giving `60 ÷ 0.50 = 120 beats min⁻¹`. B represents exercise because it shows more beats per unit time. Exercising muscles need more energy for contraction, so faster blood flow supplies more oxygen and glucose for respiration and removes carbon dioxide faster. This combines the reading and explanation assessed in 0610/42 F/M/21 Q3(a)(i)–(ii).
 
 ---
 
@@ -250,7 +235,7 @@ Part of heart muscle dies (irreversible)
 4. Sympathetic impulses and adrenaline act on cardiac muscle → **heart rate increases and contraction becomes more forceful**.
 5. Result: blood delivers **O₂ and glucose** to the muscles faster and carries **CO₂** away faster, so the rate of supply and removal matches the metabolic rate of the muscles.
 
-> **Paper 4 answer**: Working muscles need more energy for contraction, so aerobic respiration increases. A faster heart rate increases blood flow, delivering oxygen and glucose and removing carbon dioxide faster. Adrenaline increasing heart rate was accepted in 0610/43 O/N/25 Q4(b)(i). Increased blood CO₂ is the syllabus link to faster, deeper breathing in Topic 11.
+> **Paper 4 answer**. Working muscles need more energy for contraction, so aerobic respiration increases. A faster heart rate increases blood flow, delivering oxygen and glucose and removing carbon dioxide faster (0610/42 F/M/21 Q3(a)(ii)). The effect of adrenaline on heart rate is covered in Topic 14.3. Topic 11.1 explains how rising blood CO₂ increases breathing rate and depth.
 
 ---
 
@@ -258,20 +243,20 @@ Part of heart muscle dies (irreversible)
 
 ### 9.3.1 Blood Vessels – Structure and Blood Pressure
 
+The **lumen** is the open space inside a blood vessel through which blood flows. Compare the lumen and wall thickness of a typical artery and vein of similar overall size.
+
 | Feature | **Arteries** | **Capillaries** | **Veins** |
 | :--- | :--- | :--- | :--- |
 | **Wall thickness** | thick | very thin (single layer of endothelium) | thin |
 | **Lumen diameter** | small | very narrow (only one red blood cell at a time) | large |
 | **Elastic fibres** | abundant | very few | few |
 | **Smooth muscle** | abundant | none | little |
-| **Valves** | none | none | **present** (key feature) |
+| **Valves** | absent | absent | **present in many veins**, especially those in the limbs |
 | **Blood flow speed** | fast | very slow | slow |
-| **Typical blood pressure** | high (aortic systolic ~120 mmHg, diastolic ~80 mmHg) | low (arterial end ~30 mmHg, venous end ~10 mmHg) | very low (~0–10 mmHg) |
-
-> The pressures in the table are **typical values for a resting, healthy adult**; they are given only for **comparison of magnitude** and change with age, individual and exercise state – do not learn them as constants.
+| **Relative blood pressure** | high | lower than in arteries supplying them | low |
 | **Function** | carry blood away from heart | site of exchange | return blood to heart |
 
-**Structure → function causal chains for capillaries (Supplement 5 – the three chains examiners want)**:
+**Structure → function in capillaries (Supplement 5)**:
 
 1. **Wall only one cell thick (single layer of endothelium) → short diffusion distance**: O₂, CO₂, glucose and urea cross an extremely thin wall between blood and tissue cells, so diffusion is fast.
 2. **Very narrow lumen (only one red blood cell wide) → red cells must pass in single file against the wall → short diffusion distance, complete exchange**: the cells are squeezed into a single line hugging the endothelium, so gases and solutes cross a very short distance. **Note: the narrow lumen is NOT why the blood flows slowly** (see next point).
@@ -279,7 +264,7 @@ Part of heart muscle dies (irreversible)
 4. **Very numerous and branching into networks → large total wall surface area → fast diffusion**: capillaries penetrate every tissue, so the **total surface area** of capillary wall in contact with tissue is enormous, which maximises the total rate of exchange.
    - **Do not merge the two quantities**: the **total cross-sectional area** (sum of the lumens at right angles to the flow) sets the **velocity of flow**; the **total wall surface area** (the blood–tissue contact area) sets the **rate of diffusion**. Both are large, but they are different quantities – do not use one term for the other in an answer.
 
-**Function in full**: capillaries are the only site of exchange between blood and tissue cells – O₂ and glucose move from blood into tissue cells, while CO₂ and urea move from tissue cells into blood.
+**Function**. Capillaries are the main sites of exchange between blood and tissues. Oxygen and glucose move from blood towards respiring cells. Carbon dioxide produced by cells moves back into the blood.
 
 **Blood pressure changes along the circulation**:
 - **Aorta** receives high‑pressure ejection from the left ventricle – highest pressure.
@@ -288,7 +273,7 @@ Part of heart muscle dies (irreversible)
 
 **Major differences between arteries and veins**:
 - Arteries have thick walls with abundant elastic fibres and smooth muscle to withstand high pressure and maintain flow; veins have thin walls and large lumens to serve as capacitance vessels.
-- Arteries contain no valves (except semilunar valves at heart exits); veins contain valves to prevent backflow under low pressure.
+- Many veins have valves to prevent backflow under low pressure. The semilunar valves sit at the exits of the ventricles.
 
 ---
 
@@ -307,7 +292,15 @@ Part of heart muscle dies (irreversible)
 | **Hepatic portal vein** | vein | nutrient‑rich, deoxygenated | transports absorbed nutrients from small intestine to liver |
 | **Hepatic vein** | vein | deoxygenated | returns blood from liver to inferior vena cava |
 
-> ⚠️ **Common trap**: Arteries and veins are classified by **direction of blood flow relative to the heart** (arteries carry blood away, veins carry blood back), NOT by oxygen content. The pulmonary artery carries deoxygenated blood, and the pulmonary vein carries oxygenated blood – a frequent Paper 2 trap.
+> **Identify vessels by where they lead**. Arteries carry blood away from the heart and most veins carry blood back. The pulmonary artery takes deoxygenated blood to the lungs, and the pulmonary vein returns oxygenated blood to the heart.
+
+The **hepatic portal vein** is a special route between two capillary beds. It takes nutrient-rich blood from capillaries in the gut to a second capillary bed in the liver. The **hepatic vein** then drains blood from the liver towards the heart via the vena cava.
+
+**Diagram practice.** Match A–I to the vessels in the table using the arrows and the organs they connect. G–I are the liver vessels required at Supplement level.
+
+![Diagram linking the heart, lungs, kidney, gut and liver by vessels A to I](images/t09-major-vessels.svg)
+
+**Check**. A vena cava, B aorta, C pulmonary artery, D pulmonary vein, E renal artery, F renal vein, G hepatic artery, H hepatic portal vein, I hepatic vein.
 
 ---
 
@@ -336,13 +329,11 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 | **Plasma proteins** | albumin, globulins, fibrinogen | osmotic pressure; lipid transport; clotting |
 | **Heat** | — | body temperature distribution |
 
-### 9.4.2 Blood Serum (Beyond syllabus)
-
-> The 0610 (2026–2028) Topic 9 syllabus has **no** serum statement in 9.4; the following is beyond the syllabus and is kept only to help you distinguish plasma from serum.
+### 9.4.2 Blood Serum
 
 **Definition**: After blood clots, **fibrinogen** in plasma is converted to insoluble **fibrin**, forming a clot. The remaining straw‑coloured liquid is **serum**.
 
-- Serum = plasma – clotting factors (mainly fibrinogen)
+- Fibrinogen is converted to fibrin during clotting, and some other clotting factors are also used up.
 - Serum contains antibodies, hormones, ions, nutrients etc., but no fibrinogen (it has been consumed)
 - Used in diagnostic tests (e.g., serological tests for antibodies)
 
@@ -361,7 +352,15 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 > - **Recognising a lymphocyte**: ① position – a **few** scattered across the field. ② shape – **one large round dark nucleus filling almost the whole cell**, leaving only a **very thin rim** of cytoplasm. ③ neighbours – nucleus central, cytoplasm a thin pale-blue ring around it. ④ most easily confused with a phagocyte (lobed, irregular nucleus) and with red cells (no nucleus).
 > - **Recognising a phagocyte**: ① position – a few scattered cells. ② shape – **lobed or irregular nucleus (kidney-shaped, multi-lobed)**, staining less darkly than a lymphocyte nucleus. ③ neighbours – **plenty of cytoplasm**, the whole cell larger than a lymphocyte and able to change shape. ④ most easily confused with a lymphocyte: "**nucleus filling the cell = lymphocyte; lots of cytoplasm with a lobed nucleus = phagocyte**".
 > - **Recognising platelets**: ① position – scattered in the gaps between cells. ② shape – **tiny dark-purple fragments**, no nucleus, irregular. ③ neighbours – often gathered in **clumps** (especially near the edge of a clot). ④ most easily confused with stain deposits/debris: platelets **appear in clumps and are all about the same size**, whereas debris is isolated and wildly variable.
-> - **Recognising the plasma background**: ① position – the **background** between the cells. ② shape – a **uniform pale yellow/grey ground** with no structure. ③ neighbours – it fills every gap between the cells. ④ most easily confused with an **air bubble on the slide** (thick black edge, too perfectly round, completely empty inside).
+> In a dried, stained blood smear, use the cells’ shape, relative size and nuclei to identify them. The colour of the slide background does not identify plasma.
+
+**Diagram practice.** Identify A–D. Start with the presence or absence of a nucleus, then compare the shapes of the two white cell nuclei. The drawing shows the typical features of cells in a stained blood smear.
+
+![Practice blood smear drawing with a red blood cell, lymphocyte, phagocyte and platelets marked A to D](images/t09-blood-smear.svg)
+
+**Check**. A red blood cell (no nucleus, paler in the centre), B lymphocyte (large round nucleus, thin rim of cytoplasm), C phagocyte (lobed nucleus and more cytoplasm), D platelets (much smaller cell fragments).
+
+**Photomicrograph practice.** In 0610/42 O/N/18 Q5(a), compare the appearance and roles of the three labelled blood cells in the photograph. In 0610/22 F/M/21 Q20, find the cell that can carry out phagocytosis.
 
 ### 9.4.4 Haemoglobin and Oxyhaemoglobin (Core 3(a))
 
@@ -371,11 +370,9 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 - **Adaptations for oxygen transport**: (1) the red blood cell has **no nucleus**, so almost all of its space is available for haemoglobin; (2) the **biconcave disc** shape gives a large surface area to volume ratio for fast O₂ diffusion and lets the cell deform to squeeze through narrow capillaries; (3) the large amount of Hb means each unit volume of blood carries far more O₂ than the same volume of plasma could dissolve.
 
 ### 9.4.5 Blood Clotting Process
-1. **Platelets** aggregate at the damaged vessel site and release clotting factors → this triggers a **cascade** of reactions.
-2. **Prothrombin** (an inactive precursor protein in the plasma) → **thrombin** (the active enzyme) – thrombin does not appear from nowhere; it is formed when prothrombin is activated.
-3. Soluble **fibrinogen** → (catalysed by **thrombin**) insoluble **fibrin**.
-4. Fibrin forms a mesh that traps blood cells and platelets, forming a clot.
-5. The clot dries to form a **scab**, preventing further bleeding and pathogen entry.
+**Core**. Platelets help blood clot at a wound. The clot helps prevent blood loss and the entry of pathogens.
+
+**Supplement**. Platelets gather at the damaged site and help trigger clotting. Soluble **fibrinogen** is converted into insoluble **fibrin**. The fibrin threads form a **mesh** that traps blood cells and forms a clot. A surface clot can dry to form a scab. The three points in 0610/42 F/M/21 Q5(b)(ii) are platelet involvement, fibrinogen converted to fibrin, and a mesh or scab.
 
 ---
 
@@ -390,10 +387,10 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 | Red blood cells have a nucleus | Mature mammalian red blood cells have **no nucleus** |
 | Haemoglobin "binds" O₂ in the tissues | In tissues it **dissociates**: oxyhaemoglobin → Hb + O₂; binding (Hb + O₂ → oxyhaemoglobin) happens in the lungs – a reversible reaction |
 | Double circulation means the heart pumps twice | Double circulation means blood passes through the heart **twice per circuit** |
-| Serum is the same as plasma | Serum is plasma minus fibrinogen (clotting factors) |
+| Serum is the same as plasma | Plasma contains fibrinogen. Serum is the liquid left after blood clots, when fibrinogen has been converted to fibrin. |
 | Venous pressure is high | Venous pressure is **very low**; relies on valves and muscle pump |
 | Hepatic portal vein carries oxygenated blood | Hepatic portal vein carries nutrient-rich **deoxygenated** blood from the gut to the liver |
-| Capillaries also have valves | Capillaries have **no valves** (valves are found in veins and at the valved outlets of the heart) |
+| Capillaries also have valves | Capillaries have **no valves**. Heart valves and the valves present in many veins prevent backflow. |
 | The atrial wall is thicker than the ventricular wall | The **atrial walls are the thinnest**: the atria only push blood into the adjacent ventricles (short distance, low resistance), whereas the ventricles pump to the lungs or the whole body |
 | Capillary blood flows slowly because the lumen is so narrow | It flows slowly because the **total cross-sectional area of the capillary bed is greatest** (many parallel vessels); the narrow lumen serves to **shorten the diffusion distance** and force red cells into single file |
 | Total cross-sectional area of capillaries = total wall surface area | They are different: **total cross-sectional area** sets the **velocity of flow**, **total wall surface area** sets the **rate of diffusion** |
@@ -403,17 +400,16 @@ Blood consists of **plasma**, **red blood cells**, **white blood cells (phagocyt
 ## Appendix B Revision Checklist
 
 - [ ] Define the circulatory system and the heart as a pump
-- [ ] Compare single circulation in fish, three‑chambered heart in reptiles (beyond syllabus), and double circulation in mammals
+- [ ] Compare single circulation in fish and double circulation in mammals
 - [ ] List the advantages of double circulation
 - [ ] Label a diagram of the heart (four chambers, septum, valves, coronary arteries)
 - [ ] Memorise the blood flow pathway (including oxygen changes)
 - [ ] Explain the lub‑dub heart sounds (AV valve closure, semilunar valve closure)
 - [ ] Compare pressure in arteries and veins; explain the role of venous valves
-- [ ] Distinguish between plasma and serum (serum is beyond syllabus)
+- [ ] Describe the substances transported by plasma
+- [ ] Distinguish plasma from serum by whether the blood has clotted and what happens to fibrinogen
 - [ ] Describe the adaptations and functions of red blood cells, phagocytes, lymphocytes and platelets
 - [ ] Explain that haemoglobin binds O₂ **reversibly** in the lungs (forming oxyhaemoglobin) and **dissociates** to release O₂ in low-O₂ tissues (9.4 Core 3(a))
-
-> **0610 用词 / 0610 wording**：卷面写 **haemoglobin + oxygen**（如 `oxygen combines with haemoglobin`），**oxyhaemoglobin** 在 36 份 P4 卷（2020–2025）中 0 次出现。/ The mark schemes write haemoglobin + oxygen; **oxyhaemoglobin** never appears in the 36 Paper 4 papers (2020–2025).
 
 - [ ] List risk factors for coronary heart disease and ways to reduce risk
 - [ ] Identify renal artery, renal vein, hepatic artery, hepatic portal vein, hepatic vein
