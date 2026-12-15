@@ -565,7 +565,7 @@ You must be able to **identify on diagrams** and **state the functions** of thes
 
 1. **受精卵** 沿输卵管向子宫移动的过程中（这段旅程约需 3 天），通过 **有丝分裂** 进行反复的细胞分裂。
 2. 它变成一个实心的细胞团，称为 **胚胎**。
-3. 胚胎到达子宫，并 **植入** 到子宫壁 **厚而海绵状的内膜**（子宫内膜）中。
+3. 胚胎到达子宫，并 **植入** 到子宫壁的 **内膜** 中。
 4. 植入后，胚胎继续生长和发育。一个名为 **胎盘** 的结构在植入处形成，将发育中的胚胎与母体的血液供应连接起来。
 
 <details markdown="1">
@@ -575,7 +575,7 @@ After fertilisation in the oviduct:
 
 1. The **zygote** undergoes repeated cell divisions by **mitosis** as it travels down the oviduct towards the uterus (this journey takes approximately 3 days).
 2. It becomes a solid ball of cells called an **embryo**.
-3. The embryo reaches the uterus and **implants into the thick, spongy lining** (endometrium) of the uterus wall.
+3. The embryo reaches the uterus and **implants into the lining** of the uterus wall.
 4. After implantation, the embryo continues to grow and develop. A structure called the **placenta** forms at the site of implantation, connecting the developing embryo to the mother's blood supply.
 
 </details>
@@ -997,7 +997,7 @@ The spread of STIs can be controlled through:
 | **异花传粉 (Cross‑pollination)** | 花粉粒从一朵花的花药传到同一物种的不同植株上一朵花的柱头。 |
 | **胚（植物）(Embryo)** | 种子内由受精卵发育而来的正在发育的植物。 |
 | **胚胎（人类）(Embryo)** | 人类发育的早期阶段，从受精卵第一次分裂至约 8 周；此后称为胎儿。 |
-| **植入 (Implantation)** | 胚胎将自己埋入子宫厚而海绵状的内膜的过程。 |
+| **植入 (Implantation)** | 胚胎将自己埋入子宫内膜的过程。 |
 | **胎盘 (Placenta)** | 怀孕期间发育的临时器官。它实现母体血液与胎儿血液之间的物质交换（氧气、营养物质、废物）。两套血液供应不混合。 |
 | **脐带 (Umbilical cord)** | 物理连接胎儿与胎盘的索状物；包含将胎儿血液运入和运出胎盘的血管。 |
 | **羊膜囊 (Amniotic sac)** | 坚韧、充满液体的膜，包围并保护发育中的胚胎/胎儿。 |

@@ -275,7 +275,7 @@ After fertilisation in the oviduct:
 
 1. The **zygote** undergoes repeated cell divisions by **mitosis** as it travels down the oviduct towards the uterus (this journey takes approximately 3 days).
 2. It becomes a solid ball of cells called an **embryo**.
-3. The embryo reaches the uterus and **implants into the thick, spongy lining** (endometrium) of the uterus wall.
+3. The embryo reaches the uterus and **implants into the lining** of the uterus wall.
 4. After implantation, the embryo continues to grow and develop. A structure called the **placenta** forms at the site of implantation, connecting the developing embryo to the mother's blood supply.
 
 ### 16.4.7 Development of the foetus: key structures
@@ -485,7 +485,7 @@ The spread of STIs can be controlled through:
 | **Cross‑pollination** | The transfer of pollen grains from the anther of a flower to the stigma of a flower on a different plant of the same species. |
 | **Embryo** (plant) | The developing plant contained within a seed, formed from the zygote after fertilisation. |
 | **Embryo** (human) | The early stage of development in humans, from the first division of the zygote until about 8 weeks; after this point it is called a foetus. |
-| **Implantation** | The process by which the embryo embeds itself into the thick, spongy lining of the uterus. |
+| **Implantation** | The process by which the embryo embeds itself into the lining of the uterus. |
 | **Placenta** | A temporary organ that develops during pregnancy. It enables exchange of substances (oxygen, nutrients, waste) between the blood of the mother and the blood of the foetus. The two blood supplies do not mix. |
 | **Umbilical cord** | The cord that physically connects the foetus to the placenta; contains blood vessels carrying the foetus's blood to and from the placenta. |
 | **Amniotic sac** (amnion) | A tough, fluid‑filled membrane that surrounds and protects the developing embryo/foetus. |
