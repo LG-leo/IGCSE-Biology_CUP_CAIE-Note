@@ -586,10 +586,10 @@ After fertilisation in the oviduct:
 
 | 结构 | 功能 |
 | :--- | :--- |
-| **胎盘** | 由胚胎外层细胞和母体子宫内膜发育而来的临时器官。是母体血液与胎儿血液之间 **物质交换** 的场所。母体与胎儿的血液供应极为贴近但 **绝不混合**。胎盘将氧气和溶解的营养物质（葡萄糖、氨基酸、维生素、矿物质、抗体）从母体输送给胎儿。它将废物（二氧化碳、尿素）从胎儿血液中排入母体血液。母体随后将这些废物排出体外。胎盘也产生激素 **孕酮** 以维持妊娠。 |
-| **脐带** | **物理连接** 胎儿与胎盘的索状结构。内部含 **脐动脉** 与 **脐静脉**：**脐动脉** 把胎儿 **含氧低、含废物多** 的血 **从胎儿运向胎盘**；**脐静脉** 把 **含氧高、含养料多** 的血 **从胎盘运回胎儿**。脐带内没有神经，所以婴儿出生后剪断脐带不会疼痛。 |
-| **羊膜囊**（amnion） | 一层坚韧的膜，包围并包裹发育中的胚胎/胎儿，形成一个密封的、充满液体的囊袋 |
-| **羊水** | 羊膜囊内的液体，主要来自母体血浆。四项功能及 **各自的机制**：① **缓冲**——液体不可压缩，外力先被液体 **均匀分散到整个囊壁**，传到胎儿身上的压强大幅降低（所以碰撞不会集中打在胎儿某一点上）；② **允许活动**——液体提供浮力，抵消大部分体重，胎儿不必对抗重力即可转动四肢，关节和肌肉因此能正常发育，同时也防止羊膜黏在胎儿皮肤上（避免粘连/畸形）；③ **恒温**——水的 **比热容大、导热慢**，羊水像一个"热水库"，把母体体温的短时波动 **平滑掉**，使胎儿周围温度变化远小于外界；④ **抗感染**——羊膜囊是一个 **密闭的囊**，羊水本身含溶菌酶等抗菌成分，把外界病原体 **挡在囊外**（这也是"破膜后感染风险升高"的原因） |
+| **胎盘** | 临时器官。是母体血液与胎儿血液之间 **物质交换** 的场所。母体与胎儿的血液供应极为贴近但 **绝不混合**。胎盘将氧气和溶解的营养物质（葡萄糖、氨基酸、维生素、矿物质、抗体）从母体输送给胎儿。它将废物（二氧化碳、尿素）从胎儿血液中排入母体血液。母体随后将这些废物排出体外。胎盘也产生激素 **孕酮** 以维持妊娠。 |
+| **脐带** | **物理连接** 胎儿与胎盘的索状结构。内部含 **脐动脉** 与 **脐静脉**：**脐动脉** 把胎儿 **含氧低、含废物多** 的血 **从胎儿运向胎盘**；**脐静脉** 把 **含氧高、含养料多** 的血 **从胎盘运回胎儿**。 |
+| **羊膜囊**（amnion） | 包围并包裹发育中的胚胎/胎儿，形成一个密封的、充满液体的囊袋 |
+| **羊水** | 羊膜囊内的液体。功能：① **缓冲**（保护胎儿免受机械损伤）；② **允许活动**；③ **恒温**；④ **抗感染** |
 
 **脐动脉/脐静脉的方向性（高频得分点，也最容易写反）**：
 
@@ -613,10 +613,10 @@ The syllabus requires you to identify and state the functions of the following s
 
 | Structure | Function |
 | :--- | :--- |
-| **Placenta** | A temporary organ that develops from the embryo's outer cells and the mother's uterine lining. It is the site of **exchange of materials** between the mother's blood and the foetus's blood. The mother and foetus's blood supplies are extremely close but **never mix**. The placenta delivers oxygen and dissolved nutrients (glucose, amino acids, vitamins, minerals, antibodies) from the mother to the foetus. It removes waste products (carbon dioxide, urea) from the foetus's blood into the mother's blood. The mother's body then excretes these wastes. The placenta also produces the hormone **progesterone** to maintain the pregnancy. |
-| **Umbilical cord** | The cord that **physically connects the foetus to the placenta**. It contains **umbilical arteries** and **an umbilical vein**: the **umbilical artery** carries blood **low in oxygen and high in waste** **from the foetus to the placenta**; the **umbilical vein** carries blood **high in oxygen and nutrients** **from the placenta back to the foetus**. There are no nerves in the umbilical cord, so cutting it after birth is not painful. |
-| **Amniotic sac** (amnion) | A tough membrane that surrounds and encloses the developing embryo/foetus, forming a sealed, fluid‑filled bag |
-| **Amniotic fluid** | The fluid contained within the amniotic sac, made mainly from the mother's blood plasma. Four functions, each with its **mechanism**: ① **cushioning** – a liquid cannot be compressed, so an impact is **spread evenly over the whole wall of the sac**, and the pressure reaching the foetus is greatly reduced (a blow therefore does not land on one point of the foetus); ② **allowing movement** – the fluid provides buoyancy that cancels most of the foetus's weight, so the foetus can move its limbs without working against gravity, letting joints and muscles develop normally, and it also stops the amnion sticking to the foetal skin (no adhesions); ③ **constant temperature** – water has a **high specific heat capacity and low thermal conductivity**, so the fluid acts as a heat reservoir that **smooths out short-term fluctuations** in the mother's body temperature, keeping the temperature around the foetus far steadier than the outside world; ④ **barrier to infection** – the amniotic sac is a **sealed bag**, and the fluid itself contains antibacterial substances such as lysozyme, keeping pathogens **outside the sac** (which is why the risk of infection rises once the membranes rupture) |
+| **Placenta** | A temporary organ. It is the site of **exchange of materials** between the mother's blood and the foetus's blood. The mother and foetus's blood supplies are extremely close but **never mix**. The placenta delivers oxygen and dissolved nutrients (glucose, amino acids, vitamins, minerals, antibodies) from the mother to the foetus. It removes waste products (carbon dioxide, urea) from the foetus's blood into the mother's blood. The mother's body then excretes these wastes. The placenta also produces the hormone **progesterone** to maintain the pregnancy. |
+| **Umbilical cord** | The cord that **physically connects the foetus to the placenta**. It contains **umbilical arteries** and **an umbilical vein**: the **umbilical artery** carries blood **low in oxygen and high in waste** **from the foetus to the placenta**; the **umbilical vein** carries blood **high in oxygen and nutrients** **from the placenta back to the foetus**. |
+| **Amniotic sac** (amnion) | Surrounds and encloses the developing embryo/foetus, forming a sealed, fluid‑filled bag |
+| **Amniotic fluid** | The fluid contained within the amniotic sac. Functions: ① **cushioning**; ② **allowing movement**; ③ **constant temperature**; ④ **barrier to infection** |
 
 **Direction of the umbilical vessels (a high-frequency mark, and the easiest thing to reverse)**:
 
