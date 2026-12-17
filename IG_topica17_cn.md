@@ -5,11 +5,13 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-**自学方法。** 一次学一小节。先读中文，跟着示范做，再遮住答案自己试。写卷时用文中的英文术语和每条 **EN** 行。学完直接做本章末尾的自测。
+> **如何使用本资料**
+>
+> 按小节阅读中文讲解和例题。写卷时用文中的英文术语和每条 **EN** 行。章末附有自测题。
 
 ## 17.1 染色体、基因和蛋白质 (Chromosomes, genes and proteins)
 
-**先记三个词**
+### 17.1.1 染色体、基因与性别遗传 (Chromosomes, genes and sex inheritance)
 
 - **Chromosome（染色体）** 由 DNA 构成。DNA 以基因的形式储存遗传信息。
   - **EN:** Chromosomes are made of DNA. DNA contains genetic information in the form of genes.
@@ -31,22 +33,24 @@
 
 **EN:** Eggs carry an X chromosome. Sperm carry either an X or a Y chromosome. An X-bearing sperm fertilises the egg to give XX, a female; a Y-bearing sperm gives XY, a male. The expected female-to-male ratio is 1:1.
 
-**Extended 再记两件事**
+### 17.1.2 DNA 与蛋白质 (DNA and proteins)（Supplement）
 
 1. **蛋白质怎样产生。** 基因留在细胞核。**信使 RNA（messenger RNA，mRNA）**在核内形成，是该基因的拷贝，**碱基顺序由基因决定**。mRNA 进入细胞质并经过核糖体，**它的碱基顺序决定核糖体连接氨基酸的顺序**。氨基酸链会折叠。氨基酸的排列改变时，它们之间的相互作用也可能改变，使蛋白质折叠成不同的形状。
    - **EN:** The gene stays in the nucleus. mRNA is made in the nucleus as a copy of the gene and moves into the cytoplasm. The mRNA passes through a ribosome, which assembles amino acids into a protein. The base sequence of mRNA determines the order in which the amino acids are joined. The protein chain folds as its amino acids interact; changing their sequence can change these interactions and the shape of the folded protein.
 2. **DNA 怎样控制细胞。** DNA 控制蛋白质的产生，因此控制细胞功能。酶、膜载体和神经递质受体都是这类蛋白质。多数体细胞拥有同样的基因，但不同细胞只表达自己需要用来制造蛋白质的基因。
    - **EN:** DNA controls cell function by controlling the production of proteins, including enzymes, membrane carriers and receptors for neurotransmitters. Most body cells contain the same genes, but many genes are not expressed in a particular cell because the cell makes only the proteins it needs.
 
-**自己试。** mRNA 从哪里到哪里？哪种结构把氨基酸连起来？什么决定氨基酸顺序？
+> **例题 · mRNA 与蛋白质合成**
+>
+> mRNA 从哪里到哪里？哪种结构把氨基酸连起来？什么决定氨基酸顺序？
 
-**答案。** mRNA 从 **nucleus** 到 **cytoplasm**。**Ribosomes** 组装氨基酸。**The base sequence of mRNA** 决定氨基酸顺序。
+mRNA 从 **nucleus** 到 **cytoplasm**。**Ribosomes** 组装氨基酸。**The base sequence of mRNA** 决定氨基酸顺序。
 
 **EN:** mRNA is made in the nucleus and moves to the cytoplasm. Ribosomes assemble amino acids into proteins. The base sequence of mRNA determines the amino-acid sequence.
 
-## 17.2 有丝分裂 (Mitosis)（Supplement）
+## 17.2 有丝分裂 (Mitosis)（仅 Supplement）
 
-**Extended。** 有丝分裂（mitosis）是产生遗传组成相同细胞的细胞核分裂。它用于生长、修复组织、替换细胞和无性生殖。
+有丝分裂（mitosis）是产生遗传组成相同细胞的细胞核分裂。它用于生长、修复组织、替换细胞和无性生殖。
 
 **EN:** Mitosis is nuclear division that produces genetically identical cells. It is involved in growth, repair of damaged tissues, replacement of cells and asexual reproduction.
 
@@ -58,9 +62,9 @@
 
 **EN:** Stem cells are unspecialised cells that divide by mitosis to produce daughter cells that can become specialised for specific functions.
 
-## 17.3 减数分裂 (Meiosis)（Supplement）
+## 17.3 减数分裂 (Meiosis)（仅 Supplement）
 
-**Extended。** 减数分裂（meiosis）参与配子的形成。染色体数目从二倍体减半至单倍体，新细胞的遗传组成不同。
+减数分裂（meiosis）参与配子的形成。染色体数目从二倍体减半至单倍体，新细胞的遗传组成不同。
 
 **EN:** Meiosis is involved in the production of gametes. It is a reduction division: the chromosome number is halved from diploid to haploid, producing genetically different cells.
 
@@ -91,13 +95,15 @@
 
 **EN:** When two gamete nuclei fuse, n + n → 2n. This process is fertilisation.
 
-**自己试。** 题目让写两种分裂的两个区别。选表里两行，每行都写出两种分裂的区别。
+> **例题 · 有丝分裂与减数分裂的比较**
+>
+> 题目让写两种分裂的两个区别。选表里两行，每行都写出两种分裂的区别。
 
-**答案。** Mitosis maintains the chromosome number, while meiosis halves it. Mitosis produces genetically identical cells, while meiosis produces genetically different cells. 也可以用两者的用途作比较。
+Mitosis maintains the chromosome number, while meiosis halves it. Mitosis produces genetically identical cells, while meiosis produces genetically different cells. 也可以用两者的用途作比较。
 
 ## 17.4 单因子杂交遗传 (Monohybrid inheritance)
 
-### 17.4.1 普通杂交和家系图（Core）
+### 17.4.1 普通杂交和家系图 (Monohybrid crosses and pedigrees)
 
 **Inheritance（遗传）**是遗传信息从一代传到下一代。**Genotype（基因型）**是所带的等位基因，例如 **Aa**。**Phenotype（表现型）**是能观察到的特征，例如**紫花**。
 
@@ -157,9 +163,11 @@
 
 **EN:** If the characteristic were recessive, both affected parents would be aa and all their children would be affected. The unaffected daughter shows that the characteristic is dominant in this pedigree. She is aa, so she inherited an a from each affected parent; both parents are Aa.
 
-**自己试。** 将花色杂交改成 **Aa × aa**。填出双方配子和四格的后代基因型、表现型，再写出紫花与白花的比例。
+> **例题 · 花色杂交**
+>
+> 将花色杂交改成 **Aa × aa**。填出双方配子和四格的后代基因型、表现型，再写出紫花与白花的比例。
 
-**答案。** **Aa** 一侧填 **A、a**。题目给 **aa** 亲本留两个配子格时，两格都填 **a**。
+**Aa** 一侧填 **A、a**。题目给 **aa** 亲本留两个配子格时，两格都填 **a**。
 
 | 配子 | A | a |
 |---|---|---|
@@ -170,15 +178,19 @@
 
 **EN:** Enter A and a for the heterozygous parent; if the aa parent is given two gamete spaces, enter a in both. Two of the four boxes are purple (Aa) and two are white (aa), so the expected phenotype ratio is 1 purple : 1 white.
 
-### 17.4.2 测交、血型和伴性遗传（Extended）
+### 17.4.2 测交、血型和伴性遗传 (Test crosses, blood groups and sex linkage)（Supplement）
 
 沿用上一节的遗传图解顺序。每次先确认**哪一个字母代表哪个等位基因**。
 
-**测交 test cross。** 表现显性的个体可能是 AA 或 Aa。让它与 **aa** 杂交。若出现任何隐性后代 aa，未知亲本就一定给过 a，因此是 **Aa**。AA × aa 预期全显性，Aa × aa 预期各半。后代很少时，恰好全显性仍有可能来自 Aa。
+#### 17.4.2.1 测交 (Test cross)
+
+表现显性的个体可能是 AA 或 Aa。让它与 **aa** 杂交。若出现任何隐性后代 aa，未知亲本就一定给过 a，因此是 **Aa**。AA × aa 预期全显性，Aa × aa 预期各半。后代很少时，恰好全显性仍有可能来自 Aa。
 
 **EN:** A test cross identifies an unknown genotype by crossing the individual with a homozygous recessive individual. AA × aa gives all Aa with the dominant phenotype; Aa × aa gives an expected 1 dominant : 1 recessive ratio. Any recessive offspring shows that the unknown parent is Aa, but with only a few offspring an Aa parent can also produce a group in which every offspring shows the dominant phenotype.
 
-**共显性 codominance。** 杂合个体的两个等位基因都对表现型有贡献。在 ABO 中，Iᴬ 和 Iᴮ 共显性，两者各自对 Iᵒ 显性。等位基因 Iᵒ 的上标是小写字母 o，O 型血用大写 O 表示。
+#### 17.4.2.2 共显性与 ABO 血型 (Codominance and ABO blood groups)
+
+杂合个体的两个等位基因都对表现型有贡献。在 ABO 中，Iᴬ 和 Iᴮ 共显性，两者各自对 Iᵒ 显性。等位基因 Iᵒ 的上标是小写字母 o，O 型血用大写 O 表示。
 
 **EN:** Codominance occurs when both alleles in a heterozygous organism contribute to the phenotype. Iᴬ and Iᴮ are codominant with each other and both are dominant to Iᵒ.
 
@@ -211,23 +223,29 @@
 
 **EN:** Person 5 is group O (IᵒIᵒ), so each parent passed on Iᵒ. Person 3 is group A (IᴬIᵒ) and person 4 is group B (IᴮIᵒ); person 2 is therefore IᴮIᵒ. The expected phenotype ratio of their children is 1 AB : 1 A : 1 B : 1 O, so the probability that the next child is group AB is 1/4 (25%).
 
-**伴性遗传 sex linkage。** 控制性状的基因在性染色体上，这可使该性状在一种性别中更常见。红绿色盲通常按 X 染色体上的隐性等位基因来考。设 **Xᴺ** 为正常色觉，**Xᵇ** 为色盲。男性只有一个 X，**XᵇY** 就表现色盲。女性 **XᵇXᵇ** 表现色盲，**XᴺXᵇ** 则是**携带者（carrier）**，色觉正常，但可以把隐性等位基因 **Xᵇ** 传给后代。
+> **例题 · ABO 血型遗传**
+>
+> AB 型与 O 型的亲本能有 O 型子女吗？写出后代基因型。
 
-**EN:** A sex-linked characteristic is controlled by a gene on a sex chromosome and is more common in one sex than the other. Xᴺ is the allele for normal red-green colour vision and Xᵇ is the recessive allele for red-green colour blindness; the Y chromosome has no corresponding allele. A male with XᵇY is colour blind, a female with XᵇXᵇ is colour blind, and a female with XᴺXᵇ is a carrier: she has normal colour vision and can pass Xᵇ to her children. This explains why red-green colour blindness is more common in males.
-
-示范：**XᴺXᵇ × XᴺY**。母亲配子是 **Xᴺ / Xᵇ**，父亲配子是 **Xᴺ / Y**。四种后代中只有 **XᵇY** 色盲。问**全部孩子**，答案是 **1/4**。问**儿子中**，答案是 **1/2**。
-
-**EN:** Carrier female (XᴺXᵇ) × male with normal vision (XᴺY) gives XᴺXᴺ, XᴺXᵇ, XᴺY and XᵇY. Among all children the expected ratio is 3 normal : 1 colour blind, so the probability of a colour-blind child is 1/4; among sons the expected ratio is 1:1, so the probability is 1/2.
-
-**自己试。** AB 型与 O 型的亲本能有 O 型子女吗？写出后代基因型。
-
-**答案。** 亲本 **IᴬIᴮ × IᵒIᵒ**。第一位亲本给 **Iᴬ 或 Iᴮ**，另一位只给 **Iᵒ**。子女为 **IᴬIᵒ** 或 **IᴮIᵒ**，A 型和 B 型各半。
+亲本 **IᴬIᴮ × IᵒIᵒ**。第一位亲本给 **Iᴬ 或 Iᴮ**，另一位只给 **Iᵒ**。子女为 **IᴬIᵒ** 或 **IᴮIᵒ**，A 型和 B 型各半。
 
 **EN:** Parents IᴬIᴮ × IᵒIᵒ. One parent gives Iᴬ or Iᴮ and the other gives only Iᵒ, so the children are IᴬIᵒ or IᴮIᵒ, half group A and half group B. No group O children are possible.
 
-## 附录 · 学完自测（7 分）
+#### 17.4.2.3 伴性遗传 (Sex linkage)
 
-先用中文想，再用英文写。**State** 写事实，**Describe** 写特征或步骤，**Explain** 写原因和结果。做完再打开答案。
+控制性状的基因在性染色体上，这可使该性状在一种性别中更常见。红绿色盲通常按 X 染色体上的隐性等位基因来考。设 **Xᴺ** 为正常色觉，**Xᵇ** 为色盲。男性只有一个 X，**XᵇY** 就表现色盲。女性 **XᵇXᵇ** 表现色盲，**XᴺXᵇ** 则是**携带者（carrier）**，色觉正常，但可以把隐性等位基因 **Xᵇ** 传给后代。
+
+**EN:** A sex-linked characteristic is controlled by a gene on a sex chromosome and is more common in one sex than the other. Xᴺ is the allele for normal red-green colour vision and Xᵇ is the recessive allele for red-green colour blindness; the Y chromosome has no corresponding allele. A male with XᵇY is colour blind, a female with XᵇXᵇ is colour blind, and a female with XᴺXᵇ is a carrier: she has normal colour vision and can pass Xᵇ to her children. This explains why red-green colour blindness is more common in males.
+
+示范：**XᴺXᵇ × XᴺY**。母亲配子是 **Xᴺ / Xᵇ**，父亲配子是 **Xᴺ / Y**。四种后代中只有 **XᵇY** 色盲。**全部孩子**中的色盲概率为 **1/4**，**儿子中**的色盲概率为 **1/2**。
+
+**EN:** Carrier female (XᴺXᵇ) × male with normal vision (XᴺY) gives XᴺXᴺ, XᴺXᵇ, XᴺY and XᵇY. Among all children the expected ratio is 3 normal : 1 colour blind, so the probability of a colour-blind child is 1/4; among sons the expected ratio is 1:1, so the probability is 1/2.
+
+---
+
+## 附录 A 章节自测（7 分）
+
+先用中文想，再用英文写。**State** 写事实，**Describe** 写特征或步骤，**Explain** 写原因和结果。完成后对照评分要点。
 
 **第 1 题 · 普通杂交（4 分）**
 
@@ -241,25 +259,31 @@ A carrier mother (XᴺXᵇ) and a colour-blind father (XᵇY) have children. Sho
 
 题意：携带者母亲与色盲父亲生育。只看女儿，写出两种可能基因型和患病比例。
 
-**答案与评分**
+**评分要点**
 
 | 题号 | 得分点 |
 |---|---|
 | **1（4 分）** | **Tt × tt**（1）。Gametes: **T or t** from the first parent and **t** from the second（1）。Offspring genotypes: **Tt and tt**（1）。Phenotypes: **1 tall : 1 short**（1）。 |
 | **2（3 分）** | Carrier daughter **XᴺXᵇ**（1）。Colour-blind daughter **XᵇXᵇ**（1）。Expected proportion of colour-blind daughters: **1/2 or 50%**（1）。Each daughter receives Xᵇ from the father and either Xᴺ or Xᵇ from the mother. |
 
-第 1 题丢分就回看 17.4.1，第 2 题丢分就回看 17.4.2。也可以用 17.1 和 17.3 的随堂题检查蛋白质合成和两种细胞分裂。
+第 1 题丢分就回看 17.4.1，第 2 题丢分就回看 17.4.2。也可以用 17.1 和 17.3 的例题检查蛋白质合成和两种细胞分裂。
 
-## 附录 · 真题题号备查
+---
+
+## 附录 B 真题题号备查
 
 0610/42 M/J/24 第 3(a)(i) 题（两种生命周期图）、0610/33 M/J/18 第 6(d) 题（填遗传图解方格）、0610/22 M/J/25 第 31 题（家系图推断显隐性）。
 
-## 附录 · Paper 2 / Paper 4 常见问法
+---
 
-左栏是选择题常见考法，右栏是结构题常用英文得分点。表中 **(S)** 表示 Extended 的 Supplement 考点。
+## 附录 C Paper 2 / Paper 4 常见问法 (Question types by paper)
 
-| Paper 2 常见问法 | Paper 4 答题要点 |
-|---|---|
+> **口径**
+>
+> 本表根据 CAIE 0610（2026–2028）考纲逐条归纳，列出 Paper 2 的常见问法和 Paper 4 的英文评分要点。真题题号见附录 B。表中 **(S)** = Supplement（仅 Extended 要求），其余为 Core。
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
 | Chromosome, gene, allele terms | State chromosomes are DNA with genes; define gene (length of DNA coding for a protein) and allele |
 | Sex determination | Describe XX/XY inheritance; use in a genetic diagram |
 | (S) Gene → protein | (S) Base sequence determines amino acid sequence; amino acid order gives protein shape |

@@ -5,11 +5,13 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-**How to use this note.** Work through one section at a time: read the section, follow the worked example, then cover the answer and try the question yourself. Write your answers in the English wording used in the notes. Finish with the self-test at the end of the chapter.
+> **How to use these notes**
+>
+> Read each section with its worked examples. Use the terminology in the notes when writing responses. The self-test is at the end of the chapter.
 
 ## 17.1 Chromosomes, genes and proteins
 
-### Core
+### 17.1.1 Chromosomes, genes and sex inheritance
 
 - Chromosomes are made of DNA. DNA contains genetic information in the form of genes.
 - A gene is a length of DNA that codes for a protein.
@@ -24,7 +26,7 @@
 
 The expected female-to-male ratio is **1:1**.
 
-### Supplement
+### 17.1.2 DNA and proteins (Supplement)
 
 - The base sequence of a gene determines the base sequence of its **messenger RNA (mRNA)**, which determines the amino-acid sequence of the protein.
 - A protein chain folds as its amino acids interact. Changing their sequence can change these interactions and the shape of the folded protein.
@@ -35,7 +37,7 @@ The expected female-to-male ratio is **1:1**.
 - A diploid nucleus contains two sets of chromosomes.
 - A diploid cell has a pair of each type of chromosome. Human diploid cells have 23 pairs.
 
-## 17.2 Mitosis (Supplement)
+## 17.2 Mitosis (Supplement only)
 
 - Mitosis is nuclear division producing genetically identical cells.
 - Mitosis is involved in growth, repair of damaged tissues, replacement of cells and asexual reproduction.
@@ -43,7 +45,7 @@ The expected female-to-male ratio is **1:1**.
 - During mitosis, chromosome copies separate, maintaining the chromosome number in each daughter cell.
 - Stem cells are unspecialised cells that divide by mitosis to produce daughter cells that can become specialised for specific functions.
 
-## 17.3 Meiosis (Supplement)
+## 17.3 Meiosis (Supplement only)
 
 - Meiosis is involved in the production of gametes.
 - Meiosis is a reduction division. The chromosome number is halved from diploid to haploid, producing genetically different cells.
@@ -61,7 +63,9 @@ When two gamete nuclei fuse, `n + n → 2n`. This process is **fertilisation**. 
 
 ## 17.4 Monohybrid inheritance
 
-### Core terminology
+### 17.4.1 Monohybrid crosses and pedigrees
+
+#### 17.4.1.1 Key terms
 
 - **Inheritance** is the transmission of genetic information from generation to generation.
 - **Genotype** is the genetic make-up of an organism in terms of the alleles present.
@@ -76,7 +80,7 @@ When two gamete nuclei fuse, `n + n → 2n`. This process is **fertilisation**. 
 - Use genetic diagrams to predict monohybrid crosses and calculate phenotypic ratios limited to 1:1 and 3:1.
 - Use Punnett squares to show possible genotypes in crosses with more than one genotype.
 
-### Core practice
+#### 17.4.1.2 Genetic diagrams and pedigrees
 
 **Punnett square.** In pea plants, A gives purple flowers and is dominant to a for white flowers. Cross two purple heterozygotes, **Aa × Aa**.
 
@@ -96,7 +100,7 @@ The expected phenotype ratio is **3 purple : 1 white**.
 | a | Aa (purple) | aa (white) |
 | a | Aa (purple) | aa (white) |
 
-Two of the four boxes show purple flowers and two show white flowers. The expected phenotype ratio is **1 purple : 1 white**. For the same answer format, see 0610/33 M/J/18 Q6(d).
+Two of the four boxes show purple flowers and two show white flowers. The expected phenotype ratio is **1 purple : 1 white**. For the same diagram format, see 0610/33 M/J/18 Q6(d).
 
 **Pedigree.** Use the diagram's key. A square usually represents a male, a circle a female, and shading marks an individual with the characteristic. A horizontal line joins the parents and a line down leads to their offspring.
 
@@ -118,7 +122,7 @@ In this example, the characteristic is inherited through a gene on a non-sex chr
 
 If the characteristic were recessive, both affected parents would be **aa** and all their children would be affected. The unaffected daughter shows that the characteristic is **dominant** in this pedigree. She is **aa**, so she inherited an **a** from each affected parent. Both parents are **Aa**. See 0610/22 M/J/25 Q31 for the same reasoning in a larger pedigree.
 
-### Supplement
+### 17.4.2 Test crosses, blood groups and sex linkage (Supplement)
 
 - A test cross identifies an unknown genotype by crossing the individual with a homozygous recessive individual.
 - **Codominance** occurs when both alleles in a heterozygous organism contribute to the phenotype.
@@ -127,11 +131,11 @@ If the characteristic were recessive, both affected parents would be **aa** and 
 - Red-green colour blindness is an example of sex linkage.
 - Use genetic diagrams to predict monohybrid crosses involving codominance or sex linkage and calculate phenotypic ratios.
 
-#### Test cross
+#### 17.4.2.1 Test cross
 
 Cross an individual with the dominant phenotype (**AA** or **Aa**) with **aa**, which supplies only gametes carrying **a**. **AA × aa** gives all Aa with the dominant phenotype. **Aa × aa** gives an expected **1 dominant : 1 recessive** ratio. A recessive offspring shows that the unknown parent is Aa. With only a few offspring, an **Aa** parent can also produce a group in which every offspring shows the dominant phenotype.
 
-#### ABO blood groups
+#### 17.4.2.2 Codominance and ABO blood groups
 
 Iᴬ and Iᴮ are codominant with each other and both are dominant to Iᵒ. The allele Iᵒ uses a lower-case superscript o. Blood group O uses an upper-case O.
 
@@ -165,7 +169,7 @@ Person 5 has group O (**IᵒIᵒ**), so each parent passed on **Iᵒ**. Person 3
 
 The expected phenotype ratio is **1 AB : 1 A : 1 B : 1 O**. The probability that the next child has blood group AB is **1/4 (25%)**.
 
-#### Red-green colour blindness
+#### 17.4.2.3 Sex linkage
 
 On the X chromosome, **Xᴺ** is the allele for normal red-green colour vision and **Xᵇ** is the recessive allele for red-green colour blindness. The Y chromosome has no corresponding allele. A male with XᵇY is colour blind. A female with XᵇXᵇ is colour blind. A female with XᴺXᵇ is a **carrier**. She has normal red-green colour vision and can pass the recessive allele **Xᵇ** to her children. This explains why red-green colour blindness is more common in males.
 
@@ -178,7 +182,7 @@ On the X chromosome, **Xᴺ** is the allele for normal red-green colour vision a
 
 Expected phenotype ratio among all children: **3 with normal vision : 1 with red-green colour blindness**. Among sons, the expected ratio is **1:1**.
 
-### Genetic-diagram checklist
+### 17.4.3 Genetic-diagram checklist
 
 1. Write the parental genotypes. Include the parental phenotypes if asked.
 2. List the possible gamete alleles for each parent.
@@ -188,9 +192,9 @@ Expected phenotype ratio among all children: **3 with normal vision : 1 with red
 
 ---
 
-## Appendix · Self-test (7 marks)
+## Appendix A Self-test (7 marks)
 
-Think in English and write your answers in exam wording. **State** = give the fact; **Describe** = give the features or steps; **Explain** = give the reason and the result.
+Think in English and use exam wording in your responses. **State** = give the fact; **Describe** = give the features or steps; **Explain** = give the reason and the result.
 
 **Question 1 · Monohybrid cross (4 marks)**
 
@@ -200,7 +204,7 @@ Tall plants can have genotype TT or Tt. Short plants have genotype tt. A heteroz
 
 A carrier mother (XᴺXᵇ) and a colour-blind father (XᵇY) have children. Show the possible genotypes of their daughters. What proportion of their daughters is expected to be red-green colour blind?
 
-**Answers and mark points**
+**Mark points**
 
 | Question | Mark points |
 |---|---|
@@ -211,18 +215,20 @@ If you lose marks on Question 1, go back to 17.4 (Core practice); if you lose ma
 
 ---
 
-## Appendix · Past-paper references
+## Appendix B Past-paper references
 
 0610/42 M/J/24 Q3(a)(i) (two life cycles), 0610/33 M/J/18 Q6(d) (filling in a genetic diagram) and 0610/22 M/J/25 Q31 (deducing dominance from a pedigree).
 
 ---
 
-## Appendix · Question types by paper (Paper 2 / Paper 4)
+## Appendix C Question types by paper (Paper 2 / Paper 4)
 
-The left column lists multiple-choice formats. The right column gives points to practise for structured questions. **(S)** marks Supplement content.
+> **Scope**
+>
+> This table maps the CAIE 0610 (2026–2028) syllabus statement by statement to common multiple-choice formats and mark points for structured questions. Past-paper references are listed in Appendix B. **(S)** = Supplement (Extended only). All other entries are Core.
 
-| Paper 2 question formats | Paper 4 answer points |
-|---|---|
+| Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
+|:---|:---|
 | Chromosome, gene, allele terms | State chromosomes are DNA with genes; define gene (length of DNA coding for a protein) and allele |
 | Sex determination | Describe XX/XY inheritance; use in a genetic diagram |
 | (S) Gene → protein | (S) Base sequence determines amino acid sequence; amino acid order gives protein shape |

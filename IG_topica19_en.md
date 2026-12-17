@@ -5,13 +5,15 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-**How to use this note.** Work through one section at a time: read the section, follow the worked example, then cover the answer and try the question yourself. Write your answers in the English wording used in the notes. Finish with the self-test at the end of the chapter.
+> **How to use these notes**
+>
+> Read each section with its worked examples. Use the terminology in the notes when writing responses. The self-test is at the end of the chapter.
 
 ---
 
 ## 19.1 Energy flow
 
-### 19.1.1 🔹 Core Concepts
+### 19.1.1 Core Concepts
 
 - The **Sun** is the principal source of energy input to biological systems.
 - Energy flows through living organisms:
@@ -20,7 +22,7 @@
   - Chemical energy is transferred between organisms through **food chains**
   - Energy is eventually **transferred to the environment** as **heat energy** (lost through respiration)
 
-### 19.1.2 🔹 Characteristics of Energy Flow
+### 19.1.2 Characteristics of Energy Flow
 
 - Energy flow is **one-way** (it cannot be recycled)
 - Energy **decreases at each trophic level** as you move up a food chain
@@ -29,7 +31,7 @@
 
 ## 19.2 Food chains and food webs
 
-### 19.2.1 🔹 Basic Definitions
+### 19.2.1 Basic Definitions
 
 | Term | Definition |
 |------|-----------|
@@ -43,7 +45,7 @@
 - **It must start with a producer** (an organism that makes its own organic nutrients), because a food chain describes energy being transferred **beginning with a producer**.
 - A food chain follows one path. Draw each arrow from the food to the organism that eats it.
 
-**Three standard examples (write `construct` answers in this format, naming the trophic level at each step)**
+**Three standard examples (use this format for `construct` questions, naming the trophic level at each step)**
 
 | Food chain | Producer | Primary consumer | Secondary consumer | Tertiary consumer |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +61,7 @@
 
 > An organism's trophic level depends on what it eats in the chain. A bird eating seeds is a **primary consumer (trophic level 2)**. When it eats a plant-eating insect, it is a **secondary consumer (trophic level 3)**. Use the feeding links in the question to identify the role.
 
-### 19.2.2 🔹 Classification of Organisms
+### 19.2.2 Classification of Organisms
 
 | Term | Definition |
 |------|-----------|
@@ -85,7 +87,7 @@
 
 Check that each organism appears once and that the five arrows match the given feeding relationships, from food to feeder. The hawk is a secondary consumer along the rabbit chain and a tertiary consumer along the frog chain. In 0610/42 M/J/23 Q4(a)(i), the mark scheme checks that the chains form one food web, the arrows point in the right direction and there are no extra links.
 
-### 19.2.3 🔹 Human Impact on Food Chains/Webs
+### 19.2.3 Human Impact on Food Chains/Webs
 
 | Human Activity | Impact |
 |---------------|--------|
@@ -105,7 +107,7 @@ Taking `phytoplankton → small fish → large fish → seals` and assuming huma
 
 > Follow the feeding links in the question. If a species declines, its prey may increase and its predators may decline. Use the food web to check whether those predators also have another prey species.
 
-### 19.2.4 🔹 Ecological Pyramids
+### 19.2.4 Ecological Pyramids
 
 > The syllabus requires **Draw, describe and interpret** for all three pyramids (19.2 Core 11 and Supp 15). Each subsection therefore follows **① draw (shape) → ② describe (what it measures, units) → ③ interpret (what it does and does not tell you)**.
 
@@ -194,7 +196,7 @@ Taking `phytoplankton → small fish → large fish → seals` and assuming huma
 
 > **How to choose, in one line**: comparing "**how many**" → pyramid of numbers; comparing "**how much organic matter**" → pyramid of biomass; comparing "**how energy flows and why the chain cannot be longer**" → **pyramid of energy** (the diagram that represents energy flow directly).
 
-### 19.2.5 🔹 Energy Transfer Efficiency (Supplement)
+### 19.2.5 Energy Transfer Efficiency (Supplement)
 
 #### 19.2.5.1 Why is the transfer of energy from one trophic level to another often not efficient?
 
@@ -231,7 +233,7 @@ In 0610/41 M/J/25 Q1(a)(ii), trophic level 2 had 9 804 J and trophic level 3 had
 **Four ways to lose the mark**:
 
 1. Using **numbers or biomass** instead of energy (the three pyramids are not interchangeable);
-2. Forgetting **×100%**, leaving 0.12 or "12" as the answer;
+2. Forgetting **×100%**, reporting 0.12 or "12" without the percentage;
 3. Mixing **units** (kJ vs J, m⁻² vs m⁻³, yr⁻¹ vs day⁻¹);
 4. Using "intake" instead of "assimilated" energy — use the quantities specified in the question rather than substituting the total food eaten.
 
@@ -239,7 +241,7 @@ In 0610/41 M/J/25 Q1(a)(ii), trophic level 2 had 9 804 J and trophic level 3 had
 
 ## 19.3 Nutrient cycles
 
-### 19.3.1 🔹 Carbon Cycle — Core
+### 19.3.1 Carbon Cycle
 
 The carbon cycle describes the flow of carbon between living organisms and the non-living environment. Key processes include:
 
@@ -276,7 +278,7 @@ ATMOSPHERE (CO2)
 5. Some buried ancient remains become fossil fuels over millions of years. Burning these fuels releases their stored carbon as CO₂. Burning wood also releases CO₂ from the carbon in the wood.
 6. In an exam you are given a **cycle diagram**: first count the arrows entering and leaving the atmosphere, then match each one against the table above (process -> from -> to). Do not guess from the drawing's layout.
 
-### 19.3.2 🔹 Nitrogen Cycle (Supplement)
+### 19.3.2 Nitrogen Cycle (Supplement)
 
 The nitrogen cycle describes the transformation of nitrogen in the environment. Key processes include:
 
@@ -309,7 +311,7 @@ The nitrogen cycle describes the transformation of nitrogen in the environment. 
 
 ## 19.4 Populations
 
-### 19.4.1 🔹 Basic Definitions
+### 19.4.1 Basic Definitions
 
 | Term | Definition |
 |------|-----------|
@@ -317,7 +319,7 @@ The nitrogen cycle describes the transformation of nitrogen in the environment. 
 | **Community** | **All of the populations of different species** in an ecosystem |
 | **Ecosystem** | A unit containing the **community of organisms** and their **environment**, interacting together |
 
-### 19.4.2 🔹 Factors Affecting Population Growth Rate
+### 19.4.2 Factors Affecting Population Growth Rate
 
 | Factor | Explanation |
 |--------|-------------|
@@ -326,7 +328,7 @@ The nitrogen cycle describes the transformation of nitrogen in the environment. 
 | **Predation** | Increase in predator numbers → decrease in prey numbers; decrease in prey → predator numbers also decrease |
 | **Disease** | Disease outbreaks can cause a sharp decline in population size |
 
-### 19.4.3 🔹 Sigmoid Growth Curve
+### 19.4.3 Sigmoid Growth Curve
 
 When a population grows in an **environment with limited resources**, its growth curve follows an **S-shaped (sigmoid) curve**. It has four phases:
 
@@ -356,7 +358,7 @@ Population Size
 
 **Reading a change in population size.** In 0610/22 M/J/25 Q38, the number of water fleas levels off, falls at Y and then levels off again at a lower value. Adding predators can temporarily raise the death rate above the birth rate, causing the fall. The new plateau shows that births and deaths are again roughly balanced under the new conditions.
 
-### 19.4.4 🔹 Limiting Factors (Supplement)
+### 19.4.4 Limiting Factors (Supplement)
 
 - **Limiting factors**: Environmental factors that prevent a population from continuing to grow.
 - At the end of the exponential phase, limiting factors begin to take effect, causing growth to slow and eventually reach the stationary phase.
@@ -370,7 +372,7 @@ Population Size
 
 ---
 
-## Appendix · Self-test (20 marks)
+## Appendix A Self-test (20 marks)
 
 Think and write in exam wording. **Name / State** = give the name or the fact; **Explain** = give the reason and the result.
 
@@ -394,7 +396,7 @@ Name the process that transfers carbon from atmospheric carbon dioxide into plan
 
 A bacterial population begins with 100 cells. It rises to 1 000, then stays close to 1 000 for a while. Later it falls to 300. Name the phase at around 1 000 and the phase during the fall. Explain the balance between cell division and death in each phase.
 
-**Answers and mark points**
+**Mark points**
 
 | Question | Mark points |
 |---|---|
@@ -420,13 +422,13 @@ If you lose marks on Question 1, go back to 19.1; Questions 2 and 3, 19.2; Quest
 
 ---
 
-## Appendix · Past-paper references
+## Appendix B Past-paper references
 
 0610/41 M/J/25 Q1(a) (energy transfer calculation), 0610/43 M/J/26 Q5(b)–(c) (energy pyramids and population growth) and 0610/42 O/N/24 Q6(a) (nitrogen cycle).
 
 ---
 
-## Appendix · Quick overview
+## Appendix C Quick overview
 
 ```
 Organisms and Their Environment
@@ -451,7 +453,7 @@ Organisms and Their Environment
 
 ---
 
-## Appendix · Common Exam Traps
+## Appendix D Common Exam Traps
 
 | Trap | Correct understanding | Typical wrong-option features |
 | :--- | :--- | :--- |
@@ -468,9 +470,9 @@ Organisms and Their Environment
 
 ---
 
-## Appendix · Single-point Questions
+## Appendix E Single-point Questions
 
-| Single-point question | Answer |
+| Single-point question | Mark point |
 | :--- | :--- |
 | State the principal source of energy input into biological systems. | The Sun. |
 | Define a population. | A group of organisms of the same species living in the same area at the same time. |
@@ -494,9 +496,11 @@ Organisms and Their Environment
 
 ---
 
-## Appendix · Question types by paper (Paper 2 / Paper 4)
+## Appendix F Question types by paper (Paper 2 / Paper 4)
 
-> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+> **Scope**
+>
+> This table maps the CAIE 0610 (2026–2028) syllabus statement by statement to common multiple-choice formats and mark points for structured questions. Past-paper references are listed in Appendix B. **(S)** = Supplement (Extended only). All other entries are Core.
 
 | Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
 |:---|:---|

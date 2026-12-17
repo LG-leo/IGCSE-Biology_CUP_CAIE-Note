@@ -6,11 +6,13 @@
 
 ---
 
-**自学方法。** 一次学一小节。先读中文，再看示范，然后自己答「自己试」。写完再看答案。参加 Extended 考试时也要学标着 **Supplement** 的内容。最后做本页的 20 分自测，题目和评分点都在这里。
+> **如何使用本资料**
+>
+> 按小节阅读中文讲解和例题。参加 Extended 考试时也要学标着 **Supplement** 的内容。章末附有 20 分自测和评分要点。
 
 ## 19.1 能量流动 (Energy flow)
 
-**先记一条路线。**
+### 19.1.1 生态系统中的能量流动 (Energy flow through ecosystems)
 
 > **太阳光能 → 生产者通过光合作用储存化学能 → 生物通过摄食取得化学能 → 能量最终以热传给环境。**
 
@@ -18,15 +20,17 @@
 
 **EN:** The Sun is the principal source of energy input to biological systems. Producers convert light energy into chemical energy by photosynthesis. Chemical energy is transferred between organisms by feeding and is eventually transferred to the environment as heat. Energy flow is one-way and decreases at each trophic level; carbon and nitrogen, by contrast, are recycled.
 
-**自己试。** 阳光怎样把能量送进「草 → 兔」这条食物链？能量最终去了哪里？
+> **例题 · 食物链中的能量流动**
+>
+> 阳光怎样把能量送进「草 → 兔」这条食物链？能量最终去了哪里？
 
-**答案。** 草通过**光合作用**把光能转为化学能；兔吃草，能量传到兔；能量最终**以热传给环境**。关键词是 **photosynthesis → chemical energy → feeding → heat**。
+草通过**光合作用**把光能转为化学能；兔吃草，能量传到兔；能量最终**以热传给环境**。关键词是 **photosynthesis → chemical energy → feeding → heat**。
 
 **EN:** Grass converts light energy into chemical energy by photosynthesis; the rabbit obtains this energy by feeding on grass; the energy is eventually transferred to the environment as heat.
 
 ## 19.2 食物链与食物网 (Food chains and food webs)
 
-### 19.2.1 看箭头和营养级
+### 19.2.1 食物链、食物网与营养级 (Food chains, food webs and trophic levels)
 
 **食物链 food chain**从生产者开始，显示能量怎样从一个生物传到下一个。**食物网 food web**由多条相连的食物链组成。**营养级 trophic level**是生物在食物链、食物网或金字塔中的位置。
 
@@ -37,6 +41,8 @@
 > 生产者 → 初级消费者 → 次级消费者 → 三级消费者 → 四级消费者
 
 **箭头从食物指向吃它的生物。** 例如 **草 → 蝗虫** 表示蝗虫吃草，**不能**画成「蝗虫 → 草」。同一个生物在食物网里可能有几个营养级。鹰吃兔时是次级消费者，沿上面的链吃蛇时是四级消费者。营养级按「生产者 = 第一级」数起：初级消费者 = 第二级，依此类推。
+
+### 19.2.2 摄食角色与食物网示例 (Feeding roles and a food web example)
 
 | 英文 | 考试要记的意思 |
 |---|---|
@@ -66,20 +72,24 @@
 
 **EN:** Each organism appears once, every arrow points from the food to the feeder, and the arrows match exactly the feeding relationships given in the question. The hawk is a secondary consumer along the rabbit chain and a tertiary consumer along the frog chain.
 
-**人怎样改变食物网。** 先说受影响的生物，再沿题目给的箭头解释原因。
+### 19.2.3 人类活动对食物网的影响 (Human impact on food webs)
+
+先说受影响的生物，再沿题目给的箭头解释原因。
 
 - **过度捕获或采集 overharvesting。** 人类取走生物的速度超过种群自然补充的速度。以过度捕捞（overfishing）为例，大鱼减少，小鱼被捕食得更少，数量可能上升。吃大鱼的海鸟可能因食物减少而下降。
 - **引入外来物种 introducing foreign species。** 若外来鱼也吃小鱼，它可能与本地大鱼竞争食物。若它直接捕食本地生物，被捕食的种群可能下降。
 
 **EN:** Overharvesting removes organisms faster than their population can replace them: the target species falls, its prey may increase because it is eaten less, and its predators may fall because they run short of food. An introduced foreign species may become a new competitor or a new predator, so native populations may fall.
 
-**自己试。** 已知「草 → 兔 → 鹰」和「草 → 鼠 → 鹰」。兔减少时，草可能怎样变化？为什么鹰仍可能有食物？
+> **例题 · 食物网中的种群变化**
+>
+> 已知「草 → 兔 → 鹰」和「草 → 鼠 → 鹰」。兔减少时，草可能怎样变化？为什么鹰仍可能有食物？
 
-**答案。** 兔变少，吃掉的草更少，所以草**可能增加**。根据另一条食物链，鹰还可以**吃鼠**。判断依据来自题目中的箭头。
+兔变少，吃掉的草更少，所以草**可能增加**。根据另一条食物链，鹰还可以**吃鼠**。判断依据来自题目中的箭头。
 
 **EN:** With fewer rabbits less grass is eaten, so the grass may increase. The hawk can still feed on mice from the other food chain: follow the arrows given in the question.
 
-### 19.2.2 画和读三种生态金字塔
+### 19.2.4 生态金字塔 (Ecological pyramids)
 
 画图时，**生产者在最下层**，每个营养级画一条水平横条，从下往上排列。条越宽，该层的数值越大。有数值时按比例画，并标出营养级。读图前先看横条在量什么。
 
@@ -124,7 +134,7 @@
 
 **EN:** A pyramid of biomass records dry mass at one moment in time. A pyramid of energy shows the energy transfer and losses between trophic levels directly; measured over the same area and period it can account for reproduction and seasonal changes and allows comparisons between ecosystems.
 
-**能量为什么越传越少（Supplement）。**
+### 19.2.5 能量传递效率 (Energy transfer efficiency)（Supplement）
 
 1. 呼吸使能量**以热传给环境**。
 2. 有的生物或身体部位**未被吃掉**，其中的能量可传给分解者。
@@ -136,19 +146,23 @@
 
 **EN:** After several transfers too little energy remains to support another trophic level, which is why food chains usually have fewer than five trophic levels. Crops → humans involves one transfer, while crops → livestock → humans involves two, so more energy is lost on the way to humans.
 
-**百分比怎么算（Supplement）。** 用**目标营养级的能量 ÷ 起始营养级的能量 × 100%**。0610/41 M/J/25 第 1(a)(ii) 题中，营养级 2 的能量为 9 804 J，营养级 3 的能量为 822 J，算得 **822 ÷ 9 804 × 100% ≈ 8.38%**。按题意保留一位有效数字，得 **8%**。如果问损失百分比，先用 100% 减去未舍入的传递百分比，再按要求取位。
+#### 19.2.5.1 能量传递百分比 (Calculating energy transfer percentage)
+
+用**目标营养级的能量 ÷ 起始营养级的能量 × 100%**。0610/41 M/J/25 第 1(a)(ii) 题中，营养级 2 的能量为 9 804 J，营养级 3 的能量为 822 J，算得 **822 ÷ 9 804 × 100% ≈ 8.38%**。按题意保留一位有效数字，得 **8%**。如果问损失百分比，先用 100% 减去未舍入的传递百分比，再按要求取位。
 
 **EN:** energy transferred = (energy in the next trophic level ÷ energy in this trophic level) × 100%. 822 ÷ 9 804 × 100% ≈ 8.38%, which is 8% to one significant figure. Remember the × 100%, and do not mix the units of the two trophic levels.
 
-**自己试。** 生产者有 1 000 J，初级消费者有 100 J，次级消费者有 10 J。从生产者到次级消费者传递了百分之多少？
+> **例题 · 跨营养级的能量传递效率**
+>
+> 生产者有 1 000 J，初级消费者有 100 J，次级消费者有 10 J。从生产者到次级消费者传递了百分之多少？
 
-**答案。** **10 ÷ 1 000 × 100% = 1%**。题目问从生产者到次级消费者，所以要用这两级的数据。若问这两级之间的损失，则是 **99%**。
+**10 ÷ 1 000 × 100% = 1%**。题目问从生产者到次级消费者，所以要用这两级的数据。若问这两级之间的损失，则是 **99%**。
 
 **EN:** 10 ÷ 1 000 × 100% = 1% is transferred from producers to secondary consumers; the percentage lost between those two levels is 99%.
 
 ## 19.3 养分循环 (Nutrient cycles)
 
-### 19.3.1 碳循环（Core）
+### 19.3.1 碳循环 (Carbon cycle)
 
 **读图时先找箭头的两端，再写过程名。**
 
@@ -165,7 +179,7 @@
 
 **EN:** Match each label to the arrow's starting point. Carbon passes between organisms only when feeding occurs and never goes straight back to the air; the arrow from decomposers to atmospheric CO₂ is respiration.
 
-### 19.3.2 氮循环（Supplement）
+### 19.3.2 氮循环 (Nitrogen cycle)（Supplement）
 
 先记三个容易混的箭头，再把植物和动物连起来。
 
@@ -188,15 +202,17 @@
 
 **EN:** Deamination is the removal of the nitrogen-containing part of excess amino acids, which happens in the liver in humans and forms urea. Once excreted, urea can be decomposed by soil microorganisms to form ammonium ions.
 
-**自己试。** 动植物遗体里的蛋白质分解后形成什么离子？把这种离子变成硝酸盐的过程叫什么？把硝酸盐变回大气氮气的过程叫什么？
+> **例题 · 氮循环中的离子与过程**
+>
+> 动植物遗体里的蛋白质分解后形成什么离子？把这种离子变成硝酸盐的过程叫什么？把硝酸盐变回大气氮气的过程叫什么？
 
-**答案。** 分解产生 **ammonium ions（铵离子）**。铵离子到硝酸盐是 **nitrification（硝化）**。硝酸盐到大气氮气是 **denitrification（反硝化）**。
+分解产生 **ammonium ions（铵离子）**。铵离子到硝酸盐是 **nitrification（硝化）**。硝酸盐到大气氮气是 **denitrification（反硝化）**。
 
 **EN:** Decomposition produces ammonium ions. Nitrification converts ammonium ions to nitrates. Denitrification converts nitrates back to atmospheric nitrogen.
 
 ## 19.4 种群 (Populations)
 
-**三个定义可以用池塘来记。**
+### 19.4.1 种群、群落和生态系统 (Populations, communities and ecosystems)
 
 - **Population（种群）**：**同一物种**的生物在**同一时间**生活在**同一区域**，例如现在这口池塘里的同一种蛙。
 - **Community（群落）**：一个生态系统里不同物种的**所有种群**，包括这口池塘里的动物、植物和微生物。
@@ -204,11 +220,15 @@
 
 **EN:** A population is a group of organisms of one species living in the same area at the same time. A community is all of the populations of different species in an ecosystem. An ecosystem is a unit containing the community of organisms and their environment interacting together.
 
-**影响种群增长率的四个因素。** 食物供应 **food supply**、竞争 **competition**、捕食 **predation**、疾病 **disease**。
+### 19.4.2 影响种群增长率的因素 (Factors affecting population growth rate)
+
+食物供应 **food supply**、竞争 **competition**、捕食 **predation**、疾病 **disease**。
 
 **EN:** Food supply, competition, predation and disease.
 
-**读种群数量对时间的曲线。** 看曲线在每一段是缓慢上升、快速上升、变平还是下降。给真实图时只描述图中有的阶段。
+### 19.4.3 S 形种群增长曲线 (Sigmoid growth curve)
+
+看曲线在每一段是缓慢上升、快速上升、变平还是下降。给真实图时只描述图中有的阶段。
 
 ```text
 种群数量
@@ -240,15 +260,19 @@
 
 **EN:** Adding predators can temporarily raise the death rate above the birth rate, so the population falls; the lower plateau shows that births and deaths are again roughly balanced under the new conditions.
 
-**自己试。** 一瓶细菌培养液的种群数量先快速上升，随后大致不变。这是哪个阶段？说一个原因，再比较繁殖和死亡。
+> **例题 · 种群增长曲线的稳定期**
+>
+> 一瓶细菌培养液的种群数量先快速上升，随后大致不变。这是哪个阶段？说一个原因，再比较繁殖和死亡。
 
-**答案。** 这是 **stationary phase（稳定期）**。培养液中的营养可能变少，限制增长；细菌分裂产生新个体的速率和死亡速率**大致相等**。
+这是 **stationary phase（稳定期）**。培养液中的营养可能变少，限制增长；细菌分裂产生新个体的速率和死亡速率**大致相等**。
 
 **EN:** This is the stationary phase. Nutrients in the culture may become limiting, and the rate at which bacteria divide is approximately equal to the death rate.
 
-## 附录 · 学完自测（20 分）
+---
 
-先用中文想，试着用英文写。**Name / State** 写名称或事实。**Explain** 写出原因怎样带来结果。答完再打开评分。
+## 附录 A 章节自测（20 分）
+
+先用中文想，试着用英文写。**Name / State** 写名称或事实。**Explain** 写出原因怎样带来结果。完成后对照评分要点。
 
 **第 1 题 · 能量路线（3 分）**
 
@@ -280,7 +304,7 @@ A bacterial population begins with 100 cells. It rises to 1 000, then stays clos
 
 题意：说出稳定在 1 000 左右和降到 300 的两个阶段，并比较各阶段细胞分裂和死亡的速率。
 
-**答案与评分**
+**评分要点**
 
 | 题号 | 每个得分点 |
 |---|---|
@@ -304,16 +328,22 @@ herons
 
 错第 1 题回 19.1，错第 2、3 题回 19.2，错第 4 题回 19.3，错第 5 题回 19.4。找到漏掉的得分点，再做一次对应的题。
 
-## 附录 · 真题题号备查
+---
+
+## 附录 B 真题题号备查
 
 0610/41 M/J/25 第 1(a) 题考能量计算，0610/43 M/J/26 第 5(b)–(c) 题考能量金字塔和种群增长，0610/42 O/N/24 第 6(a) 题考氮循环。
 
-## 附录 · Paper 2 / Paper 4 常见问法
+---
 
-左栏是选择题常见考法，右栏是结构题常用英文得分点。表中 **(S)** 表示 Extended 的 Supplement 考点。
+## 附录 C Paper 2 / Paper 4 常见问法 (Question types by paper)
 
-| Paper 2 常见问法 | Paper 4 答题要点 |
-|---|---|
+> **口径**
+>
+> 本表根据 CAIE 0610（2026–2028）考纲逐条归纳，列出 Paper 2 的常见问法和 Paper 4 的英文评分要点。真题题号见附录 B。表中 **(S)** = Supplement（仅 Extended 要求），其余为 Core。
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
 | Energy source | State the Sun is the main energy input |
 | Energy flow | Describe flow through organisms and eventual transfer to the environment |
 | Food chain / web | Construct and interpret; describe a food chain as energy transfer starting with a producer |

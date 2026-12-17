@@ -5,9 +5,13 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-**自学方法。** 一次学一小节。先读中文，跟着示范做，再遮住答案自己试。写卷时用文中的英文术语和每条 **EN** 行。学完直接做本章末尾的自测。
+> **如何使用本资料**
+>
+> 按小节阅读中文讲解和例题。写卷时用文中的英文术语和每条 **EN** 行。章末附有自测题。
 
 ## 18.1 变异 (Variation)
+
+### 18.1.1 变异的定义与类型 (Definition and types of variation)
 
 **Variation（变异）**是同一物种不同个体之间的差异。
 
@@ -18,15 +22,21 @@
 | 体长、体重 | **Continuous** 连续变异。两个极端之间有一系列中间表现型 | 基因和环境 | **Continuous variation** shows a range of phenotypes between two extremes. It is caused by **both genes and the environment**. |
 | ABO 血型、豌豆种子的颜色或形状 | **Discontinuous** 不连续变异。类别有限，类别之间没有中间表现型 | **通常**只由基因决定 | **Discontinuous variation** has a limited number of phenotypes with no intermediates. It is **usually** caused by **genes only**. |
 
-**会写一次调查。** 随机抽取足够多的个体。调查体长时，用同一种方法和单位测量，分组画直方图，再描述范围。统计已知 ABO 血型时，数出各类人数，画分开的条形图，并指出各类之间没有中间类型。
+### 18.1.2 变异调查 (Investigating variation)
+
+随机抽取足够多的个体。调查体长时，用同一种方法和单位测量，分组画直方图，再描述范围。统计已知 ABO 血型时，数出各类人数，画分开的条形图，并指出各类之间没有中间类型。
 
 **EN:** Use random sampling and a large sample so that the results are representative. Measure every individual in the same way and in the same unit. For continuous variation, group the values and draw a histogram with touching bars; for discontinuous variation, count each category and draw a bar chart with separate bars. Describe the range or the counts, and state that discontinuous categories have no intermediates.
+
+### 18.1.3 突变 (Mutation)
 
 **Mutation（突变）**是遗传改变，是形成新等位基因的方式。**电离辐射 ionising radiation** 和 **某些化学物质 some chemicals** 会提高突变率。
 
 **EN:** Mutation is a genetic change and is the way new alleles are formed. Ionising radiation and some chemicals increase the rate of mutation.
 
-**Supplement。** **Gene mutation（基因突变）** 是 DNA 碱基序列的**随机**变化。考纲要求记住种群遗传变异的四个来源。
+### 18.1.4 基因突变与遗传变异 (Gene mutation and genetic variation)（Supplement）
+
+**Gene mutation（基因突变）** 是 DNA 碱基序列的**随机**变化。考纲要求记住种群遗传变异的四个来源。
 
 **EN:** A gene mutation is a random change in the base sequence of DNA.
 
@@ -37,17 +47,23 @@
 
 **EN:** There are four sources of genetic variation in populations. Mutation changes the DNA base sequence and creates new alleles. Meiosis produces genetically different haploid cells, contributing to genetic variation in gametes. Random mating concerns which individuals mate: for the characteristic being studied, genotype does not affect the choice of mate. Random fertilisation concerns which gametes fuse: which sperm fertilises which egg is a matter of chance, so even offspring of the same two parents can inherit different combinations of alleles.
 
-**自己试。** 题目给了 4 根柱，分别是 A、B、AB、O。用两点解释为什么血型是不连续变异。再用一句英文定义基因突变。
+> **例题 · 血型与基因突变**
+>
+> 题目给了 4 根柱，分别是 A、B、AB、O。用两点解释为什么血型是不连续变异。再用一句英文定义基因突变。
 
-**答案。** There are only four phenotypes, with no intermediate phenotypes. A gene mutation is a random change in the base sequence of DNA.
+There are only four phenotypes, with no intermediate phenotypes. A gene mutation is a random change in the base sequence of DNA.
 
 ## 18.2 适应性特征 (Adaptive features)
+
+### 18.2.1 适应性特征的定义与应用 (Definition and application of adaptive features)
 
 **Adaptive feature（适应性特征）**是帮助生物在其环境中**生存和繁殖**的**遗传特征**。如果题目给图，先指出图上看到的特征。问到作用时，再写**特征 → 怎样帮助它**。例如北极熊有厚皮毛，它能减少寒冷环境中的热量流失。北极熊的白毛在雪地里起伪装作用，帮它接近猎物；骆驼的长睫毛和能闭合的鼻孔能挡住风沙。
 
 **EN:** An adaptive feature is an inherited feature that helps an organism survive and reproduce in its environment. State the feature you can see in the image, then link it to how it helps the organism survive or reproduce.
 
-**水生和旱生植物（Supplement）。** **Hydrophyte（水生植物）**是适应在水中生活的植物。**Xerophyte（旱生植物）**是适应在干燥环境中生活的植物。图中给了哪种特征，就用下表对应的一行来解释。
+### 18.2.2 水生和旱生植物 (Hydrophytes and xerophytes)（Supplement）
+
+**Hydrophyte（水生植物）**是适应在水中生活的植物。**Xerophyte（旱生植物）**是适应在干燥环境中生活的植物。图中给了哪种特征，就用下表对应的一行来解释。
 
 | 环境 | 看到的特征 | 可以直接写的英文得分句 |
 |---|---|---|
@@ -65,19 +81,25 @@
 
 *Aerenchyma*（超纲拓展）指含有大气腔的植物组织，中文叫通气组织。
 
-**显微图练习（Supplement）。** 看 marram grass 的叶片横切面，描述图中可见的两个旱生特征。 [0610/42 M/J/25 Q4(b)，图 4.1](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_42.pdf#page=10)
+> **例题 · 旱生植物叶片的显微图**
+>
+> 看 marram grass 的叶片横切面，描述图中可见的两个旱生特征。 [0610/42 M/J/25 Q4(b)，图 4.1](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_42.pdf#page=10)
 
-**答案。** **Describe。** The leaf is rolled inwards, and there are hairs on its inner surface.
+**Describe** The leaf is rolled inwards, and there are hairs on its inner surface.
 
-**EN（Explain）。** If the question goes on to ask how these features help, the rolled leaf shelters its inner surface from the wind, and the hairs retain moist air near the stomata, so water vapour diffuses out more slowly.
+**EN (Explain)** If the question goes on to ask how these features help, the rolled leaf shelters its inner surface from the wind, and the hairs retain moist air near the stomata, so water vapour diffuses out more slowly.
 
-**自己试。** 图上 A 的根在地表附近横向铺开，B 的根垂直深入土壤。短暂下雨后，A 怎样取水？长期地表干燥时，B 怎样取水？
+> **例题 · 植物根系与取水**
+>
+> 图上 A 的根在地表附近横向铺开，B 的根垂直深入土壤。短暂下雨后，A 怎样取水？长期地表干燥时，B 怎样取水？
 
-**答案。** A 的浅根铺得广，可在下雨后迅速吸收土壤表层的水。B 的深根能到达较深的土层，从那里吸水。
+A 的浅根铺得广，可在下雨后迅速吸收土壤表层的水。B 的深根能到达较深的土层，从那里吸水。
 
 **EN:** Shallow roots spread out to absorb water near the surface quickly after rain. Deep roots absorb water from deeper in the soil.
 
 ## 18.3 选择 (Selection)
+
+### 18.3.1 自然选择 (Natural selection)
 
 **自然选择 natural selection**用五步写。
 
@@ -85,19 +107,25 @@
 2. 生物产生**许多后代**。
 3. 生存有压力，例如资源竞争或捕食。
 4. 更适应环境的个体更可能**存活并繁殖**。白兔在雪地更难被捕食者发现。
-5. 这些个体将相关**等位基因传给后代**。经过多代，有利等位基因的比例可能上升，种群越来越适应环境。这个过程叫 **adaptation**（Extended）。
+5. 这些个体将相关**等位基因传给后代**。经过多代，有利等位基因的比例可能上升，种群越来越适应环境。这个过程叫 **adaptation**（Supplement）。
 
 **EN:** Individuals within a population show genetic variation. Populations produce many offspring, more than the environment can support. There is a struggle for survival due to competition for limited resources. Individuals with adaptive features better suited to the environment are more likely to survive and reproduce. These individuals pass on their advantageous alleles to the next generation, so the frequency of the advantageous alleles can increase over generations. This process is adaptation.
 
-**真题应用 · 镰状细胞等位基因的分布（Supplement）。** 在疟疾流行区，相比没有携带镰状细胞等位基因的人，携带一个的人（杂合子）较不容易患重症疟疾。携带两个该等位基因的人会患镰状细胞贫血，生存机会较低。
+### 18.3.2 镰状细胞等位基因的分布 (Distribution of the sickle-cell allele)（Supplement）
+
+在疟疾流行区，相比没有携带镰状细胞等位基因的人，携带一个的人（杂合子）较不容易患重症疟疾。携带两个该等位基因的人会患镰状细胞贫血，生存机会较低。
 
 在这种环境中，杂合子较可能存活、繁殖，并把该等位基因传给后代。多代之后，该等位基因的频率可以上升。这解释了它为什么在疟疾流行区比在没有疟疾的地区更常见。参考 0610/43 M/J/19 Q5(c)(ii)。
 
 **EN:** In areas where malaria is common, heterozygotes are less likely to develop severe malaria than people with no copies of the allele. Heterozygotes are therefore more likely to survive, reproduce and pass on the allele, so its frequency can increase over generations. This explains why the allele is more common in populations exposed to malaria than in populations without malaria.
 
-**Extended 耐药题。** 细菌的变异可由突变产生。抗生素使敏感细菌死亡或无法生长，耐药细菌更可能存活并繁殖。耐药细菌把耐药等位基因传给后代，耐药细菌的比例逐渐上升。
+### 18.3.3 细菌的抗生素耐药性 (Antibiotic resistance in bacteria)（Supplement）
+
+细菌的变异可由突变产生。抗生素使敏感细菌死亡或无法生长，耐药细菌更可能存活并繁殖。耐药细菌把耐药等位基因传给后代，耐药细菌的比例逐渐上升。
 
 **EN:** Some bacteria are resistant due to a mutation. The antibiotic kills susceptible bacteria. Resistant bacteria survive, reproduce and pass on the resistance allele. The proportion of resistant bacteria increases.
+
+### 18.3.4 人工选择 (Selective breeding)
 
 **人工选择 selective breeding**有四步。以抗旱小麦为例：
 
@@ -112,7 +140,7 @@
 
 **EN:** Choose cows with a high milk yield and bulls with high-yielding female relatives, breed them, measure the milk yield of the daughters and select the high-yielding offspring, then repeat over many generations.
 
-**比较两种选择（Supplement）。**
+### 18.3.5 自然选择与人工选择的比较 (Comparing natural and artificial selection)（Supplement）
 
 | 比较点 | 自然选择 | 人工选择 | 英文答句 |
 |---|---|---|---|
@@ -120,15 +148,19 @@
 | 哪些个体更可能繁殖 | 较适应当时环境的个体更可能存活并繁殖 | 人选择具有目标性状的个体作为亲本 | Better-adapted individuals are more likely to survive and reproduce; humans choose the individuals with the desirable features to breed. |
 | 多代后的变化 | 有利于适应当时环境的特征会更常见 | 人所选的性状会更常见 | The population becomes better adapted to its natural environment; the features that humans want become more common. |
 
-**自己试。** 题目把小麦的目标改成短日照下也能开花。第一步和第三步应该选什么？哪一步用来把性状保留下去？
+> **例题 · 小麦的人工选择**
+>
+> 题目把小麦的目标改成短日照下也能开花。第一步和第三步应该选什么？哪一步用来把性状保留下去？
 
-**答案。** 第一步选**短日照下能开花的亲本**。第三步从后代里再选**短日照下能开花的个体**。选出来的后代继续繁殖并把整个过程**重复多代**。
+第一步选**短日照下能开花的亲本**。第三步从后代里再选**短日照下能开花的个体**。选出来的后代继续繁殖并把整个过程**重复多代**。
 
 **EN:** Step 1: select parents that flower in shorter daylight. Step 3: select offspring that flower in shorter daylight. Breeding the selected offspring and repeating over many generations is what keeps the feature.
 
-## 附录 · 学完自测（13 分）
+---
 
-先用中文想，再用英文写。**State** 写事实，**Describe** 写特征或步骤，**Explain** 写原因和结果。做完再打开答案。
+## 附录 A 章节自测（13 分）
+
+先用中文想，再用英文写。**State** 写事实，**Describe** 写特征或步骤，**Explain** 写原因和结果。完成后对照评分要点。
 
 **第 1 题 · 变异与突变（4 分）**
 
@@ -154,7 +186,7 @@ Describe how a farmer could use selective breeding to obtain wheat plants that f
 
 题意：怎么培育在较短日照下开花的小麦？
 
-**答案与评分**
+**评分要点**
 
 | 题号 | 得分点 |
 |---|---|
@@ -165,16 +197,22 @@ Describe how a farmer could use selective breeding to obtain wheat plants that f
 
 第 1 题丢分就回看 18.1，第 2 题回看 18.2，第 3 或第 4 题回看 18.3。改完后只重做对应的题。
 
-## 附录 · 真题题号备查
+---
+
+## 附录 B 真题题号备查
 
 0610/21 M/J/26 第 32–33 题（水生植物和自然选择）、0610/23 M/J/26 第 32–33 题（变异和选择）、0610/42 M/J/25 第 4 题（旱生植物）、0610/42 O/N/25 第 5(c)(iii) 题（耐药性）、0610/41 O/N/23 第 4(b) 题（突变）。0610/43 M/J/24 第 4(b)(i) 题考选择性育种，第 4(b)(iii) 题考自然选择与人工选择的比较。
 
-## 附录 · Paper 2 / Paper 4 常见问法
+---
 
-左栏是选择题常见考法，右栏是结构题常用英文得分点。表中 **(S)** 表示 Extended 的 Supplement 考点。
+## 附录 C Paper 2 / Paper 4 常见问法 (Question types by paper)
 
-| Paper 2 常见问法 | Paper 4 答题要点 |
-|---|---|
+> **口径**
+>
+> 本表根据 CAIE 0610（2026–2028）考纲逐条归纳，列出 Paper 2 的常见问法和 Paper 4 的英文评分要点。真题题号见附录 B。表中 **(S)** = Supplement（仅 Extended 要求），其余为 Core。
+
+| Paper 2 常见问法（选择题怎么问） | Paper 4 要写出什么（笔试评分点） |
+|:---|:---|
 | Define variation | Describe differences between individuals of a species |
 | Continuous vs discontinuous | State examples (body length and mass; ABO, pea shape and colour); causes (usually genes only for discontinuous, genes and environment for continuous); investigate; choose a suitable graph for the data |
 | Mutation | Describe mutation as genetic change and the source of new alleles; ionising radiation and some chemicals increase the rate |

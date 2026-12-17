@@ -5,17 +5,19 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-**How to use this note.** Work through one section at a time: read the section, follow the worked example, then cover the answer and try the question yourself. Write your answers in the English wording used in the notes. Finish with the self-test at the end of the chapter.
+> **How to use these notes**
+>
+> Read each section with its worked examples. Use the terminology in the notes when writing responses. The self-test is at the end of the chapter.
 
 ---
 
 ## 18.1 Variation
 
-### 18.1.1 🔹 Definition
+### 18.1.1 Definition
 
 - **Variation**: the **differences between individuals of the same species**.
 
-### 18.1.2 🔹 Types of Variation
+### 18.1.2 Types of Variation
 
 | Feature | Continuous Variation | Discontinuous Variation |
 |---------|---------------------|------------------------|
@@ -32,18 +34,18 @@
 - ABO blood groups: you can only be A, B, AB, or O — there is no "in-between" blood type.
 - Pea seed shape: either round or wrinkled — no intermediate shapes.
 
-### 18.1.3 🔹 Mutation
+### 18.1.3 Mutation
 
 - **Mutation** is a **genetic change**.
 - Mutation is how **new alleles** are formed.
 - **Ionising radiation** and **some chemicals** increase the rate of mutation.
 
-### 18.1.4 🔹 Supplement: Gene Mutation
+### 18.1.4 Gene mutation (Supplement)
 
 - **Gene mutation** is a **random change in the base sequence of DNA**.
 - A change in base sequence may change the amino acid sequence of the protein it codes for (see Topic 17.1).
 
-### 18.1.5 🔹 Sources of Genetic Variation (Supplement)
+### 18.1.5 Sources of Genetic Variation (Supplement)
 
 There are **four main sources** of genetic variation in populations:
 
@@ -54,7 +56,7 @@ There are **four main sources** of genetic variation in populations:
 | **Random mating** | This concerns which individuals mate. For the characteristic being studied, genotype does not affect the choice of mate |
 | **Random fertilisation** | This concerns which gametes fuse. Which sperm fertilises which egg is a matter of chance, so even offspring of the same two parents can inherit different combinations of alleles |
 
-### 18.1.6 🔹 Investigating variation
+### 18.1.6 Investigating variation
 
 Core statement 5 requires you to "**investigate and describe** examples of continuous and discontinuous variation" — not just to quote definitions, but to design, carry out and **report** an investigation. One way to organise the investigation is: **sample → measure → graph → describe**.
 
@@ -91,12 +93,12 @@ Core statement 5 requires you to "**investigate and describe** examples of conti
 
 ## 18.2 Adaptive features
 
-### 18.2.1 🔹 Definition
+### 18.2.1 Definition
 
 - **Adaptive feature**: an **inherited feature** that helps an organism to **survive and reproduce** in its environment.
 - The process by which populations become better adapted over many generations is covered in Supplement 18.3.2.
 
-### 18.2.2 🔹 Core Requirement
+### 18.2.2 Core Requirement
 
 - **Core:** interpret images or other information about a species to describe its adaptive features.
 - Use visible features or evidence from the question. If asked to explain an advantage, link the feature to how it helps the organism survive or reproduce.
@@ -107,9 +109,9 @@ Core statement 5 requires you to "**investigate and describe** examples of conti
 | Polar bear | White fur | Camouflage in snow helps it approach prey |
 | Camel | Long eyelashes and nostrils that can close | Help keep sand out of the eyes and airways |
 
-### 18.2.3 🔹 Supplement: Hydrophytes & Xerophytes
+### 18.2.3 Hydrophytes and xerophytes (Supplement)
 
-#### 18.2.3.1 🌊 Hydrophytes — Plants adapted to living in water
+#### 18.2.3.1 Hydrophytes — Plants adapted to living in water
 
 | Adaptive Feature | Explanation |
 |-----------------|-------------|
@@ -121,7 +123,7 @@ Core statement 5 requires you to "**investigate and describe** examples of conti
 
 *Aerenchyma* (Beyond syllabus) is the name for plant tissue with large air spaces.
 
-#### 18.2.3.2 🏜️ Xerophytes — Plants adapted to living in dry/arid conditions
+#### 18.2.3.2 Xerophytes — Plants adapted to living in dry/arid conditions
 
 | Adaptive Feature | Explanation |
 |-----------------|-------------|
@@ -134,9 +136,11 @@ Core statement 5 requires you to "**investigate and describe** examples of conti
 | **Deep roots** | Reach water deeper in the soil |
 | **Shallow, widespread roots** | Absorb water quickly near the soil surface after rainfall |
 
-**Photomicrograph practice.** Describe two features visible in the cross-section of a marram grass leaf. [0610/42 M/J/25 Q4(b), Fig. 4.1](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_42.pdf#page=10)
+> **Worked example · Xerophyte leaf photomicrograph**
+>
+> Describe two features visible in the cross-section of a marram grass leaf. [0610/42 M/J/25 Q4(b), Fig. 4.1](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_42.pdf#page=10)
 
-**Answer.** **Describe.** The leaf is rolled inwards, and there are hairs on its inner surface.
+**Describe** The leaf is rolled inwards, and there are hairs on its inner surface.
 
 **Explain.** If asked how these features help, link each one to water loss. The rolled leaf shelters its inner surface from the wind. Hairs retain moist air near the stomata, so water vapour diffuses out more slowly.
 
@@ -144,7 +148,7 @@ Core statement 5 requires you to "**investigate and describe** examples of conti
 
 ## 18.3 Selection
 
-### 18.3.1 🔹 Natural Selection — Core
+### 18.3.1 Natural Selection
 
 Natural selection is the process by which organisms better adapted to their environment tend to survive and reproduce more successfully. The key steps are:
 
@@ -158,7 +162,7 @@ Natural selection is the process by which organisms better adapted to their envi
 
 > The frequency of advantageous alleles can increase over generations. See 18.3.2 for adaptation of the population (Supplement).
 
-### 18.3.2 🔹 Supplement: Adaptation as a Process
+### 18.3.2 Adaptation as a process (Supplement)
 
 - **Adaptation** (as a process): the process, **resulting from natural selection**, by which populations become **more suited to their environment over many generations**.
 - It is not individuals that adapt — it is **populations** that change over time.
@@ -167,7 +171,7 @@ Natural selection is the process by which organisms better adapted to their envi
 
 In this environment, heterozygotes are more likely to survive, reproduce and pass on the allele. Its frequency can increase over generations. This helps explain why the allele is more common in populations exposed to malaria than in populations without malaria. See 0610/43 M/J/19 Q5(c)(ii).
 
-### 18.3.3 🔹 Supplement: Antibiotic Resistance in Bacteria
+### 18.3.3 Antibiotic resistance in bacteria (Supplement)
 
 - Variation exists in the bacterial population. A **mutation** can give some bacteria resistance.
 - When the antibiotic is used, susceptible bacteria are killed or fail to grow. Resistant bacteria are more likely to **survive and reproduce**.
@@ -176,7 +180,7 @@ In this environment, heterozygotes are more likely to survive, reproduce and pas
 
 **Practice context:** if a question gives information about pesticide resistance, identify the pesticide as the selection pressure and use the same sequence of variation, survival, reproduction and inheritance.
 
-### 18.3.4 🔹 Selective Breeding (artificial selection) — Core
+### 18.3.4 Selective Breeding (artificial selection)
 
 - **Selective breeding (artificial selection)**: **humans** select individuals with **desirable features** and breed them together.
 
@@ -200,14 +204,14 @@ In this environment, heterozygotes are more likely to survive, reproduce and pas
 
 Apply the four steps to the trait specified in the question.
 
-| Step | Example answer for increasing milk yield |
+| Step | Example for increasing milk yield |
 | :--- | :--- |
 | **1 Select** | Choose cows with high milk yield and bulls with high-yielding female relatives |
 | **2 Breed** | Breed the selected parents to produce offspring |
 | **3 Select offspring** | Measure milk yield in the daughters and select high-yielding offspring |
 | **4 Repeat** | Breed the selected offspring and repeat selection over many generations |
 
-### 18.3.5 🔹 Differences Between Natural and Artificial Selection (Supplement)
+### 18.3.5 Differences Between Natural and Artificial Selection (Supplement)
 
 | Feature | Natural Selection | Artificial (Selective) Selection |
 |---------|-------------------|----------------------------------|
@@ -219,7 +223,7 @@ Apply the four steps to the trait specified in the question.
 
 ---
 
-## Appendix · Self-test (13 marks)
+## Appendix A Self-test (13 marks)
 
 Think and write in exam wording. **State** = give the fact; **Describe** = give the features or steps; **Explain** = give the reason and the result.
 
@@ -239,7 +243,7 @@ Explain why the proportion of resistant bacteria increases after exposure to an 
 
 Describe how a farmer could use selective breeding to obtain wheat plants that flower in shorter daylight.
 
-**Answers and mark points**
+**Mark points**
 
 | Question | Mark points |
 |---|---|
@@ -252,13 +256,13 @@ If you lose marks on Question 1, go back to 18.1; Question 2, 18.2; Question 3 o
 
 ---
 
-## Appendix · Past-paper references
+## Appendix B Past-paper references
 
 0610/21 M/J/26 Q32–33 (hydrophytes and natural selection), 0610/23 M/J/26 Q32–33 (variation and selection), 0610/42 M/J/25 Q4 (xerophytes), 0610/42 O/N/25 Q5(c)(iii) (antibiotic resistance) and 0610/41 O/N/23 Q4(b) (mutation). In 0610/43 M/J/24, Q4(b)(i) covers selective breeding and Q4(b)(iii) compares natural and artificial selection.
 
 ---
 
-## Appendix · Quick overview
+## Appendix C Quick overview
 
 ```
 Variation and Selection
@@ -284,7 +288,7 @@ Variation and Selection
 
 ---
 
-## Appendix · Common Exam Traps
+## Appendix D Common Exam Traps
 
 | Trap | Correct understanding | Typical wrong-option features |
 | :--- | :--- | :--- |
@@ -299,9 +303,9 @@ Variation and Selection
 
 ---
 
-## Appendix · Single-point Questions
+## Appendix E Single-point Questions
 
-| Single-point question | Answer |
+| Single-point question | Mark point |
 | :--- | :--- |
 | Define the term variation. | Differences between individuals of the same species. |
 | State one example of continuous variation. | Height / body mass / hand span. |
@@ -321,14 +325,14 @@ Variation and Selection
 
 ---
 
-## Appendix · Command words
+## Appendix F Command words
 
-> The verb in the syllabus fixes *how deep* the answer has to go. Only the verbs that **actually occur in Topic 18** are listed (with the syllabus section).
+> The verb in the syllabus fixes *how deep* the response has to go. Only the verbs that **actually occur in Topic 18** are listed (with the syllabus section).
 
 | Command word (syllabus wording) | What it asks you to do | Where it lands in this topic | Typical mark loser |
 | :--- | :--- | :--- | :--- |
 | **State** | Express the requested information clearly. Use a word, phrase or short sentence as needed. | Continuous variation = a range of phenotypes between two extremes, discontinuous = a limited number with no intermediates (18.1 **Core 2 / Core 3**); discontinuous variation is **usually** caused by genes only (18.1 **Core 4**); mutation produces new alleles (18.1 **Core 7**); ionising radiation and some chemicals raise the mutation rate (18.1 **Core 8**); mutation, meiosis, random mating and random fertilisation are sources of variation (18.1 **Supp 10**) | Giving fewer points than requested or dropping a qualifier such as **usually** |
-| **Describe** | Give the relevant **features or steps** in enough detail to answer the question | Definition of variation (18.1 **Core 1**); mutation as a genetic change (18.1 **Core 6**); gene mutation as a random change in base sequence (18.1 **Supp 9**); definition of an adaptive feature (18.2 **Core 1**); natural selection (a)–(e) (18.3 **Core 1**); selective breeding (a)–(c) (18.3 **Core 2**); adaptation as a process (18.3 **Supp 4**); development of antibiotic resistance (18.3 **Supp 5**) | Writing natural selection as the single phrase "survival of the fittest", with steps missing |
+| **Describe** | Give the relevant **features or steps** in enough detail to address the question | Definition of variation (18.1 **Core 1**); mutation as a genetic change (18.1 **Core 6**); gene mutation as a random change in base sequence (18.1 **Supp 9**); definition of an adaptive feature (18.2 **Core 1**); natural selection (a)–(e) (18.3 **Core 1**); selective breeding (a)–(c) (18.3 **Core 2**); adaptation as a process (18.3 **Supp 4**); development of antibiotic resistance (18.3 **Supp 5**) | Writing natural selection as the single phrase "survival of the fittest", with steps missing |
 | **Explain** | Link the feature or process to its effect | Adaptive features of hydrophytes and xerophytes (18.2 **Supp 3**) | Naming a thick cuticle without saying it reduces water loss |
 | **Outline** | Give only the **skeleton of the points**, not every step in full | How selective breeding over many generations improves crops and livestock (18.3 **Core 3**); the **differences** between natural and artificial selection (18.3 **Supp 6**) | `outline` written as a long paragraph where the four steps cannot be seen; or a comparison with only one side |
 | **Apply** | Fit the four-step skeleton **into the situation given in the question** and make the judgement that situation requires | The second half of 18.3 **Core 3**, `apply this to given contexts` | Reciting "select → cross → select → repeat" but unable to say, for a new species, *which trait to select* and *how to verify it* (see 18.3.4.1) |
@@ -339,9 +343,11 @@ Variation and Selection
 
 ---
 
-## Appendix · Question types by paper (Paper 2 / Paper 4)
+## Appendix G Question types by paper (Paper 2 / Paper 4)
 
-> **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
+> **Scope**
+>
+> This table maps the CAIE 0610 (2026–2028) syllabus statement by statement to common multiple-choice formats and mark points for structured questions. Past-paper references are listed in Appendix B. **(S)** = Supplement (Extended only). All other entries are Core.
 
 | Paper 2 — how it is asked (MCQ) | Paper 4 — what you must write (mark points) |
 |:---|:---|
