@@ -719,14 +719,14 @@ Transport mechanisms: most substances cross by **diffusion** (down their concent
 **睾酮**（男性性激素）：
 - **产生部位**：**睾丸**
 - **主要作用**：控制青春期男性第二性征的发育
-- **效应**：刺激精子生成；导致声音低沉；面部、阴部和体毛生长；肌肉质量和体型增加；阴茎和睾丸生长
+- **效应**：刺激精子生成；导致声音低沉；面部、阴部和体毛生长；体型增加；阴茎和睾丸生长
 
 **雌激素**（女性性激素）：
 - **产生部位**：**卵巢**
 - **主要作用**：控制女性第二性征的发育并调节月经周期
-- **效应**：刺激乳房发育；启动月经周期；阴毛和腋毛生长；臀部变宽；臀部和股部脂肪分布变化
+- **效应**：刺激乳房发育；启动月经周期；阴毛和腋毛生长
 
-两性在青春期都会发生一些共同的变化：性器官的生长、体毛的生长以及情绪变化（对性的兴趣增加、情绪波动）。
+两性在青春期都会发生一些共同的变化：性器官和体毛的生长。
 
 <details markdown="1">
 <summary>English version — 16.5.1</summary>
@@ -740,14 +740,14 @@ Transport mechanisms: most substances cross by **diffusion** (down their concent
 **Testosterone** (male sex hormone):
 - **Produced by**: The **testes**
 - **Main role**: Controls the development of male secondary sexual characteristics during puberty
-- **Effects**: stimulates sperm production; causes deepening of the voice; growth of facial, pubic and body hair; increase in muscle mass and body size; growth of the penis and testes 
+- **Effects**: stimulates sperm production; causes deepening of the voice; growth of facial, pubic and body hair; increase in body size; growth of the penis and testes
 
 **Oestrogen** (female sex hormone):
 - **Produced by**: The **ovaries**
 - **Main role**: Controls the development of female secondary sexual characteristics and regulates the menstrual cycle
-- **Effects**: stimulates development of breasts; starts the menstrual cycle; growth of pubic and underarm hair; widening of the hips; development of fat distribution in hips and thighs 
+- **Effects**: stimulates development of breasts; starts the menstrual cycle; growth of pubic and underarm hair
 
-Some changes occur to both sexes during puberty: growth of sexual organs, growth of body hair, and emotional changes (increased interest in sex, mood swings).
+Some changes occur to both sexes during puberty: growth of sexual organs and body hair.
 
 </details>
 

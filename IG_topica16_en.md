@@ -351,14 +351,14 @@ Transport mechanisms: most substances cross by **diffusion** (down their concent
 **Testosterone** (male sex hormone):
 - **Produced by**: The **testes**
 - **Main role**: Controls the development of male secondary sexual characteristics during puberty
-- **Effects**: stimulates sperm production; causes deepening of the voice; growth of facial, pubic and body hair; increase in muscle mass and body size; growth of the penis and testes 
+- **Effects**: stimulates sperm production; causes deepening of the voice; growth of facial, pubic and body hair; increase in body size; growth of the penis and testes
 
 **Oestrogen** (female sex hormone):
 - **Produced by**: The **ovaries**
 - **Main role**: Controls the development of female secondary sexual characteristics and regulates the menstrual cycle
-- **Effects**: stimulates development of breasts; starts the menstrual cycle; growth of pubic and underarm hair; widening of the hips; development of fat distribution in hips and thighs 
+- **Effects**: stimulates development of breasts; starts the menstrual cycle; growth of pubic and underarm hair
 
-Some changes occur to both sexes during puberty: growth of sexual organs, growth of body hair, and emotional changes (increased interest in sex, mood swings).
+Some changes occur to both sexes during puberty: growth of sexual organs and body hair.
 
 ### 16.5.2 The menstrual cycle
 
