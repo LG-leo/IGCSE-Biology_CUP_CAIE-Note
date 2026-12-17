@@ -808,7 +808,32 @@ The menstrual cycle is described in terms of **changes in the ovaries** and **ch
 5. 如果怀孕，黄体继续产生孕酮，直到胎盘接替这一功能。
 6. 如果未孕，黄体退化（萎缩） → 孕酮与雌激素**同时下降** → 子宫内膜失去维持 → **月经来潮**。
 
-- **最容易写错的一条**：把“雌激素使内膜增厚”和“孕酮维持内膜”混为一谈（**增厚 = Oe，维持 = Pg**）。
+**四种激素在 28 天中的相对浓度曲线（示意图；每列 = 1 天，第 1–28 天；▁ 低 / ▄ 中 / █ 高）**
+
+```
+               |     |      |      |      |
+               1     7      14    21     28
+FSH            ▁▄▄▄▄▄▁▁▁▁▁▄▄▄▁▁▁▁▁▁▁▁▁▁▁▁▄▄
+Oe             ▁▁▁▁▁▁▄▄▄████▄▄▄▄▄▄▄▄▄▁▁▁▁▁▁
+LH             ▁▁▁▁▁▁▁▁▁▁▁▁▄█▄▁▁▁▁▁▁▁▁▁▁▁▁▁
+Pg             ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄▄▄▄████▄▄▄▁▁▁
+```
+
+> 图例：**FSH** = 促卵泡激素　**Oe** = 雌激素 (oestrogen)　**LH** = 黄体生成素　**Pg** = 孕酮 (progesterone)。纵轴只分"低/中/高"三档，**不是**真实浓度数值——这是示意图，不要拿它去读数。
+
+**读图要点（按顺序看，真题就出在这几个点上）**：
+
+| # | 图上看到什么 | 说明什么（因果） |
+| :--- | :--- | :--- |
+| 1 | **四条曲线在第 1–5 天都处于低位**，Oe 与 Pg 最低 | 雌激素与孕酮同时低 → 子宫内膜失去维持 → **内膜脱落 = 月经（第 1–5 天）** |
+| 2 | **FSH 最先升高**（一个周期之始） | 垂体释放 FSH → **新一批卵泡开始发育**。FSH 是"起跑枪" |
+| 3 | **Oe 随卵泡发育而持续上升** | 发育中的卵泡在 FSH 作用下 **分泌雌激素** → 雌激素使 **子宫内膜增厚并修复**；同时 **抑制 FSH**，防止同一周期里又长出一批新卵泡 |
+| 4 | **LH 出现一个极陡的尖峰** | 雌激素高峰 → **LH 大量释放** → **第 14 天排卵**。"LH 峰 = 排卵"是本章最硬的一个对应关系，反过来也成立：**没有 LH 峰就没有排卵** |
+| 5 | **Pg 在排卵后上升，之后下落** | LH 使破裂的卵泡变成 **黄体** → 黄体 **分泌孕酮** → 孕酮 **维持**（而不是"增厚"）内膜 |
+| 6 | **Oe 在黄体期有一个较低的第二个峰** | 黄体同时也分泌少量雌激素 → 与孕酮一起 **把 FSH 与 LH 压住**（这就是"黄体期 FSH/LH 都低"的原因） |
+| 7 | **Pg 与 Oe 在周期末同时陡降** | 未受精 → **黄体退化** → 两种激素一起下降 → 内膜失去维持 → **月经开始，进入下一周期** |
+
+- **最容易写错的**：① 把“雌激素使内膜增厚”和“孕酮维持内膜”混为一谈（**增厚 = Oe，维持 = Pg**）；② 把 LH 峰画在周期的后半段——**LH 峰在排卵之前，即第 14 天**；③ 说“排卵时孕酮最高”（排卵时孕酮 **还很低**，它要等黄体形成后才升上去）。
 
 ---
 
@@ -833,7 +858,32 @@ The four hormones interact in a tightly regulated sequence:
 5. If pregnancy occurs, the corpus luteum continues to produce progesterone until the placenta takes over.
 6. If no pregnancy, the corpus luteum degenerates → progesterone **and oestrogen fall** → the uterine lining is no longer maintained → **menstruation**.
 
-- **The most common mistake**: confusing "oestrogen thickens the lining" with "progesterone maintains it" (**thicken = Oe, maintain = Pg**).
+**Relative blood concentrations of the four hormones over 28 days (schematic; one column = one day, days 1–28; ▁ low / ▄ medium / █ high)**
+
+```
+               |     |      |      |      |
+               1     7      14    21     28
+FSH            ▁▄▄▄▄▄▁▁▁▁▁▄▄▄▁▁▁▁▁▁▁▁▁▁▁▁▄▄
+Oe             ▁▁▁▁▁▁▄▄▄████▄▄▄▄▄▄▄▄▄▁▁▁▁▁▁
+LH             ▁▁▁▁▁▁▁▁▁▁▁▁▄█▄▁▁▁▁▁▁▁▁▁▁▁▁▁
+Pg             ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄▄▄▄████▄▄▄▁▁▁
+```
+
+> Legend: **FSH** = follicle-stimulating hormone　**Oe** = oestrogen　**LH** = luteinising hormone　**Pg** = progesterone. The vertical axis has only three bands (low/medium/high) and is **not** a real concentration scale – this is a schematic, do not read numbers off it.
+
+**How to read the graph (work through it in this order; the exam questions sit on these points)**:
+
+| # | What you see on the graph | What it means (the causal step) |
+| :--- | :--- | :--- |
+| 1 | **All four curves are low on days 1–5**, with Oe and Pg at their lowest | Oestrogen and progesterone are both low → the uterine lining is no longer maintained → **the lining breaks down = menstruation (days 1–5)** |
+| 2 | **FSH rises first**, at the start of the cycle | FSH from the pituitary → **a new batch of follicles starts to develop**. FSH is the starting gun |
+| 3 | **Oe rises steadily as the follicle develops** | The developing follicle, under FSH, **secretes oestrogen** → oestrogen **thickens and repairs the uterine lining**; at the same time it **inhibits FSH**, so no second batch of follicles starts in the same cycle |
+| 4 | **LH shows a single very steep spike** | The oestrogen peak triggers a **surge of LH** → **ovulation on day 14**. "LH peak = ovulation" is the hardest link in this chapter, and it works both ways: **no LH peak, no ovulation** |
+| 5 | **Pg rises after ovulation, then falls** | LH turns the ruptured follicle into the **corpus luteum** → the corpus luteum **secretes progesterone** → progesterone **maintains** (does not thicken) the lining |
+| 6 | **Oe has a smaller second rise during the luteal phase** | The corpus luteum also secretes some oestrogen → together with progesterone it **keeps FSH and LH low** (this is why FSH and LH are both low during the luteal phase) |
+| 7 | **Pg and Oe both drop steeply towards the end of the cycle** | No fertilisation → **the corpus luteum degenerates** → both hormones fall → the lining is no longer maintained → **menstruation starts the next cycle** |
+
+- **The most common mistakes**: ① confusing "oestrogen thickens the lining" with "progesterone maintains it" (**thicken = Oe, maintain = Pg**); ② putting the LH peak in the second half of the cycle – **the LH peak comes before ovulation, on day 14**; ③ saying "progesterone is highest at ovulation" (progesterone is **still low** at ovulation – it only rises once the corpus luteum has formed).
 
 ---
 
