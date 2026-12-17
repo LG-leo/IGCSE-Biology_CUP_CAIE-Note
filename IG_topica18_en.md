@@ -5,6 +5,10 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
+**How to use this note.** Work through one section at a time: read the section, follow the worked example, then cover the answer and try the question yourself. Write your answers in the English wording used in the notes. Finish with the self-test at the end of the chapter.
+
+---
+
 ## 18.1 Variation
 
 ### 18.1.1 🔹 Definition
@@ -28,7 +32,7 @@
 - ABO blood groups: you can only be A, B, AB, or O — there is no "in-between" blood type.
 - Pea seed shape: either round or wrinkled — no intermediate shapes.
 
-### 18.1.3 🔹 Mutation (突变)
+### 18.1.3 🔹 Mutation
 
 - **Mutation** is a **genetic change**.
 - Mutation is how **new alleles** are formed.
@@ -105,7 +109,7 @@ Core statement 5 requires you to "**investigate and describe** examples of conti
 
 ### 18.2.3 🔹 Supplement: Hydrophytes & Xerophytes
 
-#### 18.2.3.1 🌊 Hydrophytes (水生植物) — Plants adapted to living in water
+#### 18.2.3.1 🌊 Hydrophytes — Plants adapted to living in water
 
 | Adaptive Feature | Explanation |
 |-----------------|-------------|
@@ -117,7 +121,7 @@ Core statement 5 requires you to "**investigate and describe** examples of conti
 
 *Aerenchyma* (Beyond syllabus) is the name for plant tissue with large air spaces.
 
-#### 18.2.3.2 🏜️ Xerophytes (旱生植物) — Plants adapted to living in dry/arid conditions
+#### 18.2.3.2 🏜️ Xerophytes — Plants adapted to living in dry/arid conditions
 
 | Adaptive Feature | Explanation |
 |-----------------|-------------|
@@ -132,20 +136,15 @@ Core statement 5 requires you to "**investigate and describe** examples of conti
 
 **Photomicrograph practice.** Describe two features visible in the cross-section of a marram grass leaf. [0610/42 M/J/25 Q4(b), Fig. 4.1](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_42.pdf#page=10)
 
-<details>
-<summary>Show answer</summary>
-
-**Describe.** The leaf is rolled inwards, and there are hairs on its inner surface.
+**Answer.** **Describe.** The leaf is rolled inwards, and there are hairs on its inner surface.
 
 **Explain.** If asked how these features help, link each one to water loss. The rolled leaf shelters its inner surface from the wind. Hairs retain moist air near the stomata, so water vapour diffuses out more slowly.
-
-</details>
 
 ---
 
 ## 18.3 Selection
 
-### 18.3.1 🔹 Natural Selection (自然选择) — Core
+### 18.3.1 🔹 Natural Selection — Core
 
 Natural selection is the process by which organisms better adapted to their environment tend to survive and reproduce more successfully. The key steps are:
 
@@ -177,7 +176,7 @@ In this environment, heterozygotes are more likely to survive, reproduce and pas
 
 **Practice context:** if a question gives information about pesticide resistance, identify the pesticide as the selection pressure and use the same sequence of variation, survival, reproduction and inheritance.
 
-### 18.3.4 🔹 Selective Breeding (人工选择 / 选择性育种) — Core
+### 18.3.4 🔹 Selective Breeding (artificial selection) — Core
 
 - **Selective breeding (artificial selection)**: **humans** select individuals with **desirable features** and breed them together.
 
@@ -220,7 +219,46 @@ Apply the four steps to the trait specified in the question.
 
 ---
 
-## Appendix A Quick overview
+## Appendix · Self-test (13 marks)
+
+Think and write in exam wording. **State** = give the fact; **Describe** = give the features or steps; **Explain** = give the reason and the result.
+
+**Question 1 · Variation and mutation (4 marks)**
+
+A survey recorded four ABO blood groups. Explain why the results show discontinuous variation. Describe what is meant by a gene mutation.
+
+**Question 2 · Adaptive features (2 marks)**
+
+Explain how a thick cuticle and sunken stomata help a plant survive in dry conditions.
+
+**Question 3 · Development of resistance (4 marks)**
+
+Explain why the proportion of resistant bacteria increases after exposure to an antibiotic.
+
+**Question 4 · Selective breeding (3 marks)**
+
+Describe how a farmer could use selective breeding to obtain wheat plants that flower in shorter daylight.
+
+**Answers and mark points**
+
+| Question | Mark points |
+|---|---|
+| **1 (4 marks)** | There are **four distinct phenotypes** (1) and **no intermediate phenotypes** (1). A gene mutation is a **random** (1) change in the **base sequence of DNA** (1). |
+| **2 (2 marks)** | A thick cuticle **reduces water loss from the leaf surface** (1). Sunken stomata **trap moist air, reducing transpiration** (1). |
+| **3 (4 marks)** | Some bacteria **are resistant due to mutation** (1). The antibiotic kills susceptible bacteria while **resistant bacteria survive** (1). Resistant bacteria **reproduce and pass on the resistance allele** (1). The **proportion of resistant bacteria increases** (1). |
+| **4 (3 marks)** | **Choose parents that flower in shorter daylight** (1). **Cross them** to produce offspring (1). **Select offspring with the same trait and repeat over many generations** (1). |
+
+If you lose marks on Question 1, go back to 18.1; Question 2, 18.2; Question 3 or 4, 18.3.
+
+---
+
+## Appendix · Past-paper references
+
+0610/21 M/J/26 Q32–33 (hydrophytes and natural selection), 0610/23 M/J/26 Q32–33 (variation and selection), 0610/42 M/J/25 Q4 (xerophytes), 0610/42 O/N/25 Q5(c)(iii) (antibiotic resistance) and 0610/41 O/N/23 Q4(b) (mutation). In 0610/43 M/J/24, Q4(b)(i) covers selective breeding and Q4(b)(iii) compares natural and artificial selection.
+
+---
+
+## Appendix · Quick overview
 
 ```
 Variation and Selection
@@ -246,7 +284,7 @@ Variation and Selection
 
 ---
 
-## Appendix B Common Exam Traps
+## Appendix · Common Exam Traps
 
 | Trap | Correct understanding | Typical wrong-option features |
 | :--- | :--- | :--- |
@@ -261,7 +299,7 @@ Variation and Selection
 
 ---
 
-## Appendix C Single-point Questions
+## Appendix · Single-point Questions
 
 | Single-point question | Answer |
 | :--- | :--- |
@@ -283,7 +321,7 @@ Variation and Selection
 
 ---
 
-## Appendix D Command words
+## Appendix · Command words
 
 > The verb in the syllabus fixes *how deep* the answer has to go. Only the verbs that **actually occur in Topic 18** are listed (with the syllabus section).
 
@@ -301,7 +339,7 @@ Variation and Selection
 
 ---
 
-## Appendix E Question types by paper (Paper 2 / Paper 4)
+## Appendix · Question types by paper (Paper 2 / Paper 4)
 
 > **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
 
@@ -319,5 +357,3 @@ Variation and Selection
 | (S) Adaptation | (S) Describe as the process by which populations become better suited over generations |
 | (S) Antibiotic resistance | (S) Describe development of resistant bacteria as natural selection |
 | (S) Natural vs artificial selection | (S) Outline differences |
-
-**Past-paper practice.** Use 0610/21 M/J/26 Q32–33 for hydrophytes and natural selection, and 0610/23 M/J/26 Q32–33 for variation and selection. For Paper 4, try 0610/42 M/J/25 Q4 on xerophytes, 0610/42 O/N/25 Q5(c)(iii) on antibiotic resistance and 0610/41 O/N/23 Q4(b) on mutation. In 0610/43 M/J/24, Q4(b)(i) covers selective breeding and Q4(b)(iii) compares natural and artificial selection.

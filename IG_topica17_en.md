@@ -5,6 +5,8 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
+**How to use this note.** Work through one section at a time: read the section, follow the worked example, then cover the answer and try the question yourself. Write your answers in the English wording used in the notes. Finish with the self-test at the end of the chapter.
+
 ## 17.1 Chromosomes, genes and proteins
 
 ### Core
@@ -127,7 +129,7 @@ If the characteristic were recessive, both affected parents would be **aa** and 
 
 #### Test cross
 
-Cross an individual with the dominant phenotype (**AA** or **Aa**) with **aa**, which supplies only a gametes. **AA × aa** gives all Aa with the dominant phenotype. **Aa × aa** gives an expected **1 dominant : 1 recessive** ratio. A recessive offspring shows that the unknown parent is Aa. With only a few offspring, an **Aa** parent can also produce a group in which every offspring shows the dominant phenotype.
+Cross an individual with the dominant phenotype (**AA** or **Aa**) with **aa**, which supplies only gametes carrying **a**. **AA × aa** gives all Aa with the dominant phenotype. **Aa × aa** gives an expected **1 dominant : 1 recessive** ratio. A recessive offspring shows that the unknown parent is Aa. With only a few offspring, an **Aa** parent can also produce a group in which every offspring shows the dominant phenotype.
 
 #### ABO blood groups
 
@@ -183,6 +185,37 @@ Expected phenotype ratio among all children: **3 with normal vision : 1 with red
 3. Work out the offspring genotypes using a Punnett square or genetic diagram.
 4. Match each offspring genotype to its phenotype.
 5. Give the requested phenotype ratio or probability.
+
+---
+
+## Appendix · Self-test (7 marks)
+
+Think in English and write your answers in exam wording. **State** = give the fact; **Describe** = give the features or steps; **Explain** = give the reason and the result.
+
+**Question 1 · Monohybrid cross (4 marks)**
+
+Tall plants can have genotype TT or Tt. Short plants have genotype tt. A heterozygous tall plant is crossed with a short plant. Show the parents, gametes, offspring genotypes and phenotype ratio.
+
+**Question 2 · Sex linkage (3 marks)**
+
+A carrier mother (XᴺXᵇ) and a colour-blind father (XᵇY) have children. Show the possible genotypes of their daughters. What proportion of their daughters is expected to be red-green colour blind?
+
+**Answers and mark points**
+
+| Question | Mark points |
+|---|---|
+| **1 (4 marks)** | **Tt × tt** (1). Gametes: **T or t** from the first parent and **t** from the second (1). Offspring genotypes: **Tt and tt** (1). Phenotypes: **1 tall : 1 short** (1). |
+| **2 (3 marks)** | Carrier daughter **XᴺXᵇ** (1). Colour-blind daughter **XᵇXᵇ** (1). Expected proportion of colour-blind daughters: **1/2 or 50%** (1). Each daughter receives Xᵇ from the father and either Xᴺ or Xᵇ from the mother. |
+
+If you lose marks on Question 1, go back to 17.4 (Core practice); if you lose marks on Question 2, go back to 17.4 (Red-green colour blindness).
+
+---
+
+## Appendix · Past-paper references
+
+0610/42 M/J/24 Q3(a)(i) (two life cycles), 0610/33 M/J/18 Q6(d) (filling in a genetic diagram) and 0610/22 M/J/25 Q31 (deducing dominance from a pedigree).
+
+---
 
 ## Appendix · Question types by paper (Paper 2 / Paper 4)
 

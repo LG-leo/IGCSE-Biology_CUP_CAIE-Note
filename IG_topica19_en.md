@@ -5,6 +5,10 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
+**How to use this note.** Work through one section at a time: read the section, follow the worked example, then cover the answer and try the question yourself. Write your answers in the English wording used in the notes. Finish with the self-test at the end of the chapter.
+
+---
+
 ## 19.1 Energy flow
 
 ### 19.1.1 🔹 Core Concepts
@@ -71,13 +75,13 @@
 
 **Worked example · Construct a food web.** Rabbits and grasshoppers eat grass. Frogs eat grasshoppers. Hawks eat rabbits and frogs. Start with `grass → rabbit → hawk` and `grass → grasshopper → frog → hawk`, then use a single grass node and a single hawk node to connect the two chains.
 
-~~~text
+```text
                      grass
                    ↙       ↘
               rabbit       grasshopper
                    ↘             ↓
                      hawk ←──── frog
-~~~
+```
 
 Check that each organism appears once and that the five arrows match the given feeding relationships, from food to feeder. The hawk is a secondary consumer along the rabbit chain and a tertiary consumer along the frog chain. In 0610/42 M/J/23 Q4(a)(i), the mark scheme checks that the chains form one food web, the arrows point in the right direction and there are no extra links.
 
@@ -231,6 +235,8 @@ In 0610/41 M/J/25 Q1(a)(ii), trophic level 2 had 9 804 J and trophic level 3 had
 3. Mixing **units** (kJ vs J, m⁻² vs m⁻³, yr⁻¹ vs day⁻¹);
 4. Using "intake" instead of "assimilated" energy — use the quantities specified in the question rather than substituting the total food eaten.
 
+---
+
 ## 19.3 Nutrient cycles
 
 ### 19.3.1 🔹 Carbon Cycle — Core
@@ -269,6 +275,7 @@ ATMOSPHERE (CO2)
 4. **Decomposition** breaks down dead matter and waste. Decomposers release CO₂ through their own **respiration**, the label for the arrow from decomposers to atmospheric CO₂ in 0610/42 O/N/19 Q6(a).
 5. Some buried ancient remains become fossil fuels over millions of years. Burning these fuels releases their stored carbon as CO₂. Burning wood also releases CO₂ from the carbon in the wood.
 6. In an exam you are given a **cycle diagram**: first count the arrows entering and leaving the atmosphere, then match each one against the table above (process -> from -> to). Do not guess from the drawing's layout.
+
 ### 19.3.2 🔹 Nitrogen Cycle (Supplement)
 
 The nitrogen cycle describes the transformation of nitrogen in the environment. Key processes include:
@@ -363,7 +370,63 @@ Population Size
 
 ---
 
-## Appendix A Quick overview
+## Appendix · Self-test (20 marks)
+
+Think and write in exam wording. **Name / State** = give the name or the fact; **Explain** = give the reason and the result.
+
+**Question 1 · Energy route (3 marks)**
+
+Describe how energy from the Sun enters a food chain and is eventually transferred to the environment.
+
+**Question 2 · Constructing and reading a food web (4 marks)**
+
+A pond contains algae, mosquito larvae, small fish and herons. The larvae eat algae. The small fish eat both algae and mosquito larvae. Herons eat the small fish. Construct the food web. Name the trophic role of the small fish when they eat mosquito larvae. Explain one likely effect of removing most small fish on the larvae.
+
+**Question 3 · Pyramids and calculation (4 marks)**
+
+Producers have 800 J and primary consumers have 120 J. Calculate the percentage transferred. Explain one advantage of a pyramid of biomass over a pyramid of numbers, and one advantage of a pyramid of energy over a pyramid of biomass.
+
+**Question 4 · Carbon and nitrogen cycles (5 marks)**
+
+Name the process that transfers carbon from atmospheric carbon dioxide into plants. Name the process that releases carbon dioxide when coal is burnt. Give the ions produced by decomposition of proteins and name the processes that turn these ions into nitrate, and nitrate into atmospheric nitrogen.
+
+**Question 5 · Reading a population change (4 marks)**
+
+A bacterial population begins with 100 cells. It rises to 1 000, then stays close to 1 000 for a while. Later it falls to 300. Name the phase at around 1 000 and the phase during the fall. Explain the balance between cell division and death in each phase.
+
+**Answers and mark points**
+
+| Question | Mark points |
+|---|---|
+| **1 (3 marks)** | Producers convert light energy into chemical energy by **photosynthesis** (1). Energy is transferred to other organisms by **feeding** (1). Energy is eventually transferred to the environment as **heat** (1). |
+| **2 (4 marks)** | The four feeding relationships are drawn as one food web (1). All arrows point from the food to the feeder and there are no extra links (1). When they eat mosquito larvae the small fish are **secondary consumers** (1). The larvae may **increase because they are eaten by fewer small fish** (1). |
+| **3 (4 marks)** | **120 ÷ 800 × 100%** (1) = **15%** (1). A pyramid of biomass **takes the size or mass of individuals into account** (1). A pyramid of energy **shows the energy transferred or lost at each trophic level** (1). |
+| **4 (5 marks)** | **photosynthesis** (1), **combustion** (1), **ammonium ions** (1), **nitrification** (1), **denitrification** (1). |
+| **5 (4 marks)** | **stationary phase** (1), where cell division and death are **approximately equal** (1); **death phase** (1), where the death rate is **higher than** the rate of cell division (1). |
+
+The food web for Question 2 is:
+
+```text
+algae ───→ mosquito larvae
+  │               │
+  ↓               │
+small fish ←──────┘
+  │
+  ↓
+herons
+```
+
+If you lose marks on Question 1, go back to 19.1; Questions 2 and 3, 19.2; Question 4, 19.3; Question 5, 19.4.
+
+---
+
+## Appendix · Past-paper references
+
+0610/41 M/J/25 Q1(a) (energy transfer calculation), 0610/43 M/J/26 Q5(b)–(c) (energy pyramids and population growth) and 0610/42 O/N/24 Q6(a) (nitrogen cycle).
+
+---
+
+## Appendix · Quick overview
 
 ```
 Organisms and Their Environment
@@ -388,7 +451,7 @@ Organisms and Their Environment
 
 ---
 
-## Appendix B Common Exam Traps
+## Appendix · Common Exam Traps
 
 | Trap | Correct understanding | Typical wrong-option features |
 | :--- | :--- | :--- |
@@ -405,7 +468,7 @@ Organisms and Their Environment
 
 ---
 
-## Appendix C Single-point Questions
+## Appendix · Single-point Questions
 
 | Single-point question | Answer |
 | :--- | :--- |
@@ -431,7 +494,7 @@ Organisms and Their Environment
 
 ---
 
-## Appendix D Question types by paper (Paper 2 / Paper 4)
+## Appendix · Question types by paper (Paper 2 / Paper 4)
 
 > **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
 
