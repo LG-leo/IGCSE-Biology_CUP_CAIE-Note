@@ -29,6 +29,7 @@ The expected female-to-male ratio is **1:1**.
 ### 17.1.2 DNA and proteins (Supplement)
 
 - The base sequence of a gene determines the base sequence of its **messenger RNA (mRNA)**, which determines the amino-acid sequence of the protein.
+- **DNA and mRNA bases (Beyond syllabus).** DNA contains **A, T, C and G**. mRNA contains **A, U, C and G**, with **uracil (U)** in place of **thymine (T)**.
 - A protein chain folds as its amino acids interact. Changing their sequence can change these interactions and the shape of the folded protein.
 - DNA controls cell function by controlling production of proteins, including enzymes, membrane carriers and receptors for neurotransmitters.
 - Protein production is limited to these points: the gene remains in the nucleus; mRNA is a copy of the gene; mRNA is made in the nucleus and moves to the cytoplasm; mRNA passes through ribosomes; ribosomes assemble amino acids into proteins; the base sequence of mRNA determines the amino-acid sequence.

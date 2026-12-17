@@ -37,6 +37,8 @@
 
 1. **蛋白质怎样产生。** 基因留在细胞核。**信使 RNA（messenger RNA，mRNA）**在核内形成，是该基因的拷贝，**碱基顺序由基因决定**。mRNA 进入细胞质并经过核糖体，**它的碱基顺序决定核糖体连接氨基酸的顺序**。氨基酸链会折叠。氨基酸的排列改变时，它们之间的相互作用也可能改变，使蛋白质折叠成不同的形状。
    - **EN:** The gene stays in the nucleus. mRNA is made in the nucleus as a copy of the gene and moves into the cytoplasm. The mRNA passes through a ribosome, which assembles amino acids into a protein. The base sequence of mRNA determines the order in which the amino acids are joined. The protein chain folds as its amino acids interact; changing their sequence can change these interactions and the shape of the folded protein.
+   - **DNA 与 mRNA 的碱基对照（超纲拓展）**：DNA 的四种碱基是 **A、T、C、G**。mRNA 的四种碱基是 **A、U、C、G**，其中 **U** 是尿嘧啶（uracil），**T** 是胸腺嘧啶（thymine）。
+   - **EN:** DNA contains **A, T, C and G**. mRNA contains **A, U, C and G**, with **uracil (U)** in place of **thymine (T)**.
 2. **DNA 怎样控制细胞。** DNA 控制蛋白质的产生，因此控制细胞功能。酶、膜载体和神经递质受体都是这类蛋白质。多数体细胞拥有同样的基因，但不同细胞只表达自己需要用来制造蛋白质的基因。
    - **EN:** DNA controls cell function by controlling the production of proteins, including enzymes, membrane carriers and receptors for neurotransmitters. Most body cells contain the same genes, but many genes are not expressed in a particular cell because the cell makes only the proteins it needs.
 
