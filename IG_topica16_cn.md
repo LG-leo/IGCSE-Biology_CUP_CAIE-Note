@@ -753,7 +753,7 @@ Some changes occur to both sexes during puberty: growth of sexual organs and bod
 
 ### 16.5.2 月经周期 (The menstrual cycle)
 
-**月经周期** 是一个大约 **28 天**（平均）的月度过程，涉及激素变化、排卵以及子宫为可能的妊娠做准备。它始于青春期（约 12 岁），一直持续到更年期（约 45–55 岁）。
+**月经周期** 是一个大约 **28 天**（平均）的月度过程，涉及激素变化、排卵以及子宫为可能的妊娠做准备。它始于青春期，一直持续到更年期。
 
 月经周期从 **卵巢的变化** 和 **子宫内膜的变化** 来描述。
 
@@ -764,14 +764,14 @@ Some changes occur to both sexes during puberty: growth of sexual organs and bod
 | **第 14 天**（排卵期） | **排卵**：一个成熟卵子从卵巢排出。卵子被输卵管漏斗状的末端扫入输卵管内 | 内膜此时已 **厚且富含血管**，准备好接纳受精卵（受精卵） |
 | **第 15–28 天**（黄体期） | 排卵后，空的卵泡转变为 **黄体**。黄体分泌孕酮 | 内膜在孕酮的影响下 **保持厚实** 且血供良好，随时准备植入。如果未受精，黄体 **退化（萎缩）**（通常在第 26–28 天），孕酮水平下降，内膜不再得到维持 → 这触发了新周期的开始（第 1 天：月经来潮）。 |
 
-**如果发生受精**：受精卵植入厚厚的子宫内膜。发育中的胚胎产生一种激素（hCG——人绒毛膜促性腺激素），使黄体继续存活，因此孕酮水平保持在高位，内膜得以维持。不发生月经——这是怀孕最早的标志。
+**如果发生受精**：受精卵植入厚厚的子宫内膜。不发生月经——这是怀孕最早的标志。
 
 **如果未受精**：黄体退化（萎缩）。激素水平下降。子宫内膜脱落 → 月经来潮，周期重新开始。
 
 <details markdown="1">
 <summary>English version — 16.5.2</summary>
 
-The **menstrual cycle** is a roughly **28‑day** (average) monthly process involving hormonal changes, ovulation, and preparation of the uterus for possible pregnancy. It begins at puberty (around age 12) and continues until menopause (around age 45–55).
+The **menstrual cycle** is a roughly **28‑day** (average) monthly process involving hormonal changes, ovulation, and preparation of the uterus for possible pregnancy. It begins at puberty and continues until menopause.
 
 The menstrual cycle is described in terms of **changes in the ovaries** and **changes in the lining of the uterus**.
 
@@ -782,7 +782,7 @@ The menstrual cycle is described in terms of **changes in the ovaries** and **ch
 | **Day 14** (Ovulation) | **Ovulation**: a mature egg is released from the ovary. The egg is swept into the oviduct by the funnel‑shaped end of the oviduct  | The lining is now **thick and rich in blood vessels**, ready to receive a fertilised egg (zygote)  |
 | **Day 15–28** (Luteal phase) | The empty follicle (after the egg has been released) becomes the **corpus luteum** (Latin for "yellow body"). The corpus luteum secretes progesterone. | The lining **remains thick** and well‑supplied with blood under the influence of progesterone, ready for implantation. If no fertilisation occurs, the corpus luteum degenerates (breaks down), usually around day 26–28; progesterone levels drop, and the lining is no longer maintained → this triggers the start of a new cycle (Day 1: menstruation). |
 
-**If fertilisation occurs**: The zygote implants into the thick uterine lining. The developing embryo produces a hormone (hCG – human chorionic gonadotropin) that keeps the corpus luteum alive, so progesterone levels stay high and the lining is maintained. No menstruation occurs – this is the earliest sign of pregnancy.
+**If fertilisation occurs**: The zygote implants into the thick uterine lining. No menstruation occurs – this is the earliest sign of pregnancy.
 
 **If fertilisation does NOT occur**: The corpus luteum breaks down. Hormone levels fall. The uterine lining is shed → menstruation begins, and the cycle restarts.
 
@@ -795,9 +795,9 @@ The menstrual cycle is described in terms of **changes in the ovaries** and **ch
 | 激素 | 产生部位 | 主要作用 |
 | :--- | :--- | :--- |
 | **FSH**（促卵泡激素） | **垂体**（脑部） | (1) 刺激卵巢中 **卵泡的发育**。(2) 刺激发育中的卵泡产生 **雌激素** |
-| **LH**（黄体生成素） | **垂体**（脑部） | (1) 大约在第 14 天触发 **排卵**（成熟卵子的排出）。(2) 刺激空卵泡发育为 **黄体**，产生孕酮。LH 由雌激素高峰触发而大量释放 |
-| **雌激素** | 卵巢中 **发育中的卵泡**（月经周期中）；**胎盘**（孕期） | (1) 刺激月经后 **子宫内膜的增厚** 和修复。(2) **抑制 FSH 的进一步分泌**（负反馈——阻止同一周期中更多卵泡发育）。(3) 在排卵前处于高水平时，雌激素 **刺激 LH 的释放**（正反馈），触发排卵 |
-| **孕酮** | 卵巢中的 **黄体**（月经周期中）；**胎盘**（孕期） | (1) 在周期后半段（第 14–28 天）**维持厚实的子宫内膜**，以便受精卵能够植入。(2) **抑制 FSH 和 LH**（负反馈——孕期防止排卵） |
+| **LH**（黄体生成素） | **垂体**（脑部） | (1) 大约在第 14 天触发 **排卵**（成熟卵子的排出）。(2) 刺激空卵泡发育为 **黄体**，产生孕酮。 |
+| **雌激素** | 卵巢中 **发育中的卵泡**（月经周期中）；**胎盘**（孕期） | (1) 刺激月经后 **子宫内膜的增厚** 和修复。(2) **抑制 FSH 的进一步分泌**（阻止同一周期中更多卵泡发育）。(3) 在排卵前处于高水平时，雌激素 **刺激 LH 的释放**，触发排卵 |
+| **孕酮** | 卵巢中的 **黄体**（月经周期中）；**胎盘**（孕期） | (1) 在周期后半段（第 14–28 天）**维持厚实的子宫内膜**，以便受精卵能够植入。(2) **抑制 FSH 和 LH**（孕期防止排卵） |
 
 这四种激素在一个严密调控的序列中相互作用：
 
@@ -807,38 +807,8 @@ The menstrual cycle is described in terms of **changes in the ovaries** and **ch
 4. 破裂的卵泡变为 **黄体** 并分泌 **孕酮** → 维持子宫内膜。
 5. 如果怀孕，黄体继续产生孕酮，直到胎盘接替这一功能。
 6. 如果未孕，黄体退化（萎缩） → 孕酮与雌激素**同时下降** → 子宫内膜失去维持 → **月经来潮**。
-7. **周期为什么会重启**：雌激素与孕酮一起降到低谷 → 它们对垂体的**负反馈解除** → **FSH 重新分泌** → 新一批卵泡开始发育 → 下一个周期从第 1 天重新开始。
 
-> 这条"降到低谷 → 负反馈解除 → FSH 回升"是月经周期因果环的**闭合处**，缺了它就无法解释第 1 天 FSH 为什么会升高。
-
-**四种激素在 28 天中的相对浓度曲线（示意图；每列 = 1 天，第 1–28 天；▁ 低 / ▄ 中 / █ 高）**
-
-```
-               |     |      |      |      |
-               1     7      14    21     28
-FSH            ▁▄▄▄▄▄▁▁▁▁▁▄▄▄▁▁▁▁▁▁▁▁▁▁▁▁▄▄
-Oe             ▁▁▁▁▁▁▄▄▄████▄▄▄▄▄▄▄▄▄▁▁▁▁▁▁
-LH             ▁▁▁▁▁▁▁▁▁▁▁▁▄█▄▁▁▁▁▁▁▁▁▁▁▁▁▁
-Pg             ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄▄▄▄████▄▄▄▁▁▁
-```
-
-> 图例：**FSH** = 促卵泡激素　**Oe** = 雌激素 (oestrogen)　**LH** = 黄体生成素　**Pg** = 孕酮 (progesterone)。纵轴只分"低/中/高"三档，**不是**真实浓度数值——这是示意图，不要拿它去读数。
-
-**读图要点（按顺序看，逐年真题都在这几个点上出题）**：
-
-| # | 图上看到什么 | 说明什么（因果） |
-| :--- | :--- | :--- |
-| 1 | **四条曲线在第 1–5 天都处于低位**，Oe 与 Pg 最低 | 雌激素与孕酮同时低 → 子宫内膜失去维持 → **内膜脱落 = 月经（第 1–5 天）** |
-| 2 | **FSH 在第 1–6 天先升**（四者中第一个升） | 上一周期末 Oe/Pg 降到最低 → 对垂体的 **负反馈解除** → FSH 被释放 → **新一批卵泡开始发育**。FSH 是"起跑枪" |
-| 3 | **Oe 在第 6–13 天持续上升，第 12–13 天达主峰** | 发育中的卵泡在 FSH 作用下 **分泌雌激素** → 雌激素使 **子宫内膜增厚**；同时 **抑制 FSH**（负反馈，防止同一周期里又长出一批新卵泡） |
-| 4 | **LH 在第 13–14 天出现极陡的单一尖峰** | Oe 主峰 → 对垂体产生 **正反馈** → **LH 大量释放** → **第 14 天排卵**。"LH 峰 = 排卵"是本章最硬的一个对应关系，反过来也成立：**没有 LH 峰就没有排卵** |
-| 5 | **Pg 在第 15 天起上升，第 21–22 天达峰，然后下落** | LH 使破裂的卵泡变成 **黄体** → 黄体 **分泌孕酮** → 孕酮 **维持**（而不是"增厚"）内膜。孕酮峰比 LH 峰 **晚约 7 天**，因为"黄体形成 → 开始分泌"需要时间 |
-| 6 | **Oe 在第 17–21 天有第二个较低的峰** | 黄体同时也分泌少量雌激素 → 与孕酮一起 **进一步抑制 FSH 与 LH**（这就是"黄体期 FSH/LH 都低"的原因） |
-| 7 | **Pg 与 Oe 在第 23–28 天同时陡降** | 未受精 → **黄体退化** → 两种激素一起掉 → 负反馈解除 → **FSH 回升 → 回到第 1 天的状态**（环在这里闭合） |
-
-- **如果受精了，曲线怎么变**：胚胎分泌 **hCG** → 黄体 **不退化** → **Pg 曲线在第 28 天之后不下降、继续保持高位**（图上应画成"延伸并保持"而不是掉到低值）→ 内膜不脱落 → **没有月经**。这是怀孕最早的内分泌标志。
-- **三条最容易写错的**：① 把"雌激素使内膜增厚"和"孕酮维持内膜"混为一谈（**增厚 = Oe，维持 = Pg**）；② 把 LH 峰画在第 21 天（**LH 峰在第 14 天**，第 21 天附近是孕酮峰）；③ 说"排卵时孕酮最高"（排卵时孕酮 **还很低**，它要等黄体形成后才升上去）。
-- **为什么必须画"两条曲线同时下降"**：如果只画孕酮下降，就无法解释"为什么新周期能从头开始"——是 **Oe 与 Pg 一起** 降到低谷，负反馈才解除。**"一起"是关键**。
+- **最容易写错的一条**：把“雌激素使内膜增厚”和“孕酮维持内膜”混为一谈（**增厚 = Oe，维持 = Pg**）。
 
 ---
 
@@ -850,9 +820,9 @@ The menstrual cycle is controlled by four hormones. You must know their **sites 
 | Hormone | Where produced | Main roles |
 | :--- | :--- | :--- |
 | **FSH** (Follicle‑Stimulating Hormone) | **Pituitary gland** (in the brain) | (1) Stimulates the **development of a follicle** in the ovary. (2) Stimulates the developing follicle to produce **oestrogen**  |
-| **LH** (Luteinising Hormone) | **Pituitary gland** (in the brain) | (1) Triggers **ovulation** (release of the mature egg) around Day 14. (2) Stimulates the empty follicle to develop into the **corpus luteum**, which produces progesterone. LH is released as a large surge triggered by a peak in oestrogen  |
-| **Oestrogen** | **Developing follicle** in the ovary (during the menstrual cycle); **placenta** (during pregnancy) | (1) Stimulates **thickening** and repair of the uterine lining after menstruation. (2) **Inhibits further FSH secretion** (negative feedback – prevents more follicles from developing in the same cycle). (3) At a high level just before ovulation, oestrogen **stimulates LH release** (positive feedback), triggering ovulation |
-| **Progesterone** | **Corpus luteum** in the ovary (during the menstrual cycle); **placenta** (during pregnancy) | (1) **Maintains the thick uterine lining** throughout the second half of the cycle (days 14–28) so that a fertilised egg can implant. (2) **Inhibits FSH and LH** (negative feedback – prevents ovulation during pregnancy)  |
+| **LH** (Luteinising Hormone) | **Pituitary gland** (in the brain) | (1) Triggers **ovulation** (release of the mature egg) around Day 14. (2) Stimulates the empty follicle to develop into the **corpus luteum**, which produces progesterone  |
+| **Oestrogen** | **Developing follicle** in the ovary (during the menstrual cycle); **placenta** (during pregnancy) | (1) Stimulates **thickening** and repair of the uterine lining after menstruation. (2) **Inhibits further FSH secretion** (prevents more follicles from developing in the same cycle). (3) At a high level just before ovulation, oestrogen **stimulates LH release**, triggering ovulation |
+| **Progesterone** | **Corpus luteum** in the ovary (during the menstrual cycle); **placenta** (during pregnancy) | (1) **Maintains the thick uterine lining** throughout the second half of the cycle (days 14–28) so that a fertilised egg can implant. (2) **Inhibits FSH and LH** (prevents ovulation during pregnancy)  |
 
 The four hormones interact in a tightly regulated sequence:
 
@@ -862,38 +832,8 @@ The four hormones interact in a tightly regulated sequence:
 4. The ruptured follicle becomes the **corpus luteum** and secretes **progesterone** → maintains the uterine lining.
 5. If pregnancy occurs, the corpus luteum continues to produce progesterone until the placenta takes over.
 6. If no pregnancy, the corpus luteum degenerates → progesterone **and oestrogen fall** → the uterine lining is no longer maintained → **menstruation**.
-7. **Why the cycle restarts**: oestrogen and progesterone fall to their lowest level together → their **negative feedback on the pituitary is lifted** → **FSH is secreted again** → a new batch of follicles starts to develop → day 1 of the next cycle.
 
-> This step – "levels fall → negative feedback lifted → FSH rises again" – is where the causal loop **closes**. Without it you cannot explain why FSH rises on day 1.
-
-**Relative blood concentrations of the four hormones over 28 days (schematic; one column = one day, days 1–28; ▁ low / ▄ medium / █ high)**
-
-```
-               |     |      |      |      |
-               1     7      14    21     28
-FSH            ▁▄▄▄▄▄▁▁▁▁▁▄▄▄▁▁▁▁▁▁▁▁▁▁▁▁▄▄
-Oe             ▁▁▁▁▁▁▄▄▄████▄▄▄▄▄▄▄▄▄▁▁▁▁▁▁
-LH             ▁▁▁▁▁▁▁▁▁▁▁▁▄█▄▁▁▁▁▁▁▁▁▁▁▁▁▁
-Pg             ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄▄▄▄████▄▄▄▁▁▁
-```
-
-> Legend: **FSH** = follicle-stimulating hormone　**Oe** = oestrogen　**LH** = luteinising hormone　**Pg** = progesterone. The vertical axis has only three bands (low/medium/high) and is **not** a real concentration scale – this is a schematic, do not read numbers off it.
-
-**How to read the graph (work through it in this order; this is where the exam questions sit)**:
-
-| # | What you see on the graph | What it means (the causal step) |
-| :--- | :--- | :--- |
-| 1 | **All four curves are low on days 1–5**, with Oe and Pg at their lowest | Oestrogen and progesterone are both low → the uterine lining is no longer maintained → **the lining breaks down = menstruation (days 1–5)** |
-| 2 | **FSH rises first, on days 1–6** (the first of the four to rise) | At the end of the previous cycle Oe/Pg fell to their lowest → **negative feedback on the pituitary is lifted** → FSH is released → **a new batch of follicles starts to develop**. FSH is the starting gun |
-| 3 | **Oe rises steadily over days 6–13 and peaks on days 12–13** | The developing follicle, under FSH, **secretes oestrogen** → oestrogen **thickens the uterine lining**; at the same time it **inhibits FSH** (negative feedback, so that no second batch of follicles starts in the same cycle) |
-| 4 | **LH shows a single very steep spike on days 13–14** | The Oe peak produces **positive feedback** on the pituitary → a **surge of LH** → **ovulation on day 14**. "LH peak = ovulation" is the hardest link in this chapter, and it works both ways: **no LH peak, no ovulation** |
-| 5 | **Pg rises from day 15, peaks on days 21–22, then falls** | LH turns the ruptured follicle into the **corpus luteum** → the corpus luteum **secretes progesterone** → progesterone **maintains** (does not thicken) the lining. The Pg peak comes about **7 days after** the LH peak because forming the corpus luteum and starting secretion takes time |
-| 6 | **Oe has a smaller second peak on days 17–21** | The corpus luteum also secretes some oestrogen → together with progesterone it **further inhibits FSH and LH** (this is why FSH and LH are both low during the luteal phase) |
-| 7 | **Pg and Oe both drop steeply on days 23–28** | No fertilisation → **the corpus luteum degenerates** → both hormones fall together → negative feedback is lifted → **FSH rises again → day 1 of the next cycle** (the loop closes here) |
-
-- **What happens if fertilisation occurs**: the embryo secretes **hCG** → the corpus luteum **does not degenerate** → **the Pg curve does not fall after day 28 but stays high** (draw it as "extending and staying high", not dropping to a low value) → the lining is not shed → **no menstruation**. This is the earliest endocrine sign of pregnancy.
-- **The three most common mistakes**: ① confusing "oestrogen thickens the lining" with "progesterone maintains it" (**thicken = Oe, maintain = Pg**); ② drawing the LH peak on day 21 (**the LH peak is on day 14**; the peak near day 21 is progesterone); ③ saying "progesterone is highest at ovulation" (progesterone is **still low** at ovulation – it only rises once the corpus luteum has formed).
-- **Why both curves must fall together**: if you only drop progesterone you cannot explain why a new cycle can start from scratch – it is **Oe and Pg falling together** that lifts the negative feedback. The "together" is the point.
+- **The most common mistake**: confusing "oestrogen thickens the lining" with "progesterone maintains it" (**thicken = Oe, maintain = Pg**).
 
 ---
 
@@ -1035,7 +975,6 @@ The spread of STIs can be controlled through:
 ---
 
 > 本文档依据 CAIE 0610 (2026–2028) 考纲逐条编写；不在考纲内的内容已标注（超纲拓展）。
-
 
 ---
 

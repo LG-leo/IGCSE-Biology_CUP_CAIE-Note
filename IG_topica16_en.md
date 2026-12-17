@@ -362,7 +362,7 @@ Some changes occur to both sexes during puberty: growth of sexual organs and bod
 
 ### 16.5.2 The menstrual cycle
 
-The **menstrual cycle** is a roughly **28‑day** (average) monthly process involving hormonal changes, ovulation, and preparation of the uterus for possible pregnancy. It begins at puberty (around age 12) and continues until menopause (around age 45–55).
+The **menstrual cycle** is a roughly **28‑day** (average) monthly process involving hormonal changes, ovulation, and preparation of the uterus for possible pregnancy. It begins at puberty and continues until menopause.
 
 The menstrual cycle is described in terms of **changes in the ovaries** and **changes in the lining of the uterus**.
 
@@ -373,7 +373,7 @@ The menstrual cycle is described in terms of **changes in the ovaries** and **ch
 | **Day 14** (Ovulation) | **Ovulation**: a mature egg is released from the ovary. The egg is swept into the oviduct by the funnel‑shaped end of the oviduct  | The lining is now **thick and rich in blood vessels**, ready to receive a fertilised egg (zygote)  |
 | **Day 15–28** (Luteal phase) | The empty follicle (after the egg has been released) becomes the **corpus luteum** (Latin for "yellow body"). The corpus luteum secretes progesterone. | The lining **remains thick** and well‑supplied with blood under the influence of progesterone, ready for implantation. If no fertilisation occurs, the corpus luteum degenerates (breaks down), usually around day 26–28; progesterone levels drop, and the lining is no longer maintained → this triggers the start of a new cycle (Day 1: menstruation). |
 
-**If fertilisation occurs**: The zygote implants into the thick uterine lining. The developing embryo produces a hormone (hCG – human chorionic gonadotropin) that keeps the corpus luteum alive, so progesterone levels stay high and the lining is maintained. No menstruation occurs – this is the earliest sign of pregnancy.
+**If fertilisation occurs**: The zygote implants into the thick uterine lining. No menstruation occurs – this is the earliest sign of pregnancy.
 
 **If fertilisation does NOT occur**: The corpus luteum breaks down. Hormone levels fall. The uterine lining is shed → menstruation begins, and the cycle restarts.
 
@@ -384,9 +384,9 @@ The menstrual cycle is controlled by four hormones. You must know their **sites 
 | Hormone | Where produced | Main roles |
 | :--- | :--- | :--- |
 | **FSH** (Follicle‑Stimulating Hormone) | **Pituitary gland** (in the brain) | (1) Stimulates the **development of a follicle** in the ovary. (2) Stimulates the developing follicle to produce **oestrogen**  |
-| **LH** (Luteinising Hormone) | **Pituitary gland** (in the brain) | (1) Triggers **ovulation** (release of the mature egg) around Day 14. (2) Stimulates the empty follicle to develop into the **corpus luteum**, which produces progesterone. LH is released as a large surge triggered by a peak in oestrogen  |
-| **Oestrogen** | **Developing follicle** in the ovary (during the menstrual cycle); **placenta** (during pregnancy) | (1) Stimulates **thickening** and repair of the uterine lining after menstruation. (2) **Inhibits further FSH secretion** (negative feedback – prevents more follicles from developing in the same cycle). (3) At a high level just before ovulation, oestrogen **stimulates LH release** (positive feedback), triggering ovulation |
-| **Progesterone** | **Corpus luteum** in the ovary (during the menstrual cycle); **placenta** (during pregnancy) | (1) **Maintains the thick uterine lining** throughout the second half of the cycle (days 14–28) so that a fertilised egg can implant. (2) **Inhibits FSH and LH** (negative feedback – prevents ovulation during pregnancy)  |
+| **LH** (Luteinising Hormone) | **Pituitary gland** (in the brain) | (1) Triggers **ovulation** (release of the mature egg) around Day 14. (2) Stimulates the empty follicle to develop into the **corpus luteum**, which produces progesterone  |
+| **Oestrogen** | **Developing follicle** in the ovary (during the menstrual cycle); **placenta** (during pregnancy) | (1) Stimulates **thickening** and repair of the uterine lining after menstruation. (2) **Inhibits further FSH secretion** (prevents more follicles from developing in the same cycle). (3) At a high level just before ovulation, oestrogen **stimulates LH release**, triggering ovulation |
+| **Progesterone** | **Corpus luteum** in the ovary (during the menstrual cycle); **placenta** (during pregnancy) | (1) **Maintains the thick uterine lining** throughout the second half of the cycle (days 14–28) so that a fertilised egg can implant. (2) **Inhibits FSH and LH** (prevents ovulation during pregnancy)  |
 
 The four hormones interact in a tightly regulated sequence:
 
@@ -396,38 +396,8 @@ The four hormones interact in a tightly regulated sequence:
 4. The ruptured follicle becomes the **corpus luteum** and secretes **progesterone** → maintains the uterine lining.
 5. If pregnancy occurs, the corpus luteum continues to produce progesterone until the placenta takes over.
 6. If no pregnancy, the corpus luteum degenerates → progesterone **and oestrogen fall** → the uterine lining is no longer maintained → **menstruation**.
-7. **Why the cycle restarts**: oestrogen and progesterone fall to their lowest level together → their **negative feedback on the pituitary is lifted** → **FSH is secreted again** → a new batch of follicles starts to develop → day 1 of the next cycle.
 
-> This step – "levels fall → negative feedback lifted → FSH rises again" – is where the causal loop **closes**. Without it you cannot explain why FSH rises on day 1.
-
-**Relative blood concentrations of the four hormones over 28 days (schematic; one column = one day, days 1–28; ▁ low / ▄ medium / █ high)**
-
-```
-               |     |      |      |      |
-               1     7      14    21     28
-FSH            ▁▄▄▄▄▄▁▁▁▁▁▄▄▄▁▁▁▁▁▁▁▁▁▁▁▁▄▄
-Oe             ▁▁▁▁▁▁▄▄▄████▄▄▄▄▄▄▄▄▄▁▁▁▁▁▁
-LH             ▁▁▁▁▁▁▁▁▁▁▁▁▄█▄▁▁▁▁▁▁▁▁▁▁▁▁▁
-Pg             ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄▄▄▄████▄▄▄▁▁▁
-```
-
-> Legend: **FSH** = follicle-stimulating hormone　**Oe** = oestrogen　**LH** = luteinising hormone　**Pg** = progesterone. The vertical axis has only three bands (low/medium/high) and is **not** a real concentration scale – this is a schematic, do not read numbers off it.
-
-**How to read the graph (work through it in this order; this is where the exam questions sit)**:
-
-| # | What you see on the graph | What it means (the causal step) |
-| :--- | :--- | :--- |
-| 1 | **All four curves are low on days 1–5**, with Oe and Pg at their lowest | Oestrogen and progesterone are both low → the uterine lining is no longer maintained → **the lining breaks down = menstruation (days 1–5)** |
-| 2 | **FSH rises first, on days 1–6** (the first of the four to rise) | At the end of the previous cycle Oe/Pg fell to their lowest → **negative feedback on the pituitary is lifted** → FSH is released → **a new batch of follicles starts to develop**. FSH is the starting gun |
-| 3 | **Oe rises steadily over days 6–13 and peaks on days 12–13** | The developing follicle, under FSH, **secretes oestrogen** → oestrogen **thickens the uterine lining**; at the same time it **inhibits FSH** (negative feedback, so that no second batch of follicles starts in the same cycle) |
-| 4 | **LH shows a single very steep spike on days 13–14** | The Oe peak produces **positive feedback** on the pituitary → a **surge of LH** → **ovulation on day 14**. "LH peak = ovulation" is the hardest link in this chapter, and it works both ways: **no LH peak, no ovulation** |
-| 5 | **Pg rises from day 15, peaks on days 21–22, then falls** | LH turns the ruptured follicle into the **corpus luteum** → the corpus luteum **secretes progesterone** → progesterone **maintains** (does not thicken) the lining. The Pg peak comes about **7 days after** the LH peak because forming the corpus luteum and starting secretion takes time |
-| 6 | **Oe has a smaller second peak on days 17–21** | The corpus luteum also secretes some oestrogen → together with progesterone it **further inhibits FSH and LH** (this is why FSH and LH are both low during the luteal phase) |
-| 7 | **Pg and Oe both drop steeply on days 23–28** | No fertilisation → **the corpus luteum degenerates** → both hormones fall together → negative feedback is lifted → **FSH rises again → day 1 of the next cycle** (the loop closes here) |
-
-- **What happens if fertilisation occurs**: the embryo secretes **hCG** → the corpus luteum **does not degenerate** → **the Pg curve does not fall after day 28 but stays high** (draw it as "extending and staying high", not dropping to a low value) → the lining is not shed → **no menstruation**. This is the earliest endocrine sign of pregnancy.
-- **The three most common mistakes**: ① confusing "oestrogen thickens the lining" with "progesterone maintains it" (**thicken = Oe, maintain = Pg**); ② drawing the LH peak on day 21 (**the LH peak is on day 14**; the peak near day 21 is progesterone); ③ saying "progesterone is highest at ovulation" (progesterone is **still low** at ovulation – it only rises once the corpus luteum has formed).
-- **Why both curves must fall together**: if you only drop progesterone you cannot explain why a new cycle can start from scratch – it is **Oe and Pg falling together** that lifts the negative feedback. The "together" is the point.
+- **The most common mistake**: confusing "oestrogen thickens the lining" with "progesterone maintains it" (**thicken = Oe, maintain = Pg**).
 
 ---
 
