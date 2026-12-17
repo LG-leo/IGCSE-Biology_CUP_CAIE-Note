@@ -2,7 +2,7 @@
 
 > **🔬 Complete Study Notes (Core & Supplement, 2026–2028 Syllabus)**
 
-> This topic follows the CAIE 0610 (2026–2028) syllabus and includes diagram practice for the urinary system and the nephron, as well as data questions on blood plasma, filtrate and urine.
+> This topic follows the CAIE 0610 (2026–2028) syllabus and includes guidance on identifying the urinary system and the nephron in diagrams, as well as data questions on blood plasma, filtrate and urine.
 > Each concept includes **standard definitions**, **keywords**, **structure‑function links** and **exam traps** – ready for Paper 2 and Paper 4.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -73,11 +73,7 @@ The urinary system filters blood and produces and excretes urine.
 
 > In a longitudinal section, locate the cortex as the outer band and the medulla as the region deeper inside. Shading and striping are supporting cues and vary with the drawing or specimen.
 
-**Diagram practice.** Identify A–D in the urinary system. On the right, identify E and F by position and label the tube G. Then sketch a kidney section with one attached tube and label those three structures, as in 0610/41 O/N/19 Q3(b).
-
-![Urinary system and kidney section with labels A to G for identification](images/t13-urinary-system.svg)
-
-**Check.** A kidney, B ureter, C bladder, D urethra. E cortex, F medulla, G ureter. The cortex and medulla are Supplement identifications.
+**Past-paper style.** 0610/41 O/N/19 Q3(b) asks you to sketch a kidney section with one attached tube and label the cortex, medulla and ureter.
 
 ### 13.1.6 Basic Structure and Function of the Kidney
 
@@ -156,11 +152,7 @@ First, **filtration** produces filtrate. As it flows through the nephron, **sele
 | **Selective reabsorption** | Renal tubules (especially PCT) | Reabsorb useful molecules (e.g., glucose) and most water back into blood | active transport, osmosis, etc. |
 | **Urine leaving the nephron** | Collecting duct → renal pelvis | Carry urea, excess water and excess ions towards the ureter | Fluid composition changes as substances are selectively reabsorbed. |
 
-**Diagram practice.** Identify A–E. At arrows 1 and 2, name the process and specify the direction of movement between blood and filtrate.
-
-![Nephron diagram showing the blood vessels and the tubule, with arrows 1 and 2 marking exchanges](images/t13-nephron.svg)
-
-**Check.** A glomerulus, B Bowman's capsule, C tubule, D surrounding capillaries, E collecting duct. **1** shows filtration from the blood into the capsule. **2** shows selective reabsorption from the tubule back into the blood. 0610/43 M/J/23 Q4(b) asks you to describe urine formation using letters on a nephron diagram. 0610/22 F/M/19 Q24 asks you to locate filtration.
+**Past-paper style.** 0610/43 M/J/23 Q4(b) asks you to describe urine formation using the letters on a nephron diagram; 0610/22 F/M/19 Q24 asks you to locate filtration.
 
 #### 13.1.7.5 Composition of Blood Plasma, Filtrate and Urine (common Paper 4 question)
 

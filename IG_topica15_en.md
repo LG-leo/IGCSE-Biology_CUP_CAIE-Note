@@ -63,13 +63,9 @@ For a **describe** question, report the direction and timing of changes shown by
 
 **Interpreting an inhibition zone.**
 
-An **inhibition zone** is the clear area around an antibiotic disc where bacterial growth is visibly inhibited. The dotted background in this example represents bacterial growth. The figure shows fictional results for one bacterial strain under the same test conditions.
+An **inhibition zone** is the clear area around an antibiotic disc where bacterial growth is visibly inhibited. Under the same test conditions, a larger clear zone means greater inhibition.
 
-![Three lettered antibiotic discs surrounded by differing amounts of visible bacterial growth](images/t15-inhibition-zones.svg)
-
-**Question.** Which antibiotic showed the greatest inhibition in these results? Give one piece of evidence.
-
-**Check.** Antibiotic A has the **largest clear zone**, so it showed the greatest inhibition under these conditions. B has a smaller clear zone, and there is no visible clear zone around C. 0610/42 F/M/22 Q4(b)(i) uses the size of a clear zone as evidence. In Q4(b)(ii), the question identifies a resistant strain and asks why its resistance increased.
+**Past-paper style.** 0610/42 F/M/22 Q4(b)(i) uses the size of a clear zone as evidence. In Q4(b)(ii), the question identifies a resistant strain and asks why its resistance increased.
 
 ### 15.1.6 ⛔ OUT OF SYLLABUS · Context material (heroin / alcohol / tobacco)
 

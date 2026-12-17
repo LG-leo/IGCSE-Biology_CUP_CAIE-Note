@@ -49,12 +49,6 @@ The role of the nervous system is the **coordination and regulation of body func
 | **Relay neurone** | Found **inside the CNS**; connects sensory neurone to motor neurone | Short axon, many dendrites |
 | **Motor neurone** | Carries impulses **from the CNS to an effector** (muscle or gland) | Long axon, cell body inside the CNS |
 
-**Diagram practice.** Identify neurones A–C by the position of each cell body, the length of its fibres and the direction in which it carries an impulse.
-
-![Three neurones with their cell bodies, fibres and directions of impulse travel labelled for practice](images/t14-neurones.svg)
-
-**Check.** A sensory neurone, with its cell body off to the side of the fibre coming from a receptor. B relay neurone, with short fibres within the CNS. C motor neurone, with a long axon leading from the CNS to an effector.
-
 ### 14.1.3 The Reflex Arc
 
 A **reflex action** is a rapid, automatic response that coordinates a stimulus with the action of an effector. An **effector** is a muscle or gland that carries out a response.
@@ -121,12 +115,6 @@ When a receptor detects a stimulus, this can trigger electrical impulses along a
 | **Retina** | Lining at the back of the eye | Contains light-sensitive cells (**rods** and **cones**). Their signals lead to impulses that travel along the optic nerve |
 | **Optic nerve** | Extends from the back of the eye to the brain | **Carries electrical impulses** from the retina to the brain |
 | **Blind spot** | Where the optic nerve leaves the retina | No photoreceptor cells here; no image is detected in this small area |
-
-**Diagram practice.** Identify A–G (Core). Then find H, the area of sharpest vision, and identify I and J for the accommodation question in 14.2.4 (Supplement).
-
-![Cross-section of an eye with labels A to J for identification](images/t14-eye.svg)
-
-**Check.** A cornea, B iris, C pupil, D lens, E retina, F optic nerve, G blind spot, H fovea, I ciliary muscle, J suspensory ligament.
 
 ### 14.2.3 The Pupil Reflex
 
@@ -199,12 +187,6 @@ An **endocrine gland** releases hormones into the blood. A **target organ** resp
 | **Pancreas** | Behind the stomach in the upper abdomen | **Insulin**, and **glucagon** (Supplement) | Insulin lowers blood glucose concentration. Glucagon raises it |
 | **Testes** | In the scrotum | **Testosterone** | Promotes development of male secondary sexual characteristics (see Topic 16) |
 | **Ovaries** | One on either side of the uterus | **Oestrogen** | Promotes development of female secondary sexual characteristics (see Topic 16) |
-
-**Diagram practice.** Identify glands A–D and give one hormone secreted by each.
-
-![Endocrine gland locations in two body outlines, with glands A to D marked](images/t14-endocrine-glands.svg)
-
-**Check.** A adrenal glands → adrenaline. B pancreas → insulin, and glucagon (Supplement). C testes → testosterone. D ovaries → oestrogen.
 
 ### 14.3.3 Adrenaline — The 'Fight or Flight' Hormone
 
@@ -290,12 +272,6 @@ Mammals regulate their core body temperature. In humans it is usually close to *
 1. **Thermoreceptors** in the skin detect changes in skin temperature, and receptors in the brain detect changes in the temperature of the blood.
 2. The brain coordinates a response based on whether body temperature has risen above or fallen below the set point.
 3. Nerve impulses reach effectors such as sweat glands, the muscles in arteriole walls and skeletal muscles. Their responses in the tables below help restore body temperature.
-
-**Diagram practice.** Identify A–G in the skin section. Trace the sweat gland to the surface and find the sensory neurone connected to the receptor.
-
-![Cross-section of skin with seven lettered structures and a vessel network near the surface](images/t14-skin.svg)
-
-**Check.** A hair, B hair erector muscle, C sweat gland, D receptor, E sensory neurone, F blood vessels, G fatty tissue. Skin receptors can detect stimuli such as touch, pressure or temperature.
 
 **When body temperature rises (too hot):**
 

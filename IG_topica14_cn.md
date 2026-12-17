@@ -70,12 +70,6 @@ The role of the nervous system is the **coordination and regulation of body func
 | **中间神经元** | 位于 **中枢神经系统内部**；连接感觉神经元和运动神经元 | 轴突短，树突多 |
 | **运动神经元** | 将冲动 **从中枢神经系统传至效应器**（肌肉或腺体） | 长轴突，细胞体位于中枢神经系统内 |
 
-**识图练习。** 根据细胞体的位置、神经纤维的长短及电冲动的传导方向，辨认 A–C。
-
-![三类神经元示意图，标出细胞体、神经纤维和电冲动方向](images/t14-neurones.svg)
-
-**答案。** A 感觉神经元，细胞体位于感受器传入纤维的侧面。B 中间神经元，较短的纤维位于中枢内。C 运动神经元，有长轴突从中枢通向效应器。
-
 <details markdown="1">
 <summary>English version — 14.1.2</summary>
 
@@ -223,12 +217,6 @@ Each receptor cell is specialised to detect one specific type of stimulus. When 
 | **视网膜** | 衬于眼球后壁的内层 | 含有**视杆细胞和视锥细胞**。这些感光细胞的信号引发沿视神经传导的冲动 |
 | **视神经** | 从眼球后部延伸至脑 | 将电信号 **从视网膜传至大脑** |
 | **盲点** | 视神经离开视网膜处 | 此处无光感受器细胞；该小范围内无法检测到图像 |
-
-**识图练习。** 辨认 A–G（Core）。再标出视觉最清晰的区域 H，并辨认 I 和 J，供 14.2.4 的调节题使用（Supplement）。
-
-![眼球切面图，标出待辨认的 A 至 J](images/t14-eye.svg)
-
-**答案。** A 角膜，B 虹膜，C 瞳孔，D 晶状体，E 视网膜，F 视神经，G 盲点，H 中央凹，I 睫状肌，J 悬韧带。
 
 <details markdown="1">
 <summary>English version — 14.2.2</summary>
@@ -389,12 +377,6 @@ Key characteristics of hormones:
 | **胰腺** | 上腹部，胃的后方 | **胰岛素**及**胰高血糖素**（Supplement） | 胰岛素降低血糖浓度，胰高血糖素升高血糖浓度 |
 | **睾丸** | 阴囊内 | **睾酮** | 促进男性第二性征发育（见 Topic 16） |
 | **卵巢** | 子宫两侧各一个 | **雌激素** | 促进女性第二性征发育（见 Topic 16） |
-
-**识图练习。** 辨认腺体 A–D，并分别写出它们分泌的一种激素。
-
-![两个人体轮廓上的内分泌腺示意图，标出 A 至 D](images/t14-endocrine-glands.svg)
-
-**答案。** A 肾上腺 → 肾上腺素。B 胰腺 → 胰岛素，以及胰高血糖素（Supplement）。C 睾丸 → 睾酮。D 卵巢 → 雌激素。
 
 <details markdown="1">
 <summary>English version — 14.3.2</summary>
@@ -592,12 +574,6 @@ Blood glucose concentration must be kept constant to ensure a steady supply of g
 1. 皮肤的**温度感受器**探测皮肤温度的变化，脑内的感受器探测血液温度的变化。
 2. 脑根据体温是高于还是低于设定点，协调相应的反应。
 3. 神经冲动传到汗腺、小动脉管壁的肌肉、骨骼肌等效应器。它们作出下表所示的反应，使体温趋于正常。
-
-**识图练习。** 辨认皮肤切面中的 A–G。沿汗腺的导管找到皮肤表面的开口，再找到与感受器相连的感觉神经元。
-
-![皮肤切面图，标出七个结构和靠近皮肤表面的血管网](images/t14-skin.svg)
-
-**答案。** A 毛发，B 竖毛肌，C 汗腺，D 感受器，E 感觉神经元，F 血管，G 脂肪组织。皮肤的感受器可探测触碰、压力或温度等刺激。
 
 **当体温升高时（过热）：**
 

@@ -149,7 +149,7 @@ hide:
 
     ---
 
-    染色体、基因与蛋白质、有丝分裂 (Mitosis)（仅 Supplement）、减数分裂 (Meiosis)（仅 Supplement）、单因子杂交遗传
+    染色体、基因和蛋白质、有丝分裂 (Mitosis)（仅 Supplement）、减数分裂 (Meiosis)（仅 Supplement）、单因子杂交遗传
 
     [中文笔记](cn/topic17.md){ .md-button } · [English](en/topic17.md)
 
