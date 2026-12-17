@@ -19,7 +19,7 @@
 
 | 题目给的数据 | 判定依据 | 成因 | 英文答句 |
 |---|---|---|---|
-| 体长、体重 | **Continuous** 连续变异。两个极端之间有一系列中间表现型 | 基因和环境 | **Continuous variation** shows a range of phenotypes between two extremes. It is caused by **both genes and the environment**. |
+| 体长、体重 | **Continuous** 两个极端之间有一系列中间表现型 | 基因和环境 | **Continuous variation** shows a range of phenotypes between two extremes. It is caused by **both genes and the environment**. |
 | ABO 血型、豌豆种子的颜色或形状 | **Discontinuous** 不连续变异。类别有限，类别之间没有中间表现型 | **通常**只由基因决定 | **Discontinuous variation** has a limited number of phenotypes with no intermediates. It is **usually** caused by **genes only**. |
 
 ### 18.1.2 变异调查 (Investigating variation)
