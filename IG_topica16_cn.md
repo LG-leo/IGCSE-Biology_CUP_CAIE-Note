@@ -760,7 +760,7 @@ Some changes occur to both sexes during puberty: growth of sexual organs and bod
 | 天数范围 | 卵巢的变化 | 子宫内膜的变化 |
 | :--- | :--- | :--- |
 | **第 1–5 天**（月经期） | 激素水平低；**新一批卵泡在 FSH 作用下开始发育** | 子宫内膜 **崩解并脱落**，作为经血通过阴道排出（俗称“例假”） |
-| **第 6–13 天**（卵泡期） | 一个 **卵泡**（包裹未成熟卵子的囊）在卵巢中发育。卵泡产生雌激素 | 子宫内膜在雌激素的作用下 **开始再次增厚**——变得海绵状并富含血管，为可能的植入做准备 |
+| **第 6–13 天**（卵泡期） | 一个 **卵泡**（包裹未成熟卵子的囊）在卵巢中发育。卵泡产生雌激素 | 子宫内膜 **修复并增厚**，为可能的胚胎植入做准备 |
 | **第 14 天**（排卵期） | **排卵**：一个成熟卵子从卵巢排出。卵子被输卵管漏斗状的末端扫入输卵管内 | 内膜此时已 **厚且富含血管**，准备好接纳受精卵（受精卵） |
 | **第 15–28 天**（黄体期） | 排卵后，空的卵泡转变为 **黄体**。黄体分泌孕酮 | 内膜在孕酮的影响下 **保持厚实** 且血供良好，随时准备植入。如果未受精，黄体 **退化（萎缩）**（通常在第 26–28 天），孕酮水平下降，内膜不再得到维持 → 这触发了新周期的开始（第 1 天：月经来潮）。 |
 
@@ -778,7 +778,7 @@ The menstrual cycle is described in terms of **changes in the ovaries** and **ch
 | Day Range | Changes in the Ovaries | Changes in the Uterus Lining (Endometrium) |
 | :--- | :--- | :--- |
 | **Day 1–5** (Menstruation) | Hormone levels are low; **a new batch of follicles begins to develop under the influence of FSH** | The uterine lining **breaks down and is shed** as menstrual blood through the vagina (commonly called a "period")  |
-| **Day 6–13** (Follicular phase) | A **follicle** (a sac containing an immature egg) develops in the ovary. The follicle produces oestrogen  | The lining of the uterus **begins to thicken** again in response to oestrogen – becomes spongy and rich in blood vessels to prepare for possible implantation  |
+| **Day 6–13** (Follicular phase) | A **follicle** (a sac containing an immature egg) develops in the ovary. The follicle produces oestrogen  | The lining of the uterus **repairs and thickens** again in response to oestrogen, preparing for possible implantation of an embryo  |
 | **Day 14** (Ovulation) | **Ovulation**: a mature egg is released from the ovary. The egg is swept into the oviduct by the funnel‑shaped end of the oviduct  | The lining is now **thick and rich in blood vessels**, ready to receive a fertilised egg (zygote)  |
 | **Day 15–28** (Luteal phase) | The empty follicle (after the egg has been released) becomes the **corpus luteum** (Latin for "yellow body"). The corpus luteum secretes progesterone. | The lining **remains thick** and well‑supplied with blood under the influence of progesterone, ready for implantation. If no fertilisation occurs, the corpus luteum degenerates (breaks down), usually around day 26–28; progesterone levels drop, and the lining is no longer maintained → this triggers the start of a new cycle (Day 1: menstruation). |
 
