@@ -181,16 +181,21 @@
 
 ### 19.3.2 氮循环 (Nitrogen cycle)（Supplement）
 
-先记三个容易混的箭头，再把植物和动物连起来。
+先记三个容易混的箭头，再把植物和动物连起来。注意**固氮有两条互不相同的途径**（固氮细菌、闪电），不要合并成一个过程。
 
 | 过程 | 谁做、箭头往哪走 |
 |---|---|
-| **固氮 nitrogen fixation** | 固氮细菌（有些生活在根瘤中）把大气氮气变成含氮化合物。闪电也能促成硝酸盐形成 |
+| **固氮 nitrogen fixation（① 固氮细菌）** | 固氮细菌（有些生活在根瘤中）把**大气氮气 → 含氮化合物**（如氨／铵离子） |
+| **固氮 nitrogen fixation（② 闪电）** | 不靠微生物：闪电的高能量使 N₂ 与 O₂ 反应生成氮氧化物，随雨水落成**硝酸盐** |
 | **硝化 nitrification** | 硝化细菌把**铵离子 → 硝酸盐** |
 | **反硝化 denitrification** | 反硝化细菌把**硝酸盐 → 大气氮气** |
 | **分解 decomposition** | 分解微生物把动植物遗体里的蛋白质分解，形成**铵离子** |
 
-**EN:** Nitrogen-fixing bacteria, including those in root nodules, convert atmospheric nitrogen into nitrogen compounds; lightning can also produce nitrates. Decomposers break down proteins in dead bodies and waste to form ammonium ions. Nitrifying bacteria convert ammonium ions into nitrates. Denitrifying bacteria convert nitrates back into nitrogen gas in the atmosphere.
+**EN:** Nitrogen fixation has **two separate routes**: **nitrogen-fixing bacteria** (including those in root nodules) convert atmospheric nitrogen into nitrogen compounds, and **lightning**, with no microorganisms involved, makes nitrogen oxides that dissolve in rain as nitrates. They are two different processes, so never merge them into one answer. Decomposers break down proteins in dead bodies and waste to form ammonium ions. Nitrifying bacteria convert ammonium ions into nitrates. Denitrifying bacteria convert nitrates back into nitrogen gas in the atmosphere.
+
+> ⚠️ 固氮的两条途径**互不相同**：**固氮细菌**（生物途径）和**闪电**（非生物的物理途径）是**两个过程**，不要合并成「固氮细菌和闪电一起把氮气变成硝酸盐」这样的一句。
+
+> **名称提示。** 分解过程也叫 **ammonification（氨化作用）**，指的是同一个过程；但考试答案里要写的核心过程名是 **decomposition**（如「decomposition to ammonium」「the ions produced by decomposition of proteins」）。
 
 **例子（超纲拓展）。** *Rhizobium* 是一类固氮根瘤菌。亚硝酸盐（NO₂⁻）是硝化过程中的中间产物。
 

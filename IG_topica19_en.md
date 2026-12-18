@@ -294,7 +294,9 @@ The nitrogen cycle describes the transformation of nitrogen in the environment. 
 | **⑥ Feeding** | **Feeding and digestion** | Animals (consumers) | Plant proteins → animal proteins (digested to amino acids, then built up again) |
 | **⑦ Deamination** | **Deamination** | Animals (in the liver in humans) | The nitrogen-containing part is removed from excess amino acids. In humans, this nitrogen is used to make **urea**. Once excreted, urea can be decomposed by soil microorganisms to form ammonium ions. |
 
-> Follow each arrow separately. **Nitrification** converts ammonium ions to nitrate ions. **Denitrification** converts nitrate ions to nitrogen gas in the atmosphere. Bacteria fix atmospheric nitrogen into nitrogen compounds. Lightning can also lead to nitrate formation.
+> Follow each arrow separately. **Nitrification** converts ammonium ions to nitrate ions. **Denitrification** converts nitrate ions to nitrogen gas in the atmosphere. **Nitrogen fixation has two separate routes** and they are not one process: **nitrogen-fixing bacteria** (including those in root nodules) convert atmospheric N₂ into nitrogen compounds, while **lightning** — with no microorganisms involved — makes nitrogen oxides that dissolve in rain as nitrates. Name the route the question actually shows, and never merge the two into one answer.
+
+> ⚠️ **Names.** Decomposition is also called **ammonification**; it is the same process. The core process name to write in exam answers is **decomposition** (e.g. “the ions produced by decomposition of proteins”).
 
 **Summary of Microorganisms' Roles in the Nitrogen Cycle:**
 
