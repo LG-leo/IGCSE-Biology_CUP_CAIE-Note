@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="270" viewBox="0 0 560 270" role="img" aria-labelledby="title desc">
+  <title id="title">Comparing inspired and expired air using limewater</title>
+  <desc id="desc">Each gas syringe connects to its own matching tube of limewater through a delivery tube. Both delivery tube ends lie equally deep in the limewater.</desc>
+  <defs>
+    <g id="apparatus" stroke="#315f6b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 49 V91 M21 70 H68 M68 60 V80" fill="none"/>
+      <path d="M55 56 H147 V63 H165 V77 H147 V84 H55Z" fill="#eaf5f7"/>
+      <path d="M68 60 V80 M85 63 V69 M100 63 V69 M115 63 V69 M130 63 V69" fill="none" stroke-width="1.6"/>
+      <path d="M165 70 H205 Q218 70 218 83 V200" fill="none"/>
+      <path d="M189 124 V220 Q189 242 210 242 H225 Q246 242 246 220 V124" fill="none"/>
+      <path d="M193 171 H242 V220 Q242 238 225 238 H210 Q193 238 193 220Z" fill="#bde3e8" stroke="#82bdc6" stroke-width="1.5"/>
+      <path d="M218 169 V200" fill="none"/>
+      <path d="M190 124 H199 M238 124 H246" fill="none"/>
+      <g fill="#f7fcfc" stroke="#315f6b" stroke-width="1.2">
+        <circle cx="224" cy="201" r="3.2"/><circle cx="220" cy="188" r="2.3"/><circle cx="225" cy="176" r="2"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="560" height="270" rx="16" fill="#fff"/>
+  <path d="M276 24 V248" stroke="#d1e0e1" stroke-width="1.5"/>
+  <use href="#apparatus" x="8"/><use href="#apparatus" x="295"/>
+  <g font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#182f3b" text-anchor="middle">
+    <text x="120" y="39">A</text><text x="407" y="39">B</text>
+  </g>
+  <g fill="#315f6b">
+    <path d="M178 61 H201 V57 L208 62 L201 67 V63 H178Z"/>
+    <path d="M465 61 H488 V57 L495 62 L488 67 V63 H465Z"/>
+  </g>
+</svg>
