@@ -1,5 +1,10 @@
 # IGCSE Biology 0610 – Topic 20: Human influences on ecosystems
 
+> **Paper 2 & Paper 4 – Exam points and answer essentials (Cambridge CAIE IGCSE Biology 0610)**
+>
+> Based on the Cambridge IGCSE Biology (0610) 2026–2028 syllabus and past-paper questions.
+> All answers are distilled from the **official CAIE mark schemes** and can be used directly for revision.
+
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -16,6 +21,8 @@
 | **20.4 Conservation** | Sustainable resource = removed no faster than it is replaced; sustainable forest and fish management, conserving endangered species, AI/IVF, genetic risks of small populations. |
 
 ---
+
+**Study order.** Read each section's explanation and worked examples first, then do the **Try it yourself** questions. Use this version to check terminology and model answers paragraph by paragraph. Finish with the end-of-chapter self-test.
 
 ## 20.1 Food supply
 
@@ -34,7 +41,7 @@
 | Advantages | Disadvantages |
 |-----------|---------------|
 | Efficient to plant, manage, and harvest large areas | **Reduces biodiversity** — only one species/variety is grown |
-| Standardised harvesting can improve efficiency | **More vulnerable to disease** — a disease can spread quickly among susceptible plants |
+| Can be managed and harvested at a uniform time | **More vulnerable to disease** — if one plant becomes infected, the whole crop may be destroyed |
 | Easier to use machinery | **Soil exhaustion** — growing the same crop repeatedly depletes specific nutrients from the soil |
 | | **May need more fertiliser and pesticide** — growing the same crop repeatedly depletes particular nutrients, and pests can spread among many susceptible plants |
 
@@ -49,6 +56,17 @@
 
 ---
 
+**Try it yourself.** One farm grows only wheat over a large area; another keeps a large number of chickens indoors. Give one advantage and one disadvantage for each farm.
+
+<details>
+<summary>Show answer</summary>
+
+**Wheat farm:** machinery can plant, manage and harvest the whole area uniformly, so it is efficient; all the wheat is the same crop and equally susceptible to the same disease, so disease can spread easily.
+
+**Chicken farm:** more chicken meat or eggs can be produced in a smaller area; the chickens are kept at high density, so disease passes more easily from one bird to another. Other correct points from the tables are also acceptable.
+
+</details>
+
 ## 20.2 Habitat destruction
 
 ### 20.2.1 🔹 Biodiversity (生物多样性)
@@ -57,6 +75,8 @@
 - Species diversity can decrease when habitats are destroyed.
 
 ### 20.2.2 🔹 Reasons for Habitat Destruction
+
+> ⚠️ **Letters follow the syllabus**: official 20.2 Core 2 lists only **(a)(b)(c)**. Earlier versions split (a) into three items and shifted the rest into (a)–(e), so a candidate writing "(e) pollution" would not match the syllabus lettering. The table below **uses the official three letters**, with housing / crops / livestock as the **three sub-items of (a)**.
 
 | Reason (official letter) | Explanation |
 |--------|-------------|
@@ -84,6 +104,15 @@
 **What happens after soil erosion.** The loss of topsoil removes mineral nutrients and reduces soil fertility. Plants may grow less well, leaving less food for herbivores and disrupting food chains. Eroded soil can build up as silt in rivers, reducing the amount of water channels can hold and increasing the risk of flooding. 0610/42 O/N/20 Q3(c)(ii) asks about the effects of soil erosion on ecosystems.
 
 ---
+
+**Try it yourself.** Two hillsides receive the same amount of rain. Hillside A still has forest; the trees on hillside B have been cut down. Which hillside is more likely to have surface runoff? How does cutting down trees increase atmospheric CO₂?
+
+<details>
+<summary>Show answer</summary>
+
+**B.** Fewer tree canopies intercept the rain, so more water runs over the surface. Fewer trees also mean less CO₂ is taken in by photosynthesis, so atmospheric CO₂ may increase.
+
+</details>
 
 ## 20.3 Pollution
 
@@ -138,6 +167,17 @@ If the question asks about both ecosystems, give a relevant example for each. 06
 
 - **Natural greenhouse effect**: steps 1-3 above are a **natural** process. Without it the Earth's average temperature would be far lower and life would be difficult to sustain; it is **not** caused by humans.
 - **Enhanced greenhouse effect**: human activities (burning fossil fuels, deforestation, agriculture) have **increased the concentration** of CO₂ and CH₄ → more infrared radiation is absorbed and re-radiated in step 3 → the atmosphere warms **beyond the natural level** → global warming → **climate change** (**melting glaciers and polar ice caps → rising sea levels → coastal habitats flooded**; more extreme weather; shifts in species ranges).
+
+---
+
+**Try it yourself.** After rain, fertiliser runs into a pond. First the algae increase, later the fish die. In three sentences explain what happens between "the algae increase" and "the fish die".
+
+<details>
+<summary>Show answer</summary>
+
+After algae and other producers die, decomposers break down more dead organic matter. The **aerobic respiration** of the decomposers **increases**, using up the **dissolved oxygen** in the water. Dissolved oxygen falls too low, so fish die from lack of oxygen.
+
+</details>
 
 ## 20.4 Conservation
 
@@ -228,6 +268,24 @@ Suppose a forest adds 100 m³ of timber over one year and 130 m³ is harvested t
 
 > ⚠️ Knowledge of genetic drift is **not required**.
 
+**Try it yourself.** Why can using nets with larger mesh help conserve fish stocks? Start from "which fish can escape".
+
+<details>
+<summary>Show answer</summary>
+
+**Young fish can escape through the larger mesh → they have a chance to reach breeding age → they reproduce and produce offspring → the stock can be replenished.**
+
+</details>
+
+**Try it yourself.** A technique brings egg cells and sperm together in the laboratory, then transfers the embryo into the uterus. What is this technique? If a captive breeding programme uses only a few parents, why might the offspring be less able to adapt to a new disease?
+
+<details>
+<summary>Show answer</summary>
+
+It is **IVF**. Few parents may mean **less genetic variation** in the offspring, and the population may lack alleles or individuals able to resist the new disease.
+
+</details>
+
 ---
 
 ## Appendix A Paper 2 High-frequency Points and Keywords
@@ -288,7 +346,20 @@ Suppose a forest adds 100 m³ of timber over one year and 130 m³ is harvested t
 
 ---
 
-## Appendix D Quick overview
+## Appendix D Coverage checklist
+
+| Syllabus section | Content | Covered |
+| :--- | :--- | :---: |
+| **20.1 Food supply (Core)** | Ways humans increase food production (machinery, fertilisers, insecticides, herbicides, selective breeding); advantages and disadvantages of large-scale monocultures; advantages and disadvantages of intensive livestock production | ✅ |
+| **20.2 Habitat destruction (Core)** | Definition of biodiversity; causes of habitat destruction (housing, crop production, livestock production, resource extraction, pollution); effects of deforestation (reduced biodiversity, extinction, loss of soil, flooding, increased atmospheric CO₂) | ✅ |
+| **20.3 Pollution (Core)** | Effects of untreated sewage and excess fertiliser on aquatic ecosystems; effects of non-biodegradable plastics (aquatic and terrestrial ecosystems); air pollution by methane and carbon dioxide (enhanced greenhouse effect, climate change) | ✅ |
+| **20.3 Pollution (Supplement)** | The eutrophication process (more nitrates/phosphates → rapid algal growth → decomposers use up oxygen → aquatic organisms die) | ✅ |
+| **20.4 Conservation (Core)** | Definition of a sustainable resource; sustainable management of forests and fish stocks; why organisms become endangered or extinct (climate change, habitat destruction, hunting, overharvesting, pollution, introduced species); methods of conserving endangered species (monitoring and protection, education, captive breeding, seed banks) | ✅ |
+| **20.4 Conservation (Supplement)** | Forest conservation methods (education, protected areas, quotas, replanting); fish stock conservation methods (education, closed seasons, protected areas, controlled net types/mesh size, quotas, monitoring); reasons for conservation programmes (maintaining/increasing biodiversity, reducing extinction, protecting vulnerable ecosystems, maintaining ecosystem functions); use of AI and IVF in captive breeding programmes; risks of reduced genetic variation when population size decreases | ✅ |
+
+---
+
+## Appendix E Quick overview
 
 ```
 Human Influences on Ecosystems
@@ -318,7 +389,7 @@ Human Influences on Ecosystems
 
 ---
 
-## Appendix E Single-point Questions
+## Appendix F Single-point Questions
 
 | Single-point question | Answer |
 | :--- | :--- |
@@ -334,7 +405,17 @@ Human Influences on Ecosystems
 
 ---
 
-## Appendix F Command words
+## Appendix G How to Use This Resource
+
+1. **Paper 2 (multiple choice):** Focus on the **bold definitions and key terms** in each `N.x` section and on **Appendix C Common Exam Traps**. Multiple-choice questions often remove a key word from a definition, so you must be able to recognise the complete definition.
+2. **Paper 4 (structured):** Write the **chain of key terms** the mark scheme expects. For "explain", give a **cause → effect** chain; make each mark point its own sentence instead of crowding several into one.
+3. **Active recall:** Cover the answer key, look only at the question keyword, say the full answer, then check it.
+4. **Eutrophication practice:** Practise ordering and explaining the main causal chain in 20.3.2. If the question gives information about an algal bloom shading underwater plants, explain that submerged plants die because their photosynthesis is reduced.
+5. **Cross-topic links:** Topic 20 is often examined together with **Topic 19 (Organisms and their environment)** (carbon cycle, nitrogen cycle, food webs).
+
+---
+
+## Appendix H Command words
 
 > The verb in the syllabus fixes *how deep* the answer has to go. Use these examples to interpret the wording of the question.
 
@@ -348,7 +429,60 @@ Human Influences on Ecosystems
 
 ---
 
-## Appendix G Question types by paper (Paper 2 / Paper 4)
+## Appendix · End-of-chapter self-test (20 marks)
+
+Think through the answer first, then write it in English. **Describe** gives facts or a process. **Explain** makes clear how a cause leads to a result. Expand the mark scheme only after you have answered everything.
+
+**Question 1 · Food supply (4 marks)**
+
+Explain how an insecticide and a herbicide can each improve crop yield. Give one disadvantage of a large-scale monoculture and one disadvantage of intensive livestock production.
+
+What it asks: explain how an insecticide and a herbicide each improve yield, then give one disadvantage of a monoculture and one disadvantage of intensive livestock production.
+
+**Question 2 · Deforestation (4 marks)**
+
+Explain how deforestation increases the risk of flooding and increases the concentration of carbon dioxide in the atmosphere.
+
+What it asks: explain how deforestation increases flood risk and atmospheric CO₂.
+
+**Question 3 · Eutrophication (6 marks)**
+
+Explain how fertiliser washed into a lake can cause fish to die.
+
+What it asks: use the six steps of eutrophication to explain why fish die after fertiliser is washed into a lake.
+
+**Question 4 · Fish conservation (3 marks)**
+
+Explain how using nets with larger holes can help conserve fish stocks.
+
+What it asks: explain how nets with larger mesh help conserve fish stocks.
+
+**Question 5 · Captive breeding (3 marks)**
+
+State where fertilisation occurs in AI and where it occurs in IVF. Explain one risk of reduced genetic variation in a small population.
+
+What it asks: state where fertilisation occurs in AI and in IVF, then explain one risk of reduced genetic variation in a small population.
+
+<details>
+<summary>Expand answers and mark scheme</summary>
+
+| Question | Each mark point |
+|---|---|
+| **1 (4 marks)** | Insecticide **kills insects that feed on the crop, reducing pest damage** (1). Herbicide **kills weeds, reducing their competition with the crop** (1). In a monoculture, **disease spreads more easily** among susceptible plants (1). In livestock production, high density makes **disease spread more easily**, or concentrated manure may pollute water (1). |
+| **2 (4 marks)** | Fewer tree canopies **intercept rain** (1), so **surface runoff increases** and rivers are more likely to overflow (1). Fewer trees means **less photosynthesis** (1), so **less CO₂ is removed** from the atmosphere (1). |
+| **3 (6 marks)** | More **nitrate or other nutrient ions** enter the water (1); **producers grow rapidly** (1); dead producers are **decomposed** (1); **aerobic respiration of decomposers increases** (1); **dissolved oxygen falls** (1); fish die from **lack of dissolved oxygen** (1). |
+| **4 (3 marks)** | **Young fish escape through the mesh** (1), can **reach breeding age** (1), breed and produce offspring, so the **stock is replenished** (1). |
+| **5 (3 marks)** | In AI, fertilisation occurs **inside the female** (1); in IVF it occurs **outside the body** (1). For example, low genetic variation may leave the population without alleles to cope with a new disease, so **the ability to adapt decreases** (1). |
+
+If you miss Question 1 revise 20.1; Question 2 → 20.2; Question 3 → 20.3; Questions 4 and 5 → 20.4. When you redo them, cover the answers first and practise only the points you missed.
+
+</details>
+
+**Past-paper references.** 0610/41 O/N/25 Q3(c) examines eutrophication, 0610/41 M/J/26 Q5(c) examines deforestation and climate change, 0610/42 M/J/26 Q2(d) and Q2(f) examine net mesh size and AI/IVF, and 0610/42 O/N/25 Q4(b)(i) examines the risks of a small population.
+
+---
+
+## Appendix · Question types by paper (Paper 2 / Paper 4)
 
 > **Scope:** derived statement-by-statement from the CAIE 0610 (2026–2028) syllabus. It maps **how the chapter gets asked**, not a transcript of past papers; wording is kept in exam register because that is what earns marks. **In the rows below `(S)` = Supplement (Extended only); everything else is Core.**
 

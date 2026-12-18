@@ -64,7 +64,7 @@
 | Advantages | Disadvantages |
 |-----------|---------------|
 | Efficient to plant, manage, and harvest large areas | **Reduces biodiversity** — only one species/variety is grown |
-| Standardised harvesting can improve efficiency | **More vulnerable to disease** — a disease can spread quickly among susceptible plants |
+| Can be managed and harvested at a uniform time | **More vulnerable to disease** — if one plant becomes infected, the whole crop may be destroyed |
 | Easier to use machinery | **Soil exhaustion** — growing the same crop repeatedly depletes specific nutrients from the soil |
 | | **May need more fertiliser and pesticide** — growing the same crop repeatedly depletes particular nutrients, and pests can spread among many susceptible plants |
 
@@ -528,8 +528,6 @@ Suppose a forest adds 100 m³ of timber over one year and 130 m³ is harvested t
   - **Increased extinction risk** — inbreeding and reduced adaptability can lower survival. In a small population, difficulty finding mates and chance events can also threaten survival.
 
 > ⚠️ Knowledge of genetic drift is **not required**.
-
----
 
 </details>
 
