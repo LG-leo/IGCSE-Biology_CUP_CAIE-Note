@@ -3,21 +3,21 @@
 在线地址：<https://lg-leo.github.io/IGCSE-Biology_CUP_CAIE-Note/>
 
 站点用 **MkDocs Material** 生成，与姊妹仓库 `IGCSE-PHYSICS-NOTE` 同一套做法。
-根目录的 42 个 `IG_*.md` 是唯一内容源，`docs/` 下的网页由脚本生成，**不要手改**。
+根目录的 84 个 `IG_{sup,core}_*.md`（21 Topic × 中英 × 2 个版本）是唯一内容源，`docs/` 下的网页由脚本生成，**不要手改**。
 
 ## 目录职责
 
 | 路径 | 作用 |
 |---|---|
 | `mkdocs.yml` | 站点配置：Material 主题、导航（`# >>> nav` 标记间自动生成）、搜索、hook |
-| `tools/build_docs.py` | 唯一生成入口：把根目录笔记搬进 `docs/{cn,en}/topicN.md`，注入 front matter，重写首页与导航 |
-| `tools/topics.json` | 21 个 Topic → 中英文件名的映射（文件名不规则，必须显式维护） |
+| `tools/build_docs.py` | 唯一生成入口：把根目录笔记搬进 `docs/{cn,en}/topicN.md`（sup 完整版）与 `docs/{cn,en}/core/topicN.md`（Core 版），注入 front matter，重写首页与导航 |
+| `tools/topics.json` | 21 个 Topic → 中英 × sup/core 四个文件名的映射（`cn`/`en` = sup，`core_cn`/`core_en` = core；文件名不规则，必须显式维护） |
 | `tools/syllabus_structure.json` | 官方 61 个小节编号与标题，用于校验 |
-| `hooks/hreflang.py` | 给中英同号页面互发 `hreflang` 声明 |
+| `hooks/hreflang.py` | 给中英同号同版本页面互发 `hreflang` 声明（`cn/topicN` ↔ `en/topicN`，`cn/core/topicN` ↔ `en/core/topicN`） |
 | `overrides/main.html` | 在 `<head>` 补 keywords / og 标签 |
 | `images/` | 笔记里的插图与 favicon（构建时复制到 `docs/assets/images/`） |
 | `docs/index.md` | 首页（21 个 Topic 直达卡片），由脚本生成 |
-| `docs/cn/`、`docs/en/`、`docs/assets/` | 生成产物，已 gitignore |
+| `docs/cn/`、`docs/en/`（含 `core/` 子目录）、`docs/assets/` | 生成产物，已 gitignore |
 | `site/` | `mkdocs build` 输出，已 gitignore |
 | `docs/ALIGN_*.md` | 仓库维护文档，`exclude_docs` 排除，不会进入站点 |
 
@@ -26,7 +26,7 @@
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-python tools/build_docs.py          # 生成 docs/cn docs/en docs/index.md + 重写 nav
+python tools/build_docs.py          # 生成 docs/cn docs/en（含 core/）docs/index.md + 重写 nav
 mkdocs build --strict               # 产出 site/
 mkdocs serve                        # 本地预览 http://127.0.0.1:8000
 ```
@@ -58,3 +58,17 @@ mkdocs serve                        # 本地预览 http://127.0.0.1:8000
   T2 中英两页用表格里的 ✅/❌ 列表示层级，没有括号标签。
 - 搜索索引约 2.6MB（`site/search/search_index.json`），中文由 jieba 分词，首次搜索时加载。
 - PDF 附件 `697203-2026-2028-syllabus.pdf` 未纳入站点。
+
+## 导航与 URL 结构（2026-12 起：Core + Supplement 两个版本）
+
+| 导航项 | 页面路径 | 线上 URL | 内容 |
+|---|---|---|---|
+| 中文笔记 → Core 核心版（只含 Core） | `docs/cn/core/topicN.md` | `/cn/core/topicN/` | 仅考纲 Core |
+| 中文笔记 → Supplement 完整版（Core + Supplement） | `docs/cn/topicN.md` | `/cn/topicN/` | Core + Supplement 全收 |
+| English Notes → Core Edition (Core only) | `docs/en/core/topicN.md` | `/en/core/topicN/` | Core only |
+| English Notes → Supplement Complete Edition | `docs/en/topicN.md` | `/en/topicN/` | Core + Supplement |
+
+- sup 版 URL 与改造前完全一致（`/cn/topicN/`、`/en/topicN/`），旧链接不失效；core 版新增在 `/core/` 子路径下。
+- **结构校验**：sup 版必须命中官方 61 个小节（缺一即失败）；core 版允许缺 `CORE_MISSING_OK = {8.4, 17.2, 17.3}`（官方仅列为 Supplement 的小节），其余小节缺一即失败。
+- 两版同源：core 版由 sup 版裁剪而来，小节编号与附录结构一致。
+- `docs/cn/core/` 比 `docs/cn/` 深一层，`stage()` 会按页面实际深度把 `images/` 链接重写为 `../assets/images/` 或 `../../assets/images/`。

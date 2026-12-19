@@ -16,20 +16,25 @@
 
 This repository contains a complete set of **extended study guides** for Cambridge IGCSE Biology 0610, covering **Topics 1 to 21** of the official syllabus (2026–2028). The guides are designed to help students master both **Core** and **Supplement** content, with a strong focus on examination techniques, common misconceptions, and key terminology.
 
-Content is provided in **two parallel editions** — Chinese and English — and every topic file follows the official syllabus section numbering exactly (`N.x` at heading level 2). It is suitable for self‑study, revision, or classroom support.
+Content is provided in **two languages (Chinese / English) × two editions**:
+
+- **`IG_sup_*` — complete edition (Core + Supplement)**: the full notes for the Extended syllabus (Papers 2 & 4).
+- **`IG_core_*` — Core-only edition**: the same notes pruned to Core content, for the Core syllabus (Papers 1 & 3).
+
+Every topic file follows the official syllabus section numbering exactly (`N.x` at heading level 2). It is suitable for self‑study, revision, or classroom support. Both editions are on the [website](https://lg-leo.github.io/IGCSE-Biology_CUP_CAIE-Note/): the Core edition lives under `cn/core/…` and `en/core/…`.
 
 ### File naming
 
 File names were assigned topic by topic over two years and are **not fully uniform**. The table below is authoritative:
 
-| Topic | Chinese file | English file |
+| Topic | Chinese file (sup / core) | English file (sup / core) |
 |---|---|---|
-| 1–2 | `IG_sup_Topic1_CN.md`, `IG_sup_Topic2_CN.md` | `IG_sup_Topic1_EN.md`, `IG_sup_Topic2_EN.md` |
-| 3–9 | `IG_sup_topic3_cn.md` … `IG_sup_topic9_cn.md` | `IG_sup_topic3_en.md` … `IG_sup_topic9_en.md` |
-| 10 | `IG_sup_topica10.cn.md` | `IG_sup_topica10_2en.md` |
-| 11–21 | `IG_sup_topica11_cn.md` … `IG_sup_topica21_cn.md` | `IG_sup_topica11_en.md` … `IG_sup_topica21_en.md` |
+| 1–2 | `IG_sup_Topic1_CN.md`, `IG_sup_Topic2_CN.md` / `IG_core_topic1_cn.md`, `IG_core_topic2_cn.md` | `IG_sup_Topic1_EN.md`, `IG_sup_Topic2_EN.md` / `IG_core_topic1_en.md`, `IG_core_topic2_en.md` |
+| 3–9 | `IG_sup_topic3_cn.md` … `IG_sup_topic9_cn.md` / `IG_core_topic3_cn.md` … `IG_core_topic9_cn.md` | `IG_sup_topic3_en.md` … `IG_sup_topic9_en.md` / `IG_core_topic3_en.md` … `IG_core_topic9_en.md` |
+| 10 | `IG_sup_topica10.cn.md` / `IG_core_topica10_cn.md` | `IG_sup_topica10_2en.md` / `IG_core_topica10_en.md` |
+| 11–21 | `IG_sup_topica11_cn.md` … `IG_sup_topica21_cn.md` / `IG_core_topica11_cn.md` … `IG_core_topica21_cn.md` | `IG_sup_topica11_en.md` … `IG_sup_topica21_en.md` / `IG_core_topica11_en.md` … `IG_core_topica21_en.md` |
 
-(`topica` is a long-standing typo in the file names; it is kept so that existing links do not break.)
+(`topica` is a long-standing typo in the file names; it is kept so that existing links do not break. `IG_sup_Topic1/2` and `IG_sup_topica10_2en` are the other irregular names.)
 
 ---
 

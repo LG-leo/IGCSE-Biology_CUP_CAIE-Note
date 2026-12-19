@@ -39,12 +39,27 @@ PREFIX_RE = re.compile(r"^IGCSE Biology 0610\s*[–-]\s*Topic\s*\d+\s*:\s*")
 CREDIT_RE = re.compile(r"^[-*]\s+(这份笔记由 LG-leo|我的其他课程笔记|This note is maintained by|My other notes)")
 
 # two diagrams are hosted on github.com in the markdown; serve them locally instead
+# (paths are relative to docs/; stage() prepends the right number of "../")
 IMG_MAP = {
     "https://github.com/user-attachments/assets/5e34b029-c766-44c7-95db-069fe8e92397":
-        "../assets/images/t06-leaf-diagram.jpg",
+        "assets/images/t06-leaf-diagram.jpg",
     "https://github.com/user-attachments/assets/74929f5a-2af0-48e6-a11f-1175bc57b47c":
-        "../assets/images/t07-digestive.png",
+        "assets/images/t07-digestive.png",
 }
+
+# 两个版本，四个页面组：
+#   sup  = Core + Supplement 完整版 → docs/{cn,en}/topicN.md
+#   core = 仅 Core 版             → docs/{cn,en}/core/topicN.md
+# (edition key, topics.json 字段前缀, docs 下的子目录前缀)
+EDITIONS = [
+    ("sup", "", ""),
+    ("core", "core_", "core/"),
+]
+
+LANG_LABEL = {"cn": "中文", "en": "English"}
+
+# 仅 Supplement 的官方小节：Core 版里没有这些 H2 是正常的，其余小节一个都不能少。
+CORE_MISSING_OK = {"8.4", "17.2", "17.3"}
 
 # 站点额外收录的"非 21 章正文"资料：源文件 → docs/extra/ 下的文件名。
 # 只收对考生有用的；docs/ALIGN_*.md、docs/SITE.md（仓库维护）与
@@ -108,11 +123,14 @@ def read_topic(path: Path) -> dict:
             "body": "\n".join(body).strip() + "\n"}
 
 
-def validate(path: Path, parsed: dict, n: int) -> list[str]:
+def validate(path: Path, parsed: dict, n: int, edition: str) -> list[str]:
     want = [s["id"] for s in SYLLABUS[str(n)]["sections"]]
     got = parsed["sections"]
     missing = [s for s in want if s not in got]
     extra = [s for s in got if s not in want]
+    if edition == "core":
+        # Core 版允许缺 Supplement-only 小节，其余必须齐全
+        missing = [s for s in missing if s not in CORE_MISSING_OK]
     if missing or extra:
         return ["%s: H2 与考纲小节不一致 缺[%s] 多[%s]" % (path.name, ", ".join(missing) or "-", ", ".join(extra) or "-")]
     return []
@@ -136,10 +154,12 @@ def summary_of(parsed: dict, lang: str, limit: int = 4) -> str:
 
 
 def stage(target: Path, title: str, description: str, body: str) -> None:
+    # 页面可能在 docs/topicN.md 或 docs/core/topicN.md：按实际深度补 "../"
+    up = "../" * (len(target.relative_to(DOCS).parts) - 1)
     for url, local in IMG_MAP.items():
-        body = body.replace(url, local)
-    # Source notes link to images/ at the repo root; staged pages live one level below docs/.
-    body = body.replace("](images/", "](../assets/images/")
+        body = body.replace(url, up + local)
+    # Source notes link to images/ at the repo root; staged pages live under docs/.
+    body = body.replace("](images/", "](" + up + "assets/images/")
     fm = '---\ntitle: "%s"\ndescription: "%s"\n---\n\n' % (
         title.replace('"', "'"), description.replace('"', "'").replace("\n", " "))
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -172,24 +192,28 @@ def stage_extras() -> list:
 
 def main() -> int:
     problems: list[str] = []
-    pages = {}   # (lang, n) -> (title, summary)
+    pages = {}   # (edition, lang, n) -> parsed
 
     for entry in TOPICS:
         n = entry["n"]
-        for lang in ("cn", "en"):
-            src = ROOT / entry[lang]
-            if not src.exists():
-                problems.append("缺少源文件 %s" % entry[lang])
-                continue
-            parsed = read_topic(src)
-            problems += validate(src, parsed, n)
-            pages[(lang, n)] = parsed
+        for edition, _, _ in EDITIONS:
+            for lang in ("cn", "en"):
+                key = lang if edition == "sup" else "core_" + lang
+                src = ROOT / entry[key]
+                if not src.exists():
+                    problems.append("缺少源文件 %s" % entry[key])
+                    continue
+                parsed = read_topic(src)
+                problems += validate(src, parsed, n, edition)
+                pages[(edition, lang, n)] = parsed
 
     # English summaries come from the official syllabus section titles
     for entry in TOPICS:
         n = entry["n"]
-        if ("en", n) in pages:
-            pages[("en", n)]["en_sections"] = [s["title"] for s in SYLLABUS[str(n)]["sections"]]
+        for edition, _, _ in EDITIONS:
+            if (edition, "en", n) in pages:
+                pages[(edition, "en", n)]["en_sections"] = [
+                    s["title"] for s in SYLLABUS[str(n)]["sections"]]
 
     if problems:
         print("结构校验失败：", file=sys.stderr)
@@ -197,7 +221,7 @@ def main() -> int:
             print("  ! " + p, file=sys.stderr)
         return 1
 
-    print("结构校验通过：21 个 Topic × 2 语言，H2 与考纲 61 个小节逐一吻合")
+    print("结构校验通过：21 个 Topic × 2 语言 × 2 版本（sup / core），H2 与考纲 61 个小节吻合")
 
     if CHECK_ONLY:
         return 0
@@ -208,13 +232,19 @@ def main() -> int:
 
     for entry in TOPICS:
         n = entry["n"]
-        for lang in ("cn", "en"):
-            parsed = pages[(lang, n)]
-            desc = summary_of(parsed, lang)
-            title = "%s · Topic %d" % (parsed["title"], n)
-            rel = Path(lang) / ("topic%d.md" % n)
-            stage(DOCS / rel, title, desc or parsed["title"], parsed["body"])
-            print("  staged %-22s -> docs/%s" % (entry[lang], rel.as_posix()))
+        for edition, _, subdir in EDITIONS:
+            for lang in ("cn", "en"):
+                key = lang if edition == "sup" else "core_" + lang
+                parsed = pages[(edition, lang, n)]
+                desc = summary_of(parsed, lang)
+                if edition == "core":
+                    desc = ("Core 版（仅 Core）：" if lang == "cn" else "Core edition (Core only): ") + desc
+                title = "%s · Topic %d" % (parsed["title"], n)
+                if edition == "core":
+                    title += " (Core)"
+                rel = Path(lang) / subdir / ("topic%d.md" % n)
+                stage(DOCS / rel, title, desc or parsed["title"], parsed["body"])
+                print("  staged %-26s -> docs/%s" % (entry[key], rel.as_posix()))
 
     extras = stage_extras()
     write_index(pages, extras)
@@ -229,7 +259,8 @@ def main() -> int:
         shutil.copytree(src_images, dst, ignore=shutil.ignore_patterns(".DS_Store"))
         print("  copied images/ -> docs/assets/images/")
 
-    print("Done: 42 pages staged, index.md and mkdocs.yml nav regenerated")
+    print("Done: %d pages staged, index.md and mkdocs.yml nav regenerated"
+          % (len(TOPICS) * 2 * len(EDITIONS)))
     return 0
 
 
@@ -239,14 +270,16 @@ def write_index(pages: dict, extras: list) -> None:
     cn_cards, en_cards = [], []
     for entry in TOPICS:
         n = entry["n"]
-        cn = pages[("cn", n)]
-        en = pages[("en", n)]
+        cn = pages[("sup", "cn", n)]
+        en = pages[("sup", "en", n)]
         cn_cards.append(
-            "-   __Topic %d · %s__\n\n    ---\n\n    %s\n\n    [中文笔记](cn/topic%d.md){ .md-button } · [English](en/topic%d.md)\n"
-            % (n, cn["title"], summary_of(cn, "cn") or "—", n, n))
+            "-   __Topic %d · %s__\n\n    ---\n\n    %s\n\n"
+            "    [Core 核心版](cn/core/topic%d.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic%d.md){ .md-button } · [English](en/topic%d.md)\n"
+            % (n, cn["title"], summary_of(cn, "cn") or "—", n, n, n))
         en_cards.append(
-            "-   __Topic %d · %s__\n\n    ---\n\n    %s\n\n    [English notes](en/topic%d.md){ .md-button } · [中文](cn/topic%d.md)\n"
-            % (n, en["title"], summary_of(en, "en") or "—", n, n))
+            "-   __Topic %d · %s__\n\n    ---\n\n    %s\n\n"
+            "    [Core edition](en/core/topic%d.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic%d.md){ .md-button } · [中文](cn/topic%d.md)\n"
+            % (n, en["title"], summary_of(en, "en") or "—", n, n, n))
 
     CARD_DESC = {
         "syllabus.md": "21 个 Topic / 61 个小节的编号与标题，正文所有 `N.x` 都以它为准。",
@@ -263,7 +296,7 @@ def write_index(pages: dict, extras: list) -> None:
         for rel, title in extras)
     body = f"""---
 title: "{SITE} 笔记 · 21 个 Topic 直达"
-description: "CAIE IGCSE Biology 0610 (2026–2028) 笔记：21 个 Topic，中英双语 42 份文档，按考纲编号组织，点开即读。"
+description: "CAIE IGCSE Biology 0610 (2026–2028) 笔记：21 个 Topic，中英双语，Core 核心版与 Core+Supplement 完整版两个版本共 84 份文档，按考纲编号组织，点开即读。"
 hide:
   - navigation
   - toc
@@ -271,10 +304,12 @@ hide:
 
 # IGCSE Biology 0610 笔记
 
-**21 个 Topic · 42 份文档 · 中英双语 · 覆盖 2026–2028 考纲 Core 与 Supplement**
+**21 个 Topic · 2 个版本（Core 核心版 / Core + Supplement 完整版）· 84 份文档 · 中英双语 · 覆盖 2026–2028 考纲**
 
-[中文版起点 :material-arrow-right:](cn/topic1.md){{ .md-button .md-button--primary }}
-[English start](en/topic1.md){{ .md-button }}
+[中文完整版起点 :material-arrow-right:](cn/topic1.md){{ .md-button .md-button--primary }}
+[中文 Core 版起点](cn/core/topic1.md){{ .md-button }}
+[English complete edition](en/topic1.md){{ .md-button }}
+[English Core edition](en/core/topic1.md){{ .md-button }}
 
 ## 中文笔记 · 选一个 Topic 开始
 
@@ -306,6 +341,15 @@ hide:
 - **附录**：每个 Topic 末尾有「附录 A 考纲对照」把正文小节逐条映射回考纲条文号，
   部分章节另有「附录 B 词汇表」。
 
+## 两个版本怎么选
+
+| 你的考卷 | 看哪一版 |
+| --- | --- |
+| Core（Paper 1 + Paper 3） | **Core 核心版**（导航里的「Core 核心版 / Core Edition」）：只保留考纲 Core 内容 |
+| Extended（Paper 2 + Paper 4） | **完整版**（导航里的「Supplement 完整版 / Supplement Complete Edition」）：Core + Supplement 全收 |
+
+Core 版由完整版裁剪而来：同一 Topic 的小节编号与附录结构一致，缺的只有官方仅列为 Supplement 的小节（8.4、17.2、17.3）。
+
 ## 中文版和 English 版的关系
 
 | 你要什么 | 看哪一版 |
@@ -327,14 +371,31 @@ hide:
 
 
 # --------------------------------------------------------------------------- nav
+NAV_GROUPS = [
+    ("cn", "中文笔记 (Chinese)", [
+        ("core", "Core 核心版（只含 Core）"),
+        ("sup", "Supplement 完整版（Core + Supplement）"),
+    ]),
+    ("en", "English Notes", [
+        ("core", "Core Edition (Core only)"),
+        ("sup", "Supplement Complete Edition (Core + Supplement)"),
+    ]),
+]
+
+
 def write_nav(pages: dict, extras: list) -> None:
     lines = ["nav:", "  - 首页 / Home: index.md"]
-    for lang, label in (("cn", "中文笔记 (Chinese)"), ("en", "English Notes")):
+    entries = 0
+    for lang, label, editions in NAV_GROUPS:
         lines.append("  - %s:" % label)
-        for entry in TOPICS:
-            n = entry["n"]
-            title = pages[(lang, n)]["title"]
-            lines.append('      - "Topic %d · %s": %s/topic%d.md' % (n, title, lang, n))
+        for edition, sublabel in editions:
+            subdir = "core/" if edition == "core" else ""
+            lines.append("    - %s:" % sublabel)
+            for entry in TOPICS:
+                n = entry["n"]
+                title = pages[(edition, lang, n)]["title"]
+                lines.append('      - "Topic %d · %s": %s/%stopic%d.md' % (n, title, lang, subdir, n))
+                entries += 1
     if extras:
         lines.append("  - 考纲与资料 / Syllabus & Resources:")
         for rel, title in extras:
@@ -348,7 +409,7 @@ def write_nav(pages: dict, extras: list) -> None:
     tail = rest.split("<<< nav", 1)[1]
     MKDOCS.write_text(head + ">>> nav (auto-generated by tools/build_docs.py)\n" + nav_block + "# <<< nav" + tail,
                       encoding="utf-8")
-    print("  rewrote nav in mkdocs.yml (%d entries)" % (2 * len(TOPICS)))
+    print("  rewrote nav in mkdocs.yml (%d entries)" % entries)
 
 
 if __name__ == "__main__":

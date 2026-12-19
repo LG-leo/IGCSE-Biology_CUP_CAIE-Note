@@ -1,6 +1,6 @@
 ---
 title: "IGCSE Biology 0610 笔记 · 21 个 Topic 直达"
-description: "CAIE IGCSE Biology 0610 (2026–2028) 笔记：21 个 Topic，中英双语 42 份文档，按考纲编号组织，点开即读。"
+description: "CAIE IGCSE Biology 0610 (2026–2028) 笔记：21 个 Topic，中英双语，Core 核心版与 Core+Supplement 完整版两个版本共 84 份文档，按考纲编号组织，点开即读。"
 hide:
   - navigation
   - toc
@@ -8,10 +8,12 @@ hide:
 
 # IGCSE Biology 0610 笔记
 
-**21 个 Topic · 42 份文档 · 中英双语 · 覆盖 2026–2028 考纲 Core 与 Supplement**
+**21 个 Topic · 2 个版本（Core 核心版 / Core + Supplement 完整版）· 84 份文档 · 中英双语 · 覆盖 2026–2028 考纲**
 
-[中文版起点 :material-arrow-right:](cn/topic1.md){ .md-button .md-button--primary }
-[English start](en/topic1.md){ .md-button }
+[中文完整版起点 :material-arrow-right:](cn/topic1.md){ .md-button .md-button--primary }
+[中文 Core 版起点](cn/core/topic1.md){ .md-button }
+[English complete edition](en/topic1.md){ .md-button }
+[English Core edition](en/core/topic1.md){ .md-button }
 
 ## 中文笔记 · 选一个 Topic 开始
 
@@ -23,7 +25,7 @@ hide:
 
     生物的特征、分类系统的概念与应用、生物的主要类群
 
-    [中文笔记](cn/topic1.md){ .md-button } · [English](en/topic1.md)
+    [Core 核心版](cn/core/topic1.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic1.md){ .md-button } · [English](en/topic1.md)
 
 -   __Topic 2 · 生物体的组成__
 
@@ -31,7 +33,7 @@ hide:
 
     细胞结构、尺寸与测算
 
-    [中文笔记](cn/topic2.md){ .md-button } · [English](en/topic2.md)
+    [Core 核心版](cn/core/topic2.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic2.md){ .md-button } · [English](en/topic2.md)
 
 -   __Topic 3 · 物质进出细胞__
 
@@ -39,7 +41,7 @@ hide:
 
     扩散、渗透、主动运输
 
-    [中文笔记](cn/topic3.md){ .md-button } · [English](en/topic3.md)
+    [Core 核心版](cn/core/topic3.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic3.md){ .md-button } · [English](en/topic3.md)
 
 -   __Topic 4 · 生物分子__
 
@@ -47,7 +49,7 @@ hide:
 
     生物分子
 
-    [中文笔记](cn/topic4.md){ .md-button } · [English](en/topic4.md)
+    [Core 核心版](cn/core/topic4.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic4.md){ .md-button } · [English](en/topic4.md)
 
 -   __Topic 5 · 酶__
 
@@ -55,7 +57,7 @@ hide:
 
     酶
 
-    [中文笔记](cn/topic5.md){ .md-button } · [English](en/topic5.md)
+    [Core 核心版](cn/core/topic5.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic5.md){ .md-button } · [English](en/topic5.md)
 
 -   __Topic 6 · 植物营养__
 
@@ -63,7 +65,7 @@ hide:
 
     光合作用、叶片结构
 
-    [中文笔记](cn/topic6.md){ .md-button } · [English](en/topic6.md)
+    [Core 核心版](cn/core/topic6.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic6.md){ .md-button } · [English](en/topic6.md)
 
 -   __Topic 7 · 人类营养__
 
@@ -71,15 +73,15 @@ hide:
 
     饮食、消化系统、物理消化、化学消化…
 
-    [中文笔记](cn/topic7.md){ .md-button } · [English](en/topic7.md)
+    [Core 核心版](cn/core/topic7.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic7.md){ .md-button } · [English](en/topic7.md)
 
 -   __Topic 8 · 植物的运输__
 
     ---
 
-    木质部与韧皮部、水分吸收、蒸腾作用、韧皮部运输 (Translocation)（仅 Supplement）
+    木质部与韧皮部、水分吸收、蒸腾作用、韧皮部运输
 
-    [中文笔记](cn/topic8.md){ .md-button } · [English](en/topic8.md)
+    [Core 核心版](cn/core/topic8.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic8.md){ .md-button } · [English](en/topic8.md)
 
 -   __Topic 9 · 动物的运输__
 
@@ -87,7 +89,7 @@ hide:
 
     循环系统、心脏、血管、血液
 
-    [中文笔记](cn/topic9.md){ .md-button } · [English](en/topic9.md)
+    [Core 核心版](cn/core/topic9.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic9.md){ .md-button } · [English](en/topic9.md)
 
 -   __Topic 10 · 疾病与免疫__
 
@@ -95,7 +97,7 @@ hide:
 
     疾病与免疫
 
-    [中文笔记](cn/topic10.md){ .md-button } · [English](en/topic10.md)
+    [Core 核心版](cn/core/topic10.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic10.md){ .md-button } · [English](en/topic10.md)
 
 -   __Topic 11 · 人类的气体交换__
 
@@ -103,7 +105,7 @@ hide:
 
     人体内的气体交换
 
-    [中文笔记](cn/topic11.md){ .md-button } · [English](en/topic11.md)
+    [Core 核心版](cn/core/topic11.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic11.md){ .md-button } · [English](en/topic11.md)
 
 -   __Topic 12 · 呼吸作用__
 
@@ -111,7 +113,7 @@ hide:
 
     呼吸作用、有氧呼吸、无氧呼吸
 
-    [中文笔记](cn/topic12.md){ .md-button } · [English](en/topic12.md)
+    [Core 核心版](cn/core/topic12.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic12.md){ .md-button } · [English](en/topic12.md)
 
 -   __Topic 13 · 人类的排泄__
 
@@ -119,7 +121,7 @@ hide:
 
     人体排泄
 
-    [中文笔记](cn/topic13.md){ .md-button } · [English](en/topic13.md)
+    [Core 核心版](cn/core/topic13.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic13.md){ .md-button } · [English](en/topic13.md)
 
 -   __Topic 14 · 协调与反应__
 
@@ -127,7 +129,7 @@ hide:
 
     协调与反应、感觉器官、激素、稳态…
 
-    [中文笔记](cn/topic14.md){ .md-button } · [English](en/topic14.md)
+    [Core 核心版](cn/core/topic14.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic14.md){ .md-button } · [English](en/topic14.md)
 
 -   __Topic 15 · 药物__
 
@@ -135,7 +137,7 @@ hide:
 
     药物
 
-    [中文笔记](cn/topic15.md){ .md-button } · [English](en/topic15.md)
+    [Core 核心版](cn/core/topic15.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic15.md){ .md-button } · [English](en/topic15.md)
 
 -   __Topic 16 · 生殖__
 
@@ -143,15 +145,15 @@ hide:
 
     无性生殖、有性生殖、植物的有性生殖、人类的有性生殖…
 
-    [中文笔记](cn/topic16.md){ .md-button } · [English](en/topic16.md)
+    [Core 核心版](cn/core/topic16.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic16.md){ .md-button } · [English](en/topic16.md)
 
 -   __Topic 17 · 遗传__
 
     ---
 
-    染色体、基因和蛋白质、有丝分裂 (Mitosis)（仅 Supplement）、减数分裂 (Meiosis)（仅 Supplement）、单因子杂交遗传
+    染色体、基因和蛋白质、有丝分裂、减数分裂、单因子杂交遗传
 
-    [中文笔记](cn/topic17.md){ .md-button } · [English](en/topic17.md)
+    [Core 核心版](cn/core/topic17.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic17.md){ .md-button } · [English](en/topic17.md)
 
 -   __Topic 18 · 变异与选择__
 
@@ -159,7 +161,7 @@ hide:
 
     变异、适应性特征、选择
 
-    [中文笔记](cn/topic18.md){ .md-button } · [English](en/topic18.md)
+    [Core 核心版](cn/core/topic18.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic18.md){ .md-button } · [English](en/topic18.md)
 
 -   __Topic 19 · 生物与环境__
 
@@ -167,7 +169,7 @@ hide:
 
     能量流动、食物链与食物网、养分循环、种群
 
-    [中文笔记](cn/topic19.md){ .md-button } · [English](en/topic19.md)
+    [Core 核心版](cn/core/topic19.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic19.md){ .md-button } · [English](en/topic19.md)
 
 -   __Topic 20 · 人类对生态系统的影响__
 
@@ -175,7 +177,7 @@ hide:
 
     食物供应、栖息地破坏、污染、保护
 
-    [中文笔记](cn/topic20.md){ .md-button } · [English](en/topic20.md)
+    [Core 核心版](cn/core/topic20.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic20.md){ .md-button } · [English](en/topic20.md)
 
 -   __Topic 21 · 生物技术与遗传改造__
 
@@ -183,7 +185,7 @@ hide:
 
     生物技术与基因改造、生物技术、基因改造
 
-    [中文笔记](cn/topic21.md){ .md-button } · [English](en/topic21.md)
+    [Core 核心版](cn/core/topic21.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic21.md){ .md-button } · [English](en/topic21.md)
 
 </div>
 
@@ -197,7 +199,7 @@ hide:
 
     Characteristics of living organisms, Concept and uses of classification systems, Features of organisms
 
-    [English notes](en/topic1.md){ .md-button } · [中文](cn/topic1.md)
+    [Core edition](en/core/topic1.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic1.md){ .md-button } · [中文](cn/topic1.md)
 
 -   __Topic 2 · Organisation of the organism__
 
@@ -205,7 +207,7 @@ hide:
 
     Cell structure, Size of specimens
 
-    [English notes](en/topic2.md){ .md-button } · [中文](cn/topic2.md)
+    [Core edition](en/core/topic2.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic2.md){ .md-button } · [中文](cn/topic2.md)
 
 -   __Topic 3 · Movement into and out of cells__
 
@@ -213,7 +215,7 @@ hide:
 
     Diffusion, Osmosis, Active transport
 
-    [English notes](en/topic3.md){ .md-button } · [中文](cn/topic3.md)
+    [Core edition](en/core/topic3.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic3.md){ .md-button } · [中文](cn/topic3.md)
 
 -   __Topic 4 · Biological molecules__
 
@@ -221,7 +223,7 @@ hide:
 
     Biological molecules
 
-    [English notes](en/topic4.md){ .md-button } · [中文](cn/topic4.md)
+    [Core edition](en/core/topic4.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic4.md){ .md-button } · [中文](cn/topic4.md)
 
 -   __Topic 5 · Enzymes__
 
@@ -229,7 +231,7 @@ hide:
 
     Enzymes
 
-    [English notes](en/topic5.md){ .md-button } · [中文](cn/topic5.md)
+    [Core edition](en/core/topic5.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic5.md){ .md-button } · [中文](cn/topic5.md)
 
 -   __Topic 6 · Plant nutrition__
 
@@ -237,7 +239,7 @@ hide:
 
     Photosynthesis, Leaf structure
 
-    [English notes](en/topic6.md){ .md-button } · [中文](cn/topic6.md)
+    [Core edition](en/core/topic6.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic6.md){ .md-button } · [中文](cn/topic6.md)
 
 -   __Topic 7 · Human nutrition__
 
@@ -245,7 +247,7 @@ hide:
 
     Diet, Digestive system, Physical digestion, Chemical digestion …
 
-    [English notes](en/topic7.md){ .md-button } · [中文](cn/topic7.md)
+    [Core edition](en/core/topic7.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic7.md){ .md-button } · [中文](cn/topic7.md)
 
 -   __Topic 8 · Transport in plants__
 
@@ -253,7 +255,7 @@ hide:
 
     Xylem and phloem, Water uptake, Transpiration, Translocation
 
-    [English notes](en/topic8.md){ .md-button } · [中文](cn/topic8.md)
+    [Core edition](en/core/topic8.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic8.md){ .md-button } · [中文](cn/topic8.md)
 
 -   __Topic 9 · Transport in animals__
 
@@ -261,7 +263,7 @@ hide:
 
     Circulatory systems, Heart, Blood vessels, Blood
 
-    [English notes](en/topic9.md){ .md-button } · [中文](cn/topic9.md)
+    [Core edition](en/core/topic9.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic9.md){ .md-button } · [中文](cn/topic9.md)
 
 -   __Topic 10 · Diseases and immunity__
 
@@ -269,7 +271,7 @@ hide:
 
     Diseases and immunity
 
-    [English notes](en/topic10.md){ .md-button } · [中文](cn/topic10.md)
+    [Core edition](en/core/topic10.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic10.md){ .md-button } · [中文](cn/topic10.md)
 
 -   __Topic 11 · Gas exchange in humans__
 
@@ -277,7 +279,7 @@ hide:
 
     Gas exchange in humans
 
-    [English notes](en/topic11.md){ .md-button } · [中文](cn/topic11.md)
+    [Core edition](en/core/topic11.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic11.md){ .md-button } · [中文](cn/topic11.md)
 
 -   __Topic 12 · Respiration__
 
@@ -285,7 +287,7 @@ hide:
 
     Respiration, Aerobic respiration, Anaerobic respiration
 
-    [English notes](en/topic12.md){ .md-button } · [中文](cn/topic12.md)
+    [Core edition](en/core/topic12.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic12.md){ .md-button } · [中文](cn/topic12.md)
 
 -   __Topic 13 · Excretion in humans__
 
@@ -293,7 +295,7 @@ hide:
 
     Excretion in humans
 
-    [English notes](en/topic13.md){ .md-button } · [中文](cn/topic13.md)
+    [Core edition](en/core/topic13.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic13.md){ .md-button } · [中文](cn/topic13.md)
 
 -   __Topic 14 · Coordination and response__
 
@@ -301,7 +303,7 @@ hide:
 
     Coordination and response, Sense organs, Hormones, Homeostasis …
 
-    [English notes](en/topic14.md){ .md-button } · [中文](cn/topic14.md)
+    [Core edition](en/core/topic14.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic14.md){ .md-button } · [中文](cn/topic14.md)
 
 -   __Topic 15 · Drugs__
 
@@ -309,7 +311,7 @@ hide:
 
     Drugs
 
-    [English notes](en/topic15.md){ .md-button } · [中文](cn/topic15.md)
+    [Core edition](en/core/topic15.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic15.md){ .md-button } · [中文](cn/topic15.md)
 
 -   __Topic 16 · Reproduction__
 
@@ -317,7 +319,7 @@ hide:
 
     Asexual reproduction, Sexual reproduction, Sexual reproduction in plants, Sexual reproduction in humans …
 
-    [English notes](en/topic16.md){ .md-button } · [中文](cn/topic16.md)
+    [Core edition](en/core/topic16.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic16.md){ .md-button } · [中文](cn/topic16.md)
 
 -   __Topic 17 · Inheritance__
 
@@ -325,7 +327,7 @@ hide:
 
     Chromosomes, genes and proteins, Mitosis, Meiosis, Monohybrid inheritance
 
-    [English notes](en/topic17.md){ .md-button } · [中文](cn/topic17.md)
+    [Core edition](en/core/topic17.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic17.md){ .md-button } · [中文](cn/topic17.md)
 
 -   __Topic 18 · Variation and selection__
 
@@ -333,7 +335,7 @@ hide:
 
     Variation, Adaptive features, Selection
 
-    [English notes](en/topic18.md){ .md-button } · [中文](cn/topic18.md)
+    [Core edition](en/core/topic18.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic18.md){ .md-button } · [中文](cn/topic18.md)
 
 -   __Topic 19 · Organisms and their environment__
 
@@ -341,7 +343,7 @@ hide:
 
     Energy flow, Food chains and food webs, Nutrient cycles, Populations
 
-    [English notes](en/topic19.md){ .md-button } · [中文](cn/topic19.md)
+    [Core edition](en/core/topic19.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic19.md){ .md-button } · [中文](cn/topic19.md)
 
 -   __Topic 20 · Human influences on ecosystems__
 
@@ -349,7 +351,7 @@ hide:
 
     Food supply, Habitat destruction, Pollution, Conservation
 
-    [English notes](en/topic20.md){ .md-button } · [中文](cn/topic20.md)
+    [Core edition](en/core/topic20.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic20.md){ .md-button } · [中文](cn/topic20.md)
 
 -   __Topic 21 · Biotechnology and genetic modification__
 
@@ -357,7 +359,7 @@ hide:
 
     Biotechnology and genetic modification, Biotechnology, Genetic modification
 
-    [English notes](en/topic21.md){ .md-button } · [中文](cn/topic21.md)
+    [Core edition](en/core/topic21.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic21.md){ .md-button } · [中文](cn/topic21.md)
 
 </div>
 
@@ -431,6 +433,15 @@ hide:
 - **考场视角**：每章带「考场陷阱」「Paper 2 / Paper 4 答题模板」和可背诵的标准定义。
 - **附录**：每个 Topic 末尾有「附录 A 考纲对照」把正文小节逐条映射回考纲条文号，
   部分章节另有「附录 B 词汇表」。
+
+## 两个版本怎么选
+
+| 你的考卷 | 看哪一版 |
+| --- | --- |
+| Core（Paper 1 + Paper 3） | **Core 核心版**（导航里的「Core 核心版 / Core Edition」）：只保留考纲 Core 内容 |
+| Extended（Paper 2 + Paper 4） | **完整版**（导航里的「Supplement 完整版 / Supplement Complete Edition」）：Core + Supplement 全收 |
+
+Core 版由完整版裁剪而来：同一 Topic 的小节编号与附录结构一致，缺的只有官方仅列为 Supplement 的小节（8.4、17.2、17.3）。
 
 ## 中文版和 English 版的关系
 

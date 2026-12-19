@@ -2,106 +2,148 @@
  {
   "n": 1,
   "cn": "IG_sup_Topic1_CN.md",
-  "en": "IG_sup_Topic1_EN.md"
+  "en": "IG_sup_Topic1_EN.md",
+  "core_cn": "IG_core_topic1_cn.md",
+  "core_en": "IG_core_topic1_en.md"
  },
  {
   "n": 2,
   "cn": "IG_sup_Topic2_CN.md",
-  "en": "IG_sup_Topic2_EN.md"
+  "en": "IG_sup_Topic2_EN.md",
+  "core_cn": "IG_core_topic2_cn.md",
+  "core_en": "IG_core_topic2_en.md"
  },
  {
   "n": 3,
   "cn": "IG_sup_topic3_cn.md",
-  "en": "IG_sup_topic3_en.md"
+  "en": "IG_sup_topic3_en.md",
+  "core_cn": "IG_core_topic3_cn.md",
+  "core_en": "IG_core_topic3_en.md"
  },
  {
   "n": 4,
   "cn": "IG_sup_topic4_cn.md",
-  "en": "IG_sup_topic4_en.md"
+  "en": "IG_sup_topic4_en.md",
+  "core_cn": "IG_core_topic4_cn.md",
+  "core_en": "IG_core_topic4_en.md"
  },
  {
   "n": 5,
   "cn": "IG_sup_topic5_cn.md",
-  "en": "IG_sup_topic5_en.md"
+  "en": "IG_sup_topic5_en.md",
+  "core_cn": "IG_core_topic5_cn.md",
+  "core_en": "IG_core_topic5_en.md"
  },
  {
   "n": 6,
   "cn": "IG_sup_topic6_cn.md",
-  "en": "IG_sup_topic6_en.md"
+  "en": "IG_sup_topic6_en.md",
+  "core_cn": "IG_core_topic6_cn.md",
+  "core_en": "IG_core_topic6_en.md"
  },
  {
   "n": 7,
   "cn": "IG_sup_topic7_cn.md",
-  "en": "IG_sup_topic7_en.md"
+  "en": "IG_sup_topic7_en.md",
+  "core_cn": "IG_core_topic7_cn.md",
+  "core_en": "IG_core_topic7_en.md"
  },
  {
   "n": 8,
   "cn": "IG_sup_topic8_cn.md",
-  "en": "IG_sup_topic8_en.md"
+  "en": "IG_sup_topic8_en.md",
+  "core_cn": "IG_core_topic8_cn.md",
+  "core_en": "IG_core_topic8_en.md"
  },
  {
   "n": 9,
   "cn": "IG_sup_topic9_cn.md",
-  "en": "IG_sup_topic9_en.md"
+  "en": "IG_sup_topic9_en.md",
+  "core_cn": "IG_core_topic9_cn.md",
+  "core_en": "IG_core_topic9_en.md"
  },
  {
   "n": 10,
   "cn": "IG_sup_topica10.cn.md",
-  "en": "IG_sup_topica10_2en.md"
+  "en": "IG_sup_topica10_2en.md",
+  "core_cn": "IG_core_topica10_cn.md",
+  "core_en": "IG_core_topica10_en.md"
  },
  {
   "n": 11,
   "cn": "IG_sup_topica11_cn.md",
-  "en": "IG_sup_topica11_en.md"
+  "en": "IG_sup_topica11_en.md",
+  "core_cn": "IG_core_topica11_cn.md",
+  "core_en": "IG_core_topica11_en.md"
  },
  {
   "n": 12,
   "cn": "IG_sup_topica12_cn.md",
-  "en": "IG_sup_topica12_en.md"
+  "en": "IG_sup_topica12_en.md",
+  "core_cn": "IG_core_topica12_cn.md",
+  "core_en": "IG_core_topica12_en.md"
  },
  {
   "n": 13,
   "cn": "IG_sup_topica13_cn.md",
-  "en": "IG_sup_topica13_en.md"
+  "en": "IG_sup_topica13_en.md",
+  "core_cn": "IG_core_topica13_cn.md",
+  "core_en": "IG_core_topica13_en.md"
  },
  {
   "n": 14,
   "cn": "IG_sup_topica14_cn.md",
-  "en": "IG_sup_topica14_en.md"
+  "en": "IG_sup_topica14_en.md",
+  "core_cn": "IG_core_topica14_cn.md",
+  "core_en": "IG_core_topica14_en.md"
  },
  {
   "n": 15,
   "cn": "IG_sup_topica15_cn.md",
-  "en": "IG_sup_topica15_en.md"
+  "en": "IG_sup_topica15_en.md",
+  "core_cn": "IG_core_topica15_cn.md",
+  "core_en": "IG_core_topica15_en.md"
  },
  {
   "n": 16,
   "cn": "IG_sup_topica16_cn.md",
-  "en": "IG_sup_topica16_en.md"
+  "en": "IG_sup_topica16_en.md",
+  "core_cn": "IG_core_topica16_cn.md",
+  "core_en": "IG_core_topica16_en.md"
  },
  {
   "n": 17,
   "cn": "IG_sup_topica17_cn.md",
-  "en": "IG_sup_topica17_en.md"
+  "en": "IG_sup_topica17_en.md",
+  "core_cn": "IG_core_topica17_cn.md",
+  "core_en": "IG_core_topica17_en.md"
  },
  {
   "n": 18,
   "cn": "IG_sup_topica18_cn.md",
-  "en": "IG_sup_topica18_en.md"
+  "en": "IG_sup_topica18_en.md",
+  "core_cn": "IG_core_topica18_cn.md",
+  "core_en": "IG_core_topica18_en.md"
  },
  {
   "n": 19,
   "cn": "IG_sup_topica19_cn.md",
-  "en": "IG_sup_topica19_en.md"
+  "en": "IG_sup_topica19_en.md",
+  "core_cn": "IG_core_topica19_cn.md",
+  "core_en": "IG_core_topica19_en.md"
  },
  {
   "n": 20,
   "cn": "IG_sup_topica20_cn.md",
-  "en": "IG_sup_topica20_en.md"
+  "en": "IG_sup_topica20_en.md",
+  "core_cn": "IG_core_topica20_cn.md",
+  "core_en": "IG_core_topica20_en.md"
  },
  {
   "n": 21,
   "cn": "IG_sup_topica21_cn.md",
-  "en": "IG_sup_topica21_en.md"
+  "en": "IG_sup_topica21_en.md",
+  "core_cn": "IG_core_topica21_cn.md",
+  "core_en": "IG_core_topica21_en.md"
  }
 ]
