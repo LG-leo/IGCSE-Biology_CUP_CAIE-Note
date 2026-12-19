@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Stage the root note files into ``docs/`` for the MkDocs build.
 
-The notes live at the repository root (``IG_Topic1_CN.md`` … ``IG_topica21_en.md``) so that
+The notes live at the repository root (``IG_sup_Topic1_CN.md`` … ``IG_sup_topica21_en.md``) so that
 GitHub renders them directly.  MkDocs needs a single ``docs_dir``; this script
 
   1. copies every topic into ``docs/{cn,en}/topic<N>.md`` with unique front matter,

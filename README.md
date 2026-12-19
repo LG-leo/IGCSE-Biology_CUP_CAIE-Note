@@ -24,10 +24,10 @@ File names were assigned topic by topic over two years and are **not fully unifo
 
 | Topic | Chinese file | English file |
 |---|---|---|
-| 1–2 | `IG_Topic1_CN.md`, `IG_Topic2_CN.md` | `IG_Topic1_EN.md`, `IG_Topic2_EN.md` |
-| 3–9 | `IG_topic3_cn.md` … `IG_topic9_cn.md` | `IG_topic3_en.md` … `IG_topic9_en.md` |
-| 10 | `IG_topica10.cn.md` | `IG_topica10_2en.md` |
-| 11–21 | `IG_topica11_cn.md` … `IG_topica21_cn.md` | `IG_topica11_en.md` … `IG_topica21_en.md` |
+| 1–2 | `IG_sup_Topic1_CN.md`, `IG_sup_Topic2_CN.md` | `IG_sup_Topic1_EN.md`, `IG_sup_Topic2_EN.md` |
+| 3–9 | `IG_sup_topic3_cn.md` … `IG_sup_topic9_cn.md` | `IG_sup_topic3_en.md` … `IG_sup_topic9_en.md` |
+| 10 | `IG_sup_topica10.cn.md` | `IG_sup_topica10_2en.md` |
+| 11–21 | `IG_sup_topica11_cn.md` … `IG_sup_topica21_cn.md` | `IG_sup_topica11_en.md` … `IG_sup_topica21_en.md` |
 
 (`topica` is a long-standing typo in the file names; it is kept so that existing links do not break.)
 

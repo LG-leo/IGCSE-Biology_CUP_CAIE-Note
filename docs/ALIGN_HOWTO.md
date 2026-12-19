@@ -11,7 +11,7 @@ python3 -c "import json;d=json.load(open('tools/syllabus_structure.json'))['topi
 ## 1. 盘点现状
 
 ```bash
-grep -n '^#' IG_topic8_cn.md
+grep -n '^#' IG_sup_topic8_cn.md
 ```
 把每一行标题抄成一张两列表：`现有标题 -> 目标标题`。
 
@@ -29,7 +29,7 @@ grep -n '^#' IG_topic8_cn.md
 
 ```python
 import re, pathlib
-p = pathlib.Path("IG_topic8_cn.md"); L = p.read_text(encoding="utf-8").splitlines()
+p = pathlib.Path("IG_sup_topic8_cn.md"); L = p.read_text(encoding="utf-8").splitlines()
 def find(pre):
     return next(i for i, l in enumerate(L) if l.startswith(pre))
 i_a, i_b = find("## 8.3"), find("## 8.4")
@@ -60,7 +60,7 @@ python3 tools/check_preserved.py --verbose | grep -A8 'topic8'
 ## 6. 提交
 
 ```bash
-git add IG_topic8_cn.md IG_topic8_en.md
+git add IG_sup_topic8_cn.md IG_sup_topic8_en.md
 git commit -m "refactor(topic8): 按官方 8.1-8.4 重排章节骨架" -m "H2: 8 个自造 -> 4 个官方；正文行 +0/-0"
 ```
 
