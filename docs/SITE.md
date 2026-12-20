@@ -16,7 +16,8 @@
 | `hooks/hreflang.py` | 给中英同号同版本页面互发 `hreflang` 声明（`cn/topicN` ↔ `en/topicN`，`cn/core/topicN` ↔ `en/core/topicN`） |
 | `overrides/main.html` | 在 `<head>` 补 keywords / og 标签 |
 | `images/` | 笔记里的插图与 favicon（构建时复制到 `docs/assets/images/`） |
-| `docs/index.md` | 首页（21 个 Topic 直达卡片），由脚本生成 |
+| `docs/index.md` | 首页（Hero → 版本选择卡 → 中英合并的 21 行 Topic 表 → 资料链接），由脚本生成 |
+| `docs/stylesheets/extra.css` | 首页专用样式（`extra_css` 引入；全部用 Material CSS 变量，亮/暗色主题自适应） |
 | `docs/cn/`、`docs/en/`（含 `core/` 子目录）、`docs/assets/` | 生成产物，已 gitignore |
 | `site/` | `mkdocs build` 输出，已 gitignore |
 | `docs/ALIGN_*.md` | 仓库维护文档，`exclude_docs` 排除，不会进入站点 |

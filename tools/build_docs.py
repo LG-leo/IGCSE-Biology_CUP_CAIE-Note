@@ -268,22 +268,22 @@ def main() -> int:
 
 # --------------------------------------------------------------------------- index
 def write_index(pages: dict, extras: list) -> None:
+    """Landing page: hero -> pick an edition -> compact topic tables -> resources."""
     SITE = "IGCSE Biology 0610"
-    cn_cards, en_cards = [], []
+
+    rows = []
     for entry in TOPICS:
         n = entry["n"]
-        cn = pages[("sup", "cn", n)]
-        en = pages[("sup", "en", n)]
-        cn_cards.append(
-            "-   __Topic %d · %s__\n\n    ---\n\n    %s\n\n"
-            "    [Core 核心版](cn/core/topic%d.md){ .md-button } · [Extended 完整版](cn/topic%d.md){ .md-button } · [English](en/topic%d.md)\n"
-            % (n, cn["title"], summary_of(cn, "cn") or "—", n, n, n))
-        en_cards.append(
-            "-   __Topic %d · %s__\n\n    ---\n\n    %s\n\n"
-            "    [Core edition](en/core/topic%d.md){ .md-button } · [Extended edition](en/topic%d.md){ .md-button } · [中文](cn/topic%d.md)\n"
-            % (n, en["title"], summary_of(en, "en") or "—", n, n, n))
+        cn_title = pages[("sup", "cn", n)]["title"]
+        en_title = pages[("sup", "en", n)]["title"]
+        rows.append(
+            "| %d | **%s**<br><span class=\"topic-en\">%s</span> "
+            "| [中](cn/core/topic%d.md) [EN](en/core/topic%d.md) "
+            "| [中](cn/topic%d.md) [EN](en/topic%d.md) |"
+            % (n, cn_title, en_title, n, n, n, n))
+    topic_rows = "\n".join(rows)
 
-    CARD_DESC = {
+    EXTRA_DESC = {
         "syllabus.md": "21 个 Topic / 61 个小节的编号与标题，正文所有 `N.x` 都以它为准。",
         "question-types-p2-p4.md": "每章一张表：选择题怎么问、结构题要写出什么。",
         "qp-frequency.md": "2020–2025 真题统计：哪章常考、哪几章常一起考。",
@@ -292,79 +292,77 @@ def write_index(pages: dict, extras: list) -> None:
         "questions-t8-t14-t20-short.md": "同一范围的另一套练习：20 题 / 70 分。",
         "question-types-t8-t14-t20.md": "八个 Topic 的 P2/P4 题型速查，已标注超纲条目。",
     }
-    extra_cards = "\n".join(
-        "-   __%s__\n\n    ---\n\n    %s\n\n    [打开](extra/%s){{ .md-button }}\n"
-        % (title, CARD_DESC.get(rel, "补充资料。"), rel)
+    extra_items = "\n".join(
+        "- **[%s](extra/%s)** — %s" % (title, rel, EXTRA_DESC.get(rel, "补充资料。"))
         for rel, title in extras)
+
     body = f"""---
 title: "{SITE} 笔记 · 21 个 Topic 直达"
-description: "CAIE IGCSE Biology 0610 (2026–2028) 笔记：21 个 Topic，中英双语，Core 核心版（仅 Core，Paper 1/3）与 Extended 完整版（Core + Supplement，Paper 2/4）共 84 份文档，按考纲编号组织，点开即读。"
+description: "CAIE IGCSE Biology 0610 (2026–2028) 笔记：21 个 Topic，中英双语，Core 核心版（仅 Core，Paper 1/3）与 Extended 完整版（Core + Supplement，Paper 2/4）共 84 份文档。"
 hide:
   - navigation
   - toc
 ---
 
-# IGCSE Biology 0610 笔记
-
-**21 个 Topic · 2 个版本（Core 核心版 · Extended 完整版）· 84 份文档 · 中英双语 · 覆盖 2026–2028 考纲**
-
-[中文 Extended 完整版起点 :material-arrow-right:](cn/topic1.md){{ .md-button .md-button--primary }}
-[中文 Core 核心版起点](cn/core/topic1.md){{ .md-button }}
-[English Extended edition](en/topic1.md){{ .md-button }}
-[English Core edition](en/core/topic1.md){{ .md-button }}
-
-## 中文笔记 · 选一个 Topic 开始
-
-> **Core 核心版** = 仅 Core（Paper 1 / Paper 3） ｜ **Extended 完整版** = Core + Supplement（Paper 2 / Paper 4）
-
-<div class="grid cards" markdown>
-
-{chr(10).join(cn_cards)}
+<div class="hero">
+  <p class="hero-kicker">CAIE IGCSE Biology · 0610 · 2026–2028</p>
+  <h1 class="hero-title">IGCSE Biology 0610 笔记</h1>
+  <p class="hero-sub">21 个 Topic · 中英双语 · Core / Extended 双版本 · 共 84 份文档</p>
 </div>
 
-## English notes · pick a topic
+## 第一步 · 选你的考卷版本
 
-> **Core edition** = Core only (Paper 1 / Paper 3) ｜ **Extended edition** = Core + Supplement (Paper 2 / Paper 4)
-
-<div class="grid cards" markdown>
-
-{chr(10).join(en_cards)}
+<div class="edition-grid">
+  <div class="edition-card">
+    <span class="edition-badge">Paper 1 + Paper 3</span>
+    <h3 class="edition-title">Core 核心版</h3>
+    <p class="edition-meta">仅 Core · 只保留考纲 Core 内容</p>
+    <p class="edition-desc">删去 Supplement 与超纲段落，适合 Core 考生。</p>
+    <div class="edition-actions">
+      <a class="md-button md-button--primary" href="cn/core/topic1/">中文 · Core 版</a>
+      <a class="md-button" href="en/core/topic1/">English · Core edition</a>
+    </div>
+  </div>
+  <div class="edition-card edition-card--accent">
+    <span class="edition-badge">Paper 2 + Paper 4</span>
+    <h3 class="edition-title">Extended 完整版</h3>
+    <p class="edition-meta">Core + Supplement · 全收</p>
+    <p class="edition-desc">Core 与 Supplement 都在，适合 Extended 考生。</p>
+    <div class="edition-actions">
+      <a class="md-button md-button--primary" href="cn/topic1/">中文 · Extended 版</a>
+      <a class="md-button" href="en/topic1/">English · Extended edition</a>
+    </div>
+  </div>
 </div>
+
+<p class="edition-note">同一版本中英文内容一一对应；Core 版由 Extended 完整版裁剪而来，小节编号与附录结构一致（仅缺 8.4、17.2、17.3 三个仅 Supplement 的小节）。</p>
+
+## 第二步 · 按 Topic 直达
+
+<div class="topic-index" markdown>
+
+| # | Topic（中文 / English） | Core 核心版<br>Core only | Extended 完整版<br>Core + Supplement |
+| :-: | :-- | :-: | :-: |
+{topic_rows}
+
+</div>
+
+<p class="edition-note">点击「中」读中文笔记，点「EN」读对应英文笔记。</p>
 
 ## 考纲与资料
 
-<div class="grid cards" markdown>
+<div class="link-grid" markdown>
 
-{extra_cards}
+{extra_items}
+
 </div>
 
 ## 这套笔记怎么组织
 
-- **标题即考纲**：每份文档的二级标题就是官方小节号（`1.1` … `21.4`），21 个 Topic 共 61 个小节，
-  与 CAIE 0610（2026–2028）逐条对应——构建时会自动校验，编号漂了会直接报错。
-- **Core / Supplement 分级**：正文按考纲层级标注，`（Supplement）` 段落是 Paper 4 的常考区。
-- **考场视角**：每章带「考场陷阱」「Paper 2 / Paper 4 答题模板」和可背诵的标准定义。
-- **附录**：每个 Topic 末尾有「附录 A 考纲对照」把正文小节逐条映射回考纲条文号，
-  部分章节另有「附录 B 词汇表」。
-
-## 两个版本怎么选
-
-| 你的考卷 | 看哪一版（导航里的标签） |
-| --- | --- |
-| Core（Paper 1 + Paper 3） | **Core 核心版（仅 Core）** — 「中文笔记 → Core 核心版 · 仅 Core（Paper 1 / 3）」 / 「English Notes → Core Edition · Core only (Paper 1 & 3)」：只保留考纲 Core 内容 |
-| Extended（Paper 2 + Paper 4） | **Extended 完整版（Core + Supplement）** — 「中文笔记 → Extended 完整版 · Core + Supplement（Paper 2 / 4）」 / 「English Notes → Extended Edition · Core + Supplement (Paper 2 & 4)」：Core + Supplement 全收 |
-
-Core 版由 Extended 完整版裁剪而来：同一 Topic 的小节编号与附录结构一致，缺的只有官方仅列为 Supplement 的小节（8.4、17.2、17.3）。
-
-## 中文版和 English 版的关系
-
-| 你要什么 | 看哪一版 |
-| --- | --- |
-| 快速理解概念、背定义（母语） | 中文版，术语后附英文原词，考场上直接写英文 |
-| 习惯英文作答 / 练 Paper 4 表述 | English 版，措辞贴近 mark scheme |
-| 中英对照查漏 | 同一 Topic 两版内容一一对应，可以并排看 |
-
-两版同源同结构，不是翻译稿与草稿的关系：小节编号、附录、结论一致。
+- **标题即考纲**：每份文档的二级标题就是官方小节号（`1.1` … `21.4`），21 个 Topic 共 61 个小节，与 CAIE 0610（2026–2028）逐条对应——构建时自动校验，编号漂了直接报错。
+- **Core / Supplement 分级**：正文按考纲层级标注，`（Supplement）` 段落是 Paper 4 的常考区；Core 版已删去 Supplement。
+- **考场视角**：每章带「考场陷阱」「Paper 1/3 或 Paper 2/4 答题模板」和可背诵的标准定义。
+- **附录**：每章末尾「附录 A 考纲对照」把正文小节逐条映射回考纲条文号，部分章节另有「附录 B 词汇表」。
 
 ## 边界声明
 
@@ -373,7 +371,7 @@ Core 版由 Extended 完整版裁剪而来：同一 Topic 的小节编号与附�
 - 源码与考纲 PDF：[GitHub 仓库](https://github.com/LG-leo/IGCSE-Biology_CUP_CAIE-Note)。
 """
     (DOCS / "index.md").write_text(body, encoding="utf-8")
-    print("  wrote docs/index.md (%d + %d cards)" % (len(cn_cards), len(en_cards)))
+    print("  wrote docs/index.md (%d topic rows, CN+EN merged)" % len(TOPICS))
 
 
 # --------------------------------------------------------------------------- nav
