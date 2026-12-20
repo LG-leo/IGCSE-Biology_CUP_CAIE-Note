@@ -63,10 +63,10 @@ mkdocs serve                        # 本地预览 http://127.0.0.1:8000
 
 | 导航项 | 页面路径 | 线上 URL | 内容 |
 |---|---|---|---|
-| 中文笔记 → Core 核心版（只含 Core） | `docs/cn/core/topicN.md` | `/cn/core/topicN/` | 仅考纲 Core |
-| 中文笔记 → Supplement 完整版（Core + Supplement） | `docs/cn/topicN.md` | `/cn/topicN/` | Core + Supplement 全收 |
-| English Notes → Core Edition (Core only) | `docs/en/core/topicN.md` | `/en/core/topicN/` | Core only |
-| English Notes → Supplement Complete Edition | `docs/en/topicN.md` | `/en/topicN/` | Core + Supplement |
+| 中文笔记 → Core 核心版 · 仅 Core（Paper 1 / 3） | `docs/cn/core/topicN.md` | `/cn/core/topicN/` | 仅考纲 Core |
+| 中文笔记 → Extended 完整版 · Core + Supplement（Paper 2 / 4） | `docs/cn/topicN.md` | `/cn/topicN/` | Core + Supplement 全收 |
+| English Notes → Core Edition · Core only (Paper 1 & 3) | `docs/en/core/topicN.md` | `/en/core/topicN/` | Core only |
+| English Notes → Extended Edition · Core + Supplement (Paper 2 & 4) | `docs/en/topicN.md` | `/en/topicN/` | Core + Supplement |
 
 - sup 版 URL 与改造前完全一致（`/cn/topicN/`、`/en/topicN/`），旧链接不失效；core 版新增在 `/core/` 子路径下。
 - **结构校验**：sup 版必须命中官方 61 个小节（缺一即失败）；core 版允许缺 `CORE_MISSING_OK = {8.4, 17.2, 17.3}`（官方仅列为 Supplement 的小节），其余小节缺一即失败。

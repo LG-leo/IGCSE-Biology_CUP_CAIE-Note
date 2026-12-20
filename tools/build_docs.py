@@ -48,7 +48,7 @@ IMG_MAP = {
 }
 
 # 两个版本，四个页面组：
-#   sup  = Core + Supplement 完整版 → docs/{cn,en}/topicN.md
+#   sup  = Extended 完整版 (Core + Supplement) → docs/{cn,en}/topicN.md
 #   core = 仅 Core 版             → docs/{cn,en}/core/topicN.md
 # (edition key, topics.json 字段前缀, docs 下的子目录前缀)
 EDITIONS = [
@@ -238,10 +238,12 @@ def main() -> int:
                 parsed = pages[(edition, lang, n)]
                 desc = summary_of(parsed, lang)
                 if edition == "core":
-                    desc = ("Core 版（仅 Core）：" if lang == "cn" else "Core edition (Core only): ") + desc
+                    desc = ("Core 核心版（仅 Core）：" if lang == "cn" else "Core edition (Core only): ") + desc
+                else:
+                    desc = ("Extended 完整版（Core + Supplement）：" if lang == "cn"
+                            else "Extended edition (Core + Supplement): ") + desc
                 title = "%s · Topic %d" % (parsed["title"], n)
-                if edition == "core":
-                    title += " (Core)"
+                title += " (Core)" if edition == "core" else " (Core + Supplement)"
                 rel = Path(lang) / subdir / ("topic%d.md" % n)
                 stage(DOCS / rel, title, desc or parsed["title"], parsed["body"])
                 print("  staged %-26s -> docs/%s" % (entry[key], rel.as_posix()))
@@ -274,11 +276,11 @@ def write_index(pages: dict, extras: list) -> None:
         en = pages[("sup", "en", n)]
         cn_cards.append(
             "-   __Topic %d · %s__\n\n    ---\n\n    %s\n\n"
-            "    [Core 核心版](cn/core/topic%d.md){ .md-button } · [完整版 (Core + Supplement)](cn/topic%d.md){ .md-button } · [English](en/topic%d.md)\n"
+            "    [Core 核心版](cn/core/topic%d.md){ .md-button } · [Extended 完整版](cn/topic%d.md){ .md-button } · [English](en/topic%d.md)\n"
             % (n, cn["title"], summary_of(cn, "cn") or "—", n, n, n))
         en_cards.append(
             "-   __Topic %d · %s__\n\n    ---\n\n    %s\n\n"
-            "    [Core edition](en/core/topic%d.md){ .md-button } · [Complete edition (Core + Supplement)](en/topic%d.md){ .md-button } · [中文](cn/topic%d.md)\n"
+            "    [Core edition](en/core/topic%d.md){ .md-button } · [Extended edition](en/topic%d.md){ .md-button } · [中文](cn/topic%d.md)\n"
             % (n, en["title"], summary_of(en, "en") or "—", n, n, n))
 
     CARD_DESC = {
@@ -296,7 +298,7 @@ def write_index(pages: dict, extras: list) -> None:
         for rel, title in extras)
     body = f"""---
 title: "{SITE} 笔记 · 21 个 Topic 直达"
-description: "CAIE IGCSE Biology 0610 (2026–2028) 笔记：21 个 Topic，中英双语，Core 核心版与 Core+Supplement 完整版两个版本共 84 份文档，按考纲编号组织，点开即读。"
+description: "CAIE IGCSE Biology 0610 (2026–2028) 笔记：21 个 Topic，中英双语，Core 核心版（仅 Core，Paper 1/3）与 Extended 完整版（Core + Supplement，Paper 2/4）共 84 份文档，按考纲编号组织，点开即读。"
 hide:
   - navigation
   - toc
@@ -304,14 +306,16 @@ hide:
 
 # IGCSE Biology 0610 笔记
 
-**21 个 Topic · 2 个版本（Core 核心版 / Core + Supplement 完整版）· 84 份文档 · 中英双语 · 覆盖 2026–2028 考纲**
+**21 个 Topic · 2 个版本（Core 核心版 · Extended 完整版）· 84 份文档 · 中英双语 · 覆盖 2026–2028 考纲**
 
-[中文完整版起点 :material-arrow-right:](cn/topic1.md){{ .md-button .md-button--primary }}
-[中文 Core 版起点](cn/core/topic1.md){{ .md-button }}
-[English complete edition](en/topic1.md){{ .md-button }}
+[中文 Extended 完整版起点 :material-arrow-right:](cn/topic1.md){{ .md-button .md-button--primary }}
+[中文 Core 核心版起点](cn/core/topic1.md){{ .md-button }}
+[English Extended edition](en/topic1.md){{ .md-button }}
 [English Core edition](en/core/topic1.md){{ .md-button }}
 
 ## 中文笔记 · 选一个 Topic 开始
+
+> **Core 核心版** = 仅 Core（Paper 1 / Paper 3） ｜ **Extended 完整版** = Core + Supplement（Paper 2 / Paper 4）
 
 <div class="grid cards" markdown>
 
@@ -319,6 +323,8 @@ hide:
 </div>
 
 ## English notes · pick a topic
+
+> **Core edition** = Core only (Paper 1 / Paper 3) ｜ **Extended edition** = Core + Supplement (Paper 2 / Paper 4)
 
 <div class="grid cards" markdown>
 
@@ -343,12 +349,12 @@ hide:
 
 ## 两个版本怎么选
 
-| 你的考卷 | 看哪一版 |
+| 你的考卷 | 看哪一版（导航里的标签） |
 | --- | --- |
-| Core（Paper 1 + Paper 3） | **Core 核心版**（导航里的「Core 核心版 / Core Edition」）：只保留考纲 Core 内容 |
-| Extended（Paper 2 + Paper 4） | **完整版**（导航里的「Supplement 完整版 / Supplement Complete Edition」）：Core + Supplement 全收 |
+| Core（Paper 1 + Paper 3） | **Core 核心版（仅 Core）** — 「中文笔记 → Core 核心版 · 仅 Core（Paper 1 / 3）」 / 「English Notes → Core Edition · Core only (Paper 1 & 3)」：只保留考纲 Core 内容 |
+| Extended（Paper 2 + Paper 4） | **Extended 完整版（Core + Supplement）** — 「中文笔记 → Extended 完整版 · Core + Supplement（Paper 2 / 4）」 / 「English Notes → Extended Edition · Core + Supplement (Paper 2 & 4)」：Core + Supplement 全收 |
 
-Core 版由完整版裁剪而来：同一 Topic 的小节编号与附录结构一致，缺的只有官方仅列为 Supplement 的小节（8.4、17.2、17.3）。
+Core 版由 Extended 完整版裁剪而来：同一 Topic 的小节编号与附录结构一致，缺的只有官方仅列为 Supplement 的小节（8.4、17.2、17.3）。
 
 ## 中文版和 English 版的关系
 
@@ -373,12 +379,12 @@ Core 版由完整版裁剪而来：同一 Topic 的小节编号与附录结构�
 # --------------------------------------------------------------------------- nav
 NAV_GROUPS = [
     ("cn", "中文笔记 (Chinese)", [
-        ("core", "Core 核心版（只含 Core）"),
-        ("sup", "Supplement 完整版（Core + Supplement）"),
+        ("core", "Core 核心版 · 仅 Core（Paper 1 / 3）"),
+        ("sup", "Extended 完整版 · Core + Supplement（Paper 2 / 4）"),
     ]),
     ("en", "English Notes", [
-        ("core", "Core Edition (Core only)"),
-        ("sup", "Supplement Complete Edition (Core + Supplement)"),
+        ("core", "Core Edition · Core only (Paper 1 & 3)"),
+        ("sup", "Extended Edition · Core + Supplement (Paper 2 & 4)"),
     ]),
 ]
 
@@ -390,7 +396,7 @@ def write_nav(pages: dict, extras: list) -> None:
         lines.append("  - %s:" % label)
         for edition, sublabel in editions:
             subdir = "core/" if edition == "core" else ""
-            lines.append("    - %s:" % sublabel)
+            lines.append('    - "%s":' % sublabel.replace('"', "'"))
             for entry in TOPICS:
                 n = entry["n"]
                 title = pages[(edition, lang, n)]["title"]

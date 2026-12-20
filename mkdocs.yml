@@ -82,7 +82,7 @@ plugins:
 nav:
   - 首页 / Home: index.md
   - 中文笔记 (Chinese):
-    - Core 核心版（只含 Core）:
+    - "Core 核心版 · 仅 Core（Paper 1 / 3）":
       - "Topic 1 · 生物的特征与分类": cn/core/topic1.md
       - "Topic 2 · 生物体的组成": cn/core/topic2.md
       - "Topic 3 · 物质进出细胞": cn/core/topic3.md
@@ -104,7 +104,7 @@ nav:
       - "Topic 19 · 生物与环境": cn/core/topic19.md
       - "Topic 20 · 人类对生态系统的影响": cn/core/topic20.md
       - "Topic 21 · 生物技术与遗传改造": cn/core/topic21.md
-    - Supplement 完整版（Core + Supplement）:
+    - "Extended 完整版 · Core + Supplement（Paper 2 / 4）":
       - "Topic 1 · 生物的特征与分类": cn/topic1.md
       - "Topic 2 · 生物体的组成": cn/topic2.md
       - "Topic 3 · 物质进出细胞": cn/topic3.md
@@ -127,7 +127,7 @@ nav:
       - "Topic 20 · 人类对生态系统的影响": cn/topic20.md
       - "Topic 21 · 生物技术与遗传改造": cn/topic21.md
   - English Notes:
-    - Core Edition (Core only):
+    - "Core Edition · Core only (Paper 1 & 3)":
       - "Topic 1 · Characteristics and classification of living organisms": en/core/topic1.md
       - "Topic 2 · Organisation of the organism": en/core/topic2.md
       - "Topic 3 · Movement into and out of cells": en/core/topic3.md
@@ -149,7 +149,7 @@ nav:
       - "Topic 19 · Organisms and their environment": en/core/topic19.md
       - "Topic 20 · Human influences on ecosystems": en/core/topic20.md
       - "Topic 21 · Biotechnology and genetic modification": en/core/topic21.md
-    - Supplement Complete Edition (Core + Supplement):
+    - "Extended Edition · Core + Supplement (Paper 2 & 4)":
       - "Topic 1 · Characteristics and classification of living organisms": en/topic1.md
       - "Topic 2 · Organisation of the organism": en/topic2.md
       - "Topic 3 · Movement into and out of cells": en/topic3.md

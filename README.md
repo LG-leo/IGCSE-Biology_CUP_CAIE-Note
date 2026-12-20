@@ -21,7 +21,7 @@ Content is provided in **two languages (Chinese / English) × two editions**:
 - **`IG_sup_*` — complete edition (Core + Supplement)**: the full notes for the Extended syllabus (Papers 2 & 4).
 - **`IG_core_*` — Core-only edition**: the same notes pruned to Core content, for the Core syllabus (Papers 1 & 3).
 
-Every topic file follows the official syllabus section numbering exactly (`N.x` at heading level 2). It is suitable for self‑study, revision, or classroom support. Both editions are on the [website](https://lg-leo.github.io/IGCSE-Biology_CUP_CAIE-Note/): the Core edition lives under `cn/core/…` and `en/core/…`.
+Every topic file follows the official syllabus section numbering exactly (`N.x` at heading level 2). It is suitable for self‑study, revision, or classroom support. Both editions are on the [website](https://lg-leo.github.io/IGCSE-Biology_CUP_CAIE-Note/), clearly separated in the sidebar — **中文笔记 (Chinese)** → `Core 核心版 · 仅 Core（Paper 1 / 3）` / `Extended 完整版 · Core + Supplement（Paper 2 / 4）`; **English Notes** → `Core Edition · Core only` / `Extended Edition · Core + Supplement`. The Core edition lives under `cn/core/…` and `en/core/…`.
 
 ### File naming
 
