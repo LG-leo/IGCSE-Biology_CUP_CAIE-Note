@@ -118,6 +118,7 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 - **Principle**. Respiring yeast can reduce blue methylene blue to a colourless form. A shorter time to the same colour endpoint indicates greater activity under comparable conditions.
 - **Comparing temperature groups**. Use a different set temperature for each group. Keep that temperature constant during each run and its repeats. Use the same amounts and concentrations of yeast, glucose solution and dye, comparable exposure to oxygen, and the same start rule, visual background and endpoint. Record the time `t` in seconds.
 - **Interpreting the result**. With equal amounts of dye and the same endpoint, `1/t` (s⁻¹) is a **relative rate indicator**. The shorter the measured time, the higher the indicator. A comparison tube with boiled and cooled yeast helps check whether colour change depends on living yeast.
+
 ---
 
 ## 12.2 Aerobic respiration
@@ -206,7 +207,7 @@ The following comparison table is essential for clearly distinguishing between t
 | **Site in these examples** | **Mainly in the mitochondria** in animal, plant and fungal cells | **Cytoplasm** | **Cytoplasm** |
 | **Degree of breakdown** | **Complete** | **Incomplete** | **Incomplete** |
 | **End products** | Carbon dioxide + water | **Lactic acid** | **Ethanol + carbon dioxide** |
-| **Gas change per glucose** | uses **6 O₂**, releases **6 CO₂** (see 12.1.3.4) | uses no O₂ and produces **no gas** in this reaction | uses no O₂, releases **2 CO₂** |
+| **Gas change** | uses O₂ and releases an **equal volume** of CO₂ (net gas change ≈ 0 – see 12.1.3.4) | uses no O₂ and produces **no gas** in this reaction | uses no O₂ and releases **CO₂** |
 | **Energy released per glucose molecule** | **Much (complete breakdown)** | **Little (incomplete)** | **Little (incomplete)** |
 | **Effect on organism** | Sustains energy supply when oxygen is available | Helps meet energy demand during intense exercise and adds lactic acid to the muscles and blood | Supplies energy without using oxygen. Accumulated ethanol can inhibit yeast. |
 | **Typical situation** | Normal resting state, sustained exercise | Short bursts of intense exercise (e.g. sprinting, weightlifting) | Anaerobic fermentation environments (e.g. brewing, bread making)|

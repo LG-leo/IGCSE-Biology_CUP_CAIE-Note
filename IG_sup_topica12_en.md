@@ -116,6 +116,7 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 - **Principle**. Respiring yeast can reduce blue methylene blue to a colourless form. A shorter time to the same colour endpoint indicates greater activity under comparable conditions.
 - **Comparing temperature groups**. Use a different set temperature for each group. Keep that temperature constant during each run and its repeats. Use the same amounts and concentrations of yeast, glucose solution and dye, comparable exposure to oxygen, and the same start rule, visual background and endpoint. Record the time `t` in seconds.
 - **Interpreting the result**. With equal amounts of dye and the same endpoint, `1/t` (s⁻¹) is a **relative rate indicator**. The shorter the measured time, the higher the indicator. A comparison tube with boiled and cooled yeast helps check whether colour change depends on living yeast.
+
 ---
 
 ## 12.2 Aerobic respiration
@@ -172,6 +173,7 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 ### 12.3.2 Scenario 1: Anaerobic respiration in human muscles
 
 - **During vigorous exercise**, muscles need energy faster than aerobic respiration alone can supply it. **Anaerobic respiration contributes extra energy while aerobic respiration continues**. Lactic acid from anaerobic respiration builds up in the muscles and blood.
+- **Consequences of lactic acid (Supplement 6)**: lactic acid is acidic, so as it accumulates the local **pH falls**. The lower pH inhibits many enzymes in the muscle cells, so the muscle produces less force and becomes sore, weak and fatigued. Vigorous exercise that depends on anaerobic respiration can therefore be sustained for only a **very short time**. 0610/41 M/J/23 Q6(a) uses a graph of muscle pH falling from about 7.07 to 6.55 during vigorous exercise.
 - **Word equation**:
 
   **glucose → lactic acid**

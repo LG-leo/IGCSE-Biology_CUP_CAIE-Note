@@ -108,7 +108,7 @@ The ATP produced by respiration is used in the following seven essential energy�
 
 **12.1.2.7 Maintenance of a constant body temperature**
 
-- Mammals and birds are **endotherms**. A significant proportion of the energy released by respiration in organs such as muscles and the liver is given off as heat.
+- In mammals and birds, a significant proportion of the energy released by respiration in organs such as muscles and the liver is given off as heat.
 
 > **0610 用词 / 0610 wording**：考纲要的是 *maintenance of a constant body temperature*（insulation / sweating / shivering / vasodilation），**endotherm / endothermic** 一词考纲与 36 份 P4 卷都未出现。/ The syllabus asks for maintenance of a constant body temperature; the word endotherm is not used there or in the 36 Paper 4 papers (2020–2025).
 
@@ -187,19 +187,18 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 - **Materials**: yeast suspension + glucose solution (substrate).
 - **Independent variable**: water-bath temperature (e.g. 20 °C, 30 °C, 40 °C, 50 °C, 60 °C).
 - **Dependent variable**: the rate of CO₂ production, measured as the change in gas volume per unit time with a gas syringe. Bubbles per minute give an estimate if bubble sizes are similar.
-- **Controlled variables**: concentration and volume of yeast suspension, concentration and volume of glucose, reaction time, pH.
-- **Control**: yeast that has been boiled and cooled (enzymes denatured) – expect almost no bubbles.
+- **Controlled variables**: concentration and volume of yeast suspension and glucose solution, pH, oxygen access, and the interval over which gas is collected.
+- **Controls depend on the question**. Boiled and cooled yeast provides a comparison for gas production that depends on living yeast. For a test of the effect of added sugar, use the same amount of living yeast in an equal volume of water for the comparison. 0610/42 M/J/24 Q1(c) used that second comparison at a fixed temperature. In a temperature comparison, keep the amount of sugar the same across temperature groups.
 
 **Expected results and explanation**
-- Rising temperature → faster molecular movement → more frequent enzyme–substrate collisions → rate **increases**.
-- The rate peaks at the **optimum temperature** (about 35–40 °C for yeast).
-- Above the optimum the rate **falls sharply**: high temperature **denatures** the enzyme, the active site changes shape and the substrate no longer fits – this is **irreversible**.
-- The curve is therefore **bell-shaped (rise then fall)**, not a continuous rise.
+- **Below the optimum**, rising temperature makes molecules move faster. Enzymes and substrates collide more often, so the respiration rate rises.
+- The rate peaks at the **optimum temperature**. Use the measured data to estimate that temperature for the yeast and conditions tested.
+- At sufficiently high temperatures, enzymes **denature**. Their active sites change shape and fewer successful enzyme–substrate complexes form, so the rate falls. A range of temperatures that spans the optimum can show both a rise and a fall.
 
 **Mark-scheme points**
-1. State the mechanism – temperature affects **enzyme activity**. "Hotter means faster" alone scores nothing.
-2. After the optimum, use the word **denaturation**; do not say the enzyme is "killed".
-3. "Why use the same volume of yeast suspension each time?" → to keep the **amount of enzyme** the same.
+1. Link a rise or fall in the rate to changes in **enzyme activity**.
+2. At sufficiently high temperatures, **denaturation** changes the shape of the enzyme's active site.
+3. Equal volumes of the same yeast suspension give each group a similar starting amount of yeast and enzyme.
 
 **12.1.3.1 Set-up: limiting oxygen entry and testing for CO₂**
 
@@ -211,19 +210,19 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 **12.1.3.2 Equilibration and replicates: reach the set temperature first, then time; 3 repeats per temperature**
 
 - **Equilibrate before timing**: bring the yeast suspension and glucose solution separately to the set water-bath temperature. Mix them, keep the vessel in the bath and start timing as soon as they are mixed.
-- **Repeat each temperature 3 times and average**: run **3 parallel set-ups** (3 repeats) at every temperature and plot/compare the **mean**. Purpose: to reduce **random error** and stop a single outlier (leaking seal, coalescing bubbles) from ruining the whole curve.
-- If one repeat is far from the other two, **find the cause and repeat the run** – do not simply delete the data that "looks wrong".
+- **Repeat each temperature 3 times and average**. Compare the mean rates to reduce the effect of random variation. Investigate an anomalous measurement, such as one from a leaking seal, and repeat the run if needed.
 
 **12.1.3.3 Units of rate (a very common mark-losing point)**
 
 - A rate must be written as **a number plus a unit**, e.g. **2.5 cm³ min⁻¹** (2.5 cubic centimetres per minute) or **18 bubbles min⁻¹**.
-- **Mark-losing point: writing m instead of min.** `min` is minutes; `m` is metres – `cm³ m⁻¹` is not a rate at all in dimensional terms, and this kind of unit error scores no unit mark in Paper 4/6.
+- Write **cm³ min⁻¹** for cubic centimetres per minute. The symbol `m` means metres.
 - If the question asks for "per second", remember **1 min⁻¹ = 1/60 s⁻¹** (you must **divide** by 60, not multiply).
 
-**Past-paper example (0610/42 May/June 2024, Q1(c)(i)–(ii))**: the gas syringe readings in Fig. 1.2 are **11 cm³ at 10 min** and **19 cm³ at 15 min**.
+**Past-paper example (0610/42 M/J/24 Q1(c)(i)–(iii))**. The gas syringe readings in Fig. 1.2 are **11 cm³ at 10 min** and **19 cm³ at 15 min**.
 
 - Mean CO₂ production rate = (19 − 11) ÷ (15 − 10) = **1.6 cm³ min⁻¹**.
 - Q1(c)(i) awards three marks for the graph readings, calculation and unit. Q1(c)(ii) accepts preventing oxygen entry or allowing CO₂ to escape.
+- A horizontal part of the cumulative CO₂ curve means the volume no longer increases and the measured production rate is near zero. For Q1(c)(iii), the mark scheme gives **all the sugar has been used up** and also accepts that **the alcohol produced is toxic to the yeast**. The graph shows that production has levelled off. The suggested reasons explain that observation.
 
 **12.1.3.4 Methodological warning: net gas change ≈ 0 under aerobic conditions**
 
@@ -234,13 +233,12 @@ Both aerobic and anaerobic respiration in yeast are enzyme-controlled, so **temp
 
 **12.1.3.5 Methylene blue decolourisation time**
 
-Bubble counting only works for the **gas-producing** anaerobic respiration of yeast. When no gas is produced (or when you want to measure how intense respiration is in another system), **methylene blue** is used as the indicator: respiration **reduces** it and it changes from **blue to colourless**.
+> 12.1 Core 2 requires a temperature investigation in yeast. The method can be chosen for the apparatus and data in the question.
 
-- **Principle (why it works as an indicator)**: respiration removes hydrogen from the substrate and passes it to **dehydrogenase enzymes**, which pass it on to methylene blue; the reduced dye is colourless. So **the shorter the time taken to decolourise, the more dehydrogenation per unit time, i.e. the faster the respiration** (decolourisation time is the **reciprocal** of rate). (Beyond syllabus: the name of the dehydrogenase and the chemistry of the colourless reduced dye are not required – you only need "faster decolourisation = faster respiration".)
-- **Method**: at **one fixed temperature**, take **equal volumes of the same concentration** of yeast suspension plus an equal volume of glucose solution, add **an equal volume of the same concentration** of methylene blue, mix and start the clock immediately; view against white paper or a colour chart and record the **time (s) for the blue colour to disappear completely**.
-- **Variables**: independent variable = temperature (or substrate concentration, or yeast concentration); dependent variable = decolourisation time (s) – convert to a rate by using **1/t** or **1000/t**; controlled variables = concentrations and volumes of suspension and dye, total volume, tube diameter and viewing background, and the person deciding when "colourless" has been reached.
-- **Control**: yeast that has been **boiled and cooled** (enzymes denatured) → decolourises very slowly or not at all. If the boiled tube also decolourises quickly, the dye is being reduced by something other than enzymes and the results are unusable.
-- **Common error**: plotting "decolourisation time" as if it were the rate gives an **upside-down** curve (time is shortest at the optimum temperature). Time is not a rate, so report rates as a reciprocal with the unit **s⁻¹**.
+- **Principle**. Respiring yeast can reduce blue methylene blue to a colourless form. A shorter time to the same colour endpoint indicates greater activity under comparable conditions.
+- **Comparing temperature groups**. Use a different set temperature for each group. Keep that temperature constant during each run and its repeats. Use the same amounts and concentrations of yeast, glucose solution and dye, comparable exposure to oxygen, and the same start rule, visual background and endpoint. Record the time `t` in seconds.
+- **Interpreting the result**. With equal amounts of dye and the same endpoint, `1/t` (s⁻¹) is a **relative rate indicator**. The shorter the measured time, the higher the indicator. A comparison tube with boiled and cooled yeast helps check whether colour change depends on living yeast.
+
 ---
 
 </details>
@@ -368,6 +366,7 @@ Bubble counting only works for the **gas-producing** anaerobic respiration of ye
 ### 12.3.2 场景一：人体肌肉中的无氧呼吸 (Scenario 1: Anaerobic respiration in human muscles)
 
 - **剧烈运动时**，单靠有氧呼吸供能的速率跟不上肌肉收缩的需要。此时**有氧呼吸仍在进行，无氧呼吸同时补充供能**。无氧呼吸产生的乳酸可在肌肉和血液中积累。
+- **乳酸的后果（Supplement 6）**：乳酸呈酸性，在肌肉和血液中积累会使局部 **pH 下降**。pH 降低会抑制肌肉细胞内多种酶的活性，肌肉产力下降，出现酸痛、无力与疲劳；因此依赖无氧呼吸的剧烈运动只能维持很短时间。0610/41 M/J/23 Q6(a) 即以「剧烈运动期间肌肉 pH 下降」为题干（读图写出由约 7.07 降到 6.55）。
 - **反应方程式（文字）** ：
 
   **glucose → lactic acid**
@@ -387,9 +386,9 @@ Bubble counting only works for the **gas-producing** anaerobic respiration of ye
   (energy released is stated in a separate sentence; it does not go into the equation)
 
 - **Physiological effects of lactic acid**:
-  - Lactic acid is an acidic substance. When it accumulates rapidly in the muscles and blood, it lowers the intracellular pH.
-  - The low pH inhibits the activity of many enzymes in the muscle cells. As for contraction itself, the extra **H⁺ ions compete with Ca²⁺ for binding sites on the contractile proteins**, so fewer cross-bridges form per unit time → less force and slower contraction (Beyond syllabus: the H⁺/Ca²⁺ competition for troponin is an A-Level detail; for 0610 it is enough to say "H⁺ interferes with the interaction of the contractile proteins, so the muscle generates less force"). The result is **soreness**, **weakness** and finally **fatigue**.
-  - Because lactic acid accumulation quickly impairs muscle function, vigorous exercise that depends on anaerobic respiration can only be sustained for a **very short time** (usually no more than one or two minutes).
+  - Lactic acid is an acidic substance. When it accumulates in the muscles and blood, it lowers the local **pH** (0610/41 M/J/23 Q6(a) uses a graph of muscle pH falling from about 7.07 to 6.55 during vigorous exercise).
+  - The low pH inhibits many enzymes in the muscle cells, so the muscle produces less force. The result is **soreness**, **weakness** and finally **fatigue**.
+  - Because lactic acid accumulation quickly impairs muscle function, vigorous exercise that depends on anaerobic respiration can only be sustained for a **very short time**.
 
 </details>
 
@@ -548,7 +547,7 @@ The following comparison table is essential for clearly distinguishing between t
 2. **Paper 4 (理论题)**：按评分标准写出**关键词链**，用 "explain" 时给出**原因 → 结果**因果链；每一条得分点单独成句，不要几个要点挤一句。
 3. **主动回忆**：遮住答题关键词，只看真题关键词，尝试说出完整答案，再对照核对。
 4. **实验重点**：Topic 12常结合酵母实验出题 (温度对呼吸速率的影响、CO₂产量/亚甲基蓝褪色时间测量)。熟悉实验设计、变量控制 (温度、pH、浓度、体积)、结果解释和安全注意事项 (水浴锅烫伤风险)。
-5. **跨 Topic 联系**：Topic 12常与 **Topic 9 (Transport in animals)**、**Topic 11 (Gas exchange)**、**Topic 14 (Coordination and response)** 结合出题 (运动时心率/呼吸率变化、氧气运输、肾上腺素作用)。
+5. **跨 Topic 联系**：按本仓库对 36 份 Paper 4 卷的实测（见文档《Paper 4 主题出现率实测（36 卷）》），含 Topic 12 的 11 份卷子里有 **9 份同卷也考 Topic 7（人类营养／消化酶）**，是本章最强的同卷搭配；其次是 Topic 14、Topic 20、Topic 21（各 6/11）。而 Topic 9（运输）、Topic 11（气体交换）虽然在知识点上直接相连（运动时心率/呼吸率、氧气运输、氧债），**实测同卷各只有 1/11**——知识点相连不等于卷面同考。
 
 ---
 
