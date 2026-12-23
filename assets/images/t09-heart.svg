@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Heart structure practice</title>
+  <desc id="desc">Front-view cutaway with leader lines A to K. The right side of the heart appears on the left of the diagram.</desc>
+  <rect width="600" height="420" rx="16" fill="#fff"/>
+  <g stroke="#6b3744" stroke-width="3" stroke-linejoin="round">
+    <path d="M277 144 C219 107 171 139 176 211 C180 276 226 316 305 376 C317 385 335 388 351 376 C411 340 458 274 456 207 C455 143 407 116 356 145 C328 161 305 158 277 144Z" fill="#e5a6ac"/>
+    <path d="M319 238 L319 91 C319 63 336 46 361 46 C387 46 404 65 404 89 L404 109 H378 V88 C378 77 371 70 361 70 C352 70 346 78 346 91 V238Z" fill="#f6bbc0"/>
+    <path d="M409 150 H472 V171 H409 M410 181 H465 V202 H410" fill="#f6bbc0"/>
+    <path d="M183 47 H211 V162 H183Z M178 202 H205 V302 H178Z" fill="#b4d9e9" stroke="#315d74"/>
+    <path d="M289 238 V112 H237 V89 H302 C310 89 318 96 318 104 V238Z" fill="#b4d9e9" stroke="#315d74"/>
+    <path d="M192 152 C206 134 241 143 264 156 C283 168 285 192 267 217 L218 231 C197 219 183 179 192 152Z" fill="#d8edf4" stroke="#315d74"/>
+    <path d="M214 237 C232 220 258 222 285 231 L302 230 C300 273 305 319 320 361 C265 328 229 285 214 237Z" fill="#d8edf4" stroke="#315d74"/>
+    <path d="M348 156 C373 139 418 139 437 159 C451 172 441 205 424 220 L361 223 C343 206 337 175 348 156Z" fill="#fce4e5"/>
+    <path d="M332 217 C353 230 384 226 413 232 C421 277 389 332 345 363 C332 343 319 281 320 247 C320 234 326 227 332 217Z" fill="#fce4e5"/>
+    <path d="M223 222 L239 232 L249 225 L262 233 L273 220 M355 219 L373 231 L385 224 L405 233 L423 220" fill="none" stroke="#29485a" stroke-width="4"/>
+    <path d="M289 200 Q296 211 303 202 Q310 211 318 200 M319 180 Q326 191 333 182 Q339 191 346 180" fill="none" stroke="#29485a" stroke-width="4"/>
+    <path d="M350 116 C373 124 399 147 426 188 C440 210 445 237 431 259 L418 277 M438 241 Q423 235 413 246" fill="none" stroke="#a91f43" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <g stroke="#294857" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 168 H129 L210 178 M66 284 H151 L248 280 M534 153 H494 L393 161 M534 347 H455 L363 328 M278 394 L322 349 M66 220 H140 L239 232 M150 118 H206 L303 202 M534 253 H480 L432 253 M534 302 H472 L414 302 M534 218 H460 L386 224 M435 37 H420 L333 182"/>
+  </g>
+  <g fill="#294857">
+    <circle cx="210" cy="178" r="2.7"/><circle cx="248" cy="280" r="2.7"/><circle cx="393" cy="161" r="2.7"/><circle cx="363" cy="328" r="2.7"/>
+    <circle cx="322" cy="349" r="2.7"/><circle cx="239" cy="232" r="2.7"/><circle cx="303" cy="202" r="2.7"/><circle cx="432" cy="253" r="2.7"/>
+    <circle cx="414" cy="302" r="2.7"/><circle cx="386" cy="224" r="2.7"/><circle cx="333" cy="182" r="2.7"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#182f3b" text-anchor="middle">
+    <text x="52" y="174">A</text><text x="52" y="290">B</text><text x="548" y="159">C</text><text x="548" y="353">D</text>
+    <text x="267" y="406">E</text><text x="52" y="226">F</text><text x="137" y="124">G</text><text x="548" y="259">H</text>
+    <text x="548" y="308">I</text><text x="548" y="224">J</text><text x="446" y="43">K</text>
+  </g>
+</svg>

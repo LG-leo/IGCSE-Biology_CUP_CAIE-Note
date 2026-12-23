@@ -1,0 +1,274 @@
+/* ==========================================================================
+   Landing page (docs/index.md) — hero, edition picker, compact topic index
+   Uses Material CSS variables so light / dark schemes both work.
+   Selectors are prefixed with .md-typeset to outrank Material's own rules.
+   ========================================================================== */
+
+/* ---- hero ---------------------------------------------------------------- */
+.md-typeset .hero {
+  margin: 0.8rem 0 2rem;
+  padding: 2.4rem 1.6rem 2.2rem;
+  text-align: center;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.9rem;
+  background: var(--md-code-bg-color);
+  background:
+    radial-gradient(ellipse 75% 130% at 50% -25%,
+      color-mix(in srgb, var(--md-primary-fg-color) 22%, transparent), transparent 72%),
+    var(--md-code-bg-color);
+}
+
+.md-typeset .hero p {
+  margin: 0;
+}
+
+.md-typeset .hero-kicker {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset .hero-title {
+  margin: 0.55rem 0 0.5rem;
+  font-size: 2.05rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .hero-sub {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--md-default-fg-color--light);
+}
+
+@media screen and (max-width: 600px) {
+  .md-typeset .hero {
+    padding: 1.7rem 1rem 1.5rem;
+  }
+  .md-typeset .hero-title {
+    font-size: 1.5rem;
+  }
+}
+
+/* ---- edition picker ------------------------------------------------------ */
+.md-typeset .edition-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0.9rem 0 0.6rem;
+}
+
+@media screen and (max-width: 720px) {
+  .md-typeset .edition-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.md-typeset .edition-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.15rem 1.25rem 1.2rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.75rem;
+  background: var(--md-default-bg-color);
+}
+
+.md-typeset .edition-card--accent {
+  border-color: color-mix(in srgb, var(--md-accent-fg-color) 45%, var(--md-default-fg-color--lightest));
+  background:
+    linear-gradient(180deg,
+      color-mix(in srgb, var(--md-accent-fg-color) 7%, transparent), transparent 55%),
+    var(--md-default-bg-color);
+}
+
+.md-typeset .edition-badge {
+  align-self: flex-start;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: color-mix(in srgb, var(--md-accent-fg-color) 14%, transparent);
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset .edition-title {
+  margin: 0.55rem 0 0.2rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .edition-card .edition-meta {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset .edition-card .edition-desc {
+  margin: 0.45rem 0 0;
+  font-size: 0.74rem;
+  line-height: 1.55;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .edition-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.md-typeset .edition-actions .md-button {
+  margin: 0;
+  padding: 0.42rem 0.85rem;
+  font-size: 0.7rem;
+  line-height: 1.3;
+}
+
+.md-typeset .edition-note {
+  margin: 0.2rem 0 1.8rem;
+  font-size: 0.7rem;
+  line-height: 1.6;
+  color: var(--md-default-fg-color--light);
+}
+
+/* ---- compact topic index table (CN + EN merged) ------------------------- */
+.md-typeset .topic-index {
+  overflow-x: auto;
+}
+
+.md-typeset .topic-index table {
+  display: table;
+  width: 100%;
+  min-width: 30rem;
+  margin: 0.5rem 0 0.7rem;
+}
+
+.md-typeset .topic-index th,
+.md-typeset .topic-index td {
+  padding: 0.42rem 0.65rem;
+  vertical-align: middle;
+}
+
+.md-typeset .topic-index th {
+  font-size: 0.68rem;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+
+.md-typeset .topic-index th:nth-child(1),
+.md-typeset .topic-index td:nth-child(1) {
+  width: 2.2rem;
+  text-align: center;
+  color: var(--md-default-fg-color--light);
+  font-variant-numeric: tabular-nums;
+}
+
+.md-typeset .topic-index th:nth-child(3),
+.md-typeset .topic-index td:nth-child(3),
+.md-typeset .topic-index th:nth-child(4),
+.md-typeset .topic-index td:nth-child(4) {
+  width: 8.6rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.md-typeset .topic-index td:nth-child(2) {
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .topic-index .topic-en {
+  display: inline-block;
+  margin-top: 0.12rem;
+  font-size: 0.66rem;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .topic-index tbody tr:hover {
+  background: color-mix(in srgb, var(--md-accent-fg-color) 6%, transparent);
+}
+
+.md-typeset .topic-index td a {
+  display: inline-block;
+  min-width: 2.1rem;
+  margin: 0.08rem 0.05rem;
+  padding: 0.12rem 0.42rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 999px;
+  font-size: 0.64rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.md-typeset .topic-index td a:hover {
+  border-color: var(--md-accent-fg-color);
+  background: color-mix(in srgb, var(--md-accent-fg-color) 10%, transparent);
+  text-decoration: none;
+}
+
+@media screen and (max-width: 600px) {
+  .md-typeset .topic-index table {
+    font-size: 0.66rem;
+    min-width: 34rem;
+  }
+  .md-typeset .topic-index th,
+  .md-typeset .topic-index td {
+    padding: 0.38rem 0.45rem;
+  }
+  .md-typeset .topic-index th:nth-child(3),
+  .md-typeset .topic-index td:nth-child(3),
+  .md-typeset .topic-index th:nth-child(4),
+  .md-typeset .topic-index td:nth-child(4) {
+    width: auto;
+  }
+}
+
+/* ---- compact resource link grid ----------------------------------------- */
+.md-typeset .link-grid ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 0.55rem 0.9rem;
+  margin: 0.7rem 0 1.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .link-grid ul li {
+  margin: 0;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.5rem;
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: var(--md-default-fg-color--light);
+  transition: border-color 0.15s ease;
+}
+
+.md-typeset .link-grid ul li:hover {
+  border-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .link-grid ul li a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.md-typeset .link-grid ul li a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="462" viewBox="0 0 600 462" role="img" aria-labelledby="title desc">
+  <title id="title">Major blood vessels practice</title>
+  <desc id="desc">A flow diagram between heart, lungs, kidney, liver and gut. Flow directions are indicated by arrowheads. Letters A to I mark the vessels.</desc>
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 L10 5 L0 10Z" fill="#246b85"/>
+    </marker>
+    <marker id="red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 L10 5 L0 10Z" fill="#a7374e"/>
+    </marker>
+    <marker id="purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 L10 5 L0 10Z" fill="#665694"/>
+    </marker>
+  </defs>
+  <rect width="600" height="462" rx="16" fill="#fff"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#246b85" marker-end="url(#blue)">
+      <path d="M265 150 V76"/>
+      <path d="M233 248 H86"/>
+      <path d="M233 333 H86"/>
+      <path d="M86 333 V180 H233"/>
+    </g>
+    <g stroke="#a7374e" marker-end="url(#red)">
+      <path d="M335 76 V150"/>
+      <path d="M367 180 H514 V424 H367"/>
+      <path d="M514 248 H367"/>
+      <path d="M514 333 H367"/>
+    </g>
+    <path d="M300 395 V363" stroke="#665694" marker-end="url(#purple)"/>
+  </g>
+  <g stroke="#8199a2" fill="#f0f5f5" stroke-width="1.7">
+    <rect x="233" y="25" width="134" height="51" rx="10"/>
+    <rect x="233" y="150" width="134" height="59" rx="10"/>
+    <rect x="233" y="221" width="134" height="54" rx="10"/>
+    <rect x="233" y="304" width="134" height="59" rx="10"/>
+    <rect x="233" y="395" width="134" height="53" rx="10"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#182f3b" text-anchor="middle">
+    <text x="300" y="56">Lungs</text><text x="300" y="186">Heart</text><text x="300" y="254">Kidney</text>
+    <text x="300" y="339">Liver</text><text x="300" y="427">Gut</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#182f3b" text-anchor="middle">
+    <text x="133" y="167">A</text><text x="472" y="167">B</text><text x="248" y="116">C</text><text x="353" y="116">D</text>
+    <text x="443" y="236">E</text><text x="157" y="236">F</text><text x="443" y="321">G</text><text x="318" y="389">H</text><text x="157" y="321">I</text>
+  </g>
+</svg>

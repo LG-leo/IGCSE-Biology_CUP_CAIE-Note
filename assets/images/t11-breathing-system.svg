@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="455" viewBox="0 0 660 455" role="img" aria-labelledby="title desc">
+  <title id="title">Breathing system diagram practice</title>
+  <desc id="desc">The lungs and major airways are shown beside an enlarged alveolar cluster and a section showing the layers of muscle between two ribs.</desc>
+  <rect width="660" height="455" rx="16" fill="#fff"/>
+  <rect x="371" y="18" width="266" height="220" rx="16" fill="#f2f7f7"/>
+  <rect x="371" y="257" width="266" height="177" rx="16" fill="#f2f7f7"/>
+  <g stroke="#6b4555" stroke-width="2.4" stroke-linejoin="round" fill="#f4c3c6">
+    <path d="M162 123 C138 105 111 127 94 155 C74 193 78 240 73 273 C70 296 72 324 85 346 C114 338 151 329 179 333 C181 303 178 265 184 230 C190 190 188 149 162 123Z"/>
+    <path d="M219 123 C237 107 271 124 290 156 C311 187 311 245 319 291 C324 320 315 336 309 347 C280 338 246 329 213 333 C208 308 216 282 211 241 C204 192 201 149 219 123Z"/>
+    <path d="M70 365 C122 332 253 332 321 367 L315 381 C244 351 128 350 76 380Z" fill="#c88694"/>
+  </g>
+  <g fill="none" stroke="#a06a7a" stroke-width="1.5">
+    <path d="M82 252 Q113 224 170 243 M221 244 Q258 228 309 249"/>
+    <path d="M86 287 Q121 266 176 278"/>
+  </g>
+  <g stroke="#386574" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M198 145 Q173 156 151 176 L133 200 M198 145 Q223 157 246 177 L263 205" stroke-width="21"/>
+    <path d="M198 145 Q173 156 151 176 L133 200 M198 145 Q223 157 246 177 L263 205" stroke="#d3e9e9" stroke-width="16"/>
+    <path d="M152 177 L126 170 M135 197 L105 224 M138 194 L152 223 L132 255 L118 272 M152 224 L164 249 M131 252 L99 263 M248 178 L276 176 M261 202 L291 218 M259 202 L249 234 L271 260 L285 270 M250 230 L230 249 M266 254 L260 278" stroke-width="4.5"/>
+    <path d="M105 224 L93 234 M105 224 L116 239 M97 263 L91 277 M291 218 L294 238 M292 217 L301 227 M285 270 L294 282 M260 278 L253 294" stroke-width="2.2"/>
+  </g>
+  <g stroke="#386574" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M185 65 H211 V146 Q198 155 185 146Z" fill="#d3e9e9"/>
+    <path d="M180 43 L216 43 L222 53 L212 70 H183 L173 53Z" fill="#a3cbd2"/>
+  </g>
+  <path d="M185 80 Q198 85 211 80 M185 91 Q198 96 211 91 M185 102 Q198 107 211 102 M185 113 Q198 118 211 113 M185 124 Q198 129 211 124 M185 135 Q198 140 211 135" fill="none" stroke="#6597a1" stroke-width="2"/>
+  <g stroke="#8a5866" fill="#d8909d" stroke-width="1.4">
+    <path d="M53 157 Q63 150 71 156 L68 274 Q58 285 47 276Z"/>
+    <path d="M322 156 Q331 151 339 157 L345 276 Q334 284 325 273Z"/>
+  </g>
+  <g fill="#f4eee6" stroke="#968986" stroke-width="1.5">
+    <ellipse cx="61" cy="156" rx="12" ry="7"/><ellipse cx="60" cy="183" rx="12" ry="7"/><ellipse cx="59" cy="211" rx="12" ry="7"/>
+    <ellipse cx="58" cy="239" rx="12" ry="7"/><ellipse cx="56" cy="267" rx="12" ry="7"/>
+    <ellipse cx="331" cy="156" rx="12" ry="7"/><ellipse cx="332" cy="183" rx="12" ry="7"/><ellipse cx="333" cy="211" rx="12" ry="7"/>
+    <ellipse cx="334" cy="239" rx="12" ry="7"/><ellipse cx="335" cy="267" rx="12" ry="7"/>
+  </g>
+  <g fill="#fff5ef" stroke="#98586a" stroke-width="2">
+    <path d="M480 91 C467 69 476 43 499 41 C518 35 535 51 532 70 C553 62 569 76 567 95 C565 112 553 123 536 122 C548 144 534 164 512 164 C494 163 483 149 482 131 C455 141 437 123 441 101 C444 86 458 80 480 91Z"/>
+    <path d="M478 131 C485 117 488 99 480 91 M499 103 C514 101 525 85 532 70 M516 119 Q527 122 536 122" fill="none"/>
+    <path d="M451 130 Q464 124 483 117 L491 129 Q473 137 461 152 L429 188 L415 175Z" stroke="#386574" fill="#d3e9e9"/>
+  </g>
+  <path d="M416 110 C435 95 424 74 454 62 C468 55 470 43 490 34 C505 28 533 33 541 52" fill="none" stroke="#397a9a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M541 52 C555 56 580 70 578 95 C580 117 566 128 552 132 C557 159 534 179 512 175 C482 175 480 155 461 156" fill="none" stroke="#be4663" stroke-width="4" stroke-linecap="round"/>
+  <path d="M554 136 Q571 144 580 170 L592 187 M509 174 L507 188" fill="none" stroke="#be4663" stroke-width="3" stroke-linecap="round"/>
+  <g stroke-width="1.5">
+    <path d="M467 302 H500 V381 H467Z" fill="#dd9d7e" stroke="#9d614f"/>
+    <path d="M500 302 H533 V381 H500Z" fill="#bb90a5" stroke="#805770"/>
+    <path d="M468 313 L499 333 M468 331 L499 351 M468 349 L499 369 M501 333 L532 313 M501 351 L532 331 M501 369 L532 349" stroke="#724c59" stroke-width="2"/>
+    <ellipse cx="500" cy="303" rx="65" ry="15" fill="#f4eee6" stroke="#968986"/>
+    <ellipse cx="500" cy="382" rx="65" ry="15" fill="#f4eee6" stroke="#968986"/>
+  </g>
+  <g fill="none" stroke="#294857" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M112 49 H158 L176 52 M114 105 H156 L187 114 M317 121 H281 L228 162 M351 233 H323 L278 211 M600 69 H568 L519 56 M605 151 H583 L562 127 M50 308 H79 L103 294 M193 407 V349 M33 149 L50 156 M34 196 L53 198 M408 348 H466 L483 344 M593 348 H541 L517 344"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#182f3b" text-anchor="middle">
+    <text x="102" y="55">A</text><text x="103" y="111">B</text><text x="327" y="127">C</text><text x="358" y="240">D</text>
+    <text x="612" y="75">E</text><text x="616" y="157">F</text><text x="39" y="314">G</text><text x="193" y="426">H</text>
+    <text x="23" y="154">I</text><text x="23" y="201">J</text><text x="397" y="354">K</text><text x="604" y="354">L</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="#365866" text-anchor="middle">
+    <text x="425" y="418">Outside</text><text x="565" y="418">Lung side</text>
+  </g>
+</svg>

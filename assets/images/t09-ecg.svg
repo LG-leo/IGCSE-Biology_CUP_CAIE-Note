@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="355" viewBox="0 0 600 355" role="img" aria-labelledby="title desc">
+  <title id="title">Comparing two ECG traces</title>
+  <desc id="desc">Two original ECG traces on a time scale from zero to four seconds. Guide lines mark a pair of consecutive peaks on each trace.</desc>
+  <defs>
+    <pattern id="fine-grid" width="12" height="16" x="80" y="38" patternUnits="userSpaceOnUse">
+      <path d="M12 0 H0 V16" fill="none" stroke="#e1eceb" stroke-width="1"/>
+    </pattern>
+    <clipPath id="trace-a"><rect x="80" y="38" width="480" height="106"/></clipPath>
+    <clipPath id="trace-b"><rect x="80" y="194" width="480" height="106"/></clipPath>
+    <path id="beat" d="M-38 0 H-29 Q-25 -8 -21 -8 Q-16 -8 -11 0 H-6 L-3 5 L0 -40 L3 17 L7 0 H12 Q17 0 21 -9 Q26 -19 32 -9 Q37 0 44 0 H58" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </defs>
+  <rect width="600" height="355" rx="16" fill="#fff"/>
+  <g fill="url(#fine-grid)" stroke="#92aab0" stroke-width="1">
+    <rect x="80" y="38" width="480" height="106"/>
+    <rect x="80" y="194" width="480" height="106"/>
+  </g>
+  <g fill="none" stroke="#66878e" stroke-width="1.4">
+    <path d="M80 144 V149 M128 144 V149 M176 144 V149 M224 144 V149 M272 144 V149 M320 144 V149 M368 144 V149 M416 144 V149 M464 144 V149 M512 144 V149 M560 144 V149"/>
+    <path d="M80 300 V305 M128 300 V305 M176 300 V305 M224 300 V305 M272 300 V305 M320 300 V305 M368 300 V305 M416 300 V305 M464 300 V305 M512 300 V305 M560 300 V305"/>
+  </g>
+  <g fill="none" stroke="#536973" stroke-width="1.1" stroke-dasharray="4 4">
+    <path d="M128 61 V144 M224 61 V144 M128 217 V300 M188 217 V300"/>
+  </g>
+  <g clip-path="url(#trace-a)" stroke="#086d72">
+    <path d="M80 102 H90" stroke-width="2"/>
+    <use href="#beat" x="128" y="102"/><use href="#beat" x="224" y="102"/>
+    <use href="#beat" x="320" y="102"/><use href="#beat" x="416" y="102"/><use href="#beat" x="512" y="102"/>
+  </g>
+  <g clip-path="url(#trace-b)" stroke="#a13e55">
+    <path d="M80 258 H104.25" stroke-width="2"/>
+    <use href="#beat" transform="translate(128 258) scale(.625 1)"/><use href="#beat" transform="translate(188 258) scale(.625 1)"/>
+    <use href="#beat" transform="translate(248 258) scale(.625 1)"/><use href="#beat" transform="translate(308 258) scale(.625 1)"/>
+    <use href="#beat" transform="translate(368 258) scale(.625 1)"/><use href="#beat" transform="translate(428 258) scale(.625 1)"/>
+    <use href="#beat" transform="translate(488 258) scale(.625 1)"/><use href="#beat" transform="translate(548 258) scale(.625 1)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1c3643" text-anchor="middle">
+    <g font-size="19" font-weight="700"><text x="38" y="104">A</text><text x="38" y="260">B</text></g>
+    <g font-size="14">
+      <text y="167"><tspan x="80">0</tspan><tspan x="128">0.4</tspan><tspan x="176">0.8</tspan><tspan x="224">1.2</tspan><tspan x="272">1.6</tspan><tspan x="320">2.0</tspan><tspan x="368">2.4</tspan><tspan x="416">2.8</tspan><tspan x="464">3.2</tspan><tspan x="512">3.6</tspan><tspan x="560">4.0</tspan></text>
+      <text y="323"><tspan x="80">0</tspan><tspan x="128">0.4</tspan><tspan x="176">0.8</tspan><tspan x="224">1.2</tspan><tspan x="272">1.6</tspan><tspan x="320">2.0</tspan><tspan x="368">2.4</tspan><tspan x="416">2.8</tspan><tspan x="464">3.2</tspan><tspan x="512">3.6</tspan><tspan x="560">4.0</tspan></text>
+      <text x="320" y="344">Time (s)</text>
+    </g>
+  </g>
+</svg>

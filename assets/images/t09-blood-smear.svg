@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-labelledby="title desc">
+  <title id="title">Blood cell identification practice</title>
+  <desc id="desc">An original drawing of a blood smear with four labelled examples for identification.</desc>
+  <defs>
+    <g id="red-cell">
+      <ellipse rx="24" ry="20" fill="#eb9aab" stroke="#a74762" stroke-width="1.4"/>
+      <ellipse rx="13" ry="10" fill="#f9ced5"/>
+    </g>
+  </defs>
+  <rect width="600" height="320" rx="16" fill="#fff"/>
+  <rect x="70" y="20" width="460" height="280" rx="66" fill="#fff7f5" stroke="#e1bfc6" stroke-width="1.5"/>
+  <g>
+    <use href="#red-cell" transform="translate(126 63) rotate(-18)"/>
+    <use href="#red-cell" transform="translate(183 60) rotate(20)"/>
+    <use href="#red-cell" transform="translate(244 56) rotate(-10)"/>
+    <use href="#red-cell" transform="translate(314 62) rotate(29)"/>
+    <use href="#red-cell" transform="translate(380 59) rotate(42)"/>
+    <use href="#red-cell" transform="translate(456 64) rotate(10)"/>
+    <use href="#red-cell" transform="translate(485 110) rotate(-6)"/>
+    <use href="#red-cell" transform="translate(118 115) rotate(-20)"/>
+    <use href="#red-cell" transform="translate(183 115) rotate(29)"/>
+    <use href="#red-cell" transform="translate(256 107) rotate(14)"/>
+    <use href="#red-cell" transform="translate(318 113) rotate(-24)"/>
+    <use href="#red-cell" transform="translate(445 132) rotate(21)"/>
+    <use href="#red-cell" transform="translate(120 177) rotate(14)"/>
+    <use href="#red-cell" transform="translate(255 183) rotate(-20)"/>
+    <use href="#red-cell" transform="translate(315 170) rotate(40)"/>
+    <use href="#red-cell" transform="translate(487 186) rotate(-13)"/>
+    <use href="#red-cell" transform="translate(124 231) rotate(28)"/>
+    <use href="#red-cell" transform="translate(212 234) rotate(-29)"/>
+    <use href="#red-cell" transform="translate(274 248) rotate(-14)"/>
+    <use href="#red-cell" transform="translate(334 226) rotate(-5)"/>
+    <use href="#red-cell" transform="translate(477 239) rotate(30)"/>
+    <use href="#red-cell" transform="translate(159 271) rotate(-6)"/>
+    <use href="#red-cell" transform="translate(392 265) rotate(-14)"/>
+  </g>
+  <circle cx="178" cy="174" r="29" fill="#d0cbe9" stroke="#70658d" stroke-width="1.8"/>
+  <circle cx="179" cy="173" r="23" fill="#62457d"/>
+  <path d="M424 168 C443 177 447 205 431 219 C421 238 387 240 373 219 C359 204 365 173 387 167 C402 156 412 162 424 168Z" fill="#f1dce5" stroke="#92718d" stroke-width="1.8"/>
+  <g fill="#795184" stroke="#795184" stroke-width="5">
+    <path d="M383 194 L399 183 L418 199" fill="none"/>
+    <ellipse cx="383" cy="194" rx="6" ry="10" transform="rotate(27 383 194)"/>
+    <ellipse cx="400" cy="181" rx="7" ry="9" transform="rotate(18 400 181)"/>
+    <ellipse cx="418" cy="199" rx="8" ry="11" transform="rotate(-24 418 199)"/>
+  </g>
+  <g fill="#6d487f">
+    <circle cx="462" cy="271" r="4"/><ellipse cx="472" cy="264" rx="4.4" ry="3"/><circle cx="480" cy="274" r="3.2"/>
+    <circle cx="276" cy="139" r="3.5"/><circle cx="235" cy="141" r="3.5"/>
+  </g>
+  <g fill="none" stroke="#352c47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 107 H86 L103 113 M48 202 H107 L156 183 M552 198 H496 L434 208 M552 277 H504 L480 274"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-weight="700" font-size="19" fill="#352c47" text-anchor="middle">
+    <text x="34" y="113">A</text><text x="34" y="208">B</text><text x="566" y="204">C</text><text x="566" y="283">D</text>
+  </g>
+</svg>
